@@ -1,0 +1,95 @@
+{
+  "chapterId": "79",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "Your company has a rule: no expense claims without receipts. Last quarter, your VP put through a team dinner without one, saying 'just this once, I'm swamped.' Now you notice junior colleagues doing the same. You've been asked to fix the compliance problem.",
+      "options": [
+        {
+          "text": "Send a reminder email with stricter penalties. The rule is clear and people need to be reminded that breaking it has consequences.",
+          "correct": false,
+          "feedback": "This is Ji Kangzi's expected answer: harsher rules for the people below. The juniors aren't confused about the policy. They've seen what happens at the top. A stricter rule with the original example still standing teaches that rules apply to some people and not others."
+        },
+        {
+          "text": "Talk to the VP first. Ask them to file the receipt or repay the amount, and to say openly that they did, then restate the rule to the team.",
+          "correct": true,
+          "feedback": "Culture follows the example at the top, so the fix starts there. If the VP corrects the exception publicly, the team learns that the rule is real and that correcting a mistake is normal. It's a harder conversation than sending an email, which is why most compliance emails fail."
+        },
+        {
+          "text": "Audit the juniors' recent claims and ask anyone without receipts to repay immediately.",
+          "correct": false,
+          "feedback": "This punishes the people who copied the behavior and leaves the source untouched. The audit might recover money, but it will teach people that the rule is enforced from the bottom up. That makes people careful about getting caught, not about the rule."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "Ji Kangzi, the most powerful man in the state of Lu, asked Confucius how to stop the thieves. Confucius replied that if Ji Kangzi himself were not greedy, the people wouldn't steal, even if they were paid to.",
+      "question": "What force is Confucius pointing at?",
+      "options": [
+        {
+          "text": "Weak enforcement. The thieves steal because the penalties are too light to deter them.",
+          "correct": false,
+          "feedback": "Confucius says the opposite: a reward wouldn't make them steal if the leader were not greedy. He rejects the idea that penalties are the main lever. In his view, people who are held in line only by punishment avoid being caught but feel no shame."
+        },
+        {
+          "text": "Ignorance. The people don't know the law well enough, so they need clearer instructions.",
+          "correct": false,
+          "feedback": "Nothing in the exchange suggests the people are confused. The law is not the problem. What matters is what people infer from watching the person above them, not what they know from reading."
+        },
+        {
+          "text": "Incentives as modeled from above. People infer what is acceptable and rewarded from what those in power take and tolerate.",
+          "correct": true,
+          "feedback": "The leader's behavior sets the real price list. If the person at the top takes what he wants, theft looks normal from below, and no rule outweighs that signal. Culture is the sum of those signals, which is why changing it starts with the leader's own conduct."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "If a rule is clear, written down, and backed by penalties, people will follow it.",
+      "back": "Rules often change the meaning of an act, not just its cost. In a study of Israeli daycare centres, a fine for late pickup increased lateness: parents stopped treating it as a wrong and started treating it as a price. Confucius made a similar point: lead with punishments, and people avoid getting caught without developing any shame. Rules matter, but they work inside a culture, and the culture is set by what leaders do, reward, and overlook."
+    },
+    {
+      "type": "before-after",
+      "context": "Two managers each want their teams to raise problems early.",
+      "scenarioA": {
+        "label": "The policy",
+        "text": "Sends a memo: 'All issues must be flagged within 24 hours. Failure to flag will be recorded in performance reviews.'"
+      },
+      "scenarioB": {
+        "label": "The example",
+        "text": "Opens the next team meeting by describing a mistake of her own and what she did about it. When the first person flags a problem in the following weeks, she thanks them in front of the group and asks, 'Who can help?'"
+      },
+      "correctScenario": "B",
+      "explanation": "The memo tells people what happens if they stay quiet. It doesn't tell them what happens if they speak. Scenario B shows the behavior, rewards the first test case, and puts the leader's own risk on the table. People copy what appears rewarded, and they'll test it once. How that test is handled sets the norm."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order how a culture forms, from the leader's first act to the team's habit:",
+      "items": [
+        {
+          "id": "a",
+          "text": "The leader acts, visibly, in a way the rulebook doesn't cover"
+        },
+        {
+          "id": "b",
+          "text": "Someone tests it, and the team watches how the leader responds"
+        },
+        {
+          "id": "c",
+          "text": "The team copies what appears to be rewarded and avoids what appears punished"
+        },
+        {
+          "id": "d",
+          "text": "The behavior becomes 'how things work here' and newcomers pick it up"
+        }
+      ],
+      "correctOrder": ["a", "b", "c", "d"]
+    }
+  ],
+  "principle": {
+    "text": "Rules say what is forbidden. Culture is what the leader does, rewards, and tolerates when the rulebook is silent.",
+    "subtext": "People learn it by watching, and faster than they read. The first test case is read like a signal flare."
+  },
+  "reflection": "What is one behavior you ask of your team that you don't consistently do yourself? And what did the last person who brought you bad news learn from your reaction?"
+}

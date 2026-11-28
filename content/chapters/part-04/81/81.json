@@ -1,0 +1,34 @@
+{
+  "id": "81",
+  "part": 4,
+  "section": "B",
+  "title": "When Should a Leader Absorb Blame?",
+  "forces": ["trust", "status"],
+  "connections": ["19", "53", "54", "72"],
+  "audio": "81.mp3",
+  "visual": "81.svg",
+  "sections": {
+    "situation": {
+      "content": "A project you sponsored has failed. The team was made of good people who did what they were asked, and a decision you made, perhaps under time pressure, set the conditions. Now someone senior asks who is responsible, and it would be easy to mention the vendor, the timeline, or the engineer who raised a risk that nobody acted on. The conversation will be over in seconds, but what you say will be remembered longer than the project."
+    },
+    "story": {
+      "title": "The Story",
+      "content": "In the spring of 1944, General Dwight D. Eisenhower commanded the largest amphibious invasion in history. Allied forces were poised to land on the beaches of Normandy, in German-occupied France, in an operation code-named Overlord. Thousands of ships were loaded, and more than 150,000 troops would land by sea and air on the first day. Eisenhower, the Supreme Allied Commander, had chosen the place and the plan. If it failed, it would fail on his order.\n\nThe landings had been set for June 5, then delayed a day by a storm over the English Channel. In the early hours of June 5, in a meeting with his commanders and his chief weather forecaster, who promised a narrow break in the weather, Eisenhower gave the order to go. Months of planning came down to one man saying yes to a forecast. That evening he also walked among paratroopers of the 101st Airborne as they prepared to board their planes, which he knew would be among the first to land. Nobody could tell him how it would turn out.\n\nThat day, he sat down and wrote a statement he hoped never to use. It described a defeat. The landings, it began, had failed to gain a satisfactory foothold, and he had withdrawn the troops. His decision to attack at this time and place, he wrote, had been based on the best information available. The troops, the air and the Navy had done all that bravery and devotion to duty could do. Then came the sentence that mattered: \"If any blame or fault attaches to the attempt it is mine alone.\"\n\nThe handwritten page shows crossings-out. He worked over the wording. He did not mention the forecasters, the planners, or any of the commanders who had advised him. He did not point to the weather, which was the one thing he could most easily have blamed. He wrote it before knowing whether he would need it, so the decision was his whatever came after. At the top he put the date, and got it wrong. He wrote \"July 5.\"\n\nThe invasion succeeded, at great cost. The note was never issued. It survives among Eisenhower's papers, and the Eisenhower Presidential Library holds it today.\n\nHe wrote it first. Before he knew the result, he had decided who would carry the blame if it went wrong."
+    },
+    "contrast": {
+      "title": "The Contrast",
+      "content": "In 228, in the Three Kingdoms period of China, the chancellor Zhuge Liang led the army of the state of Shu on its first campaign against its rival, Wei. He gave a key forward position at Jieting to a young staff officer, Ma Su, passing over more experienced generals. Ma Su ignored his orders, camped on a mountain, and lost the water supply. The army collapsed and the campaign failed. Zhuge Liang had Ma Su executed. Then he wrote to the emperor, Liu Shan, took responsibility for the defeat, and asked to be demoted three ranks. The request was approved, though in practice he kept his duties. He also told his officers to point out his mistakes. He punished the failure and still owned the choice that put Ma Su there."
+    },
+    "principle": {
+      "content": "A leader who takes the blame in public protects the people who acted in good faith, and shows the team it is safe to report problems. Absorbing blame is not the same as skipping the lesson: it means owning the decision, then looking honestly at what it taught. A leader who does only the first part is performing. A leader who does both is learning in public."
+    },
+    "psychology": {
+      "title": "Why It Happens",
+      "content": "Blame moves fast because the mind protects itself. The self-serving bias leads us to credit ourselves for good outcomes and blame circumstances or other people for bad ones. The fundamental attribution error makes us read others' failures as flaws of character while excusing our own as situational. In groups, no one owns the blame, and everyone has a reason to avoid it.\n\nOutcome bias makes it worse. Jonathan Baron and John Hershey found that people judge a decision by its result rather than by how well it was made. A good decision that ends badly gets punished. Leaders know this, and teams who watch leaders punished for outcomes learn to hide risk.\n\nAbsorbing blame breaks that cycle. Amy Edmondson's research on psychological safety shows that teams who feel safe report errors more openly, which lets them catch problems earlier. Chris Argyris described the opposite as defensive routines: habits of covering embarrassment that keep organizations from learning. When the leader says \"that was my decision,\" the team gets a clear signal that the truth is welcome.\n\nIt has a cost, and the cost is what makes the signal believable. The leader's reputation takes the hit. Cheap versions, such as \"mistakes were made\" or \"we all own this,\" offer none of the benefit, because everyone can see that nobody is actually carrying anything."
+    },
+    "move": {
+      "title": "The Move",
+      "content": "1. Before your next risky decision, write the note Eisenhower wrote: if this fails, what will I say, and who owns it? If you can't write the sentence \"it is mine,\" ask whether you should be making the call.\n\n2. In public, say \"I decided\" for failures and name people for successes. If you reverse that, the team will notice within a week, and they will adjust how much they tell you.\n\n3. Hold the detailed review separately. Absorbing blame in front of others does not replace asking exactly what went wrong, and Zhuge Liang did both.\n\n4. Ask your team: \"What did I decide, or fail to decide, that made this harder?\" Write down what you hear, and thank them before you respond.\n\n5. Know the limit. Owning a decision is leadership. Covering for someone's deception or misconduct is not, and it eventually costs the people you meant to protect.\n\n6. Notice your first reaction to bad news this week. Say thank you before you say anything else. The reaction teaches more than the words that follow."
+    }
+  }
+}

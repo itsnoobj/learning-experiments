@@ -167,7 +167,24 @@
       "worldName": "The Summit",
       "landscape": "mountain",
       "accent": "#95A5A6",
-      "regions": []
+      "regions": [
+        {
+          "id": "A",
+          "title": "Vision & Direction",
+          "description": "Leading without the answers, urgency without panic, culture over rules.",
+          "emoji": "🧭",
+          "terrain": "ridge-line",
+          "missions": ["77", "78", "79"]
+        },
+        {
+          "id": "B",
+          "title": "Influence & Power",
+          "description": "Moving people without a title, and owning the blame.",
+          "emoji": "🏔",
+          "terrain": "switchbacks",
+          "missions": ["80", "81", "82", "83"]
+        }
+      ]
     },
     {
       "id": 5,

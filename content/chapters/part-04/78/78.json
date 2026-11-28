@@ -1,0 +1,34 @@
+{
+  "id": "78",
+  "part": 4,
+  "section": "A",
+  "title": "How Do I Create Urgency Without Panic?",
+  "forces": ["fear"],
+  "connections": ["38", "53", "77", "79"],
+  "audio": "78.mp3",
+  "visual": "78.svg",
+  "sections": {
+    "situation": {
+      "content": "Something is genuinely urgent: a deadline moved up, a customer at risk, a funding gap with a date on it. You need people to move faster. But the last time you said \"this is critical,\" half the team went quiet and the other half started working nights without telling anyone what they were building. You want speed without the fear, and you can't tell yet whether you can have one without the other."
+    },
+    "story": {
+      "title": "The Story",
+      "content": "On the evening of Friday, May 10, 1940, Winston Churchill became Prime Minister of Britain. That same day, German armies attacked the Netherlands, Belgium and Luxembourg, and France was next. Churchill, who had spent years as an outsider warning about Germany, was handed the government at its worst moment.\n\nThree days later, on Monday, May 13, he walked into the House of Commons, Britain's elected chamber, to give his first speech as Prime Minister. Members expected comfort or a call to arms. Many were still unsure of him.\n\nHe gave neither. He opened by reporting what he had already done: a War Cabinet of five members, formed in a single day because of the urgency, with the leaders of all three parties serving in it or in high office. Before he asked anyone for anything, he showed urgency in his own actions. Then he said the plain thing. \"I have nothing to offer but blood, toil, tears and sweat,\" he told them. He described what lay ahead as an ordeal of the most grievous kind, with many long months of struggle and suffering. No one in the chamber could leave thinking the danger was small.\n\nThen he did the second thing, which matters more. He gave the danger a task. \"You ask, what is our policy?\" he said. It was to wage war by sea, land and air, with all their might. \"You ask, what is our aim?\" The answer was one word: victory. He did not predict how it would come. He told them what to do and why. He ended by asking the House to go forward together, with its united strength. The whole speech was short, a few minutes long.\n\nThe same instinct showed three weeks later. Between May 26 and June 4, more than 330,000 British and Allied troops were evacuated from the beaches around Dunkirk, far more than anyone had hoped for. Britain was relieved, even giddy. On June 4, Churchill told the Commons to be careful not to treat the rescue as a victory. \"Wars are not won by evacuations,\" he said. In the same speech he gave them the task again: \"we shall fight on the beaches,\" he said, and \"we shall never surrender.\" He took the relief and pointed it back at the work.\n\nChurchill did not lower the temperature by hiding the fire. He named the danger plainly, then pointed everyone at something to do about it. The urgency came from the facts. The calm came from the task."
+    },
+    "contrast": {
+      "title": "The Contrast",
+      "content": "On January 15, 2009, minutes after taking off from New York's LaGuardia Airport, US Airways Flight 1549 hit a flock of geese and lost power in both engines. Captain Chesley Sullenberger had less than four minutes to put an airliner on the Hudson River. He gave the cabin the shortest message he could: \"This is the captain. Brace for impact.\" The flight attendants repeated an even shorter instruction: heads down, stay down. Nobody on board was handed a speech about the stakes. Everyone was told what to do with their own body in the next few seconds. All 155 people aboard survived. The urgency was total, and the cabin stayed orderly because every sentence ended in an action."
+    },
+    "principle": {
+      "content": "Panic is a threat with nothing to do. Urgency is the same threat with a next step attached. Tell the truth about the danger, then give people a task they can start in the next hour. The facts supply the urgency and the task supplies the calm."
+    },
+    "psychology": {
+      "title": "Why It Happens",
+      "content": "Fear and urgency use the same alarm. What differs is whether people believe they can act. Kim Witte's research on fear appeals found that a frightening message works only when it comes with a believable action. Without one, people deny the threat, avoid the message, or freeze. A threat with no task attached gives the mind nothing to do but spin. A task helps for a second reason: busy hands let people regain a sense of control, and control is the thing panic removes.\n\nAttention also narrows under high stress, so a long speech about the stakes is partly lost. Short, concrete statements survive. Emotion spreads too: people read a leader's pace, volume and face before they process the words, so a rushed, tight delivery tells the room things are out of control even if the content is calm.\n\nFalse alarms have a cost. Leaders who label everything urgent teach people to discount the label, like a car alarm that sounds every day and is never heard. Honest urgency is rare, and therefore credible.\n\nLoss aversion cuts both ways. A clear statement of what is at risk can focus people. A vague sense of loss makes them defensive and secretive, and defensive people hide problems. That is how a real emergency becomes a worse one."
+    },
+    "move": {
+      "title": "The Move",
+      "content": "1. State the threat in one sentence with the real date and number: \"If we don't sign by the 30th, we lose the budget.\" Leave out the adjectives. Adjectives are where fear sneaks in.\n\n2. Give each person a first action they can finish within a day. Fear shrinks when hands are busy, and a finished task is proof that the situation can be moved.\n\n3. Slow your delivery. Use shorter sentences and a lower pace. People copy your tempo before they absorb your words, so the speed you want from them has to start with the calm you show.\n\n4. Say what you don't know yet and when you will. Hidden uncertainty feels worse than stated uncertainty, and people always sense when something is being held back.\n\n5. Give the push an end date and a recovery plan, such as a day off or a review. Urgency with no end becomes the new normal, and then nobody can tell the real emergencies apart.\n\n6. Audit your own deadlines. Which ones are real? Drop the invented ones so the real one is believed."
+    }
+  }
+}
