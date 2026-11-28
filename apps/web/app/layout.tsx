@@ -5,6 +5,7 @@ import { ThemeProvider } from './theme-provider';
 import { ThemeToggle } from '@/shared/components/ThemeToggle';
 import { ShareStoryButton } from '@/shared/components/ShareStoryButton';
 import { ServiceWorkerRegister } from './ServiceWorkerRegister';
+import { WaitlistLink } from '@/modules/community';
 import { SITE_URL, SITE_NAME } from '@/lib/seo';
 import './globals.css';
 
@@ -101,6 +102,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             >
               Why this?
             </Link>
+            <WaitlistLink />
           </nav>
           <ThemeToggle />
           <ShareStoryButton />
