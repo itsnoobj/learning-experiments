@@ -1,2 +1,7 @@
 npx lint-staged
-cd apps/web && npx vitest run --coverage
+
+# Only run tests that import a staged .ts/.tsx file; the full suite runs in pre-push.
+root=$(git rev-parse --show-toplevel)
+files=$(git diff --cached --name-only --diff-filter=ACMR | grep -E '\.(ts|tsx)$' | sed "s|^|$root/|")
+[ -z "$files" ] && exit 0
+cd apps/web && npx vitest related --run --passWithNoTests $files
