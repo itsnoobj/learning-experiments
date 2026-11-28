@@ -1,0 +1,95 @@
+{
+  "chapterId": "88",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "Your 45-person company has an operations lead who is buried under approval requests for discounts, vendor purchases and hiring. She asks you, as CEO, for two coordinators so she can keep up. Delivery dates are slipping, and customers have started to complain about slow replies.",
+      "options": [
+        {
+          "text": "Approve both hires. She knows the work best, and two coordinators will clear the backlog quickly.",
+          "correct": false,
+          "feedback": "This is A's third option in Parkinson's essay. The request may be sincere, but two coordinators create new routing, review and hand-off work, and the backlog often returns at a larger size. Hiring answers the feeling of overload before anyone has measured the work."
+        },
+        {
+          "text": "Tell her to prioritize better and decline any new staff for the year.",
+          "correct": false,
+          "feedback": "Refusing without data treats the overload as imagined and leaves a real problem unsolved. People then work around the approval step, which creates a different kind of mess. The aim is to find out how much of the work is real and which parts add nothing."
+        },
+        {
+          "text": "Ask her to log every approval request for two weeks along with its outcome, remove or delegate the steps that never changed a decision, and size the team from the work that remains.",
+          "correct": true,
+          "feedback": "Measuring first separates necessary work from work that exists only because earlier steps exist. Steps that never changed an outcome can go or move closer to the requester, and any hire is then based on hours of necessary work. It also treats her as a partner in the fix and not as someone asking for a favor."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "After an outage two years ago, an engineering VP required a director's approval for every production change. Releases now take nine days. Each approver says the step is essential, and nobody has proposed removing it, even though the cause of the outage was fixed long ago.",
+      "question": "Which force best explains why the step stays?",
+      "options": [
+        {
+          "text": "Incentives and fear: approvers gain standing and protection from the step, and nobody is rewarded for removing it, since whoever removes it owns the next failure.",
+          "correct": true,
+          "feedback": "Each approver holds a small piece of authority and a shield against blame. Removing the step would give up both and would make the remover the person to blame if something breaks. The delay is spread across many teams and is hard to trace to one decision, so the cost of keeping the step stays invisible."
+        },
+        {
+          "text": "Poor judgment: the people involved cannot see that the step is slow.",
+          "correct": false,
+          "feedback": "The delay is visible to everyone who waits nine days for a release. The issue is not that people fail to see the cost. It is that the people who could remove the step are not rewarded for doing so and are exposed if it goes wrong."
+        },
+        {
+          "text": "Technology: the deployment tools force the approval to be manual.",
+          "correct": false,
+          "feedback": "Nothing in the situation points to a tool constraint, and tools do not explain why nobody has proposed removing the step. Even when a tool makes a step easy to automate, the step stays if the people around it gain from it."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "Bureaucracy appears when companies get large and lose the founders' culture. A small team of good people will not build it.",
+      "back": "Parkinson's essay points the other way. Growth comes from individually sensible choices, such as asking for help, adding a check after a mistake, or protecting a promotion path, and these choices start at small scale. In his Admiralty table, ships fell by about 68 percent while officials rose by 78 percent. A startup of twelve can already contain the pattern: the first manager, the first sign-off, the first form. Good culture does not prevent it, because the drivers are status and fear of blame, and good teams have both."
+    },
+    {
+      "type": "before-after",
+      "context": "A founder at a 25-person startup feels overloaded by requests and wants to keep the speed the company had at ten people.",
+      "scenarioA": {
+        "label": "Measure, then remove",
+        "text": "She lists every approval and recurring meeting, records who asked for each and what it changed, and drops the ones that never changed an outcome. She puts a review date on every remaining rule. She asks for a hire only after writing down the weekly hours of work that person would do."
+      },
+      "scenarioB": {
+        "label": "Add, then coordinate",
+        "text": "She hires a deputy and two coordinators to handle the requests, adds a review step after a customer complaint, and schedules a weekly meeting so the new people stay aligned."
+      },
+      "correctScenario": "A",
+      "explanation": "Option B adds people and checks whose existence creates more work: routing, review and alignment meetings. Option A addresses the cause by making the cost of each step visible and by giving every rule an expiry date. In Parkinson's account, nothing slows growth because adding a layer costs the person who adds it nothing. Measurement and expiry dates are ways of making it cost something."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the steps of the growth cycle Parkinson describes, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "The new staff pass documents among themselves, and each one adds a review"
+        },
+        {
+          "id": "b",
+          "text": "The junior staff feel overworked and ask for assistants of their own"
+        },
+        {
+          "id": "c",
+          "text": "An official feels overworked, whether or not the workload has grown"
+        },
+        {
+          "id": "d",
+          "text": "The official asks for two subordinates, not one, so that neither becomes a rival"
+        }
+      ],
+      "correctOrder": ["c", "d", "a", "b"]
+    }
+  ],
+  "principle": {
+    "text": "Layers are added by people acting sensibly for themselves, and nobody is rewarded for removing one.",
+    "subtext": "Bureaucracy is the sum of reasonable requests for staff and protection. It grows when no one is paid to count the cost."
+  },
+  "reflection": "Pick one approval, form or recurring meeting on your team. Who asked for it first, what did it protect them from, and who would be blamed if you removed it?"
+}

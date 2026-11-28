@@ -201,7 +201,16 @@
       "worldName": "The Maze",
       "landscape": "labyrinth",
       "accent": "#7F8C8D",
-      "regions": []
+      "regions": [
+        {
+          "id": "A",
+          "title": "How Systems Behave",
+          "description": "Why organizations grow bureaucracy, split into silos, resist change, and shelve ideas.",
+          "emoji": "🌀",
+          "terrain": "maze-walls",
+          "missions": ["88", "89", "90", "91", "92", "93"]
+        }
+      ]
     },
     {
       "id": 6,
