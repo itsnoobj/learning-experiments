@@ -9,15 +9,15 @@ import { test, expect, type Page } from '@playwright/test';
  * on http://localhost:3000.
  *
  * Current content facts the suite relies on (post world-reorder + renumber,
- * with all authored chapters 1-61 unlocked):
- *   - Worlds 0 "The Game Board", 1 "The Mirror", 2 "The Crowd" are unlocked;
- *     worlds 3-10 have no authored regions and render as "coming soon" (8).
+ * with all authored chapters 1-69 unlocked):
+ *   - Worlds 0 "The Game Board", 1 "The Mirror", 2 "The Crowd", 3 "The Campfire" are
+ *     unlocked; worlds 4-10 have no authored regions and render as "coming soon" (7).
  *   - World 0 has 4 regions (A-D), all unlocked. Region A "The Rules of the
  *     Game" holds missions 1-4.
  *   - Mission/chapter 1 is "Why Does Cooperation Collapse Even When Everyone
  *     Benefits?" and its quiz has 5 challenges: scenario-choice, spot-the-force,
  *     card-flip, matching, before-after.
- *   - Chapters 62+ are in the hierarchy but not yet authored, so they render a
+ *   - Chapters 70+ are in the hierarchy but not yet authored, so they render a
  *     locked "coming soon" page.
  */
 
@@ -80,21 +80,22 @@ test.describe('1. Navigation & Locking', () => {
     await expect(page.getByRole('link', { name: /Play the Game/ })).toBeVisible();
   });
 
-  test('worlds page: Worlds 0-2 clickable, worlds 3-10 coming soon', async ({ page }) => {
+  test('worlds page: Worlds 0-3 clickable, worlds 4-10 coming soon', async ({ page }) => {
     await page.goto('/worlds');
 
     // Unlocked worlds are interactive (role=button).
     await expect(page.getByRole('button', { name: /The Game Board/ })).toBeVisible();
     await expect(page.getByRole('button', { name: /The Mirror/ })).toBeVisible();
     await expect(page.getByRole('button', { name: /The Crowd/ })).toBeVisible();
+    await expect(page.getByRole('button', { name: /The Campfire/ })).toBeVisible();
 
-    // Worlds 3-10 have no authored regions: role=img with "coming soon".
-    await expect(page.getByRole('img', { name: /coming soon/ })).toHaveCount(8);
+    // Worlds 4-10 have no authored regions: role=img with "coming soon".
+    await expect(page.getByRole('img', { name: /coming soon/ })).toHaveCount(7);
   });
 
   test('clicking a locked world does not navigate', async ({ page }) => {
     await page.goto('/worlds');
-    const lockedWorld = page.getByRole('img', { name: /The Campfire — coming soon/ });
+    const lockedWorld = page.getByRole('img', { name: /The Summit — coming soon/ });
     await expect(lockedWorld).toBeVisible();
     await lockedWorld.click({ force: true });
     await page.waitForTimeout(500);

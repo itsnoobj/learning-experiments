@@ -1,0 +1,95 @@
+{
+  "chapterId": "67",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "A customer complaint about a billing error has sat in a shared channel for nine days. Fourteen people have read it. Three have replied '+1.' It is not your area, but you know roughly how the billing system works, and you can see that the customer has now emailed a second time.",
+      "options": [
+        {
+          "text": "Write 'I have this' in the thread, take the first visible step (open the ticket, contact the customer), and say when you will report back. If someone else is better placed, hand it over with the full context.",
+          "correct": true,
+          "feedback": "Ownership begins with a visible action and an open end, as it did for the Samaritan. 'I have this' lets everyone else stop wondering, and the first step proves it. Passing it to a better-placed owner later is fine, because the handoff comes after the problem has been picked up, not instead of picking it up."
+        },
+        {
+          "text": "Add a '+1, this looks important' so the thread shows that more people care, and wait for the billing team to respond.",
+          "correct": false,
+          "feedback": "Another '+1' feels like participation, but it adds attention without taking on any cost. Fourteen readers and three '+1s' have already established that the problem is noticed. The priest and the Levite also noticed. What was missing was someone who accepted the cost of what came next."
+        },
+        {
+          "text": "Post 'Who owns this?' in the channel and wait for someone to volunteer.",
+          "correct": false,
+          "feedback": "A question to the whole room invites each person to assume somebody else will answer. Asking 'who owns this' is also a way to avoid being the one who does. A named person or a plain 'mine' works better than a question that leaves the choice open."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "In the parable, a priest and a Levite each saw the injured man and passed by. A Samaritan saw him, treated his wounds, took him to an inn, paid the innkeeper two denarii, and promised to repay anything more that was spent.",
+      "question": "What did the Samaritan do that the other two did not?",
+      "options": [
+        {
+          "text": "He was simply a better person. The story is about character, and character decides who stops.",
+          "correct": false,
+          "feedback": "Character matters, but it is not the whole explanation. In a 1973 Princeton study, seminary students who were told they were late stopped for a man in a doorway only 10 percent of the time, and 63 percent stopped when they had time. Even the ones about to give a talk on this parable were not reliably more likely to help. The situation shaped behavior more than the person's values."
+        },
+        {
+          "text": "He had more time and money than the other two, so helping cost him little.",
+          "correct": false,
+          "feedback": "The story points the other way. He put the man on his own animal, left his journey to deal with the man, and paid out of his own pocket. He also took on an unknown future cost with 'whatever more you spend.' Helping cost him more than passing by cost the others, and he did it anyway."
+        },
+        {
+          "text": "He accepted an open-ended cost: he acted first, then committed to cover whatever more it took, and that made the problem his.",
+          "correct": true,
+          "feedback": "All three men saw the injured man. The difference was commitment. The first step was visible, and the promise of 'whatever more you spend' accepted a cost nobody had assigned. Ownership is the moment someone takes on the unknown part of the bill, not the moment they notice."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "Problems go unowned because nobody cares enough.",
+      "back": "Caring is rarely the shortage. The priest and the Levite could each defend their choice, and in the Darley and Batson study, seminary students walked past a man in a doorway at similar rates whether or not their talk was about the Good Samaritan. What is missing is a reason to accept the cost. Picking up a problem means owning whatever happens next, and passing by costs nothing anyone can see. We judge harm from acting as worse than harm from not acting (omission bias), and we shrink the boundary of 'our area' until the problem falls outside it. The fix is to attach a name and an open-ended commitment, not to ask people to care more."
+    },
+    {
+      "type": "before-after",
+      "context": "The same unresolved customer complaint, handled two different ways in a shared channel.",
+      "scenarioA": {
+        "label": "The thread",
+        "text": "Fourteen readers. Replies: '+1,' 'agreed, we should look at this,' 'someone should loop in billing,' 'bumping.' Nine days later, nobody has contacted the customer. The customer emails again, and the thread gets two more '+1' replies."
+      },
+      "scenarioB": {
+        "label": "The claim",
+        "text": "One reader writes: 'Mine. I just called the customer. A refund is pending, and I will update this thread by Thursday, or tell you if I'm stuck.' Other readers can stop wondering. When Thursday comes, there is a report in the thread, even though the fix took longer than expected."
+      },
+      "correctScenario": "B",
+      "explanation": "The thread has plenty of attention and no cost accepted. The claim has a name, a first step, and a stated open end. The second approach is not heroic. It is a few sentences. What makes it work is that it takes the visible, unlimited part of the responsibility, the part that bystanders usually avoid."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order what the Samaritan did, from the point he shared with the other two to the commitment that made the problem his:",
+      "items": [
+        {
+          "id": "a",
+          "text": "He saw the injured man, as the priest and the Levite had"
+        },
+        {
+          "id": "b",
+          "text": "He went to the man and treated his wounds"
+        },
+        {
+          "id": "c",
+          "text": "He took the man to an inn and cared for him there"
+        },
+        {
+          "id": "d",
+          "text": "He paid the innkeeper and promised to cover whatever more it cost"
+        }
+      ],
+      "correctOrder": ["a", "b", "c", "d"]
+    }
+  ],
+  "principle": {
+    "text": "A problem is owned the moment someone accepts its open-ended cost. Attention is not ownership, and neither is caring.",
+    "subtext": "Nobody owns a problem by seeing it. Someone owns it by doing the first thing and saying what happens next."
+  },
+  "reflection": "Think of something in your work that everyone has seen and nobody has touched. If you wrote 'mine' next to it today, what would the first visible step be, and what open-ended cost would you be accepting?"
+}
