@@ -1,0 +1,95 @@
+{
+  "chapterId": "100",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "You run a small online shop. To improve the checkout page, you study the 500 customers who completed purchases last month and find that most of them used the 'save for later' button before buying. Your designer suggests making that button larger and moving it to the top of every page.",
+      "options": [
+        {
+          "text": "Make the button larger. The data shows it is used by almost everyone who buys, so it is clearly helping people to complete purchases.",
+          "correct": false,
+          "feedback": "This looks only at the survivors, the customers who did complete a purchase. Shoppers who abandoned their carts are not in the data, and the button might be part of why they left. Wald's lesson is to ask what the missing cases would show."
+        },
+        {
+          "text": "Remove the button, since it is probably slowing people down and a simpler page will convert better.",
+          "correct": false,
+          "feedback": "This replaces one guess with another. Without data on the people who left, you do not know whether the button helps or hurts. The right move is to find out what is missing before changing anything in either direction."
+        },
+        {
+          "text": "Look at the customers who started checkout and left. See how many of them used the button, where they stopped, and then decide.",
+          "correct": true,
+          "feedback": "This is inversion applied to evidence. The completed purchases are the planes that returned. The abandoned carts are the ones that did not, and the pattern among them tells you where the page fails. Without that comparison, the data can only confirm what already survived."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "A startup founder reads fifty articles about successful companies and notices that nearly all of them took large risks early, hired fast and ignored their critics. He concludes that this is the formula and plans to do the same.",
+      "question": "What is the main flaw in his reasoning?",
+      "options": [
+        {
+          "text": "Companies that took the same risks and failed are missing from his evidence, so he cannot tell whether those habits helped or only appear in the survivors.",
+          "correct": true,
+          "feedback": "This is survivorship bias. Success stories are the returning planes: they show what was survived, not what was fatal. Many failed companies also took large risks and ignored critics. To judge the habits, he needs the failures in his sample."
+        },
+        {
+          "text": "He has read too few articles, so the sample is too small to show any pattern.",
+          "correct": false,
+          "feedback": "A larger sample of the same kind would repeat the flaw. A thousand articles about successful companies would still tell him nothing about the companies that took the same risks and failed. The problem is who is in the sample."
+        },
+        {
+          "text": "Ignoring critics is always bad advice, because outside feedback is essential to any business.",
+          "correct": false,
+          "feedback": "That claim might be true, but it is not the flaw in his reasoning. His mistake is in the method: he draws a rule from a sample that contains only winners. Even correct advice would be unproven by that evidence."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "The best way to improve a plan is to find more good ideas to add to it.",
+      "back": "Adding feels like progress, but people systematically overlook subtraction. A 2021 study in Nature found that people default to adding even when removing a part is simpler and works better. Inversion changes the question: ask what would guarantee failure, and remove those things first. Wald improved bomber survival by asking what the missing planes would have shown. Often the fastest improvement is to subtract what is most likely to ruin the result."
+    },
+    {
+      "type": "before-after",
+      "context": "Two teams are planning a new internal software rollout for 400 employees.",
+      "scenarioA": {
+        "label": "Plan by listing what would guarantee failure",
+        "text": "The team first writes 'How would we make sure nobody uses this?' The answers include slow logins, no data migration, and managers who ignore it. It fixes those three first and cuts the launch event, and adoption is high in the first month."
+      },
+      "scenarioB": {
+        "label": "Plan by listing what to add",
+        "text": "The team lists new features, training sessions, a launch event and a rewards program. Each item is useful, and the plan grows to forty items. Nobody asks what would make employees stop using the tool, and the rollout fails because the login process times out."
+      },
+      "correctScenario": "A",
+      "explanation": "Team A's list of ways to fail was short, specific and checkable. Team B's list of ways to succeed was long and left out the single failure that mattered. Starting from failure puts the limited attention on the few things that can sink the whole effort."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the steps of Wald's reasoning about the bombers, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Realise the hits on returning planes mark places where a plane could be hit and still survive"
+        },
+        {
+          "id": "b",
+          "text": "Notice that the data comes only from planes that returned"
+        },
+        {
+          "id": "c",
+          "text": "Conclude that areas with few holes on returning planes may be where hits are fatal"
+        },
+        {
+          "id": "d",
+          "text": "Assume that hits in combat are spread fairly evenly across a plane"
+        }
+      ],
+      "correctOrder": ["b", "d", "a", "c"]
+    }
+  ],
+  "principle": {
+    "text": "It is usually easier to find what reliably ruins an outcome than what reliably creates it. Start from the failure and remove its causes first.",
+    "subtext": "Before trusting the evidence in front of us, ask what is missing from it."
+  },
+  "reflection": "Think of a plan you made that was only a list of additions. If you had started by asking what would guarantee failure, which one or two items would have gone on your list first?"
+}

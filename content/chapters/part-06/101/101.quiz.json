@@ -1,0 +1,95 @@
+{
+  "chapterId": "101",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "A company has two weeks to decide whether to enter a new overseas market. A market study would take six weeks and would not change the central unknown: how local customers will react to the product. The team could, however, find out in two weeks whether a local distributor is willing to partner and what the import rules are.",
+      "options": [
+        {
+          "text": "Wait for the full six-week study so that the decision is made with the best possible information.",
+          "correct": false,
+          "feedback": "The study would not answer the main unknown, and it misses the deadline. Waiting for information that will not change the decision is a common way of avoiding the discomfort of uncertainty. The cost of the delay is real, and the benefit is mostly a feeling of safety."
+        },
+        {
+          "text": "Settle the knowable items first: confirm the distributor and the import rules. Then enter in one city, with a clear sign that would tell the team to stop.",
+          "correct": true,
+          "feedback": "This follows Hannibal's pattern. It learns what can be learned before the deadline (guides and the destination), accepts the unknown (customer reaction), and limits the downside by starting small with a defined turning-back point. It decides without waiting for certainty."
+        },
+        {
+          "text": "Enter every major city at once, since the unknowns cannot be reduced and speed will give the best chance.",
+          "correct": false,
+          "feedback": "Accepting uncertainty does not mean ignoring what can be known or sizing the bet to be survivable. This option skips the distributor and import checks and risks the whole company on the unknown. Hannibal prepared guides and allies before he committed."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "Hannibal had no certain knowledge of the route through the Alps. Before he marched, he sent envoys to the Gauls of the Po valley, gathered local guides and learned about the land on the other side. He still lost about half his army, and many later writers called the crossing reckless.",
+      "question": "What best explains why the crossing was a sound decision in spite of the heavy losses?",
+      "options": [
+        {
+          "text": "He had faith in his own judgement, and the strength of that belief carried the army through.",
+          "correct": false,
+          "feedback": "Confidence is not a method. Polybius, who looked into the matter, said that Hannibal acted with sound practical sense, because he had found out what could be found out. Belief alone would have been the reckless version of the story."
+        },
+        {
+          "text": "He removed the unknowns that could be removed and accepted the rest as a price, so the decision was good even though the outcome was costly.",
+          "correct": true,
+          "feedback": "A decision should be judged by the quality of its reasoning given what could be known, not only by the result. Hannibal cut the avoidable unknowns, accepted the unavoidable ones and had allies waiting at the destination. The losses were the price of the unavoidable part."
+        },
+        {
+          "text": "He was lucky, because the weather happened to hold long enough for the army to cross.",
+          "correct": false,
+          "feedback": "The sources describe snow, ambushes and a landslide, so the weather did not hold. Calling the result luck skips the preparation. Outcomes mix skill and chance, and it is the reasoning that we can control."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "To decide well under uncertainty, gather more information until the risk is small enough to act.",
+      "back": "Some uncertainty never shrinks before the deadline. Studies find that people often wait for information that would not change their choice. A better approach is to split the unknowns into those you can learn in time and those you cannot, learn the first quickly, and decide on the second with the worst case in mind. Hannibal learned about guides, allies and the destination, and he accepted that he could not learn about the weather or the mountain tribes."
+    },
+    {
+      "type": "before-after",
+      "context": "Two founders must decide whether to leave their jobs to start a company. Neither can know whether the product will succeed.",
+      "scenarioA": {
+        "label": "Wait for certainty",
+        "text": "The first founder keeps researching the market for a year, looking for a sign that success is guaranteed. The research keeps producing new questions, and a competitor launches while she waits."
+      },
+      "scenarioB": {
+        "label": "Reduce what can be known, then commit",
+        "text": "The second founder spends one month on the questions that could change her decision: whether five customers will pay, what she needs to live on and how long her savings last. She then sets a date and a stop rule, and leaves."
+      },
+      "correctScenario": "B",
+      "explanation": "The second founder sorted her unknowns. She learned what she could in a short time, set limits on the downside and committed. The first used research as a way of waiting for a certainty that would not come."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the steps for deciding under uncertainty, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Commit in stages, with a sign that would make you turn back"
+        },
+        {
+          "id": "b",
+          "text": "Write down the decision and review it later on the quality of the reasoning"
+        },
+        {
+          "id": "c",
+          "text": "Set the deadline for the decision"
+        },
+        {
+          "id": "d",
+          "text": "Separate what you can learn before the deadline from what you cannot, and learn the first"
+        }
+      ],
+      "correctOrder": ["c", "d", "a", "b"]
+    }
+  ],
+  "principle": {
+    "text": "Certainty usually arrives after the decision is due. Learn what can be learned, then commit to the rest with its price already counted.",
+    "subtext": "Judge a decision by its reasoning, not only by how it turned out."
+  },
+  "reflection": "Which decision are you postponing because you want more certainty? List what you could learn before your deadline and what you cannot, and ask which questions would actually change your choice."
+}
