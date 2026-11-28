@@ -183,6 +183,14 @@
           "emoji": "🏔",
           "terrain": "switchbacks",
           "missions": ["80", "81", "82", "83"]
+        },
+        {
+          "id": "C",
+          "title": "The Hard Parts",
+          "description": "Firing, managing talent, unpopular calls, and leading through ambiguity.",
+          "emoji": "🪨",
+          "terrain": "rock-field",
+          "missions": ["84", "85", "86", "87"]
         }
       ]
     },

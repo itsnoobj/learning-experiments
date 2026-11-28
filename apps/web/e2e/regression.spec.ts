@@ -9,7 +9,7 @@ import { test, expect, type Page } from '@playwright/test';
  * on http://localhost:3000.
  *
  * Current content facts the suite relies on (post world-reorder + renumber,
- * with all authored chapters 1-81 unlocked):
+ * with all authored chapters 1-84 unlocked):
  *   - Worlds 0 "The Game Board", 1 "The Mirror", 2 "The Crowd", 3 "The Campfire",
  *     4 "The Summit" are unlocked; worlds 5-10 render as "coming soon" (6).
  *   - World 0 has 4 regions (A-D), all unlocked. Region A "The Rules of the
@@ -17,7 +17,7 @@ import { test, expect, type Page } from '@playwright/test';
  *   - Mission/chapter 1 is "Why Does Cooperation Collapse Even When Everyone
  *     Benefits?" and its quiz has 5 challenges: scenario-choice, spot-the-force,
  *     card-flip, matching, before-after.
- *   - Chapters 82+ are in the hierarchy but not yet authored, so they render a
+ *   - Chapters 85+ are in the hierarchy but not yet authored, so they render a
  *     locked "coming soon" page.
  */
 

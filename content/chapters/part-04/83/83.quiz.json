@@ -1,0 +1,95 @@
+{
+  "chapterId": "83",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "A new analyst keeps sending you a weekly forecast with small errors. Fixing it takes you twenty minutes. Explaining what went wrong would take an hour, and you have a deadline of your own. This is the fourth week in a row.",
+      "options": [
+        {
+          "text": "Send it back with one specific gap named, ask what they tried and what they expect to happen, and accept that you will spend extra time on this for a few weeks.",
+          "correct": true,
+          "feedback": "This keeps the work with the person who needs to learn it. Naming one gap makes the feedback usable, and the question gets them to say how they are thinking, which shows you where the misunderstanding is. It costs you more time this month and saves it afterwards. Sullivan spent a month giving Helen words that meant nothing yet, and it paid off all at once."
+        },
+        {
+          "text": "Fix it yourself and send back the corrected version so they can see what a good forecast looks like.",
+          "correct": false,
+          "feedback": "It is fast and it feels like teaching, but they see only the result. The reasoning stays in your head, and they learn that unfinished work will be finished for them. In week five you will be doing the same thing. Sullivan did not do Helen's learning for her. She arranged the moment in which Helen could do it."
+        },
+        {
+          "text": "Write a detailed step-by-step guide and ask them to follow it exactly from now on.",
+          "correct": false,
+          "feedback": "A script can reduce the errors, but it does so by removing judgment. The analyst can follow the steps without understanding why they work, and the first case the guide does not cover will land back on your desk. This is management by instruction. Development has to leave room for the person to work something out."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "Anne Sullivan spelled words into Helen Keller's hand all day for about a month, although Helen had no idea what the spelling meant. On April 5, 1887, she held a mug under a pump, let cold water run over one of Helen's hands, and spelled w-a-t-e-r into the other.",
+      "question": "What does this show about how people are developed?",
+      "options": [
+        {
+          "text": "Repetition does the work. The teacher's job is to drill the material until the learner has memorized it.",
+          "correct": false,
+          "feedback": "By this logic Helen was learning, since she was repeating the shapes correctly. She was copying patterns, such as the letters that brought cake, and she had no idea they were names. Repetition prepared the ground. The change came when she connected the word to the water, and that connection was something she made herself."
+        },
+        {
+          "text": "Steady exposure is needed, and then the teacher arranges a moment where the learner can make the connection. The understanding has to be the learner's own.",
+          "correct": true,
+          "feedback": "Sullivan could not explain what a word was to a child with no language. What she could do was keep supplying the material and design one clear experience, the cold water on one hand and the word in the other. Helen did the rest, and within hours she had asked for thirty words. People grow when they find the connection, not when they are told it."
+        },
+        {
+          "text": "A good teacher explains the idea clearly enough that the learner can follow along step by step.",
+          "correct": false,
+          "feedback": "Clear explanation matters in many settings, but it was impossible here, because Helen had no language to carry an explanation. Even where explanation is possible, there is a limit to what it can do. The learner still has to take the step from the words to the idea."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "If you are developing someone well, you should see steady, visible progress every week.",
+      "back": "Development often looks like nothing for a long time and then a jump. For about a month Sullivan spelled words into Helen's hand with no sign that they meant anything. Then, on April 5, Helen added thirty words within hours, and by the end of August Sullivan reported that she knew 625. A manager who judges only weekly output would have stopped in the second week. Judge development by whether the conditions are in place: real responsibility, honest feedback, and someone staying beside the person while they struggle."
+    },
+    {
+      "type": "before-after",
+      "context": "A manager wants a team member to learn to write customer proposals. Two ways of going about it.",
+      "scenarioA": {
+        "label": "Manage the task",
+        "text": "The manager writes the outline and the key sections of the proposal, asks the team member to fill in the rest, and edits the result to make it right before it goes out. The proposals are good and the team member gets them back with changes marked. Nobody discusses why the changes were made."
+      },
+      "scenarioB": {
+        "label": "Develop the person",
+        "text": "The manager hands over the whole proposal, says what a good result looks like and when it is due, and thinks aloud about how they would approach it. When the team member is stuck, the manager asks what they have tried. The first draft returns with one named gap, and the team member fixes it."
+      },
+      "correctScenario": "B",
+      "explanation": "The first approach produces better proposals this week and no better proposal writer next month. The second takes more time at first, but the person owns the whole task, hears how the manager decides, and does the work of fixing the gap. Over months the manager's role shrinks and the person's grows."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order Sullivan's approach from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Arrange one clear experience where Helen can connect the word to the thing"
+        },
+        {
+          "id": "b",
+          "text": "Keep spelling words into Helen's hand, though she cannot yet use them"
+        },
+        {
+          "id": "c",
+          "text": "Follow Helen's new questions as she asks the name of everything she touches"
+        },
+        {
+          "id": "d",
+          "text": "Create conditions in which Helen will follow her lead, by living apart from the family"
+        }
+      ],
+      "correctOrder": ["d", "b", "a", "c"]
+    }
+  ],
+  "principle": {
+    "text": "Managing gets today's work done. Developing builds the person who can do tomorrow's work.",
+    "subtext": "The difference is whether you hand over the answer or arrange the moment in which the person finds it."
+  },
+  "reflection": "Think of someone you have recently rescued from a task they could have learned to do. What would it cost you this month to hand the whole task back, with one named gap, and what might it be worth in six months?"
+}
