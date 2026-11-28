@@ -1,0 +1,95 @@
+{
+  "chapterId": "91",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "You run customer support, and your team is measured on the average time to close a ticket. You have cut it from 20 hours to 6. But you notice the same customers writing in three or four times about one issue, and the billing team tells you refund requests have doubled. Your quarterly review is next week, and your number looks excellent.",
+      "options": [
+        {
+          "text": "Present the 6-hour figure and mention the repeat contacts as a risk to watch next quarter.",
+          "correct": false,
+          "feedback": "This keeps the local number as the headline and treats the whole-system signal as a footnote. The repeat contacts and refunds are the cost of the fast closing, and they sit in other teams' reports. Left as a footnote, the measure keeps rewarding the behavior that causes them."
+        },
+        {
+          "text": "Stop reporting closing time and report only the customer satisfaction survey score from now on.",
+          "correct": false,
+          "feedback": "A local measure is not the enemy. Closing time is useful for running a team day to day. A survey score arrives slowly, is noisy, and gives the team little to act on. Dropping the local measure removes the signal without connecting it to the whole."
+        },
+        {
+          "text": "Report closing time next to repeat contacts and refund requests as one chain, and propose that the team be judged on issues resolved without a repeat contact, agreed with billing.",
+          "correct": true,
+          "feedback": "This puts the cost where the decision-makers can see it and pairs the local number with the downstream one. It also gives the two teams a shared measure, so neither can win by pushing work onto the other. That is the same fix the Dutch water boards used: make the unit of responsibility match the unit of risk."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "In 1958, localities across China reported how many sparrows they had killed, and provincial newspapers printed the counts. Scientists had warned that sparrows also eat insects, but no report tracked insects or harvests. By spring 1959, insect outbreaks were reported in the countryside and many city trees had lost their leaves.",
+      "question": "What best explains why many locally sensible efforts produced a national harm?",
+      "options": [
+        {
+          "text": "The reported measure was local and easy to see, while the cost showed up later, elsewhere, and in no one's report.",
+          "correct": true,
+          "feedback": "Incentives pointed at the sparrow count. The cost, more insects and a smaller harvest, arrived in a different place and season and belonged to no unit's report. When rewards track the visible local measure and costs fall outside every report, local success and global failure grow together."
+        },
+        {
+          "text": "Local officials did not understand the campaign and carried it out badly, so the damage came from poor execution.",
+          "correct": false,
+          "feedback": "The problem was not poor execution. Local leaders, schools and workplaces carried it out with great energy, and the sparrows nearly disappeared. The campaign failed because the target was executed well. Replacing the officials with more capable ones would have produced the same result."
+        },
+        {
+          "text": "The central government did not have enough control over local officials to enforce the campaign.",
+          "correct": false,
+          "feedback": "Control was not the gap. The campaign was pushed hard from the center and enforced locally, and the reports show how widely it was followed. More control would have meant more sparrows killed. The missing piece was a measure of the cost, and the center was not looking at one."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "If every team performs well against its own targets, the organization as a whole will perform well.",
+      "back": "Not necessarily. Adding up local successes does not give a global success, because each team's gains can be paid for by another team, or by a result no team is watching. In 1958, every locality that reported many dead sparrows looked successful, and the cost appeared later in the harvest. Targets work best when they are tied to a shared outcome and paired with a measure of what they might harm. The question to ask is not whether our number went up. It is who pays when our number goes up."
+    },
+    {
+      "type": "before-after",
+      "context": "Two ways to set goals for the support, sales and product teams of one company.",
+      "scenarioA": {
+        "label": "Local goals plus a shared outcome",
+        "text": "Each team keeps its own working measure. All three teams also share one outcome, such as twelve-month customer retention, and review it together every month. At each review, every team says what it changed that helped or hurt another team's numbers."
+      },
+      "scenarioB": {
+        "label": "Local goals only",
+        "text": "Each team is judged on its own best number: tickets closed per hour, bookings signed, features shipped. Teams meet only if something breaks. Anything between the teams belongs to nobody's report."
+      },
+      "correctScenario": "A",
+      "explanation": "A shared outcome gives each team a reason to look at the others, and the monthly review makes side effects visible while they are still small. Local goals alone reward each team for pushing cost across a boundary where no one is measuring it. That is how the sparrow count could rise while the harvest fell."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the steps by which a local target turns into a global failure, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Each unit improves its own number and is rewarded for it"
+        },
+        {
+          "id": "b",
+          "text": "The harm is finally noticed and the target is reversed, after the damage is done"
+        },
+        {
+          "id": "c",
+          "text": "A target is set on a measure that is easy to see and count"
+        },
+        {
+          "id": "d",
+          "text": "Costs build up elsewhere, later, in a place no unit's report covers"
+        }
+      ],
+      "correctOrder": ["c", "a", "d", "b"]
+    }
+  ],
+  "principle": {
+    "text": "Every team can win its own game and still lose the whole. Measure at the level where the damage shows up.",
+    "subtext": "A local number tells you what a team did. A shared outcome tells you whether it helped."
+  },
+  "reflection": "Think of a number you are proud of at work. Who downstream has to deal with what it leaves behind? What would you see if you asked them?"
+}

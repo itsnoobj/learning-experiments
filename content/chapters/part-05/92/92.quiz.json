@@ -1,0 +1,95 @@
+{
+  "chapterId": "92",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "You lead a small team that built a new service for a different type of customer. It has twelve paying pilot customers. At the planning review, the head of the main product line says the pilot is a distraction, asks to move its budget to the core product, and offers to 'revisit it next year.' Your sponsor, a vice president, moves to another division in two months.",
+      "options": [
+        {
+          "text": "Ask the product line head what result would make the pilot worth continuing. Invite someone from that group to be a reviewer, and agree on written milestones with an end date before your sponsor leaves.",
+          "correct": true,
+          "feedback": "This turns a threat into a shared test. It gives the people the pilot touches a stake in the result, and it records the terms while your sponsor still has the authority to approve them. The plan also holds after the sponsor moves, which is the point where protected ideas usually fail."
+        },
+        {
+          "text": "Defend the pilot at the review with the strongest customer data you have, and ask your sponsor to overrule the objection before leaving.",
+          "correct": false,
+          "feedback": "Winning the meeting does not remove the objection. An override from a departing sponsor tells the product line that the pilot survives only through rank, and it will wait for the sponsor to go. Data helps, but the status concern behind the objection has not been addressed."
+        },
+        {
+          "text": "Agree to pause it, keep two engineers on it in their spare time, and bring it back next year when conditions are better.",
+          "correct": false,
+          "feedback": "This is how many projects end quietly. Spare-time work has no budget, no reviewer and no deadline, so nothing brings it back. By next year the sponsor is gone, the customers have moved on, and the pause has become a cancellation that nobody had to announce."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "After the Hongxi Emperor ended the voyages in 1424, the Xuande Emperor revived them for a seventh voyage in 1431. After Xuande died in 1435, officials dissolved the offices in charge of seagoing ships and broke up the fleet. Several modern historians note that the voyages earned revenue and did not strain the treasury.",
+      "question": "What best explains why the fleet could be dismantled when its costs were manageable?",
+      "options": [
+        {
+          "text": "The fleet had become obsolete, and the Ming court no longer knew how to build or sail ships of that size.",
+          "correct": false,
+          "feedback": "The capability was removed by decision, not lost over time. Officials broke up the ships or altered them so they could not go to sea, and they dissolved the offices that ran them. A fleet that had just completed a voyage in 1433 was not obsolete. It was dismantled."
+        },
+        {
+          "text": "Foreign states stopped receiving Chinese envoys, so the voyages no longer had a diplomatic purpose.",
+          "correct": false,
+          "feedback": "The fleet returned in 1433 with envoys from many states. After 1435 it was the Ming officials who limited the size and frequency of foreign delegations and stopped providing passage home. The change came from the court, not from abroad."
+        },
+        {
+          "text": "The officials who judged the fleet were not neutral. It was run by their rivals, bypassed their budgets and control, and lost its imperial protector, so no one with power had a reason to defend it.",
+          "correct": true,
+          "feedback": "Fear and status explain the pattern better than cost does. The fleet belonged to the eunuchs, took funds officials had to raise, and gave them no part of the trade income. Once the sponsor was gone, the people it threatened held the decision. Reasons like cost or fit came afterward, as the way to say it."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "Good ideas die in big companies because leaders examine them and conclude that they are bad.",
+      "back": "Most promising ideas are never judged on their merits. They fade because the people who would lose budget, standing or control from them are asked to judge, and the idea's sponsor is not in the room. The objection is stated in neutral terms: cost, timing, fit. The fear underneath is not. The Ming fleet was not shut down because anyone proved the voyages failed. It ended when the person protecting it was gone and its rivals controlled the offices, the budgets and the records."
+    },
+    {
+      "type": "before-after",
+      "context": "A team has built a promising new service inside a large company. There are two ways the company can handle it.",
+      "scenarioA": {
+        "label": "Judged inside the core business",
+        "text": "The service uses the same quarterly margin target and budget cycle as the main product lines. It is reviewed by the heads of the lines it may compete with. It continues for as long as the vice president who backs it stays in the role."
+      },
+      "scenarioB": {
+        "label": "Protected by a plan",
+        "text": "The service has its own budget for twelve months and a fixed end date. It is judged on agreed early measures, such as pilot customers and lessons learned. A reviewer from each affected group has a role, and a written record of what the team learns is kept where others can read it."
+      },
+      "correctScenario": "B",
+      "explanation": "In the first case, the idea's survival depends on one sponsor and on the judgment of its likely rivals, who use the wrong yardstick. In the second case, the protection is in the design: its own budget, a deadline, fitting measures, a stake for the groups it threatens, and a record that outlasts any person."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the steps by which a protected innovation is dismantled, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Its offices, budget and permissions are cut, without anyone ruling the idea a failure"
+        },
+        {
+          "id": "b",
+          "text": "A powerful sponsor shields the project from the groups it threatens"
+        },
+        {
+          "id": "c",
+          "text": "The records and know-how are lost, so the idea is hard to restart"
+        },
+        {
+          "id": "d",
+          "text": "The sponsor leaves, and the people the project threatens now hold the decision"
+        }
+      ],
+      "correctOrder": ["b", "d", "a", "c"]
+    }
+  ],
+  "principle": {
+    "text": "A new idea survives in a large organization only while someone powerful shields it from the people it threatens.",
+    "subtext": "Build protection into the design, so the idea does not depend on one person's stay."
+  },
+  "reflection": "Think of a new idea in your organization that faded without anyone deciding against it. Who benefited from the old way? Who spoke for the idea at the last review?"
+}
