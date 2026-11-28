@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { WaitlistForm } from '@/modules/community';
+import { LeaveWaitlistForm, WaitlistForm } from '@/modules/community';
 
 export const metadata = {
   title: 'Community waitlist — Human Dynamics',
@@ -51,12 +51,28 @@ export default function CommunityPage() {
             }}
           >
             We are starting a WhatsApp community for people who want to talk through the stories and
-            the situations behind them. Leave your number and we will add you once about 100 people
-            have joined.
+            the situations behind them. Leave your number and we will add you.
           </p>
         </header>
 
         <WaitlistForm />
+
+        <details
+          style={{
+            marginTop: '2.5rem',
+            paddingTop: '1rem',
+            borderTop: '1px solid var(--color-border)',
+          }}
+        >
+          <summary
+            style={{ cursor: 'pointer', minHeight: '44px', fontWeight: 600, fontSize: '0.95rem' }}
+          >
+            Already joined? Remove my number
+          </summary>
+          <div style={{ marginTop: '1rem' }}>
+            <LeaveWaitlistForm />
+          </div>
+        </details>
       </div>
     </main>
   );

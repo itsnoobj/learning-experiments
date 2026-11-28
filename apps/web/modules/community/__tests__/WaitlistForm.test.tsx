@@ -6,7 +6,7 @@ import { WaitlistForm } from '../WaitlistForm';
 vi.mock('@/lib/supabase', () => ({ getSupabase: vi.fn() }));
 
 const DISCLAIMER =
-  'We only ask for your phone number. It is used only to add you to the Human Dynamics WhatsApp community once about 100 people have joined. We never ask your name, never share it, and never use it for anything else. Want it deleted? Message us and we will remove it.';
+  'We only ask for your phone number. It is used only to add you to the Human Dynamics WhatsApp community. We never ask your name, never share it, and never use it for anything else.';
 
 function mockRpc(result: { error: unknown } = { error: null }) {
   const rpc = vi.fn().mockResolvedValue(result);
@@ -22,11 +22,30 @@ const type = (value: string) => fireEvent.change(phoneInput(), { target: { value
 describe('WaitlistForm', () => {
   beforeEach(() => vi.mocked(getSupabase).mockReset());
 
-  it('prefills +91 and shows the exact disclaimer', () => {
+  it('defaults to United States, shows the exact disclaimer and links the privacy page', () => {
     mockRpc();
     render(<WaitlistForm />);
-    expect(phoneInput()).toHaveValue('+91 ');
-    expect(screen.getByText(DISCLAIMER)).toBeInTheDocument();
+    expect(phoneInput()).toHaveValue('');
+    expect(screen.getByLabelText('Country')).toHaveValue('US');
+    const notice = screen.getByText(DISCLAIMER, { exact: false });
+    expect(notice).toHaveTextContent(
+      `${DISCLAIMER} Want it deleted? Remove your number any time with the form below.`,
+    );
+    expect(screen.getByRole('link', { name: /privacy policy/i })).toHaveAttribute(
+      'href',
+      '/privacy',
+    );
+  });
+
+  it('uses the picked country code for a national number', async () => {
+    const rpc = mockRpc();
+    render(<WaitlistForm />);
+    fireEvent.change(screen.getByLabelText('Country'), { target: { value: 'GB' } });
+    type('07911 123456');
+    fireEvent.click(consent());
+    submit();
+    expect(await screen.findByText('You are on the list.')).toBeInTheDocument();
+    expect(rpc).toHaveBeenCalledExactlyOnceWith('join_waitlist', { p_phone: '+447911123456' });
   });
 
   it('blocks an invalid number without calling the RPC', () => {

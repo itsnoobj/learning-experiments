@@ -35,3 +35,13 @@ returns void language sql security definer set search_path = public as $$
 $$;
 revoke all on function public.join_waitlist(text) from public;
 grant execute on function public.join_waitlist(text) to anon, authenticated;
+
+-- 3. Self-service removal. Same pattern as join_waitlist: no table access for
+-- the public. Deletes silently whether or not the number exists, so callers
+-- cannot probe who is on the list.
+create or replace function public.leave_waitlist(p_phone text)
+returns void language sql security definer set search_path = public as $$
+  delete from public.waitlist where phone = p_phone;
+$$;
+revoke all on function public.leave_waitlist(text) from public;
+grant execute on function public.leave_waitlist(text) to anon, authenticated;
