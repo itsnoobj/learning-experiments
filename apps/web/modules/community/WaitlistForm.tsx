@@ -1,18 +1,14 @@
 'use client';
 
+import Link from 'next/link';
 import { useState, type FormEvent } from 'react';
 import { getSupabase } from '@/lib/supabase';
+import { DEFAULT_COUNTRY, dialFor } from './countries';
 import { normalizePhone } from './normalizePhone';
-
-const CSS = `
-.waitlist-field:focus-visible { outline: 2px solid var(--color-gold); outline-offset: 2px; }
-.waitlist-submit:disabled { opacity: 0.6; cursor: default; }
-`;
+import { PHONE_ERROR, PHONE_FIELD_CSS, PhoneField } from './PhoneField';
 
 const DISCLAIMER =
-  'We only ask for your phone number. It is used only to add you to the Human Dynamics WhatsApp community once about 100 people have joined. We never ask your name, never share it, and never use it for anything else. Want it deleted? Message us and we will remove it.';
-
-const PHONE_ERROR = 'Enter a valid phone number, for example +91 98765 43210.';
+  'We only ask for your phone number. It is used only to add you to the Human Dynamics WhatsApp community. We never ask your name, never share it, and never use it for anything else.';
 
 type Status = 'idle' | 'sending' | 'done';
 
@@ -23,7 +19,8 @@ type Status = 'idle' | 'sending' | 'done';
  * used to check whether someone else's number is on the list.
  */
 export function WaitlistForm() {
-  const [phone, setPhone] = useState('+91 ');
+  const [country, setCountry] = useState(DEFAULT_COUNTRY);
+  const [phone, setPhone] = useState('');
   const [agreed, setAgreed] = useState(false);
   const [error, setError] = useState('');
   const [status, setStatus] = useState<Status>('idle');
@@ -32,7 +29,7 @@ export function WaitlistForm() {
     event.preventDefault();
     if (status === 'sending') return;
 
-    const normalized = normalizePhone(phone);
+    const normalized = normalizePhone(phone, dialFor(country));
     if (!normalized) {
       setError(PHONE_ERROR);
       return;
@@ -77,41 +74,28 @@ export function WaitlistForm() {
       noValidate
       style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}
     >
-      <style>{CSS}</style>
+      <style>{PHONE_FIELD_CSS}</style>
 
-      <div style={{ display: 'flex', flexDirection: 'column', gap: '0.4rem' }}>
-        <label htmlFor="waitlist-phone" style={{ fontWeight: 600, fontSize: '0.95rem' }}>
-          Phone number
-        </label>
-        <input
-          id="waitlist-phone"
-          className="waitlist-field"
-          type="tel"
-          inputMode="tel"
-          autoComplete="tel"
-          value={phone}
-          onChange={(e) => setPhone(e.target.value)}
-          aria-invalid={error === PHONE_ERROR}
-          aria-describedby={error ? 'waitlist-error' : undefined}
-          style={{
-            boxSizing: 'border-box',
-            width: '100%',
-            minHeight: '44px',
-            padding: '0.5rem 0.75rem',
-            fontSize: '1rem',
-            fontFamily: 'var(--font-primary)',
-            color: 'var(--color-text)',
-            background: 'var(--color-surface)',
-            border: '1px solid var(--color-border)',
-            borderRadius: 'var(--radius)',
-          }}
-        />
-      </div>
+      <PhoneField
+        id="waitlist-phone"
+        label="Phone number"
+        country={country}
+        phone={phone}
+        onCountry={setCountry}
+        onPhone={setPhone}
+        invalid={error === PHONE_ERROR}
+        errorId={error ? 'waitlist-error' : undefined}
+      />
 
       <p
         style={{ margin: 0, fontSize: '0.85rem', lineHeight: 1.6, color: 'var(--color-text-dim)' }}
       >
-        {DISCLAIMER}
+        {DISCLAIMER} Want it deleted? Remove your number any time with the form below.
+      </p>
+      <p style={{ margin: 0, fontSize: '0.85rem' }}>
+        <Link href="/privacy" style={{ color: 'var(--color-text)' }}>
+          Read the privacy policy
+        </Link>
       </p>
 
       {/* The label wraps the checkbox so the whole row is a 44px-tall tap target. */}
