@@ -1,0 +1,95 @@
+{
+  "chapterId": "63",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "In a planning meeting a teammate says, 'Sure, I can take the API work.' Three days later nothing has started. When you ask, they say, 'Oh, I thought someone else was handling that,' with a small smile. This is the third time.",
+      "options": [
+        {
+          "text": "Quietly take on the API work yourself. It is faster than another awkward conversation.",
+          "correct": false,
+          "feedback": "This keeps the peace for a day and rewards the pattern for a year. The teammate learns that a 'yes' costs nothing, and you collect the resentment. Like the snake that stopped hissing, you are absorbing the harm to avoid a visible warning."
+        },
+        {
+          "text": "Post in the team channel: 'Some of us are still waiting on a few people to follow through.'",
+          "correct": false,
+          "feedback": "This is a hint aimed at one person in front of everyone. It answers a sideways move with a sideways move, and it hands the teammate a grievance and plausible deniability ('I'm sure that wasn't about me'). The conflict now has an audience."
+        },
+        {
+          "text": "Ask privately and plainly: 'You agreed to take the API work and it has not started. Is something getting in the way, or did the plan not feel right to you?'",
+          "correct": true,
+          "feedback": "This names the behavior without guessing at motive, and it offers a safe place for the hidden disagreement. The second question matters most. People who agree in public and drag their feet in private often have an objection they did not feel able to state. A clear, kind hiss invites theirs."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "The snake stopped biting because it was told to harm no one. It also stopped giving any warning, and the boys began to hurt it. In many workplaces, people who are punished for disagreeing out loud stop disagreeing out loud, and their disagreement finds another route.",
+      "question": "Which force turns disagreement into passive aggression?",
+      "options": [
+        {
+          "text": "Status: people use sideways remarks to look superior to the person they are criticizing.",
+          "correct": false,
+          "feedback": "Some sideways remarks do carry a sense of superiority. But the pattern shows up just as often in people who feel junior and unsafe, which suggests status is not the root. The common factor is a sense that saying it plainly would cost too much."
+        },
+        {
+          "text": "Fear: open disagreement feels unsafe, so the anger takes a route that can be denied.",
+          "correct": true,
+          "feedback": "Fear of rejection, retaliation or being labeled difficult closes the front door. The feeling does not vanish. It leaves through lateness, sarcasm or silence, where the sender keeps plausible deniability. The remedy is not to catch the person out. It is to make the plain version safer than the sideways one."
+        },
+        {
+          "text": "Scarcity: there is simply not enough time to have direct conversations.",
+          "correct": false,
+          "feedback": "Time pressure can make anyone curt, but a direct sentence takes less time than a week of friction. People rarely avoid the plain version because it is slow. They avoid it because of what they think it will cause."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "People who are passive aggressive are manipulative, and they know exactly what they are doing.",
+      "back": "Sometimes, but often not. Many people who express anger sideways believe they are being nice, or have never seen anyone disagree openly and stay safe. The sideways route protects their self-image: 'I never raised my voice.' Treating the behavior as a verdict on character tends to produce more denial. Treating it as a signal, that something could not be said plainly, gives you a question to ask: what would they have said if it were safe?"
+    },
+    {
+      "type": "before-after",
+      "context": "Two ways of responding when a colleague says 'Fine, do it your way' in a flat voice.",
+      "scenarioA": {
+        "label": "Response A",
+        "text": "Take 'fine' at face value. Say 'Great, thanks,' move on, and assume the matter is settled."
+      },
+      "scenarioB": {
+        "label": "Response B",
+        "text": "Say: 'That did not sound like fine to me. If part of this does not work for you, I would rather hear it now.' Then wait, and thank them for whatever they say."
+      },
+      "correctScenario": "B",
+      "explanation": "A flat 'fine' is often a hiss in a quiet voice. Response A accepts the words and ignores the signal, so the objection returns later in a form nobody can answer. Response B invites the plain version and makes it safe by asking calmly and thanking whoever speaks. The pause afterward is part of the move."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order these responses to an irritating moment from most indirect to most direct:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Ask what you noticed: 'That sounded like you disagree. Do you?'"
+        },
+        {
+          "id": "b",
+          "text": "Say nothing and stew"
+        },
+        {
+          "id": "c",
+          "text": "State the issue and the request: 'I need the file by Wednesday.'"
+        },
+        {
+          "id": "d",
+          "text": "Send a pointed email the next day that starts with 'Per my last message'"
+        }
+      ],
+      "correctOrder": ["b", "d", "a", "c"]
+    }
+  ],
+  "principle": {
+    "text": "A hiss is a warning, not an attack. Anger that cannot be said plainly will be said sideways.",
+    "subtext": "Say the true thing early, in plain words, and make it safe for others to do the same."
+  },
+  "reflection": "When did you last say 'fine' and mean something else? What did it cost, and what would the plain sentence have been?"
+}

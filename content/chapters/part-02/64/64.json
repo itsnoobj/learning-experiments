@@ -1,0 +1,34 @@
+{
+  "id": "64",
+  "part": 2,
+  "section": "D",
+  "title": "How Do I Handle Someone Who Plays Victim?",
+  "forces": ["identity"],
+  "connections": ["39", "60", "61", "72"],
+  "audio": "64.mp3",
+  "visual": "64.svg",
+  "sections": {
+    "situation": {
+      "content": "A teammate pulls you aside and tells you, with real hurt in their voice, how a colleague has treated them. By the end you are angry on their behalf and ready to say something. Then you notice you have heard only one side, and that this is the third time you have been recruited this way."
+    },
+    "story": {
+      "content": "The Ramayana is one of India's two great epics, and its best-known version is traditionally attributed to the poet Valmiki. Its hero is Prince Rama, who is sent into forest exile with his wife Sita and his younger brother Lakshmana. Its great antagonist is Ravana, the king of Lanka, whose sister Shurpanakha roams the forest. Her name is usually translated 'she whose nails are like winnowing fans,' and Valmiki's description of her is unflattering.\n\nAt a place called Panchavati, Shurpanakha sees Rama and asks him to marry her. He sends her to Lakshmana, and Lakshmana sends her back. Furious, she rushes at Sita, and Lakshmana cuts off her nose and ears. Readers have argued for centuries about whether the teasing and the punishment were fair. That is not the question here. The question is what she does with the wound.\n\nShe runs first to Khara, who commands the garrison at Janasthana. He sends fourteen warriors against Rama, and Rama kills them. Khara marches out with fourteen thousand and loses them all. Then Shurpanakha travels to Lanka.\n\nValmiki paints Ravana at the height of his power, a king seated among his ministers, not a man who is easily moved. Now his sister stands before him, disfigured. In Valmiki's telling she does not begin with her own pain. She begins with his failure as a king: a ruler who does not know what is happening in his own lands will not keep them. Then she describes Rama's strength, and she describes Sita, whose beauty she says is fit for Ravana alone.\n\nThe wound is real. Everyone in that hall can see it. She has made it his injury, his insult and his opportunity. Ravana turns to Maricha, a demon who has met Rama before and survived him, and who begs him to stop. Ravana threatens him with death if he refuses. Maricha agrees, saying he would rather die at Rama's hands than at his king's, and takes the shape of a golden deer to lure Rama away. Ravana then carries Sita off to Lanka. The war that follows ends with the destruction of his kingdom and his death.\n\nShurpanakha did not need to lie to start it. She needed only to show her face. A real injury, told first and told loudly, can settle the listener's anger before anyone asks what came before it.",
+      "title": "The Story"
+    },
+    "contrast": {
+      "content": "Aesop's fable of the shepherd boy who cried wolf looks at the same pattern from the far end. Aesop is the Greek storyteller traditionally dated to about the sixth century BC, and the fables carry his name whoever first told them. A bored boy shouts that a wolf is attacking the flock. The villagers run up the hill and find nothing. He does it again. Then a wolf comes for real, he shouts, and no one comes. Shurpanakha shows the victim story at its most effective, one telling that moves a powerful listener. The boy shows what happens when the alarm becomes a habit: people stop checking, and the cost lands on the next real emergency, which belongs to the boy. The villagers are not foolish. They are doing the sensible thing with the evidence they have been given.",
+      "title": "The Contrast"
+    },
+    "principle": {
+      "content": "A wound is a fact. A victim story is a claim on other people's anger. The first deserves care, and the second deserves questions: what happened before, and what is being asked of me? Both can be true at once, and keeping them apart is what lets us help without being used."
+    },
+    "psychology": {
+      "content": "People who lean on a victim story are usually protecting something. Several forces combine.\n\n1. **Identity and moral standing**: Being the injured party protects the self-image. If I was wronged, I cannot also have been at fault. This is the self-serving bias at work, especially where guilt or shame would otherwise show up.\n\n2. **Reinforcement**: Sympathy, attention and release from responsibility are rewards. When a story earns them, people tell it again.\n\n3. **A stable tendency in some people**: Psychologist Rahav Gabay and colleagues describe a tendency for interpersonal victimhood with four parts: a constant need for recognition of one's suffering, a sense of moral superiority, little room for other people's pain, and rumination about past offences. Most of us show these parts sometimes. Some people show them across most relationships.\n\n4. **The listener's reflex**: Visible hurt triggers empathy and a wish to help. Karpman's drama triangle describes the result: a victim, a rescuer and a persecutor. The listener becomes the rescuer, and whoever is named becomes the persecutor, usually without being in the room.\n\nReal victims exist, and doubt should never be the default. The test is not whether the person is hurt. It is whether the story asks you to act for them while leaving no room for questions.\n\nFrom the inside it feels like a warm urge to fix something, and an odd flatness when you try to ask for details, as if the question itself were a second injury.",
+      "title": "Why It Happens"
+    },
+    "move": {
+      "content": "1. Acknowledge the hurt first. 'That sounds painful' costs nothing and makes the next question land more gently.\n\n2. Ask for the sequence. 'Walk me through it from the beginning. Who was there? What was said before? What did you do next?' Details from before the wound matter most, and an account that stays accurate when you ask for them is probably honest, and one that goes vague when pressed is worth noting.\n\n3. Separate the feeling from the request. 'What would you like me to do?' If the answer is to act against someone, slow down.\n\n4. Hear the other side before you act, and say so openly: 'I would want to hear from them before I do anything.' Neutral is not the same as unkind, and it protects the person who is hurt as well, because a response built on one side alone rarely holds.\n\n5. Point back to what is in their hands. 'What is one thing you can do about this?' A story that wants an audience will resist the question, and a person who wants a way forward will use it. Either response tells you something.\n\n6. Check your own story. Where do you tell yours in a version that begins after your first move?",
+      "title": "The Move"
+    }
+  }
+}
