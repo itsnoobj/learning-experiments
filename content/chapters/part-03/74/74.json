@@ -1,0 +1,42 @@
+{
+  "id": "74",
+  "part": 3,
+  "section": "C",
+  "title": "How Do I Disagree and Commit?",
+  "forces": [
+    "trust",
+    "ego"
+  ],
+  "connections": [
+    "50",
+    "53",
+    "73",
+    "75"
+  ],
+  "audio": "74.mp3",
+  "visual": "74.svg",
+  "sections": {
+    "situation": {
+      "content": "The meeting ends with a decision you argued against, or worse, a decision you never argued against because the moment passed. Everyone nods, so you nod, telling yourself it is not worth the friction. Back at your desk you notice what you are doing: carrying the plan out at half speed, and quietly keeping a list of the reasons it will fail. Weeks later, when it does, there is no satisfaction in being right, because nobody ever heard you say it ahead of time."
+    },
+    "story": {
+      "content": "The Mahabharata, the Sanskrit epic of a family war in ancient India, has a commander who never wanted to fight on the side he led. Bhishma was the grand-uncle of both warring clans. Long before, he had sworn a lifelong vow to serve the throne of Hastinapura, and the throne now belonged to Dhritarashtra, father of the Kaurava prince Duryodhana.\n\nAs the epic tells it, Bhishma did object, but in the wrong rooms and at the wrong volume. He urged Dhritarashtra and Duryodhana to return the Pandava cousins' share of the kingdom. They refused. Then came the dice hall, where the eldest Pandava, Yudhishthira, gambled away his kingdom, his brothers, and finally his wife Draupadi. Dragged before the court, Draupadi asked the elders whether a man who had already lost himself could stake her. No one in that hall carried more authority than Bhishma, and the court looked to him. His word might have ended it. He answered that dharma, the law of right conduct, is subtle, and that he could not settle the question. The hall moved on. He had tied his name so tightly to his vow of loyalty that speaking against the throne felt like betraying himself.\n\nWhen war came, he took command of the Kaurava army anyway. Yudhishthira came to him before the battle to ask his blessing, and Bhishma told him that a man is the slave of wealth, and the Kauravas had bound him with theirs. He fought for the Kauravas for ten days, but he vowed not to kill the Pandavas, and in the middle of the war Duryodhana accused him of fighting at half strength.\n\nOn the ninth night, the tradition says, Yudhishthira and his brothers went to Bhishma's tent with Krishna and asked him straight out how they could defeat him. Bhishma, still the commander of the other side, told them. He would never raise a weapon against Shikhandi, a warrior in the Pandava ranks who had been born a woman. Everyone in that tent understood what that meant.\n\nOn the tenth day, Shikhandi rode out in front of Arjuna's chariot. Bhishma lowered his bow, and Arjuna's arrows brought him down onto a bed of arrows.\n\nOnly then, lying on the arrows, did Bhishma speak freely. In the weeks before his death the epic has him teaching Yudhishthira how to rule, saying out loud at last what he had known all along.\n\nThe two armies each got half of him. Duryodhana got his command but not his full effort. The Pandavas got his secret, but only after nine days of killing. And the one room where a complete \"no\" would have counted, the dice hall, got silence.",
+      "title": "The Story"
+    },
+    "contrast": {
+      "content": "In his 2016 letter to Amazon's shareholders, published in April 2017, Jeff Bezos described a small, modern version of Bhishma's fork. He doubted an Amazon Studios series. It might not be interesting enough, it was complicated to produce, and the business terms were weak. He told the team so. They had a different view and wanted to proceed. He wrote back: \"I disagree and commit and hope it becomes the most watched thing we've ever made.\"\n\nBezos is careful about what this is not. It is not privately thinking the team is wrong and letting it go. It is a candid statement of his view, a chance for the team to weigh it, and then a quick, sincere yes. The objection was spoken once, in the room where the decision was made, and then it was finished. The team knew where he stood, and his yes meant yes.",
+      "title": "The Contrast"
+    },
+    "principle": {
+      "content": "Disagreeing and committing are two separate acts, and both have to happen in the open. Say the objection once, where the decision is made, then commit as if the plan were yours. A doubt left unspoken does not disappear. It turns into half effort, and the group never learns what you knew."
+    },
+    "psychology": {
+      "content": "We rarely stay silent because we have no opinion. We stay silent because speaking costs something now (looking difficult, slowing the room) while silence costs something later and spread thin. Economist Albert Hirschman described three responses to a failing organization: exit, voice, and loyalty. When voice feels unsafe, we keep the loyalty and drop the voice. That is Bhishma in the dice hall.\n\nThe unspoken doubt then does its damage quietly. Three mechanisms show up again and again:\n\n1. **Half commitment.** We comply on paper while effort drops in small ways nobody can point to. The plan loses a full-strength supporter without anyone knowing.\n\n2. **Confirmation bias.** Having privately bet against the plan, we notice every sign of trouble and miss signs of progress. We become collectors of evidence that we were right.\n\n3. **Cognitive dissonance.** Acting on a plan we reject creates tension. We resolve it by shrinking the doubt (\"maybe it's fine\") or inflating it (\"this is doomed\"). Both distort our judgment.\n\nThe room is harmed too. Our silence reads as agreement, so the group's confidence rises while the information it needs stays in our heads. In person, it feels like a low hum of resentment and a rehearsed speech we never give. Research on workplace silence finds people hold back less from lacking views than from judging speaking up risky or pointless. The fix is not louder opinions. It is separating the two acts: say the disagreement while it can still change the decision, then drop it when the decision is made.",
+      "title": "Why It Happens"
+    },
+    "move": {
+      "content": "1. Before the next decision meeting, write your objection in two sentences: what you expect to go wrong, and what evidence would change your mind. Writing it first keeps the room's mood from softening it.\n\n2. Say it once, to the person who decides, in the meeting where the decision is made. Not in the corridor afterwards, and not in a message to a third person.\n\n3. Use plain words for the handoff: \"I see this differently. If the call is still yes, I'm in.\" Then let the decider decide.\n\n4. Once you commit, treat the plan's success as your problem. Ask what would make it work, and take the hardest piece you can.\n\n5. Write down your prediction with a date. Review it later against facts, not feelings. If you were right, say so briefly and move on, without keeping score.\n\n6. If you cannot commit honestly, say that out loud and escalate or step aside. Quiet compliance is the one response nobody can plan around.\n\n7. If you are the one deciding, ask \"What are we not hearing?\" before you ask for agreement, and thank the first person who objects. The next objector is watching how you respond.",
+      "title": "The Move"
+    }
+  }
+}

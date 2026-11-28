@@ -1,0 +1,41 @@
+{
+  "id": "76",
+  "part": 3,
+  "section": "C",
+  "title": "How Do I Hire for Judgment, Not Just Skill?",
+  "forces": [
+    "trust"
+  ],
+  "connections": [
+    "28",
+    "30",
+    "45",
+    "51"
+  ],
+  "audio": "76.mp3",
+  "visual": "76.svg",
+  "sections": {
+    "situation": {
+      "content": "You are hiring for a role that will mostly consist of decisions nobody has made before. One résumé has the right logos and certifications, and the candidate's answers were polished and quick. Another has less on paper, but asked a question about the problem that you had not thought of, and said \"I don't know, but here is how I would find out.\" Both feel defensible. Only one feels safe, and that is the one you catch yourself leaning toward."
+    },
+    "story": {
+      "content": "Chanakya was a Brahmin teacher and adviser in ancient India, said to have helped found the Maurya Empire around 320 BCE. Little about him is documented, and the traditions disagree on many details. What follows is the story as the Buddhist chronicle tradition tells it.\n\nChanakya went to the court of Dhana Nanda, the king of Magadha, for an alms-giving ceremony. The king, put off by his appearance, ordered him thrown out. Chanakya left vowing to destroy the king. The Nanda court had every credential: princes, ministers, generals, the right families. It also judged a man by his looks, and Chanakya did not trust a court like that to judge anything else. Now he needed someone to put on the throne in the king's place. In this telling he had even befriended Pabbata, a son of the Nanda king, so a prince with every credential was within reach. Chanakya kept looking anyway.\n\nOne day, as the story goes, he came across village children playing a game of kingdom. One boy had taken the part of the king. Others played his ministers, and others played robbers who were dragged before him. The boy was Chandragupta, who was being raised in a hunter's household, far from any court. He heard the cases, he decided them, and the other children accepted his word. (The chronicle adds a wonder to the game, which we can leave to the storytellers.)\n\nChanakya stood and watched. What he noticed was not what the boy knew, which was nothing about rule. It was how he decided: in front of an audience, without glancing around for permission, and in a way the others followed. He had found judgment in miniature. A children's game is easy to dismiss, but it is a low-stakes place where nobody is performing for a reward, and it shows what a person does when little is forcing him to decide.\n\nChanakya paid the boy's foster father a thousand coins and took him away. Only then came the skill. In the tradition, Chanakya spent the next seven years training Chandragupta for imperial duties. Skill could be taught. The other thing could only be found.\n\nWhen the boy had grown, the two raised an army. Their first attack failed, and they learned from it, taking the border villages first before they marched on the Nanda capital. Chanakya chose the village boy over the prince, and the tradition ends with Chandragupta on the throne, the first emperor of the Mauryas, and the credentialed court gone.",
+      "title": "The Story"
+    },
+    "contrast": {
+      "content": "Five centuries later and half a continent away, the warlord Liu Bei was in his mid-forties, camped at Xinye as the guest of a stronger governor, with a small force and a large problem. His friend Xu Shu told him about a man named Zhuge Liang, who farmed at Longzhong and held no office. Xu Shu's advice was to go and visit him, because the man could not be summoned. The Records of the Three Kingdoms say Liu Bei went three times before he was received (some historians read \"three\" as \"several\").\n\nLiu Bei then asked how he could compete with the powerful warlords and restore the Han dynasty. Zhuge Liang, in his twenties, answered with the Longzhong Plan, a map of the whole contest. He had no office and no record. Liu Bei weighed the answer itself. Both hirers paid in time and attention, not in résumé review.",
+      "title": "The Contrast"
+    },
+    "principle": {
+      "content": "Skill shows up on a résumé. Judgment shows up in a decision. A credential is a proxy for ability, and a proxy can be polished while the real thing cannot. Hire by watching candidates decide something real and unfamiliar, because skill can be taught afterward and judgment mostly cannot."
+    },
+    "psychology": {
+      "content": "We lean on credentials because they are easy to read and easy to defend. Several biases push us there:\n\n1. **Halo effect.** One strong signal, such as a famous employer or a polished answer, colors our view of everything else about a candidate.\n\n2. **Fluency bias.** A quick, smooth answer sounds like a good one. Hesitation that comes from weighing the problem sounds weak.\n\n3. **Similarity bias.** We rate people who resemble us, or our own career path, as more capable.\n\n4. **Blame avoidance.** If a credentialed hire fails, the failure was reasonable. If an unproven hire fails, the failure was ours. The safe pick relieves our anxiety more than it improves the odds.\n\n5. **Expertise illusion.** Skill in one setting looks like judgment in every setting. A superb analyst can be a poor decider once the data runs out.\n\nResearch on hiring points the same way. Schmidt and Hunter's 1998 review of decades of studies found that work samples and structured interviews predicted job performance better than unstructured conversation, and that years of experience predicted very little. Psychologist Daniel Kahneman described an illusion of validity in interviews: our feeling of insight outruns what a conversation can actually tell us.\n\nFrom the inside, none of this feels like bias. It feels like a good read of the person. We liked them, so they must be right, and the feeling arrives long before any evidence does.",
+      "title": "Why It Happens"
+    },
+    "move": {
+      "content": "1. Before the next hire or promotion, write down one real, unfamiliar problem from the job. Choose something with no clean answer and missing information.\n\n2. Ask each candidate to decide it live, in thirty minutes, and explain their reasoning. Do not tell them what you would do.\n\n3. Listen for what they ask, what they refuse to assume, how they change their mind when you add a fact, and whether they can say what they do not know.\n\n4. Have every interviewer write a rating before the debrief, so the first confident voice does not set the group's answer.\n\n5. Ask about a decision each candidate got wrong and what they would do differently. Specific details beat a polished story.\n\n6. Check credentials last, as a minimum bar. Ask: \"What does this logo prove that the work sample does not?\"\n\n7. Plan the skills training before the offer, as Chanakya did. List the two or three skills the person lacks and decide who will teach them.\n\n8. Try this inside your own team first. Give one person a decision slightly above their title this week and watch how they make it. Note whether they ask for permission, ask for information, or just decide.",
+      "title": "The Move"
+    }
+  }
+}

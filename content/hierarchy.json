@@ -149,6 +149,14 @@
           "emoji": "🪵",
           "terrain": "crossed-paths",
           "missions": ["70", "71", "72", "73"]
+        },
+        {
+          "id": "C",
+          "title": "Decision Making in Teams",
+          "description": "Disagreeing, committing, and choosing who joins.",
+          "emoji": "🪑",
+          "terrain": "round-table",
+          "missions": ["74", "75", "76"]
         }
       ]
     },

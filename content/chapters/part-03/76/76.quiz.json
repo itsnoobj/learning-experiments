@@ -1,0 +1,100 @@
+{
+  "chapterId": "76",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "You are choosing between two finalists for a product lead role. Candidate A has a top-name employer, a polished interview, and a long list of certifications. Candidate B has a thinner résumé, but in the interview she asked three questions that reframed the problem and said, 'I don't know that yet, here is how I'd find out.' The panel leans toward A.",
+      "options": [
+        {
+          "text": "Pick A. The credentials are verifiable, and if the hire fails, the decision is easy to defend.",
+          "correct": false,
+          "feedback": "This is the blame-avoidance trap: the choice protects the hiring manager more than it predicts performance. Credentials show what someone has done in other settings. They say little about how this person decides when the data runs out, which is the job you described."
+        },
+        {
+          "text": "Give both finalists the same real, unfamiliar problem from the job, ask them to decide it in thirty minutes with missing information, and compare how they reason.",
+          "correct": true,
+          "feedback": "A work sample brings judgment into view. Chanakya did not ask the boy what he knew, he watched him decide something. Listen for what each person asks, what they refuse to assume, how they respond when you add a fact, and whether they can say what they do not know. You still check credentials, but afterward and as a minimum bar."
+        },
+        {
+          "text": "Pick B. Her questions showed real judgment, and skill can be taught later.",
+          "correct": false,
+          "feedback": "The instinct is sound, but one impressive moment is thin evidence, and it is vulnerable to the same halo effect that favors A. Chanakya watched the boy decide several cases, not one. Compare both candidates on the same real problem before choosing, so the judgment is observed rather than inferred."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "Chanakya, thrown out of a court that judged him by his appearance, found his future king in a village game. He did not ask the boy what he knew. He watched how the boy decided cases in front of the other children.",
+      "question": "What was Chanakya relying on when he picked the boy over everyone with a credential?",
+      "options": [
+        {
+          "text": "Appearance. The boy looked and sounded like a king, so Chanakya chose him.",
+          "correct": false,
+          "feedback": "Looks were what the Nanda court judged by, and Chanakya had just been thrown out of it for his own. The story turns on what he saw in the boy's decisions, not his appearance."
+        },
+        {
+          "text": "Control. A boy with no family or rank would owe everything to Chanakya and be easy to steer.",
+          "correct": false,
+          "feedback": "The story does not say this, and it misses the point. Chanakya passed over a prince with every credential because of what he saw in a decision, not because of who would obey him. Choosing for obedience is another proxy, and a worse one."
+        },
+        {
+          "text": "Trust built from behavior, not credentials. He judged the boy by an observed decision in a real setting, and planned to teach the skills later.",
+          "correct": true,
+          "feedback": "Trust here is an inference from evidence of how someone decides. Credentials are second-hand evidence about other situations. A decision in front of you is first-hand evidence about this one. Chanakya then invested seven years, in the tradition, in the skills the boy lacked."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "The best hire is the person with the most experience in exactly the role.",
+      "back": "Years of experience turn out to be a weak predictor of performance. In Schmidt and Hunter's 1998 review of selection research, work samples and structured interviews predicted job performance much better than unstructured conversation, and years of experience predicted very little. Experience shows what someone has done. It does not show how they decide when the situation is new. When the job is mostly new decisions, observe a decision."
+    },
+    {
+      "type": "before-after",
+      "context": "A growing team needs a head of operations. The job will mostly involve calls nobody on the team has made before.",
+      "scenarioA": {
+        "label": "Test the decision",
+        "text": "The team gives each finalist a real, messy scenario with missing data and thirty minutes to decide. Interviewers write ratings before comparing notes. Credentials are checked last. The hire is then given a plan to build the skills they lack."
+      },
+      "scenarioB": {
+        "label": "Test the résumé",
+        "text": "The team ranks finalists by employer name, years in the role, and how smoothly they answered standard questions. The most polished finalist wins. Nobody asks how any of them handles a problem with no clean answer."
+      },
+      "correctScenario": "A",
+      "explanation": "Both teams may end up with a capable person, but only A selects for the thing the job will actually demand. B rewards fluency and pedigree, the easiest signals to read and the ones most affected by halo and similarity bias. A also follows Chanakya's order: find the judgment first, then teach the skill."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the steps for hiring for judgment, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Write down a real, unfamiliar problem from the job"
+        },
+        {
+          "id": "b",
+          "text": "Check credentials as a minimum bar and plan how to teach the missing skills"
+        },
+        {
+          "id": "c",
+          "text": "Have every interviewer rate the decision independently before the debrief"
+        },
+        {
+          "id": "d",
+          "text": "Ask each candidate to decide it live and explain their reasoning"
+        }
+      ],
+      "correctOrder": [
+        "a",
+        "d",
+        "c",
+        "b"
+      ]
+    }
+  ],
+  "principle": {
+    "text": "Skill shows up on a résumé. Judgment shows up in a decision.",
+    "subtext": "Skill can be taught afterward. Judgment mostly cannot, so watch for it first."
+  },
+  "reflection": "Think of the best colleague you have worked with. Did their value come from what they knew when they arrived, or from how they decided when nobody knew? What would you have seen if you had watched them decide in an interview?"
+}
