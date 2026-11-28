@@ -4,11 +4,15 @@ import { useEffect, useState } from 'react';
 import type { User } from '@supabase/supabase-js';
 import { getSupabase } from '@/lib/supabase';
 
-/** Start the Google OAuth redirect. No-op without a Supabase client. */
+/**
+ * Start the Google OAuth redirect. No-op without a Supabase client.
+ * redirectTo is origin + path only: a leftover "#" in location.href made the
+ * return URL "/##access_token=..." which supabase-js could not parse.
+ */
 export async function signInWithGoogle(): Promise<void> {
   await getSupabase()?.auth.signInWithOAuth({
     provider: 'google',
-    options: { redirectTo: window.location.href },
+    options: { redirectTo: `${window.location.origin}${window.location.pathname}` },
   });
 }
 
