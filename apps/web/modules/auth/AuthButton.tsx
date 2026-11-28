@@ -12,11 +12,10 @@ export function AuthButton() {
       type="button"
       onClick={user ? signOut : signInWithGoogle}
       style={{
-        marginLeft: '0.5rem',
         fontSize: '0.75rem',
         fontWeight: 600,
         color: 'var(--color-text-dim)',
-        padding: '0.4rem 0.7rem',
+        padding: '0.4rem 0.55rem',
         border: '1px solid var(--color-border)',
         borderRadius: '9999px',
         background: 'var(--color-surface)',
