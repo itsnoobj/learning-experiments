@@ -20,6 +20,7 @@ vi.mock('next/link', () => ({
 
 vi.mock('@/modules/worlds', () => ({
   WorldLandscape: () => <div data-testid="world-landscape" />,
+  ProgressSummary: () => <p data-testid="progress-summary" />,
 }));
 
 vi.mock('@/lib/hierarchy', () => ({
@@ -27,6 +28,11 @@ vi.mock('@/lib/hierarchy', () => ({
 }));
 
 describe('WorldsPage', () => {
+  it('renders the total progress summary', () => {
+    render(<WorldsPage />);
+    expect(screen.getByTestId('progress-summary')).toBeInTheDocument();
+  });
+
   it('renders a home link pointing to /', () => {
     render(<WorldsPage />);
     const homeLink = screen.getByText(/Home/);

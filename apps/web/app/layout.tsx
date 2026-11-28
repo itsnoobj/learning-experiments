@@ -5,6 +5,7 @@ import { ThemeProvider } from './theme-provider';
 import { ThemeToggle } from '@/shared/components/ThemeToggle';
 import { ShareStoryButton } from '@/shared/components/ShareStoryButton';
 import { ServiceWorkerRegister } from './ServiceWorkerRegister';
+import { AuthProvider, AuthButton } from '@/modules/auth';
 import { SITE_URL, SITE_NAME } from '@/lib/seo';
 import './globals.css';
 
@@ -101,10 +102,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             >
               Why this?
             </Link>
+            <AuthButton />
           </nav>
           <ThemeToggle />
           <ShareStoryButton />
-          {children}
+          <AuthProvider>{children}</AuthProvider>
         </ThemeProvider>
       </body>
     </html>
