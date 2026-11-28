@@ -1,0 +1,95 @@
+{
+  "chapterId": "86",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "You lead a product team. After studying the numbers you decide to retire an older feature that a vocal group of customers and two internal teams love, so the team can build something that serves many more people. The announcement draws angry replies, and a sales director tells you it is a mistake and that you should 'pause it until everyone is comfortable.'",
+      "options": [
+        {
+          "text": "Keep the decision. Restate the reason and the cost plainly, give the director the measures you will review and the date, and ask what evidence would change your mind.",
+          "correct": true,
+          "feedback": "This keeps the aim fixed and the thinking open. Stating the cost shows you have seen what the critics see. Naming measures and a review date gives them something to check besides feelings, and asking what would change your mind separates steadiness from stubbornness. Fabius held his strategy in the same way, while accepting changes that did not touch the core."
+        },
+        {
+          "text": "Pause the retirement 'for now' so the temperature drops, and plan to bring it back in a few months when people are calmer.",
+          "correct": false,
+          "feedback": "A pause that exists only to quiet the noise teaches everyone that pressure works. You will also pay for the decision twice, once now in lost credibility and again when it returns. Unless there is new evidence, the pause is the fear of being disliked deciding in place of the reasoning."
+        },
+        {
+          "text": "Stop reading the replies and tell the director the decision is final and not up for discussion.",
+          "correct": false,
+          "feedback": "Silence protects you from the pain but removes the check on whether you are wrong. Fabius kept his friends, listened to what was being said, and accepted the split command rather than fight it. A leader who cannot say what would change their mind has no way to tell steadiness from stubbornness."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "Fabius's friends told him that his own soldiers called him Hannibal's pedagogue, and urged him to fight once to end the jeering. In Plutarch's account he replied that dropping his plan out of fear of ridicule would make him a bigger coward than people already thought.",
+      "question": "Which force pressed hardest on Fabius to abandon the plan?",
+      "options": [
+        {
+          "text": "Scarcity: Rome had too few soldiers to keep up a long strategy of delay.",
+          "correct": false,
+          "feedback": "The strategy actually saved soldiers by avoiding battles Rome was likely to lose. In Plutarch's account it was Hannibal who was short of men and resources. Nothing in Fabius's reply is about numbers."
+        },
+        {
+          "text": "Uncertainty: nobody could be sure the strategy would work, so Fabius needed more information before continuing.",
+          "correct": false,
+          "feedback": "Uncertainty about the outcome was real, but his friends were not offering new information. They were reporting jeers and urging him to fight to stop them. The pressure was social, and Fabius answered it as a social pressure."
+        },
+        {
+          "text": "Fear and identity: mockery and the label of coward made holding the plan costly to his reputation and his sense of himself.",
+          "correct": true,
+          "feedback": "Being laughed at by soldiers and called a coward by a second in command threatens both reputation and self-image. Fabius's reply names the force directly: the danger was being driven from a sound course by other people's opinion. Naming the fear and separating it from the evidence is how a leader keeps a decision from becoming a reaction."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "If a decision is right, people will come around quickly once they hear the reasons.",
+      "back": "Reasons help, but time and visible results do most of the work. The cost of an unpopular decision arrives at once, while the benefit comes later and is spread thin. In the Zuozhuan's account of Zichan, the people who complained about his reforms after a year were, after three, praising him for what the reforms had done. Fabius had to wait for the defeat at Cannae before Rome's view of him changed. Plan for the gap: say what the decision costs, set the measures that will show whether it worked, and expect a stretch in which you are disliked."
+    },
+    {
+      "type": "before-after",
+      "context": "A company decides to end a popular perk to fund a program that helps more employees. Two leaders handle the announcement differently.",
+      "scenarioA": {
+        "label": "Announce and retreat",
+        "text": "The decision goes out by email late on Friday: 'After careful consideration, we have decided...' Replies are angry, so the leader answers each one with a slightly different reason. Within two weeks the decision has been softened twice, and nobody is sure what is still planned."
+      },
+      "scenarioB": {
+        "label": "Hold and explain",
+        "text": "The leader tells the most affected groups first, in person, with the reason and what it costs them. Two measures and a review date are shared with everyone. Criticism is answered once, with the same reason, and the leader accepts changes to the timing and transition details while keeping the decision itself."
+      },
+      "correctScenario": "B",
+      "explanation": "In B the aim is fixed, the details are flexible, and critics have something checkable: measures and a date. A shows the usual failure, where each softened version signals that pressure works, leaves people unsure what to believe, and brings the cost of the decision with none of its benefit. Holding course does not mean refusing to adjust, and Fabius accepted shared command without giving up his strategy."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order these steps from first to last when you have to make an unpopular decision:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Share two or three measures and a review date so critics have something to check"
+        },
+        {
+          "id": "b",
+          "text": "Write the decision, its costs, and the evidence that would change your mind"
+        },
+        {
+          "id": "c",
+          "text": "On the review date, report results honestly and change course if the evidence says you were wrong"
+        },
+        {
+          "id": "d",
+          "text": "Tell the most affected people first, in person, with the reason and the cost"
+        }
+      ],
+      "correctOrder": ["b", "d", "a", "c"]
+    }
+  ],
+  "principle": {
+    "text": "An unpopular decision is judged twice, first by how it feels and then by what it does. The leader's task is to hold course through the first judgment so that the second can arrive.",
+    "subtext": "Holding course means keeping the aim. It does not mean refusing to adjust the details."
+  },
+  "reflection": "Think of a decision you changed or softened mainly because people were unhappy. What would you have lost by holding it and explaining it again? What evidence, if any, would have justified changing it?"
+}
