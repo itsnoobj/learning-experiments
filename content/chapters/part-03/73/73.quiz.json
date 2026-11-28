@@ -1,0 +1,95 @@
+{
+  "chapterId": "73",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "Your team of six has just agreed, quickly and with nods all round, to ship a feature on Friday. You privately think it isn't ready, and you suspect a few others do too. The lead seems keen, and nobody has raised a concern.",
+      "options": [
+        {
+          "text": "Stay quiet. Six people agreed, so if it's a mistake, it's a shared one, and objecting now would delay everyone.",
+          "correct": false,
+          "feedback": "This is the porch in Coleman. Six nods don't mean six yeses: each person may be reading everyone else's silence as agreement. If you don't speak, you add one more silent nod to a consensus that may not exist. A shared mistake is still a mistake, and the cost of raising it now is small compared to the cost after Friday."
+        },
+        {
+          "text": "Say: \"Honestly, I'm not sure I'm comfortable with Friday. I'd like to hear if anyone else has doubts.\" Then suggest a quick anonymous poll on readiness.",
+          "correct": true,
+          "feedback": "You state only your own view, as a preference rather than an accusation, and you invite others. That one honest sentence lowers the cost of the second honest sentence. The private poll shows what the team thinks before social proof forms. You don't need to be sure you're right, only that the group has heard what you really think."
+        },
+        {
+          "text": "Message the lead privately that the team is probably against the plan.",
+          "correct": false,
+          "feedback": "This keeps the concern out of the room and speaks for people whose views you haven't heard, which is the same mistake in reverse: assuming you know what others want. You only know your own view. Share that, and give the others the chance to share theirs."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "At the end of Harvey's trip to Abilene, all four people admit they didn't want to go. Each went because they thought the others wanted to.",
+      "question": "What drove four people to a trip nobody wanted?",
+      "options": [
+        {
+          "text": "Groupthink: they genuinely convinced themselves the trip was a good idea, so they enjoyed it.",
+          "correct": false,
+          "feedback": "In groupthink, members distort their own views and tend to feel good about the group's decision. In Abilene, nobody was convinced. Each person privately knew they didn't want to go, and the trip was miserable. The failure was one of communication, not self-deception."
+        },
+        {
+          "text": "Strong leadership: the father-in-law's authority meant nobody could refuse him.",
+          "correct": false,
+          "feedback": "Nobody was pressured. By his own account, the father-in-law only suggested the trip because he thought the others might be bored. Hierarchy can make Abilene more likely, but here even the person who proposed the trip was acting on a wrong guess about everyone else."
+        },
+        {
+          "text": "Each person hid their preference to avoid standing out, and mistook everyone else's agreement for real enthusiasm.",
+          "correct": true,
+          "feedback": "That's pluralistic ignorance combined with fear of separation. Each of the four assumed their own reluctance was unusual, so they said yes. Every yes made the next harder to resist. The group's decision matched nobody's actual preference, because it was built from guesses about each other."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "Teams that avoid conflict are teams that agree with each other.",
+      "back": "Silent agreement and real agreement look identical from the outside. In Abilene, the decision was unanimous and nobody wanted it. Visible harmony can be the product of every person's private guess about what everyone else wants. Harvey's insight was that the real problem wasn't conflict but the management of agreement: the group has to find out what its members actually think, because a nod only tells us that nobody was willing to be first."
+    },
+    {
+      "type": "before-after",
+      "context": "A team deciding whether to take on a risky client project.",
+      "scenarioA": {
+        "label": "The quick round",
+        "text": "The lead asks, \"Everyone good with taking this on?\" There are nods. Someone says \"sounds good.\" The lead moves on to the next agenda item."
+      },
+      "scenarioB": {
+        "label": "The private-first round",
+        "text": "Everyone writes a confidence score from 1 to 5 and one concern on a card. The lead reads them out without names and speaks last."
+      },
+      "correctScenario": "B",
+      "explanation": "The quick round is built to produce a yes: the question invites agreement, and the first voices set the anchor. The private-first round collects honest views before social proof forms, makes concerns visible without making any one person the dissenter, and keeps the lead from anchoring the room. The first one finds out what's agreed on. The second finds out what's true."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the steps to break an Abilene moment, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Notice agreement that came too fast, and pause"
+        },
+        {
+          "id": "b",
+          "text": "State our own doubt as a preference, not an accusation"
+        },
+        {
+          "id": "c",
+          "text": "Gather private views so social proof can't form"
+        },
+        {
+          "id": "d",
+          "text": "Thank the first dissent, then decide with the real picture"
+        }
+      ],
+      "correctOrder": ["a", "b", "c", "d"]
+    }
+  ],
+  "principle": {
+    "text": "Teams fail less from open disagreement than from silent agreement.",
+    "subtext": "Each person's guess about what everyone else wants becomes the group's decision."
+  },
+  "reflection": "Recall a decision your team made that no one seemed to want. What did you think at the moment you nodded? Who would have spoken up if the cost of going first had been lower?"
+}

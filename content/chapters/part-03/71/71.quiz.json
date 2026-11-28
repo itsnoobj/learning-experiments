@@ -1,0 +1,95 @@
+{
+  "chapterId": "71",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "A senior engineer on your team replies to junior colleagues' code review comments with one-liners like \"we'll handle that later.\" Two juniors have stopped commenting altogether. You aren't their manager, but the team respects you, and you want to raise it.",
+      "options": [
+        {
+          "text": "Ask privately: \"Can I share something I noticed in the last few reviews?\" Describe three specific replies and what followed (the juniors stopped commenting), ask what he sees, then stop talking.",
+          "correct": true,
+          "feedback": "This keeps the stakes low (private), the description specific (three replies, one visible effect), and the conclusion open (\"what do you see?\"). It works like Nathan's story in one respect: the listener gets to reach the verdict himself, instead of defending against one. Asking permission first also turns him from a target into a participant."
+        },
+        {
+          "text": "Raise it in the team retro as a general reminder: \"Let's all be mindful about respectful review comments.\" No one is singled out, so no one is embarrassed.",
+          "correct": false,
+          "feedback": "A general reminder gives the person no mirror. He is unlikely to recognize himself in it, and the juniors still don't see anything change. Nathan's story worked because it matched the real case closely enough for David to see himself. Vague feedback feels safe to give, but it rarely lands because it points at nobody."
+        },
+        {
+          "text": "Tell him directly: \"You're dismissive, and it's driving the juniors away.\" It's honest, and softening it just wastes time.",
+          "correct": false,
+          "feedback": "Honesty isn't the problem; the label is. \"You're dismissive\" is a verdict on character, and verdicts invite defense (reactance): \"I'm busy, they should write better code.\" Describing the behavior and its effect gives the same information without handing him an identity to protect."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "Nathan could have told King David: \"You took another man's wife and had him killed.\" Instead, he told a story about a rich man who took a poor man's only lamb. David condemned the rich man, and then Nathan said, \"You are the man.\"",
+      "question": "Why did the story work when a direct accusation probably wouldn't have?",
+      "options": [
+        {
+          "text": "It was gentler, so David felt less pain and was more willing to forgive himself.",
+          "correct": false,
+          "feedback": "The story wasn't soft. David's own verdict was death and a fourfold repayment, and the account records serious consequences afterwards. What changed was not the amount of pain, but who delivered the judgment. Gentleness isn't the mechanism here."
+        },
+        {
+          "text": "It tricked David into condemning himself, so he couldn't take his judgment back.",
+          "correct": false,
+          "feedback": "A trick would have worked against David's interests without his understanding. Nathan's parable was an honest mirror of the real case, and Nathan named the point immediately. Using a story to trap someone erodes trust. The story's power came from truth, not from a trap."
+        },
+        {
+          "text": "It moved the judgment away from David's status and self-defense. He judged a stranger honestly first, then recognized himself, so the conclusion was his own.",
+          "correct": true,
+          "feedback": "A king accused in public has to protect his standing, so his first move would be to defend. A story about a stranger takes standing out of the equation. David's sense of justice responded honestly, and by the time Nathan named the point, David had already pronounced the verdict. People hold conclusions they reach themselves more firmly than ones handed to them."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "Good feedback should be blunt and unfiltered. Softening it just lets people off the hook.",
+      "back": "Blunt and effective are different things. A meta-analysis of 607 feedback studies (Kluger and DeNisi, 1996) found that feedback improved performance on average, but in over a third of cases it made performance worse. Feedback that threatens identity or status triggers defense before the content gets processed. Nathan's \"You are the man\" is as blunt as it gets, but it landed because David had already reached the verdict himself, and because Nathan had standing with him. Aim for specific and true, not harsh or hedged."
+    },
+    {
+      "type": "before-after",
+      "context": "Feedback for a colleague who interrupts others in meetings.",
+      "scenarioA": {
+        "label": "The label",
+        "text": "In the hallway after the meeting, with two others walking by: \"You always dominate the conversation. You need to let other people talk.\""
+      },
+      "scenarioB": {
+        "label": "The mirror",
+        "text": "In private, after asking permission: \"In Tuesday's meeting, Sam was cut off twice before finishing, and he hasn't offered an idea in the last three. What do you notice?\" Then silence."
+      },
+      "correctScenario": "B",
+      "explanation": "The label is a character verdict delivered in front of an audience, which makes it a status event, and the listener has to defend. The mirror is specific, private, and open-ended: it describes behavior and its effect, then leaves room for the listener to connect the dots. Both are honest. Only one gives the listener somewhere to go other than defense."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the steps of a mirror-style feedback conversation, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Ask permission to share an observation"
+        },
+        {
+          "id": "b",
+          "text": "Describe the specific behavior and its effect, not the person's character"
+        },
+        {
+          "id": "c",
+          "text": "Invite the listener to draw the conclusion with a question or a parallel case, then stop talking"
+        },
+        {
+          "id": "d",
+          "text": "Follow up within a week with something specific that improved"
+        }
+      ],
+      "correctOrder": ["a", "b", "c", "d"]
+    }
+  ],
+  "principle": {
+    "text": "Feedback lands when the listener reaches the verdict themselves.",
+    "subtext": "A pointing finger invites a defense. A mirror invites recognition."
+  },
+  "reflection": "Think of the last feedback you gave that bounced off. Was it about a behavior or about a character? What would a mirror, such as a specific case or a question, have looked like instead?"
+}
