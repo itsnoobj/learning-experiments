@@ -1,0 +1,95 @@
+{
+  "chapterId": "96",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "Your agency has spent $180,000 and nine months on a custom CRM. A review finds that finishing needs another $120,000. An off-the-shelf product at $30,000 a year would do about 90% of the job and take a month to set up. The CEO says, \"If we walk away, the $180,000 is wasted.\"",
+      "options": [
+        {
+          "text": "Compare the future costs of both paths: $120,000 plus upkeep for the custom build, against $30,000 a year plus setup for the product. Treat the $180,000 as gone in either case. Choose the better path, and keep any parts of the custom work that can be reused.",
+          "correct": true,
+          "feedback": "The $180,000 is the same whether you finish or stop, so it cannot help choose between them. Only the remaining cost and the expected return differ. This also leaves room for the custom build to win, if the extra 10% of function is worth the extra cost."
+        },
+        {
+          "text": "Finish the custom CRM. Stopping now would throw away the work already done.",
+          "correct": false,
+          "feedback": "This lets the past decide. The money is spent either way, so finishing does not recover it. The question is whether the next $120,000 buys more than the alternative buys, and this answer never asks it."
+        },
+        {
+          "text": "Stop at once. Sunk cost thinking is a fallacy, so the project must be abandoned.",
+          "correct": false,
+          "feedback": "Recognizing sunk cost does not tell you to quit. It tells you to ignore the past spend when deciding. If the remaining cost were small and the return large, finishing could be right. The mistake is deciding without the forward numbers, in either direction."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "By 1968 the British Cabinet had been told that Concorde's costs were far above the early estimate, that no airline had committed to buy it, and that ministers privately wanted out. They stayed in, while publicly praising the project.",
+      "question": "Which force best explains why continuing felt easier than stopping?",
+      "options": [
+        {
+          "text": "The ministers misunderstood the numbers and believed the aircraft would soon pay for itself.",
+          "correct": false,
+          "feedback": "The papers show the opposite. The Cabinet knew the figures and expected an expensive folly. Poor information does not explain a choice that was made with the facts in hand."
+        },
+        {
+          "text": "Identity. Stopping would turn a public national commitment and years of spending into a visible failure for the people who chose it, and the treaty penalties added a hard cost on top.",
+          "correct": true,
+          "feedback": "Ending the project meant announcing that the original decision was wrong. That cost fell on the governments' standing and on the people in office, while continuing deferred the admission. The damages clause made the exit price concrete, but the pull toward not admitting error is the deeper force."
+        },
+        {
+          "text": "Technical difficulty. The aircraft was too complex to cancel without safety risks.",
+          "correct": false,
+          "feedback": "Nothing in the accounts suggests that safety stopped cancellation. Cancelling a program does not make an aircraft unsafe. The obstacles named in the Cabinet papers were legal and political."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "The sunk cost fallacy means you should quit anything that has already cost a lot.",
+      "back": "The fallacy is not about quitting. It is about letting the past decide. Spent money, time and effort are the same whether you stop or continue, so they carry no information about which is better. Only the remaining cost and the expected return do. Sometimes the forward numbers say finish, because little is left to spend and the payoff is large. Dawkins and Carlisle named the error the Concorde fallacy in 1976, and Arkes and Blumer found it in theater-goers: people who paid more for a season ticket attended more plays early on. Judge each decision as if starting today."
+    },
+    {
+      "type": "before-after",
+      "context": "A product lead runs the six-month review of a feature that missed its adoption target.",
+      "scenarioA": {
+        "label": "Start from the past",
+        "text": "The review opens with the $1.4 million already spent and the team's long hours. After some discussion, the group agrees that the feature deserves two more quarters, because stopping now would make the first six months look like a waste."
+      },
+      "scenarioB": {
+        "label": "Start from today",
+        "text": "The review opens with the current numbers: what finishing would still cost, what adoption looks like now, and what the team would build instead. The group agrees on a measure the feature must hit by a set date, and what will happen if it does not."
+      },
+      "correctScenario": "B",
+      "explanation": "Both groups care about the feature and its team. The second one asks what the next quarter would buy and decides it with a rule set in advance. The first lets the earlier spending set the terms, so each extension makes the next one easier and quitting harder."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the steps of a sunk-cost review from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Ask whether you would start this today, knowing what you know now"
+        },
+        {
+          "id": "b",
+          "text": "Set a stopping rule and a date for the next review"
+        },
+        {
+          "id": "c",
+          "text": "Compare the remaining cost and return with the best alternative use of the same resources"
+        },
+        {
+          "id": "d",
+          "text": "List only what is still to be spent and earned, leaving out what is already spent"
+        }
+      ],
+      "correctOrder": ["d", "a", "c", "b"]
+    }
+  ],
+  "principle": {
+    "text": "What we have already spent is gone either way. Only what the next step will buy can justify taking it.",
+    "subtext": "If the best reason to continue is about the past, it is not a reason."
+  },
+  "reflection": "Which project, role or plan are you continuing mainly because of what you have already put into it? What would you decide if you started from today's numbers?"
+}

@@ -219,7 +219,24 @@
       "worldName": "The Crossroads",
       "landscape": "forest",
       "accent": "#27AE60",
-      "regions": []
+      "regions": [
+        {
+          "id": "A",
+          "title": "Biases & Blind Spots",
+          "description": "How the mind misleads the person who is deciding.",
+          "emoji": "🕳",
+          "terrain": "blind-spots",
+          "missions": ["94", "95", "96", "97"]
+        },
+        {
+          "id": "B",
+          "title": "Thinking Tools",
+          "description": "Habits that improve a decision before you make it.",
+          "emoji": "🧰",
+          "terrain": "signposts",
+          "missions": ["98", "99", "100", "101", "102"]
+        }
+      ]
     },
     {
       "id": 7,

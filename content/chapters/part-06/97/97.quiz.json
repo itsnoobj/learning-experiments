@@ -1,0 +1,95 @@
+{
+  "chapterId": "97",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "You run a small online shop. Sales have grown for eight quarters in a row. One supplier provides 70% of your stock on 60-day credit. You are about to sign a five-year lease on a larger warehouse, justified by continued growth. A colleague asks, \"What if the supplier stops shipping for a quarter?\" You have never had a problem with the supplier.",
+      "options": [
+        {
+          "text": "Sign the lease. Eight steady quarters is strong evidence, and the supplier has always delivered.",
+          "correct": false,
+          "feedback": "Eight quarters shows what happened in eight quarters. It cannot show what the supplier might do in a ninth, or how the shop would cope. A clean record with no test in it is the kind of evidence that makes people borrow against a future they have only seen from one side."
+        },
+        {
+          "text": "Before signing, write down the assumptions (growth, the supplier), note what the eight quarters did not include, and describe a specific bad case such as three months without the main supplier. Then check whether the lease and the cash reserve survive it, and ask for a shorter term or a break clause.",
+          "correct": true,
+          "feedback": "This keeps the plan and fits it to the worst outcome you could survive. Naming an event the data never showed turns a vague worry into something you can price, and a break clause or reserve costs little when things are calm. The aim is to be able to continue if the line bends."
+        },
+        {
+          "text": "Do not sign anything until the future is clearer. Nobody can predict what the supplier will do.",
+          "correct": false,
+          "feedback": "Uncertainty does not go away with waiting, and a shop that never commits does not grow. The point is not to predict the supplier but to size the commitment so a bad outcome can be absorbed. Refusing to act is another way of avoiding that work."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "Long-Term Capital Management's partners built their risk models with great care, and the models said the fund's losses should stay far below anything that could threaten it. During 1998 the fund's equity fell from about $4.7 billion at the start of the year to about $400 million by 25 September.",
+      "question": "Which error best explains why a carefully built model failed?",
+      "options": [
+        {
+          "text": "The mathematics contained mistakes, because the formulas were too complex to check.",
+          "correct": false,
+          "feedback": "The accounts of the collapse do not point to an arithmetic error. The model did what it was built to do. The weakness was in what it was built from, which is a different kind of failure and the harder one to see."
+        },
+        {
+          "text": "The partners ignored their own model's warnings and took bigger risks than it allowed.",
+          "correct": false,
+          "feedback": "The model reported low risk, so there were no warnings to ignore. That is the problem. A model fitted to a short history can sound the all-clear precisely when the world holds an event that history lacks."
+        },
+        {
+          "text": "The model treated the outcomes in its past data as the full range of what could happen, and heavy borrowing turned an unseen outcome into a fatal one.",
+          "correct": true,
+          "feedback": "A model built from past data can describe only what the data contained. When Russia defaulted, bets that had never lost together lost together, and the debt left no room to wait. The confidence the model gave set the size of the bets, so the missing case mattered more."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "A long, steady record is the best evidence that a plan is safe.",
+      "back": "A record shows what happened under the conditions that existed while it was written. A short record hides rare events: if a disaster comes about once in 50 years, a five-year record has roughly a one in ten chance of containing it, so about nine such records in ten will look calm. Good results also raise our trust in the method, which raises the size of our bets. Long-Term Capital Management returned 21, 43 and 41 percent in its first three years and then lost nearly everything in weeks. The old man in the Huainanzi refused to read each new event as a pattern. A safer plan is one that can survive the event the record lacks."
+    },
+    {
+      "type": "before-after",
+      "context": "A founder decides how many people to hire next year after three strong quarters.",
+      "scenarioA": {
+        "label": "The trend as one possibility",
+        "text": "She lists what the forecast assumes: the same clients, the same prices, no new competitor. She writes one specific event the numbers have not shown, such as the largest client leaving, and hires in two stages. The second stage depends on a signal she names in advance."
+      },
+      "scenarioB": {
+        "label": "The trend as a law",
+        "text": "She extends the three-quarter line through next year and hires the whole team at once. When someone asks what would happen if the largest client left, she says it has never done so, and the discussion moves on."
+      },
+      "correctScenario": "A",
+      "explanation": "Both founders use the same data. The first treats it as a description of the past and arranges the plan so that a change does not end the company. The second lets a short, pleasant record set the size of the commitment, which is how a forecast that fits the data can still be unsafe."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the steps for testing a plan that rests on past data, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Write a specific event the data has never shown and what it would do to you"
+        },
+        {
+          "id": "b",
+          "text": "State the assumption the plan relies on, in a plain sentence"
+        },
+        {
+          "id": "c",
+          "text": "Set a limit you can survive and a tripwire that triggers a re-plan"
+        },
+        {
+          "id": "d",
+          "text": "Check how far back the evidence goes and what that period left out"
+        }
+      ],
+      "correctOrder": ["b", "d", "a", "c"]
+    }
+  ],
+  "principle": {
+    "text": "The past shows what has happened. It does not set a limit on what can.",
+    "subtext": "A sound plan survives the event the record never contained."
+  },
+  "reflection": "Which assumption in your current plan rests on a record of calm years? What specific event, one that has never happened to you, would break it, and what would you want already in place?"
+}
