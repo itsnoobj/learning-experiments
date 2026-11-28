@@ -10,6 +10,10 @@ create table if not exists public.progress (
 );
 alter table public.progress enable row level security;
 
+-- Project was created with "auto-grant API access" OFF, so grant explicitly.
+-- `waitlist` gets no grant on purpose: only join_waitlist() can touch it.
+grant select, insert, update on public.progress to authenticated;
+
 create policy "progress select own" on public.progress
   for select using (auth.uid() = user_id);
 create policy "progress insert own" on public.progress
