@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 
-import { loadChapter, loadQuiz } from '../content';
+import { chapterSchema, loadChapter, loadQuiz } from '../content';
 
 // These tests exercise the real loaders against the actual authored content
 // at the repo root (`content/chapters/part-XX/{id}.json`). Vitest runs with
@@ -80,5 +80,42 @@ describe('resolveOgImage', () => {
     const { resolveOgImage, DEFAULT_OG_IMAGE } = await import('../content');
     const result = await resolveOgImage('../../../etc/passwd');
     expect(result).toBe(DEFAULT_OG_IMAGE);
+  });
+});
+
+describe('chapter publishedAt', () => {
+  const base = {
+    id: 'x',
+    part: 1,
+    section: 'A',
+    title: 'T',
+    forces: ['fear'],
+    connections: [],
+    audio: 'x.mp3',
+    visual: 'x.svg',
+    sections: { situation: { content: 'c' } },
+  };
+
+  it('is optional', () => {
+    expect(chapterSchema.safeParse(base).success).toBe(true);
+  });
+
+  it('accepts a YYYY-MM-DD date', () => {
+    const result = chapterSchema.safeParse({ ...base, publishedAt: '2026-07-21' });
+    expect(result.success && result.data.publishedAt).toBe('2026-07-21');
+  });
+
+  it.each(['2026-07-21T10:00:00Z', '21/07/2026', '2026-7-1', '2025-13-01', '', 20260721])(
+    'rejects %j',
+    (publishedAt) => {
+      expect(chapterSchema.safeParse({ ...base, publishedAt }).success).toBe(false);
+    },
+  );
+
+  it('is undefined or a valid date on loaded chapters (optional for chapters on open PRs)', async () => {
+    const chapter = await loadChapter('1');
+    expect([undefined, expect.stringMatching(/^\d{4}-\d{2}-\d{2}$/)]).toContainEqual(
+      chapter!.publishedAt,
+    );
   });
 });
