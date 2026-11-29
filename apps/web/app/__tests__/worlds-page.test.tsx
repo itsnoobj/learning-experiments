@@ -42,7 +42,7 @@ describe('WorldsPage', () => {
   it('renders the page title', () => {
     render(<WorldsPage />);
     expect(
-      screen.getByRole('heading', { name: 'A Field Guide to Being Human' })
+      screen.getByRole('heading', { name: 'A Field Guide to Being Human' }),
     ).toBeInTheDocument();
   });
 });

@@ -2,7 +2,9 @@ import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 const getSupabase = vi.fn();
 vi.mock('@/lib/supabase', () => ({ getSupabase: () => getSupabase() }));
-vi.mock('@/shared/lib/logger', () => ({ logger: { error: vi.fn(), warn: vi.fn(), info: vi.fn(), debug: vi.fn() } }));
+vi.mock('@/shared/lib/logger', () => ({
+  logger: { error: vi.fn(), warn: vi.fn(), info: vi.fn(), debug: vi.fn() },
+}));
 
 import { mergeIds, pullAndMerge, pushProgress, syncProgress } from '../progressSync';
 import { logger } from '@/shared/lib/logger';
@@ -60,7 +62,11 @@ describe('pullAndMerge', () => {
   });
 
   it('swallows thrown errors', async () => {
-    const client = { from: () => { throw new Error('network'); } };
+    const client = {
+      from: () => {
+        throw new Error('network');
+      },
+    };
     getSupabase.mockReturnValue(client);
     expect(await pullAndMerge('u1', [])).toBeNull();
     expect(logger.error).toHaveBeenCalled();
@@ -94,7 +100,9 @@ describe('syncProgress', () => {
     const { client, upsert } = fakeClient({ data: { completed_chapters: ['2'] }, error: null });
     getSupabase.mockReturnValue(client);
     expect(await syncProgress('u1', ['1'])).toEqual(['1', '2']);
-    expect(upsert).toHaveBeenCalledWith(expect.objectContaining({ completed_chapters: ['1', '2'] }));
+    expect(upsert).toHaveBeenCalledWith(
+      expect.objectContaining({ completed_chapters: ['1', '2'] }),
+    );
   });
 
   it('does not write when the pull failed', async () => {

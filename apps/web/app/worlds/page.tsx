@@ -19,7 +19,10 @@ export default function WorldsPage() {
     >
       <ThemeToggle />
       <div style={{ maxWidth: '1040px', margin: '0 auto', padding: 'var(--spacing-lg)' }}>
-        <Link href="/" style={{ color: 'var(--color-text)', fontSize: '0.9rem', textDecoration: 'none' }}>
+        <Link
+          href="/"
+          style={{ color: 'var(--color-text)', fontSize: '0.9rem', textDecoration: 'none' }}
+        >
           🏠 Home
         </Link>
         <header style={{ textAlign: 'center', marginBottom: 'var(--spacing-lg)' }}>

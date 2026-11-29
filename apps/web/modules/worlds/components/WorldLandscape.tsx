@@ -197,14 +197,20 @@ function WorldZone({
     <g
       role={locked ? 'img' : 'button'}
       tabIndex={locked ? undefined : 0}
-      aria-label={locked ? `${world.worldName} — coming soon` : `${world.worldName} — ${world.title}`}
+      aria-label={
+        locked ? `${world.worldName} — coming soon` : `${world.worldName} — ${world.title}`
+      }
       onClick={locked ? undefined : () => onSelect(world.id)}
-      onKeyDown={locked ? undefined : (e) => {
-        if (e.key === 'Enter' || e.key === ' ') {
-          e.preventDefault();
-          onSelect(world.id);
-        }
-      }}
+      onKeyDown={
+        locked
+          ? undefined
+          : (e) => {
+              if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                onSelect(world.id);
+              }
+            }
+      }
       onMouseEnter={locked ? undefined : () => onHover(world.id)}
       onMouseLeave={locked ? undefined : () => onHover(null)}
       onFocus={locked ? undefined : () => onHover(world.id)}

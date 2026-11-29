@@ -49,7 +49,6 @@ describe('quizSchema (single source of truth)', () => {
 
   it('rejects a matching challenge with fewer than two pairs', () => {
     const bad = structuredClone(validQuiz);
-    // @ts-expect-error narrow to the matching challenge for the test
     bad.challenges[2].pairs = [{ left: 'a', right: '1' }];
     expect(quizSchema.safeParse(bad).success).toBe(false);
   });
