@@ -84,12 +84,7 @@
           "text": "In the Cabinet Room, confident briefers and a president who hopes for unanimity set the tone"
         }
       ],
-      "correctOrder": [
-        "c",
-        "d",
-        "b",
-        "a"
-      ]
+      "correctOrder": ["c", "d", "b", "a"]
     }
   ],
   "principle": {
