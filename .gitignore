@@ -21,3 +21,5 @@ coverage/
 
 # Debug screenshots
 card-flip-*.png
+
+!.env.example
