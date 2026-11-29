@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { WorldLandscape } from '@/modules/worlds';
+import { ProgressSummary, WorldLandscape } from '@/modules/worlds';
 import { ThemeToggle } from '@/shared/components/ThemeToggle';
 import { worlds } from '@/lib/hierarchy';
 
@@ -19,7 +19,10 @@ export default function WorldsPage() {
     >
       <ThemeToggle />
       <div style={{ maxWidth: '1040px', margin: '0 auto', padding: 'var(--spacing-lg)' }}>
-        <Link href="/" style={{ color: 'var(--color-text)', fontSize: '0.9rem', textDecoration: 'none' }}>
+        <Link
+          href="/"
+          style={{ color: 'var(--color-text)', fontSize: '0.9rem', textDecoration: 'none' }}
+        >
           🏠 Home
         </Link>
         <header style={{ textAlign: 'center', marginBottom: 'var(--spacing-lg)' }}>
@@ -29,6 +32,7 @@ export default function WorldsPage() {
           <p style={{ fontSize: '0.9rem', color: 'var(--color-text-dim)', marginTop: '0.25rem' }}>
             Choose a world
           </p>
+          <ProgressSummary worlds={worlds} />
         </header>
 
         <WorldLandscape worlds={worlds} />
