@@ -252,7 +252,7 @@
           "description": "How to persuade, bargain and tell a story without losing the other person.",
           "emoji": "🗣",
           "terrain": "echo-valley",
-          "missions": ["103", "104", "105"]
+          "missions": ["103", "104", "105", "106", "107", "108"]
         }
       ]
     },
@@ -263,7 +263,16 @@
       "worldName": "The Arena",
       "landscape": "colosseum",
       "accent": "#C0392B",
-      "regions": []
+      "regions": [
+        {
+          "id": "A",
+          "title": "Standing Your Ground",
+          "description": "Boundaries, power, forgiveness and revenge when someone pushes against you.",
+          "emoji": "🛡",
+          "terrain": "standing-stones",
+          "missions": ["109"]
+        }
+      ]
     },
     {
       "id": 9,
