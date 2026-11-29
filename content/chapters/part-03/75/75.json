@@ -3,16 +3,8 @@
   "part": 3,
   "section": "C",
   "title": "Why Do Committees Decide Worse Than Individuals?",
-  "forces": [
-    "status",
-    "fear"
-  ],
-  "connections": [
-    "50",
-    "58",
-    "73",
-    "74"
-  ],
+  "forces": ["status", "fear"],
+  "connections": ["50", "58", "73", "74"],
   "audio": "75.mp3",
   "visual": "75.svg",
   "sections": {
