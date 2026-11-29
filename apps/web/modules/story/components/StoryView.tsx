@@ -1,3 +1,4 @@
+import { KeyTakeaway } from './KeyTakeaway';
 import { StorySection } from './StorySection';
 import type { StorySectionType } from './StorySection';
 
@@ -15,6 +16,8 @@ interface StoryViewProps {
   title: string;
   /** Sections keyed by type that make up the chapter body. */
   sections: StorySections;
+  /** Optional answer-first summary rendered under the title. */
+  takeaway?: string;
 }
 
 /** Canonical rendering order for section types. */
@@ -32,7 +35,7 @@ const SECTION_ORDER: StorySectionType[] = [
 const COLLAPSIBLE_SECTIONS: Set<StorySectionType> = new Set(['contrast', 'psychology', 'move']);
 
 /** Renders a chapter title and its ordered story sections. */
-export function StoryView({ title, sections = {} }: StoryViewProps) {
+export function StoryView({ title, sections = {}, takeaway }: StoryViewProps) {
   return (
     <article>
       <h1
@@ -47,6 +50,7 @@ export function StoryView({ title, sections = {} }: StoryViewProps) {
       >
         {title}
       </h1>
+      {takeaway && <KeyTakeaway text={takeaway} />}
       {SECTION_ORDER.map((type) => {
         const section = sections[type];
         if (!section) return null;
