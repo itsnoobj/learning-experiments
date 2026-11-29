@@ -1,7 +1,7 @@
 {
   "id": "114",
-  "part": 7,
-  "section": "B",
+  "part": 8,
+  "section": "A",
   "title": "How Do I Fight Fair?",
   "forces": ["trust"],
   "connections": ["29", "37", "52", "59"],
