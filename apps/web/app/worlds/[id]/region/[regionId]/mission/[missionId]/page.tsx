@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 
-import { loadChapter, listChapterIds, getContentMtime, resolveOgImage } from '@/lib/content';
+import { articleDateFields, getKeyTakeaway } from '@/lib/articleSeo';
+import { loadChapter, listChapterIds, resolveOgImage } from '@/lib/content';
 import { worlds, getWorld, availableChapterIds } from '@/lib/hierarchy';
 import { SITE_URL, SITE_NAME, PUBLISHER, truncateDescription } from '@/lib/seo';
 
@@ -92,7 +93,6 @@ export default async function MissionPage({ params }: MissionPageProps) {
     return <MissionLocked worldId={id} regionId={regionId} missionId={missionId} />;
   }
 
-  const mtime = await getContentMtime(missionId);
   const url = `${SITE_URL}/worlds/${id}/region/${regionId}/mission/${missionId}`;
 
   // Description for JSON-LD
@@ -151,8 +151,8 @@ export default async function MissionPage({ params }: MissionPageProps) {
     description,
     url,
     image: `${SITE_URL}/content/${chapter.visual.replace('.svg', '.png')}`,
-    datePublished: mtime?.toISOString(),
-    dateModified: mtime?.toISOString(),
+    abstract: getKeyTakeaway(chapter.sections),
+    ...articleDateFields(chapter.publishedAt),
     author: { '@type': 'Organization', name: 'Human Dynamics' },
     publisher: PUBLISHER,
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
