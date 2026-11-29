@@ -1,0 +1,81 @@
+{
+  "chapterId": "114",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "You are negotiating a renewal with a supplier, and the talks have turned bitter. Their lead negotiator has missed two delivery deadlines. You also know that her sister's company failed publicly last year, and several people in the room know it too. A colleague whispers that mentioning it would remind her what happens to people who overreach.",
+      "options": [
+        {
+          "text": "Mention the sister's company lightly. It is true, and it will rattle her.",
+          "correct": false,
+          "feedback": "The sister's failure has nothing to do with the contract. It aims at a person who is not part of the dispute, and it invites the same in return. Welch would have called it assassinating someone who has done nothing in this room."
+        },
+        {
+          "text": "Stay on the missed deadlines: give the dates, state the cost to you, and say what you need. If personal matters come up, say you are keeping to the contract.",
+          "correct": true,
+          "feedback": "This keeps the contest on the issue and still pushes hard. Fair does not mean soft. Welch was sharp with Cohn all afternoon, and he drew the line only where someone outside the dispute was being used as a weapon."
+        },
+        {
+          "text": "Drop the deadlines too, so that nothing you say can be taken as an attack.",
+          "correct": false,
+          "feedback": "Giving up the real complaint is not fairness, it is avoidance. The missed deadlines are the issue, and raising them plainly is exactly the fair move. Duke Xiang shows what happens when a rule of restraint is stretched until it costs your own side."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "Two managers argue over a budget. In a later review, each says the other \"went too far\" and describes their own comments as \"just a fair reply.\" Neither is lying, and the argument grew uglier with each exchange.",
+      "question": "What best explains why both of them feel they were fair?",
+      "options": [
+        {
+          "text": "One of them must be exaggerating, since they cannot both be right.",
+          "correct": false,
+          "feedback": "In the Shergill force-escalation experiment, both people reported their true experience and still the force climbed. No one needs to be lying for an argument to escalate."
+        },
+        {
+          "text": "They did not have enough information about the budget.",
+          "correct": false,
+          "feedback": "More facts would help the budget decision, but they do not explain why the tone grew worse. The escalation came from how each side felt its own remarks and the other side's."
+        },
+        {
+          "text": "Each side feels its own last remark as lighter than the one it received, so each reply feels proportionate while the whole exchange grows.",
+          "correct": true,
+          "feedback": "This is the pattern from the 2003 study: people felt their own presses as weaker than the ones they received, and force rose about 38 percent a turn. Replying at the size of what you received, in your own plain words, interrupts it."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "Fighting fair means being gentle, and gentle people lose.",
+      "back": "Welch pressed his opponent hard and still fought fair. The line he held was about who gets hurt, not about volume: he would not let a young lawyer who was not part of the dispute be used as a weapon. The Song story shows the other error. Duke Xiang kept a rule of restraint that protected only his enemy and cost his own soldiers. Fair limits protect people, and a fighter can be firm inside them."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the steps for keeping a dispute fair, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "If the other side crosses the line, say so once, plainly and in front of witnesses"
+        },
+        {
+          "id": "b",
+          "text": "Write one sentence naming what the dispute is about"
+        },
+        {
+          "id": "c",
+          "text": "Afterward, speak to the person so that you can work together again"
+        },
+        {
+          "id": "d",
+          "text": "Reply at the size of what you received, answering their last point and not their person"
+        }
+      ],
+      "correctOrder": ["b", "d", "a", "c"]
+    }
+  ],
+  "principle": {
+    "text": "A fair fight keeps the argument on the issue and keeps people who are not part of it out of the line of fire.",
+    "subtext": "A limit is worth keeping when it protects someone, and you can say whom."
+  },
+  "reflection": "Think of a recent disagreement in which you were tempted to use something that had nothing to do with the issue. What was it, who would it have hurt, and what did you do instead?"
+}
