@@ -1,6 +1,11 @@
 import { describe, it, expect } from 'vitest';
 // Plain node module shared with scripts/check-jsonld.mjs.
-import { checkJsonLdPage, checkLlmsTxt } from '../../../../scripts/lib/jsonld-checks.mjs';
+import {
+  checkChapterBody,
+  checkJsonLdPage,
+  checkLlmsTxt,
+  visibleText,
+} from '../../../../scripts/lib/jsonld-checks.mjs';
 import { breadcrumbListJsonLd, collectionPageJsonLd } from '../jsonld';
 import { SITE_URL } from '../seo';
 
@@ -97,5 +102,35 @@ describe('checkLlmsTxt', () => {
 
   it('fails without a heading or a mission link', () => {
     expect(checkLlmsTxt('Guide\n', [url])).toHaveLength(2);
+  });
+});
+
+describe('checkChapterBody', () => {
+  const situation =
+    "You're in a negotiation where both sides would benefit from sharing.\n\nSecond paragraph.";
+  const withBody = `<html><body><h1>Title</h1><p>You&#x27;re in a negotiation where  both sides
+    would benefit from sharing.</p></body></html>`;
+  // Same page as the Suspense fallback: title and takeaway only, plus the text inside JSON-LD.
+  const fallbackOnly = `<html><head><script type="application/ld+json">{"description":"You're in a negotiation where both sides would benefit from sharing."}</script></head><body><h1>Title</h1><aside>Key takeaway</aside></body></html>`;
+
+  it('passes when the first 60 characters are visible text (entities and whitespace normalized)', () => {
+    expect(checkChapterBody(withBody, situation)).toEqual([]);
+  });
+
+  it('fails when only the fallback is rendered, even if JSON-LD holds the text', () => {
+    const errors = checkChapterBody(fallbackOnly, situation);
+    expect(errors).toHaveLength(1);
+    expect(errors[0]).toContain('chapter text missing from static HTML');
+  });
+
+  it('skips chapters without the section', () => {
+    expect(checkChapterBody(fallbackOnly, undefined)).toEqual([]);
+  });
+});
+
+describe('visibleText', () => {
+  it('drops scripts, styles and tags, and decodes entities', () => {
+    const html = '<style>p{}</style><script>var a</script><p>A &amp; B&nbsp;&#39;c&#x27;</p>';
+    expect(visibleText(html).trim()).toBe("A & B 'c'");
   });
 });

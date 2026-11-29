@@ -1,15 +1,15 @@
-import { describe, it, expect, vi } from 'vitest';
+import { afterEach, beforeEach, describe, it, expect, vi } from 'vitest';
 import { render, screen } from '@testing-library/react';
 import { MissionClient } from '../MissionClient';
 import type { LoadedChapter } from '@/lib/content';
 
-const search = vi.hoisted(() => ({ suspend: false }));
+const search = vi.hoisted(() => ({ suspend: false, query: '' }));
 
 vi.mock('next/navigation', () => ({
   useSearchParams: () => {
     // A never-resolving promise makes Suspense show its fallback, like the static export does.
     if (search.suspend) throw new Promise(() => {});
-    return new URLSearchParams();
+    return new URLSearchParams(search.query);
   },
 }));
 
@@ -97,8 +97,8 @@ describe('MissionClient', () => {
   });
 });
 
-describe('MissionClient fallback (what the static HTML contains)', () => {
-  it('shows the title and key takeaway while the client content is suspended', () => {
+describe('MissionClient while the search params are suspended (what the static HTML contains)', () => {
+  it('still renders the full chapter body and the default links', () => {
     search.suspend = true;
     try {
       render(<MissionClient {...baseProps} />);
@@ -106,7 +106,24 @@ describe('MissionClient fallback (what the static HTML contains)', () => {
       expect(screen.getByRole('complementary', { name: 'Key takeaway' })).toHaveTextContent(
         'Comparison steals joy.',
       );
-      expect(screen.queryByRole('link', { name: /test your understanding/i })).toBeNull();
+      expect(screen.getByText('The raise came through.')).toBeInTheDocument();
+      expect(screen.getByText('A story about comparison.')).toBeInTheDocument();
+      expect(screen.getByRole('link', { name: '← Map' })).toHaveAttribute(
+        'href',
+        '/worlds/1/region/A',
+      );
+      expect(screen.getByRole('link', { name: /test your understanding/i })).toHaveAttribute(
+        'href',
+        '/worlds/1/region/A/mission/3/quiz',
+      );
+      expect(screen.getByRole('link', { name: /next story/i })).toHaveAttribute(
+        'href',
+        '/worlds/1/region/A/mission/4',
+      );
+      expect(screen.getByRole('link', { name: /mission map/i })).toHaveAttribute(
+        'href',
+        '/worlds/1/region/A',
+      );
     } finally {
       search.suspend = false;
     }
@@ -114,7 +131,43 @@ describe('MissionClient fallback (what the static HTML contains)', () => {
 });
 
 describe('MissionClient (from=game)', () => {
-  // Testing game-context routing requires a different mock setup for
-  // useSearchParams. Covered by integration/e2e tests.
-  it.todo('shows game-back link and passes from=game to quiz/next hrefs');
+  beforeEach(() => {
+    search.query = 'from=game';
+  });
+  afterEach(() => {
+    search.query = '';
+  });
+
+  it('shows a "← Game" back link to the resumed game instead of "← Map"', () => {
+    render(<MissionClient {...baseProps} />);
+    expect(screen.getByRole('link', { name: '← Game' })).toHaveAttribute('href', '/game?resume=1');
+    expect(screen.queryByRole('link', { name: '← Map' })).not.toBeInTheDocument();
+  });
+
+  it('carries from=game to the quiz and next story links', () => {
+    render(<MissionClient {...baseProps} />);
+    expect(screen.getByRole('link', { name: /test your understanding/i })).toHaveAttribute(
+      'href',
+      '/worlds/1/region/A/mission/3/quiz?from=game',
+    );
+    expect(screen.getByRole('link', { name: /next story/i })).toHaveAttribute(
+      'href',
+      '/worlds/1/region/A/mission/4?from=game',
+    );
+  });
+
+  it('replaces the mission map button with "Back to Game"', () => {
+    render(<MissionClient {...baseProps} />);
+    expect(screen.getByRole('link', { name: /back to game/i })).toHaveAttribute(
+      'href',
+      '/game?resume=1',
+    );
+    expect(screen.queryByRole('link', { name: /mission map/i })).not.toBeInTheDocument();
+  });
+
+  it('ignores other values of the from param', () => {
+    search.query = 'from=elsewhere';
+    render(<MissionClient {...baseProps} />);
+    expect(screen.getByRole('link', { name: '← Map' })).toBeInTheDocument();
+  });
 });
