@@ -1,7 +1,7 @@
 {
   "id": "109",
-  "part": 7,
-  "section": "B",
+  "part": 8,
+  "section": "A",
   "title": "When Should I Compromise and When Should I Hold Firm?",
   "forces": ["power", "identity"],
   "connections": ["3", "14", "70", "74"],
