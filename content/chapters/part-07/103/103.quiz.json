@@ -1,0 +1,72 @@
+{
+  "chapterId": "103",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "A designer needs a senior engineer's support for a redesign. The engineer has criticized her plan twice in public. She knows the engineer ran a similar system years ago and wrote an internal document on what went wrong.",
+      "options": [
+        {
+          "text": "Ask to read the internal document, say what she hopes to learn from it, and afterward thank the engineer for something specific she took from it.",
+          "correct": true,
+          "feedback": "This follows Franklin's method. The request is real, the engineer is free to refuse, and the thanks is specific. It treats the engineer as someone with knowledge worth asking for, and nothing in it depends on the engineer not knowing what she is doing."
+        },
+        {
+          "text": "Praise the engineer's work in front of the team before the next meeting, so that the engineer feels flattered and supports the plan.",
+          "correct": false,
+          "feedback": "Franklin said he did not want to win the man over by \"paying any servile respect.\" Flattery given to get something is manipulation by design, and people often notice it. It also gives the engineer nothing real to respond to."
+        },
+        {
+          "text": "Take the plan to the engineer's director and ask the director to settle it.",
+          "correct": false,
+          "feedback": "Going around a critic can win the decision and lose the person. The engineer will hear about it, and the opposition gets stronger. It also skips finding out whether the engineer's objection is right."
+        }
+      ]
+    },
+    {
+      "type": "before-after",
+      "context": "Two managers each need the support of a skeptical peer for a new process.",
+      "scenarioA": {
+        "label": "Invented favor",
+        "text": "The first manager asks the peer for \"advice\" on a question she has already decided, hoping it will make the peer like her. She asks for the vote the same afternoon."
+      },
+      "scenarioB": {
+        "label": "Real request, then an open case",
+        "text": "The second manager asks the peer, \"You rolled this out last year. What would you check first?\" She uses the answer, thanks the peer for two specific points, and a week later makes her case openly, with the peer free to disagree."
+      },
+      "correctScenario": "B",
+      "explanation": "The second manager's request was real, she could say what she was doing, and the peer stayed free to say no. The first used the same effect as a trick: the request was invented and the aim was hidden. That is the difference between persuasion and manipulation."
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "In Han Fei's account, Mi Zixia took the duke's carriage and gave him a half-eaten peach. While the duke favored him, both acts were praised. After the duke's feelings cooled, the same acts were punished.",
+      "question": "What does the story suggest about persuasion?",
+      "options": [
+        {
+          "text": "A sound argument works whenever it is logically correct.",
+          "correct": false,
+          "feedback": "Mi Zixia's acts did not change, yet they were heard in opposite ways. Logic is only part of what a listener takes in."
+        },
+        {
+          "text": "Rulers are fickle, so advisers should stay silent.",
+          "correct": false,
+          "feedback": "Han Fei's warning is about reading the listener, not about silence. The lesson reaches beyond rulers: anyone hears us through how they already feel about us."
+        },
+        {
+          "text": "How a message lands depends on what the listener already feels about the speaker.",
+          "correct": true,
+          "feedback": "The same act was praised and then punished. The listener's feeling decided how it was read. That is why persuasion often begins with the relationship, and why Franklin worked on the man's view of him before he made his case."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "To win over someone who dislikes you, do them favors until they feel they owe you.",
+      "back": "Franklin's story points the other way. He asked a favor of the man, and the man became his friend. In the 1969 study by Jecker and Landy, people who were personally asked for a favor liked the asker more. Doing a favor changes how we feel about the person we helped. The effect only stays honest when the need is real, the request is easy to refuse, and you would be willing to explain what you were doing."
+    }
+  ],
+  "principle": {
+    "text": "People hear an argument through what they already feel about the person making it.",
+    "subtext": "Honest persuasion deals straight and leaves the other person free to say no."
+  },
+  "reflection": "Think of someone whose support you need and who disagrees with you. What do they have that you would genuinely value, and could you ask for it plainly, with no hidden aim?"
+}

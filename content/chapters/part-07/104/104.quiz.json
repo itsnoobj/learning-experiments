@@ -1,0 +1,90 @@
+{
+  "chapterId": "104",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "A freelance designer earns most of her income from one client. The client says it wants a 30 percent cut in her rate and hints that she is easy to replace. The contract renewal meeting is in two weeks.",
+      "options": [
+        {
+          "text": "Prepare a detailed case for why her work is worth the old rate, and rely on the client to be persuaded.",
+          "correct": false,
+          "feedback": "A good case helps, but the client can walk away and she cannot. With no alternative behind it, the argument is a request. The client can thank her and still cut the rate."
+        },
+        {
+          "text": "Accept the cut now to keep the client, and try again next year.",
+          "correct": false,
+          "feedback": "This gives up the position in advance and sets the new rate as the baseline. It also leaves her just as dependent a year from now."
+        },
+        {
+          "text": "Use the two weeks to build alternatives, such as two other prospective clients and a smaller-scope offer, then tell the client what she will do if the rate is cut.",
+          "correct": true,
+          "feedback": "Her leverage comes from her alternative if talks fail, so the first job is to improve it. Like Gandhi's letter, a clear statement of what she will do, honestly meant and ready to be carried out, changes the talk from a plea into a choice for the client."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "Congress asked Gandhi to start civil disobedience against British rule. Rather than choose independence or the army as his target, he chose the salt tax, which many thought a strange choice.",
+      "question": "Why was salt a stronger starting point than a broad demand?",
+      "options": [
+        {
+          "text": "Every household used salt and could take part. The law was easy to break and plainly unfair, so the cost of enforcing it was visible.",
+          "correct": true,
+          "feedback": "A concrete, shared grievance gave millions of people a way to take part, and enforcing the law against them meant the world would watch. The demand was narrow enough to understand and fair enough to win sympathy."
+        },
+        {
+          "text": "British officials were eager to negotiate about salt.",
+          "correct": false,
+          "feedback": "The Viceroy wrote that a salt campaign did not keep him awake at night and refused to meet Gandhi. Leverage had to be built, not found."
+        },
+        {
+          "text": "Gandhi wanted to avoid any confrontation with the authorities.",
+          "correct": false,
+          "feedback": "He announced in advance that he would break the law and walked toward the coast in public. The aim was a confrontation on terms that favored him, with the facts visible to everyone."
+        }
+      ]
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the steps of Gandhi's campaign, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Break the law at Dandi by making salt on the beach"
+        },
+        {
+          "id": "b",
+          "text": "Write to the Viceroy with demands and a date for action"
+        },
+        {
+          "id": "c",
+          "text": "Walk 24 days to the coast, with public stops along the way"
+        },
+        {
+          "id": "d",
+          "text": "Choose a tax everyone understood as the target"
+        }
+      ],
+      "correctOrder": ["d", "b", "c", "a"]
+    },
+    {
+      "type": "before-after",
+      "context": "Two small suppliers want better terms from a much larger buyer that could easily switch suppliers.",
+      "scenarioA": {
+        "label": "Build the alternative first",
+        "text": "The first supplier spends a month finding a second buyer for part of her output. She then sends her terms and the date she will begin shipping elsewhere in writing, and meets the buyer."
+      },
+      "scenarioB": {
+        "label": "Argue the unfairness",
+        "text": "The second supplier goes to the meeting and argues at length that the current terms are unfair. She has no other buyer lined up and does not say what she will do if the buyer refuses."
+      },
+      "correctScenario": "A",
+      "explanation": "The first supplier improved her alternative, gave a clear date and made the choice the buyer's to face. The second relied on fairness alone, which only works when the other side has a reason to care. Gandhi did the same as the first: he prepared, wrote, and set a date."
+    }
+  ],
+  "principle": {
+    "text": "Leverage can be built. Choose a demand others will share, make the cost visible, and improve your alternative before you ask.",
+    "subtext": "A partial result that opens a door is still a result."
+  },
+  "reflection": "In your next hard negotiation, what is your honest alternative if there is no deal? What could you do in the next two weeks to make it stronger?"
+}

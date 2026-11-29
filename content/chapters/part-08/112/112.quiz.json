@@ -1,0 +1,95 @@
+{
+  "chapterId": "112",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "A colleague tells you that a former business partner took credit for her work and spread rumours about her. He has never apologised. At lunch, one friend says she should forgive because that is the strong thing to do. Another says forgiving is weakness and lets him off. She asks what you think.",
+      "options": [
+        {
+          "text": "Tell her forgiving is the stronger choice and she should do it soon.",
+          "correct": false,
+          "feedback": "Forgiveness is not an obligation, and pressure to forgive turns a private decision into a test she can fail. It also ignores whether the harm is still going on."
+        },
+        {
+          "text": "Tell her that forgiving would be weak, and she should cut him off and never think about it again.",
+          "correct": false,
+          "feedback": "This is also a prescription. It treats refusing as the only strong answer, and it ignores that holding a grudge has costs for the person who holds it. The choice is hers either way."
+        },
+        {
+          "text": "Tell her the decision is hers. Forgiving, excusing and reconnecting are different things, and she can protect herself and her work while she decides.",
+          "correct": true,
+          "feedback": "This separates the questions that get mixed up. She can end her own grudge without excusing him or giving him access to her again. Kor's declaration, made in her own name alone, kept to that distinction."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "In January 1995, Eva Kor read a declaration at Auschwitz giving amnesty to Nazis. Other survivors disagreed, and in 2001 she said she understood that many would not share her way of healing.",
+      "question": "What did Kor's declaration claim?",
+      "options": [
+        {
+          "text": "That all survivors had forgiven, and that the matter was closed.",
+          "correct": false,
+          "feedback": "She said the opposite. She acknowledged that many survivors would not share or understand her way, and she spoke in her own name alone."
+        },
+        {
+          "text": "That it was her own choice, made for her own healing, and spoken in her name alone.",
+          "correct": true,
+          "feedback": "CANDLES records that she announced she forgave the Nazis \"in her name alone\", and that it did not mean she would forget or that it changed what happened. She offered her way as one that had worked for her."
+        },
+        {
+          "text": "That the crimes had been less serious than people said.",
+          "correct": false,
+          "feedback": "Forgiving is not excusing. Kor continued to teach about Auschwitz and to give testimony for the rest of her life."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "Forgiving someone means you have decided the harm was not serious and that they can be trusted again.",
+      "back": "Forgiving, excusing and reconciling are different things. CANDLES records that Kor's forgiveness did not mean she would forget or that it changed what happened. Research on the doormat effect found that forgiving someone who has made no amends can lower self-respect, so protecting yourself and forgiving can be two separate decisions."
+    },
+    {
+      "type": "before-after",
+      "context": "Two people were betrayed by a close friend who has not apologised and still talks about them behind their backs.",
+      "scenarioA": {
+        "label": "Forgive and stay exposed",
+        "text": "The first person announces that she forgives her friend, and keeps sharing private news with her. Two months later the friend repeats it to others. The first person feels foolish, and angry at herself."
+      },
+      "scenarioB": {
+        "label": "Forgive in her own name, keep protection",
+        "text": "The second person decides privately that she will stop carrying the grudge. She also stops sharing private matters with the friend, and she does not need an apology to make that decision."
+      },
+      "correctScenario": "B",
+      "explanation": "The second person separated forgiving from trusting. She ended her own grudge without handing the friend more to use against her. The first person merged the two, and without amends from the friend, that tends to cost self-respect."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the questions to work through, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Is the harm still happening? If so, protect yourself first."
+        },
+        {
+          "id": "b",
+          "text": "What exactly am I carrying, and what does it cost me now?"
+        },
+        {
+          "id": "c",
+          "text": "If I want to forgive, what exactly will it cover, and what will it not?"
+        },
+        {
+          "id": "d",
+          "text": "Which of forgiving, excusing, reconciling and justice am I actually deciding?"
+        }
+      ],
+      "correctOrder": ["d", "b", "a", "c"]
+    }
+  ],
+  "principle": {
+    "text": "Forgiveness is a decision that belongs to the person who was harmed.",
+    "subtext": "It does not erase the harm, excuse the person, or require us to trust them again."
+  },
+  "reflection": "Is there someone you have been told you should forgive, or should never forgive? Setting those voices aside, what would you decide, and what would you keep in place, such as boundaries and consequences, either way?"
+}

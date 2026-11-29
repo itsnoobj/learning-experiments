@@ -1,0 +1,95 @@
+{
+  "chapterId": "105",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "A team lead has to tell her team that a project they worked on for a year has been canceled. She is tempted to open with three slides on the budget reasons.",
+      "options": [
+        {
+          "text": "Open with the budget slides, then give the news, because facts keep the room calm.",
+          "correct": false,
+          "feedback": "Listeners wait through the slides for the news and stop hearing them. Starting with the explanation also protects the speaker more than the audience. People take in reasons better after they have heard the news itself."
+        },
+        {
+          "text": "Give the news in the first minute, plainly. Then say one true thing from her own experience, such as a project of hers that was canceled and what it cost her.",
+          "correct": true,
+          "feedback": "Kennedy told the crowd the news first, then spoke from his own loss. A plain statement followed by a true, specific story from the speaker puts her in the same position as the listeners. It has to be hers and it has to be true."
+        },
+        {
+          "text": "Open with a moving story about a famous leader who failed and then succeeded.",
+          "correct": false,
+          "feedback": "A borrowed story that is not connected to the room can feel like a performance. Stories move people when they come from something the speaker knows firsthand and when the stakes are real."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "A speech that moves people needs polished rhetoric and a powerful ending.",
+      "back": "Kennedy's Indianapolis speech took a little less than six minutes, was largely improvised, and began with the news itself in plain words. What moved the crowd was a short true statement from his own life, \"I had a member of my family killed, but he was killed by a white man.\" Polish helps, but a story that costs the speaker something and puts one real moment in front of the listeners usually matters more."
+    },
+    {
+      "type": "before-after",
+      "context": "Two speakers are asked to open a talk to colleagues about a hard year.",
+      "scenarioA": {
+        "label": "One moment",
+        "text": "The first speaker begins: \"Last March I sat in my car outside the hospital for forty minutes before I could go in.\" She then says what that taught her about asking for help at work."
+      },
+      "scenarioB": {
+        "label": "A topic and a list",
+        "text": "The second speaker begins: \"Today I want to talk about resilience,\" and lists three principles on a slide."
+      },
+      "correctScenario": "A",
+      "explanation": "The first speaker gives listeners one person in one moment with something at stake, and they can picture it. The second gives a topic and a summary. People often accept the summary politely and forget it, while a specific moment tends to stay."
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "In Indianapolis, Robert Kennedy told the crowd that King had been killed. He then said, \"I had a member of my family killed, but he was killed by a white man.\" His aides had never heard him speak publicly about his brother's death.",
+      "question": "What best explains why that line reached the crowd?",
+      "options": [
+        {
+          "text": "It was dramatic, and dramatic lines hold attention.",
+          "correct": false,
+          "feedback": "Drama alone does not explain it. The same words as a stunt would have sounded false to a grieving crowd."
+        },
+        {
+          "text": "It was a general lesson about violence that anyone could agree with.",
+          "correct": false,
+          "feedback": "It was a specific personal fact, not a general lesson. Generalities are the safe retreat that makes talks forgettable."
+        },
+        {
+          "text": "It was true and plain, and it cost him something, which showed that he stood where the crowd stood.",
+          "correct": true,
+          "feedback": "The line spoke to the listeners' identity as people in grief and anger, and it came at a personal price. It turned him from a visitor with a message into someone sharing their situation."
+        }
+      ]
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the parts of a story that moves people, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Connect the story to the listeners' situation and what you are asking of them"
+        },
+        {
+          "id": "b",
+          "text": "Say the one true line that costs you something"
+        },
+        {
+          "id": "c",
+          "text": "Open with one moment: a person, a place and a time"
+        },
+        {
+          "id": "d",
+          "text": "Show what was at stake, with specific details"
+        }
+      ],
+      "correctOrder": ["c", "d", "b", "a"]
+    }
+  ],
+  "principle": {
+    "text": "A story moves people when it puts one real person in one real moment, with something at stake, in plain words.",
+    "subtext": "Say what happened. Then say the true line that costs you something."
+  },
+  "reflection": "Think of a talk you will give soon. Which single true moment from your own experience would show why this matters, and what would telling it cost you?"
+}
