@@ -42,6 +42,15 @@ export const chapterSectionsSchema = z.object({
 
 export type ChapterSections = z.infer<typeof chapterSectionsSchema>;
 
+/** `YYYY-MM-DD` that is a real calendar date (rejects `2025-02-30`). */
+export const isoDateSchema = z
+  .string()
+  .regex(/^\d{4}-\d{2}-\d{2}$/, 'publishedAt must be YYYY-MM-DD')
+  .refine((s) => {
+    const d = new Date(`${s}T00:00:00Z`);
+    return !Number.isNaN(d.getTime()) && d.toISOString().startsWith(s);
+  }, 'not a real date');
+
 /** Runtime schema for a chapter JSON document. */
 export const chapterSchema = z.object({
   id: z.string().min(1),
@@ -52,6 +61,8 @@ export const chapterSchema = z.object({
   connections: z.array(z.string()),
   audio: z.string().min(1),
   visual: z.string().min(1),
+  /** Optional first-published date; drives Article JSON-LD dates. */
+  publishedAt: isoDateSchema.optional(),
   sections: chapterSectionsSchema,
 });
 
