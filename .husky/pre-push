@@ -12,4 +12,4 @@ fi
 echo "pre-push: checking mission completeness..."
 node scripts/check-missions.mjs || exit 1
 
-cd apps/web && npx vitest run
+cd apps/web && npx vitest run --coverage

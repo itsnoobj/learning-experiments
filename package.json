@@ -12,6 +12,7 @@
     "lint": "turbo lint",
     "format": "prettier --write .",
     "check-missions": "node scripts/check-missions.mjs",
+    "check-jsonld": "node scripts/check-jsonld.mjs",
     "prepare": "husky"
   },
   "devDependencies": {
