@@ -270,7 +270,7 @@
           "description": "Boundaries, power, forgiveness and revenge when someone pushes against you.",
           "emoji": "🛡",
           "terrain": "standing-stones",
-          "missions": ["109", "110", "111", "112", "113"]
+          "missions": ["109", "110", "111", "112", "113", "114"]
         }
       ]
     },
@@ -281,7 +281,16 @@
       "worldName": "The Scale",
       "landscape": "balanced",
       "accent": "#8E44AD",
-      "regions": []
+      "regions": [
+        {
+          "id": "A",
+          "title": "When Two Rights Collide",
+          "description": "Duty, loyalty and fairness when good principles point in different directions.",
+          "emoji": "⚖",
+          "terrain": "balance-scale",
+          "missions": ["115", "116", "117"]
+        }
+      ]
     },
     {
       "id": 10,
