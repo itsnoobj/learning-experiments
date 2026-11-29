@@ -31,4 +31,17 @@ describe('StoryView', () => {
     expect(screen.getByRole('heading', { level: 2, name: 'The Tale' })).toBeInTheDocument();
     expect(screen.getByRole('heading', { level: 2, name: 'The Principle' })).toBeInTheDocument();
   });
+
+  it('renders the takeaway under the title when given', () => {
+    render(<StoryView title="Chapter" sections={sections} takeaway="Name the game." />);
+    const aside = screen.getByRole('complementary', { name: 'Key takeaway' });
+    expect(aside).toHaveTextContent('Name the game.');
+    const h1 = screen.getByRole('heading', { level: 1 });
+    expect(h1.compareDocumentPosition(aside) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+  });
+
+  it('renders no takeaway block when none is given', () => {
+    render(<StoryView title="Chapter" sections={sections} />);
+    expect(screen.queryByRole('complementary')).not.toBeInTheDocument();
+  });
 });
