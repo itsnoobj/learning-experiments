@@ -245,7 +245,16 @@
       "worldName": "The Bridge",
       "landscape": "cliffs",
       "accent": "#16A085",
-      "regions": []
+      "regions": [
+        {
+          "id": "A",
+          "title": "Speaking and Listening",
+          "description": "How to persuade, bargain and tell a story without losing the other person.",
+          "emoji": "🗣",
+          "terrain": "echo-valley",
+          "missions": ["103", "104", "105"]
+        }
+      ]
     },
     {
       "id": 8,
