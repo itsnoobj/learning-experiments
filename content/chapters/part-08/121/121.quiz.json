@@ -1,0 +1,95 @@
+{
+  "chapterId": "121",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "A department head wants to record all team meetings so that decisions are clear and nobody can say later that they were not told. Two employees say that they will stop raising doubts in meetings if every word is kept. A third says that without a record, the loudest person always wins.",
+      "options": [
+        {
+          "text": "Record everything and let people adjust, since honest people have nothing to hide.",
+          "correct": false,
+          "feedback": "Being watched can raise honesty, as the coffee-room study showed, and it can also make people say less. If candor depends on feeling safe, a blanket rule can reduce the very doubts the head wants to hear. Having nothing to hide is not the same as being willing to be replayed."
+        },
+        {
+          "text": "Do not record anything, so that people feel free to speak.",
+          "correct": false,
+          "feedback": "This protects speech and gives up the record. Then the loudest person's version of events wins, which is the third employee's concern. Privacy is not wrong, and it needs to be matched with a way to keep decisions clear."
+        },
+        {
+          "text": "Keep a written record of decisions and mistakes, state who can see it and for what, and keep one-to-one conversations and personal matters out of it. Review in three months.",
+          "correct": true,
+          "feedback": "She draws the line the way Dalio says he does: work and decisions are open, and personal matters are private. She states the rule, asks for objections and checks later whether people speak more or less freely."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "Matt Levine wrote that if you criticize your boss by email and he thanks you for it in front of a conference audience, that is a different kind of power move than firing you. Dalio showed Haskel's email at TED after circulating it inside Bridgewater.",
+      "question": "What is Levine's point?",
+      "options": [
+        {
+          "text": "Transparency is always a trick, and no leader can be sincere about it.",
+          "correct": false,
+          "feedback": "Levine does not claim that Dalio was insincere. He points out that publicizing a kind of candor shows who controls the story, and that is a narrower and more defensible claim."
+        },
+        {
+          "text": "Openness can still be an exercise of power when the person at the top decides what is shown, when and to whom.",
+          "correct": true,
+          "feedback": "Transparency checks authority only if it applies to the person at the top as much as to everyone else. Whoever controls the record keeps a kind of control, even when they are generous with it."
+        },
+        {
+          "text": "Employees should never write critical emails to their bosses.",
+          "correct": false,
+          "feedback": "This is not what Levine says. His column is about what it means when the boss turns the email into a public story, and not about whether employees should write criticism."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "If I have nothing to hide, I should be happy for everything to be recorded and shared.",
+      "back": "Being seen does change behavior, and in the coffee-room study people paid nearly three times as much when eyes were pictured above the honesty box. It can also make people careful instead of candid, and a recording can be replayed to people who were not there. The question is who sees what, for what purpose, and whether the rule applies to the person at the top. Dalio's own account keeps illness and deeply personal problems out of the open."
+    },
+    {
+      "type": "before-after",
+      "context": "Two team leads each want honest feedback from their teams.",
+      "scenarioA": {
+        "label": "Open for others, private for the lead",
+        "text": "The first lead asks everyone to post their mistakes in a shared channel. She never posts her own, and she decides alone who sees the replies."
+      },
+      "scenarioB": {
+        "label": "Open from the top, with stated limits",
+        "text": "The second lead starts by sharing one of her own mistakes. She writes down what is shared and with whom, keeps personal matters out, and asks the team whether the rule is working."
+      },
+      "correctScenario": "B",
+      "explanation": "The second lead applies the rule to herself first, states the limits, and checks the result. The first asks for openness that only runs one way, which is the pattern that Levine's column warns about."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the steps for deciding what to make transparent, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Open your own mistakes first"
+        },
+        {
+          "id": "b",
+          "text": "List what is shared and what is private, under work, mistakes and personal matters"
+        },
+        {
+          "id": "c",
+          "text": "Review after three months whether people speak more or less freely"
+        },
+        {
+          "id": "d",
+          "text": "State the rule: what is recorded, who sees it and what it is used for"
+        }
+      ],
+      "correctOrder": ["b", "a", "d", "c"]
+    }
+  ],
+  "principle": {
+    "text": "Make decisions, mistakes and the powerful visible. Keep health, family and half-formed thoughts private.",
+    "subtext": "Transparency should apply to the person at the top first."
+  },
+  "reflection": "What does your team share that it should keep private, and what does it keep private that it should share? Who decides, and does the same rule apply to the person at the top?"
+}

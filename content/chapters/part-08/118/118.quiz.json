@@ -1,0 +1,95 @@
+{
+  "chapterId": "118",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "A manager is told to cut a team by a method that is legal but that tells staff a false reason for the layoffs. She has two children and a mortgage. Her director says that someone else will do it if she does not, and that nothing will change if she refuses.",
+      "options": [
+        {
+          "text": "Do it. Responsibility belongs to the people who gave the order, and her family needs the income.",
+          "correct": false,
+          "feedback": "Shifting responsibility to the person who gave the order is real reasoning, and it is also how people excuse acts they would not choose. The staff will still be told something false by her. The order does not remove her part in it."
+        },
+        {
+          "text": "Refuse on the spot and resign, so that nobody can say she took part.",
+          "correct": false,
+          "feedback": "This keeps the duty and ignores the cost and the alternatives. She has not asked for a different method, and her family has not been told. Jägerstätter acted alone in the end, but only after years of thinking and after talking to his wife and his bishop."
+        },
+        {
+          "text": "State her objection in writing, propose a truthful way to announce the layoffs, and decide beforehand what she will not do if the proposal is rejected.",
+          "correct": true,
+          "feedback": "She looks for a smaller version of the duty, as Jägerstätter did when he offered non-violent service, and she names the cost she is ready to pay before she is asked. If the proposal is refused, she has a line that she set while calm."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "Bishop Fliesser told Jägerstätter that a private citizen bears limited responsibility for what those in authority do, and that his duty to his family was greater. Jägerstätter was not persuaded.",
+      "question": "What best describes the bishop's argument?",
+      "options": [
+        {
+          "text": "A serious argument that moves responsibility to the people giving the orders. It has to be weighed, and it can also excuse almost anything, so it cannot settle the question by itself.",
+          "correct": true,
+          "feedback": "Displacement of responsibility is sometimes accurate and sometimes an excuse. The test is whether the person using it would accept the same reasoning in a case they judge to be wrong."
+        },
+        {
+          "text": "A proof that Jägerstätter was mistaken and that his refusal was irrational.",
+          "correct": false,
+          "feedback": "Many of his countrymen reached that view, but the argument does not prove it. Other people in similar situations judged differently. A respected authority disagreeing with you is evidence to weigh, and it does not end the question."
+        },
+        {
+          "text": "A trick the church used to keep itself safe from the regime.",
+          "correct": false,
+          "feedback": "There is no evidence that the bishop was acting cynically. Fliesser's own account shows that he took the problem seriously and argued from a principle about responsibility. Assuming bad motives makes the argument easier to dismiss, and it is also less accurate."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "If I do my duty and the result is bad, I have done nothing wrong.",
+      "back": "Duty and outcome are separate questions, and the people harmed are not comforted by the fact that a rule was followed. A bad result calls for a second look at the duty itself and at whether a smaller version of it was available. Jägerstätter followed his conscience and his family paid for it. He knew the price before he chose, and that is why the case is hard and not simple."
+    },
+    {
+      "type": "before-after",
+      "context": "Two engineers are ordered to ship a product that they believe has a safety flaw. Each has a family that depends on their salary.",
+      "scenarioA": {
+        "label": "Follow the rule alone",
+        "text": "The first engineer decides that the rule is the rule and refuses to sign. She tells nobody, does not suggest an alternative, and leaves her partner to hear about it afterwards."
+      },
+      "scenarioB": {
+        "label": "Count the cost and look for a smaller version",
+        "text": "The second engineer writes down the flaw and proposes a delay and a fix. She tells her partner what she may lose, and she decides in advance that she will not sign if the flaw remains."
+      },
+      "correctScenario": "B",
+      "explanation": "Both engineers have a firm duty. The second also names who pays, offers a way to keep the duty at a lower cost, and gives her family the chance to understand. The first has the same conviction but spends more than she had to."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the steps for a duty that may lead to harm, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Decide what you are prepared to lose and write it down"
+        },
+        {
+          "id": "b",
+          "text": "Say the duty in one sentence"
+        },
+        {
+          "id": "c",
+          "text": "Look for a smaller version of the duty that does less harm"
+        },
+        {
+          "id": "d",
+          "text": "Name who pays if you do it"
+        }
+      ],
+      "correctOrder": ["b", "d", "c", "a"]
+    }
+  ],
+  "principle": {
+    "text": "When duty and consequences pull apart, count the price of the one you choose. Duty without the cost counted is stubbornness.",
+    "subtext": "Name who pays before you decide."
+  },
+  "reflection": "Which duty are you carrying that might cost someone you care about? Write the duty in one sentence, then list who would pay and whether a smaller version of it exists."
+}
