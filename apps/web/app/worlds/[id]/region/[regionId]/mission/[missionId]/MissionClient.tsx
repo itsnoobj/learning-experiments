@@ -1,12 +1,10 @@
-'use client';
-
-import { Suspense } from 'react';
 import Link from 'next/link';
-import { useSearchParams } from 'next/navigation';
 
 import { ChapterVisual, AudioPlayer, StoryView } from '@/modules/story';
 import type { LoadedChapter } from '@/lib/content';
 import { getKeyTakeaway } from '@/lib/articleSeo';
+
+import { GameAwareLink } from './GameAwareLink';
 
 /** Props for {@link MissionClient}. */
 export interface MissionClientProps {
@@ -22,23 +20,25 @@ export interface MissionClientProps {
   nextMissionHref: string | null;
 }
 
-function MissionClientInner({
+/**
+ * Mission page body. Rendered on the server so the full chapter text is in the
+ * static HTML. The four links that depend on `?from=game` are
+ * {@link GameAwareLink} leaves that switch target after hydration.
+ */
+export function MissionClient({
   chapter,
   worldId,
   regionId,
   missionId,
   nextMissionHref,
 }: MissionClientProps) {
-  const searchParams = useSearchParams();
-  const fromGame = searchParams.get('from') === 'game';
-
   const base = `/worlds/${worldId}/region/${regionId}/mission/${missionId}`;
 
   // The quiz lives directly under the mission; carry the game context through
   // so the quiz → result flow can route back into the game.
-  const quizHref = fromGame ? `${base}/quiz?from=game` : `${base}/quiz`;
-  const mapHref = fromGame ? '/game?resume=1' : `/worlds/${worldId}/region/${regionId}`;
-  const nextHref = nextMissionHref ? `${nextMissionHref}${fromGame ? '?from=game' : ''}` : null;
+  const quizHref = `${base}/quiz`;
+  const mapHref = `/worlds/${worldId}/region/${regionId}`;
+  const gameHref = '/game?resume=1';
 
   return (
     <main className="max-w-[620px] mx-auto px-4 pb-12">
@@ -46,9 +46,13 @@ function MissionClientInner({
         <Link href="/" className="text-sm text-[var(--color-text)] no-underline">
           🏠
         </Link>
-        <Link href={mapHref} className="text-sm text-[var(--color-text)]">
-          {fromGame ? '← Game' : '← Map'}
-        </Link>
+        <GameAwareLink
+          href={mapHref}
+          gameHref={gameHref}
+          label="← Map"
+          gameLabel="← Game"
+          className="text-sm text-[var(--color-text)]"
+        />
         <span className="ml-auto text-xs text-[var(--color-text-dim)]">Chapter {chapter.id}</span>
       </nav>
 
@@ -72,8 +76,10 @@ function MissionClientInner({
       </section>
 
       <nav className="mt-8 flex flex-col gap-3" aria-label="What to do next">
-        <Link
+        <GameAwareLink
           href={quizHref}
+          gameHref={`${quizHref}?from=game`}
+          label="Test Your Understanding →"
           className="block w-full py-3 text-center font-bold uppercase tracking-wider"
           style={{
             color: 'var(--color-bg)',
@@ -82,14 +88,14 @@ function MissionClientInner({
             letterSpacing: '0.06em',
             borderRadius: 'var(--radius, 0)',
           }}
-        >
-          Test Your Understanding →
-        </Link>
+        />
 
         <div className="flex gap-3">
-          {nextHref && (
-            <Link
-              href={nextHref}
+          {nextMissionHref && (
+            <GameAwareLink
+              href={nextMissionHref}
+              gameHref={`${nextMissionHref}?from=game`}
+              label="Next Story →"
               className="flex-1 block py-2.5 text-center text-sm font-semibold uppercase tracking-wider"
               style={{
                 color: 'var(--color-text)',
@@ -97,12 +103,13 @@ function MissionClientInner({
                 borderRadius: 'var(--radius, 0)',
                 letterSpacing: '0.04em',
               }}
-            >
-              Next Story →
-            </Link>
+            />
           )}
-          <Link
+          <GameAwareLink
             href={mapHref}
+            gameHref={gameHref}
+            label="🗺 Mission Map"
+            gameLabel="🎮 Back to Game"
             className="flex-1 block py-2.5 text-center text-sm font-semibold uppercase tracking-wider"
             style={{
               color: 'var(--color-text)',
@@ -110,39 +117,9 @@ function MissionClientInner({
               borderRadius: 'var(--radius, 0)',
               letterSpacing: '0.04em',
             }}
-          >
-            {fromGame ? '🎮 Back to Game' : '🗺️ Mission Map'}
-          </Link>
+          />
         </div>
       </nav>
     </main>
-  );
-}
-
-/**
- * Client shell for a mission page. Receives server-loaded {@link LoadedChapter}
- * data plus the world/region/mission ids from the route, and layers on the
- * interactive bits (game-aware back link, quiz link). Wrapped in Suspense
- * because it reads the `from` search param.
- */
-export function MissionClient(props: MissionClientProps) {
-  // `useSearchParams` makes the static export skip server rendering of the
-  // Suspense content. The fallback is what lands in the static HTML, so it
-  // carries the title and key takeaway for crawlers and answer engines.
-  const { chapter } = props;
-  return (
-    <Suspense
-      fallback={
-        <main className="max-w-[620px] mx-auto px-4 pb-12 pt-6">
-          <StoryView
-            title={chapter.title}
-            sections={{}}
-            takeaway={getKeyTakeaway(chapter.sections)}
-          />
-        </main>
-      }
-    >
-      <MissionClientInner {...props} />
-    </Suspense>
   );
 }

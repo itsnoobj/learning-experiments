@@ -8,10 +8,10 @@
  * Exit 0 = pass, Exit 1 = errors found.
  */
 
-import { existsSync, readFileSync } from 'fs';
+import { existsSync, readdirSync, readFileSync } from 'fs';
 import { join, dirname } from 'path';
 import { fileURLToPath } from 'url';
-import { checkJsonLdPage, checkLlmsTxt } from './lib/jsonld-checks.mjs';
+import { checkChapterBody, checkJsonLdPage, checkLlmsTxt } from './lib/jsonld-checks.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(ROOT, 'apps', 'web', 'out');
@@ -37,6 +37,7 @@ const pages = [
   { path: '/worlds', expect: ['CollectionPage'] },
   { path: '/situations', expect: ['CollectionPage'] },
 ];
+const chapterIdByPath = new Map();
 const missionUrls = [];
 for (const world of worlds) {
   const worldPath = `/worlds/${world.id}`;
@@ -49,12 +50,25 @@ for (const world of worlds) {
     pages.push({ path: regionPath, expect: ['CollectionPage', 'BreadcrumbList'] });
     for (const id of ids) {
       pages.push({ path: `${regionPath}/mission/${id}`, expect: ['Article', 'BreadcrumbList'] });
+      chapterIdByPath.set(`${regionPath}/mission/${id}`, id);
       missionUrls.push(`${SITE_URL}${regionPath}/mission/${id}`);
     }
   }
   if (worldHasMissions)
     pages.push({ path: worldPath, expect: ['CollectionPage', 'BreadcrumbList'] });
 }
+
+/** Opening section text per chapter. Not the principle: the Suspense fallback already shows it. */
+const bodyTextOf = (id) => {
+  const dir = join(ROOT, 'content', 'chapters');
+  for (const part of readdirSync(dir)) {
+    const file = join(dir, part, id, `${id}.json`);
+    if (existsSync(file)) {
+      const { sections } = JSON.parse(readFileSync(file, 'utf-8'));
+      return (sections?.situation ?? sections?.story)?.content;
+    }
+  }
+};
 
 const failures = [];
 const fail = (where, msg) => failures.push(`${where}: ${msg}`);
@@ -66,12 +80,12 @@ for (const { path, expect } of pages) {
     fail(where, 'page was not built');
     continue;
   }
-  const { errors, types } = checkJsonLdPage(readFileSync(htmlFile(path), 'utf-8'), {
-    expect,
-    siteUrl: SITE_URL,
-    pathExists,
-  });
+  const html = readFileSync(htmlFile(path), 'utf-8');
+  const { errors, types } = checkJsonLdPage(html, { expect, siteUrl: SITE_URL, pathExists });
   errors.forEach((e) => fail(where, e));
+  if (chapterIdByPath.has(path)) {
+    checkChapterBody(html, bodyTextOf(chapterIdByPath.get(path))).forEach((e) => fail(where, e));
+  }
   for (const t of types) typeCounts[t] = (typeCounts[t] ?? 0) + 1;
 }
 

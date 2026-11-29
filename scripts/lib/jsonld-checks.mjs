@@ -114,3 +114,38 @@ export function checkLlmsTxt(text, missionUrls) {
   }
   return errors;
 }
+
+const ENTITIES = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' };
+
+/** Visible text of built HTML: no scripts, styles or tags, entities decoded, whitespace collapsed. */
+export function visibleText(html) {
+  return html
+    .replace(/<(script|style|template)[\s\S]*?<\/\1>/g, ' ')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&(?:#x([\da-f]+)|#(\d+)|(\w+));/gi, (m, hex, dec, name) =>
+      hex || dec
+        ? String.fromCodePoint(parseInt(hex ?? dec, hex ? 16 : 10))
+        : (ENTITIES[name.toLowerCase()] ?? m),
+    )
+    .replace(/\s+/g, ' ');
+}
+
+/**
+ * Guard against the chapter body falling out of the static HTML (a
+ * `useSearchParams` outside a small Suspense leaf bails the page to client
+ * rendering). The first 60 characters of `bodyText` must appear as visible text;
+ * JSON-LD does not count. Pass a section the Suspense fallback does not show
+ * (not the principle: it is also the key takeaway, which the fallback renders).
+ */
+export function checkChapterBody(html, bodyText) {
+  const snippet = bodyText
+    ?.split(/\n{2,}/)
+    .find((p) => p.trim() !== '')
+    ?.trim()
+    .replace(/\s+/g, ' ')
+    .slice(0, 60);
+  if (!snippet) return [];
+  return visibleText(html).includes(snippet)
+    ? []
+    : [`chapter text missing from static HTML (expected "${snippet}")`];
+}
