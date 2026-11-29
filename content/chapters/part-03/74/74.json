@@ -3,16 +3,8 @@
   "part": 3,
   "section": "C",
   "title": "How Do I Disagree and Commit?",
-  "forces": [
-    "trust",
-    "ego"
-  ],
-  "connections": [
-    "50",
-    "53",
-    "73",
-    "75"
-  ],
+  "forces": ["trust", "ego"],
+  "connections": ["50", "53", "73", "75"],
   "audio": "74.mp3",
   "visual": "74.svg",
   "sections": {
