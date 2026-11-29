@@ -61,4 +61,4 @@ Map of the repo for AI agents. Detail lives in module READMEs and steering files
 
 ## Quick commands
 
-From `apps/web`: `npx vitest run`, `npx tsc --noEmit`, `npm run lint`, `npm run build`. From the repo root: `npm run check-missions`. Details and gotchas are in the typescript-nextjs steering file.
+From `apps/web`: `npx vitest run`, `npx tsc --noEmit`, `npm run lint`, `npm run build`. From the repo root: `npm run check-missions`, and `npm run check-jsonld` (after a build: checks JSON-LD, `llms.txt`, sitemap and robots in `apps/web/out`). Details and gotchas are in the typescript-nextjs steering file.

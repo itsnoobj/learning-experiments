@@ -19,6 +19,7 @@ Run from `apps/web`:
 Run from the repo root:
 
 - `npm run check-missions` checks that each available mission has chapter, quiz, svg, audio.
+- `npm run check-jsonld` checks built pages in `apps/web/out` for valid JSON-LD (Article, CollectionPage, BreadcrumbList, WebSite) plus `llms.txt`, sitemap and robots. Run it after `npm run build`; deploy runs it too.
 - `npx prettier --check <files>` (config in `.prettierrc`: single quotes, 100 columns).
 
 ## Structure
