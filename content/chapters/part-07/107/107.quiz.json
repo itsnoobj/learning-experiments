@@ -1,0 +1,95 @@
+{
+  "chapterId": "107",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "Your manager asks you to run the company offsite on top of your normal work. You cannot do it well. She says, 'No rush, let me know.'",
+      "options": [
+        {
+          "text": "Say 'I'll see what I can do' and decide later.",
+          "correct": false,
+          "feedback": "This feels kind and is not. She plans around a maybe, and the eventual no arrives with the cost of the wait attached. It also gives you days of dread. Einstein's refusal came within a day."
+        },
+        {
+          "text": "Say yes now, and make the workload fit with late evenings.",
+          "correct": false,
+          "feedback": "A yes given out of discomfort tends to come back as a missed deadline or resentment. It damages the relationship more slowly and less visibly than an honest no."
+        },
+        {
+          "text": "Within a day, say: 'I can't take on the offsite this quarter. I'm glad you thought of me. I could help for an hour with the budget.'",
+          "correct": true,
+          "feedback": "The no comes first, the reason belongs to you, there is one true sentence about what you value, and the alternative is one you mean. This follows Einstein's reply to Eban, scaled down."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "A colleague has been answering 'let me think about it' to a request for a week. Everyone around them can tell the answer will be no.",
+      "question": "Which driver best explains the delay?",
+      "options": [
+        {
+          "text": "Fear of the other person's disapproval. A vague answer postpones the discomfort.",
+          "correct": true,
+          "feedback": "Rejection registers strongly. Eisenberger's brain-imaging study found that exclusion activates a region involved in physical pain. The delay feels like kindness, and it mostly protects the person who is putting it off."
+        },
+        {
+          "text": "Real uncertainty about the facts of the request.",
+          "correct": false,
+          "feedback": "Sometimes this is true, and then asking a specific question is the honest move. In this case everyone, including the colleague, already knows the answer."
+        },
+        {
+          "text": "Respect for the other person's time.",
+          "correct": false,
+          "feedback": "A delayed no costs the asker time. They keep planning around a possible yes, so the delay is the opposite of respect for their time."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "A yes is always safer for a relationship than a no.",
+      "back": "A yes given because refusing felt awkward often returns later as resentment or half-hearted work. Flynn and Lake found that people asking for help underestimate how many will agree, in part because they overlook how awkward it is to refuse. An early, honest no, with a reason about your own limits, usually costs less than a reluctant yes."
+    },
+    {
+      "type": "before-after",
+      "context": "A colleague asks you to review a 40-page document by Friday. You cannot do it.",
+      "scenarioA": {
+        "label": "Wait and soften",
+        "text": "You say, 'Sorry, I'm swamped, maybe, let me look at my week.' On Thursday you write, 'Can't, sorry.' She has two hours left to find someone else, and she remembers."
+      },
+      "scenarioB": {
+        "label": "Early, clear and kind",
+        "text": "The same day you write: 'I can't review it this week. I'd like to see it though. Could you send it Monday, or ask Sam, who knows the client?' She has four days to adjust."
+      },
+      "correctScenario": "B",
+      "explanation": "The second reply puts the no first, gives a reason about your own capacity, and offers an alternative you can stand behind. It costs the same discomfort, once, and early."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the steps for a respectful no, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Say what you value, in one true sentence"
+        },
+        {
+          "id": "b",
+          "text": "Decide, and reply within a day"
+        },
+        {
+          "id": "c",
+          "text": "Give a reason that belongs to you, such as your limits or your time"
+        },
+        {
+          "id": "d",
+          "text": "Say the no in the first sentence"
+        }
+      ],
+      "correctOrder": ["b", "d", "c", "a"]
+    }
+  ],
+  "principle": {
+    "text": "We decline the request and keep the person. A clear no, with a reason about our own limits, protects trust better than a soft maybe.",
+    "subtext": "Make it easy for others to say no to you as well. 'Whatever your answer' is a kindness."
+  },
+  "reflection": "Which request are you answering with 'let me think about it' when you already know your answer? What is the first sentence of the no?"
+}

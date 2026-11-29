@@ -1,0 +1,72 @@
+{
+  "chapterId": "115",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "You are the finance lead. Your CEO plans to announce a revenue forecast that you believe is far too high, and the board meets in two weeks. Your colleagues tell you it is not your place to question the CEO.",
+      "options": [
+        {
+          "text": "Ask the CEO for a private meeting this week. Bring a one-page analysis, propose a lower forecast, and say what you will not be able to sign.",
+          "correct": true,
+          "feedback": "This is Vibhishana's order of events: early, to the person first, with a specific remedy, and with your line stated. It treats the CEO as someone worth warning, and it leaves time for the answer to change something."
+        },
+        {
+          "text": "Wait for the announcement. If the numbers come in low, you can say you saw it coming.",
+          "correct": false,
+          "feedback": "Waiting turns a warning into an \"I told you so.\" Once the forecast is public, the same words only start a quarrel. Silence also makes you a partner in the mistake while looking loyal."
+        },
+        {
+          "text": "Send your analysis straight to the board, and tell the CEO afterward.",
+          "correct": false,
+          "feedback": "This skips the step that matters most: telling the person first. Going around them turns a concern into an accusation, and it will confirm the suspicion that raising doubts means disloyalty."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "Marcus has doubts about his mentor's expansion plan. Each time he starts to raise them, he thinks: \"She gave me my first real job. Questioning her now would be ungrateful.\" The doubts do not go away, and he says nothing.",
+      "question": "What is the main thing keeping Marcus quiet?",
+      "options": [
+        {
+          "text": "He does not have enough evidence to speak.",
+          "correct": false,
+          "feedback": "Marcus has doubts, and the story gives no sign that missing evidence is what stops him. The reason he gives himself is gratitude, not facts."
+        },
+        {
+          "text": "He equates loyalty with agreement, so a doubt feels like a betrayal of someone he is attached to.",
+          "correct": true,
+          "feedback": "Loyalty here is attachment, and a warning feels like harming the bond. Vibhishana kept the bond in what he said (an elder brother is like a father) and still spoke. Naming what he is loyal to would let Marcus see that her real interests may need his doubt."
+        },
+        {
+          "text": "He is afraid of conflict in general.",
+          "correct": false,
+          "feedback": "Nothing in the situation suggests a general fear of conflict. The block is specific to this person and what she has done for him, which is why the loyalty question is the one to ask."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "A loyal person supports the leader's decisions, in public and in private, and never questions them.",
+      "back": "Loyalty is owed to something: a person's wishes, their real interests, or a shared purpose. When these split, supporting the wish can harm the interest. Vibhishana kept calling Ravana his brother and still told him to return Sita. His loyalty was to Ravana's survival, not to Ravana's mood. The Analects story shows the other side: the bond matters, and the choice is never free of cost."
+    },
+    {
+      "type": "before-after",
+      "context": "A senior engineer believes his team lead's release plan is unsafe. The release is on Friday.",
+      "scenarioA": {
+        "label": "Silent, then loud",
+        "text": "He says nothing in Monday's planning meeting because he does not want to look disloyal. On Thursday night he posts his concerns in the team chat, and the lead is publicly embarrassed."
+      },
+      "scenarioB": {
+        "label": "Early and direct",
+        "text": "On Monday he talks to the lead privately, with a short list of failure risks and a smaller first release as an alternative. He says that he will not sign off on the full plan as written."
+      },
+      "correctScenario": "B",
+      "explanation": "The second engineer spoke early, to the person, with a remedy and a stated line. The first used silence as loyalty and then spoke at the point where it could do the most damage and the least good."
+    }
+  ],
+  "principle": {
+    "text": "Loyalty is always loyalty to something. When a person's wishes and their real interests split, the loyal act may be the unwelcome one.",
+    "subtext": "Say it early, say it to the person, and be ready to pay for it."
+  },
+  "reflection": "Is there someone you are staying quiet around because you feel loyal to them? What are you actually loyal to: their wishes, their interests, or the group? What would you say if you said it once, early, and to them first?"
+}

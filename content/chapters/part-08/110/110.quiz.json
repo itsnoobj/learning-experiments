@@ -1,0 +1,95 @@
+{
+  "chapterId": "110",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "A teammate has started sending you requests at 10 p.m. and expects an answer before morning. You have said nothing so far, and you are now resentful. You want it to stop, and you want to stay on good terms.",
+      "options": [
+        {
+          "text": "Keep answering, but send short, cold replies so that they get the hint.",
+          "correct": false,
+          "feedback": "A hint is a boundary that nobody can read. Your teammate probably sees only a change in tone, and your resentment keeps growing. Cold replies are the passive version of the problem."
+        },
+        {
+          "text": "Tell the team channel that people who message after hours are inconsiderate.",
+          "correct": false,
+          "feedback": "This turns a request about your behaviour into an accusation about theirs, in public. It invites defence and counterattack, and it gives them nothing specific to change."
+        },
+        {
+          "text": "Tell them privately, once: \"I answer work messages between nine and six. If something is truly urgent at night, call me and I'll tell you whether I can help.\" Then do exactly that.",
+          "correct": true,
+          "feedback": "This names the behaviour, states what you will do instead of what they must do, and offers a route for real emergencies. Because it is calm and specific, it gives them little to push back against."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "On the bus in 1955, the driver told Rosa Parks to give up her seat and said he would have her arrested. She replied, \"You may do that.\"",
+      "question": "What makes that reply a boundary, and not an attack?",
+      "options": [
+        {
+          "text": "It states what she will do and accepts the consequence, without an insult or an attempt to control him.",
+          "correct": true,
+          "feedback": "Her recorded words are a refusal and an acceptance of what follows. She did not try to make the driver do anything. She left his choice with him and kept hers with her."
+        },
+        {
+          "text": "It frightened the driver, so he changed his mind.",
+          "correct": false,
+          "feedback": "He did not change his mind. He called the police, and she was arrested. A boundary does not promise that the other person will give way."
+        },
+        {
+          "text": "It was a bluff meant to win an argument.",
+          "correct": false,
+          "feedback": "She was not bluffing, and she paid for it. She was fined, and she and her husband lost their jobs. Standing behind a boundary at that cost is what separates it from a bluff."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "A boundary only works if the other person agrees to respect it.",
+      "back": "A boundary describes what you will do, so it does not depend on their agreement. \"I leave meetings at six\" holds whether or not your colleague likes it. What does depend on them is how easy the relationship stays afterwards, which is why saying it early, calmly and without insult matters. Parks's \"You may do that\" left the driver's choice with him and kept hers with her."
+    },
+    {
+      "type": "before-after",
+      "context": "Two employees are bothered by a manager who keeps cutting them off in meetings.",
+      "scenarioA": {
+        "label": "Say it early",
+        "text": "The first employee waits for the second interruption, then says in private: \"When I'm cut off, I lose my point. I'd like to finish my sentence before you respond.\" The next time it happens, she repeats the same sentence calmly."
+      },
+      "scenarioB": {
+        "label": "Wait, then erupt",
+        "text": "The second employee says nothing for two months, rolls her eyes, and sends short replies. In a review meeting she snaps: \"You never listen to anyone!\""
+      },
+      "correctScenario": "A",
+      "explanation": "The first employee names a behaviour, says what she wants, and repeats it without escalating. The second saves up resentment and delivers it as an accusation about the manager's character. The manager can defend against that, and has no clear change to make."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the steps for setting a boundary, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "State it once, calmly, in a sentence or two"
+        },
+        {
+          "id": "b",
+          "text": "Carry out the consequence the first time it is tested"
+        },
+        {
+          "id": "c",
+          "text": "Name the one behaviour that crosses your line"
+        },
+        {
+          "id": "d",
+          "text": "Decide in advance what you will do if it continues"
+        }
+      ],
+      "correctOrder": ["c", "d", "a", "b"]
+    }
+  ],
+  "principle": {
+    "text": "A boundary says what we will do, not what the other person must do.",
+    "subtext": "Say it once, say it early, and follow through."
+  },
+  "reflection": "Where are you saying yes while quietly keeping score? Write down the one behaviour, the sentence you would say starting with \"I\", and what you would do if it continued."
+}

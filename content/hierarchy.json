@@ -245,7 +245,16 @@
       "worldName": "The Bridge",
       "landscape": "cliffs",
       "accent": "#16A085",
-      "regions": []
+      "regions": [
+        {
+          "id": "A",
+          "title": "Speaking and Listening",
+          "description": "How to persuade, bargain and tell a story without losing the other person.",
+          "emoji": "🗣",
+          "terrain": "echo-valley",
+          "missions": ["103", "104", "105", "106", "107", "108"]
+        }
+      ]
     },
     {
       "id": 8,
@@ -254,7 +263,16 @@
       "worldName": "The Arena",
       "landscape": "colosseum",
       "accent": "#C0392B",
-      "regions": []
+      "regions": [
+        {
+          "id": "A",
+          "title": "Standing Your Ground",
+          "description": "Boundaries, power, forgiveness and revenge when someone pushes against you.",
+          "emoji": "🛡",
+          "terrain": "standing-stones",
+          "missions": ["109", "110", "111", "112", "113", "114"]
+        }
+      ]
     },
     {
       "id": 9,
@@ -263,7 +281,16 @@
       "worldName": "The Scale",
       "landscape": "balanced",
       "accent": "#8E44AD",
-      "regions": []
+      "regions": [
+        {
+          "id": "A",
+          "title": "When Two Rights Collide",
+          "description": "Duty, loyalty and fairness when good principles point in different directions.",
+          "emoji": "⚖",
+          "terrain": "balance-scale",
+          "missions": ["115", "116", "117"]
+        }
+      ]
     },
     {
       "id": 10,

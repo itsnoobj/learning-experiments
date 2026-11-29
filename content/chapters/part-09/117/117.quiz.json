@@ -1,0 +1,85 @@
+{
+  "chapterId": "117",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "A clinic has a rule that no prescription is refilled unless the patient has been seen in the last six months, so that patients do not go unreviewed. At 5 p.m. a patient arrives who has run out of heart medication. The next appointment is in nine days, and the doctor who owns the rule's exceptions has left for the day.",
+      "options": [
+        {
+          "text": "Follow the rule. Book the first available appointment and tell the patient it is policy.",
+          "correct": false,
+          "feedback": "The purpose of the rule, a regular review, can still be served after today. The harm of nine days without heart medication is immediate and real. Following the rule here puts the form above its purpose, and \"it is policy\" shifts the responsibility to the rule."
+        },
+        {
+          "text": "Reach the on-call prescriber tonight for an emergency exception, record it in the chart, and book the review.",
+          "correct": true,
+          "feedback": "This asks the rule's owner first, finds the narrowest departure, serves the rule's purpose by booking the review, and leaves a record. It is the same pattern as Sugihara asking Tokyo and then acting within the rule's own logic."
+        },
+        {
+          "text": "Refill the prescription quietly under another doctor's name so that nobody has to be asked.",
+          "correct": false,
+          "feedback": "This hides the departure and borrows someone else's name, which makes it falsification and puts a colleague at risk. Antigone and Sugihara both acted openly. A concealed exception cannot be reviewed or defended, and it teaches no one anything."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "A compliance officer refuses to waive a form for the family of a dying patient, though everyone agrees nothing is at risk. Later he says: \"If I make an exception and it goes wrong, that is on me. If I follow the rule and it goes wrong, that is on the rule.\"",
+      "question": "Which pattern is he showing?",
+      "options": [
+        {
+          "text": "He treats harm from acting as worse than the same harm from not acting, and he shifts responsibility to the rule.",
+          "correct": true,
+          "feedback": "This is omission bias combined with the habit of placing responsibility elsewhere. The rule becomes a shield. A harm from following a rule is still a harm the person chose, and the test is whether the harm is real and the rule's purpose is untouched."
+        },
+        {
+          "text": "He does not understand what the rule is for.",
+          "correct": false,
+          "feedback": "The officer may well understand the purpose. What he describes is a way of protecting himself from blame, which is different from misunderstanding the rule."
+        },
+        {
+          "text": "He is lazy and avoids extra work.",
+          "correct": false,
+          "feedback": "Laziness might explain the refusal, but his own words show a different driver: fear of owning the outcome. That fear is common in careful, conscientious people."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "If a rule causes harm, the right thing is to break it, and how you do it is a detail.",
+      "back": "How you depart from a rule matters as much as whether you do. Sugihara asked for permission first, found the narrowest departure, acted openly under his own name and accepted the cost. Antigone acted openly, too, but never asked for a change, and Creon never reviewed his decree. Most rules are right most of the time, so the test is a named harm to named people and a purpose the rule's authors would recognize."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the steps for handling a rule that is about to cause harm, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Ask the rule's owner for an exception, in writing, stating the purpose and the harm"
+        },
+        {
+          "id": "b",
+          "text": "Report what happened and propose a change to the rule"
+        },
+        {
+          "id": "c",
+          "text": "Find out what the rule was written to prevent or protect"
+        },
+        {
+          "id": "d",
+          "text": "If you must depart, do so in the open and only as far as the harm requires"
+        },
+        {
+          "id": "e",
+          "text": "Name the person who would be hurt, and how"
+        }
+      ],
+      "correctOrder": ["c", "e", "a", "d", "b"]
+    }
+  ],
+  "principle": {
+    "text": "A rule is a decision made earlier by someone who could not see this case. When it defeats its own purpose, ask for a change first, and depart only as far as the harm requires.",
+    "subtext": "Do it openly, accept the cost, and report it so the next person does not need courage."
+  },
+  "reflection": "Which rule at your work or in your life is causing a harm that you can name? What was it written to protect, and who owns it that you could ask?"
+}

@@ -1,0 +1,95 @@
+{
+  "chapterId": "106",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "A teammate starts explaining why the weekly client report keeps coming back with corrections. Within a minute you suspect the cause is the template. You have another meeting in ten minutes.",
+      "options": [
+        {
+          "text": "Cut in as soon as you spot it: 'I think it's the template, let's change it.'",
+          "correct": false,
+          "feedback": "You may be right, but you have answered the first concern and not the whole one. In the Beckman and Frankel study, doctors who did this learned about one problem and missed what the patient had been about to say. A quick fix to a partial problem can look like progress."
+        },
+        {
+          "text": "Let them finish, then ask 'What else is going on with it?' until they say that's all. Then respond.",
+          "correct": true,
+          "feedback": "This costs little. In Langewitz's study most patients finished in under two minutes, and Marvel's team found fewer late surprises when doctors asked for the full list. You may still end up at the template, with more confidence and with the other things you would have missed."
+        },
+        {
+          "text": "Nod, say nothing, and use the time to polish your answer.",
+          "correct": false,
+          "feedback": "Silence alone is not listening. If your attention is on your reply, you are still hearing a version of the problem you expected. Nan-in's professor was quiet only when the tea ran over."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "In Beckman and Frankel's 1984 study, doctors took control of the visit after a mean of 18 seconds, usually after the patient had named one concern. Most did so with a polite question about that concern.",
+      "question": "What best explains why they cut in so early?",
+      "options": [
+        {
+          "text": "They did not care what the patients had to say.",
+          "correct": false,
+          "feedback": "The study does not show this, and it is an easy answer that excuses us. Many of the doctors were careful and well meaning. The pattern is a habit, and the same habit shows up in all of us."
+        },
+        {
+          "text": "Patients usually talk for so long that doctors have no choice.",
+          "correct": false,
+          "feedback": "Langewitz timed 335 patients who were allowed to talk freely. They averaged 92 seconds, and 78 percent were done within two minutes. Waiting turns out to be cheaper than it feels."
+        },
+        {
+          "text": "A working theory felt like progress, and the first concern was easy to act on, so specific questions came naturally.",
+          "correct": true,
+          "feedback": "Having an answer feels like competence, which is the ego at work. Premature closure and anchoring on the first thing said both follow. The first concern is often not the only one, or the most important."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "Interrupting early shows the other person that I understand them and don't want to waste their time.",
+      "back": "Interrupting shows that you have a reply, not that you have understood. Beckman and Frankel found that once a doctor took control, the patient almost never returned to finish the list. Saying back what you heard, after they finish, is the better test of understanding."
+    },
+    {
+      "type": "before-after",
+      "context": "A manager meets an employee who says she wants to talk about her workload.",
+      "scenarioA": {
+        "label": "Let the whole picture arrive",
+        "text": "The manager asks, 'Tell me what's going on,' then waits. After two minutes of talking the employee has mentioned the workload, a confusing priority list and a worry about a colleague. The manager asks 'What else?' once more, says back what she heard, and only then proposes a next step."
+      },
+      "scenarioB": {
+        "label": "Answer the first concern",
+        "text": "After 20 seconds the manager hears the word 'workload' and offers to move two tasks to someone else. The employee thanks her. The unclear priorities stay unclear, and the worry about a colleague is never raised."
+      },
+      "correctScenario": "A",
+      "explanation": "The first version costs about two minutes and produces a better decision. The second solves the first concern quickly and misses the others, which is the pattern the studies found."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the steps for listening before you respond, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Ask 'What else?' until they say that is all"
+        },
+        {
+          "id": "b",
+          "text": "Give your own answer, now that they have finished"
+        },
+        {
+          "id": "c",
+          "text": "Ask an open question"
+        },
+        {
+          "id": "d",
+          "text": "Say back what you heard and check it"
+        }
+      ],
+      "correctOrder": ["c", "a", "d", "b"]
+    }
+  ],
+  "principle": {
+    "text": "The reply we prepare while someone is still talking answers what we expected, not what they said. Wait for their last sentence.",
+    "subtext": "Left alone, most people finish in about a minute and a half."
+  },
+  "reflection": "Think of a recent conversation where you answered before the other person had finished. What might they have said in the next minute?"
+}

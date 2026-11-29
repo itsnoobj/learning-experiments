@@ -1,0 +1,95 @@
+{
+  "chapterId": "113",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "A colleague took credit for your project in front of the leadership team. You have since learned that he padded his expense reports. You are angry, and you picture sending the expense details anonymously to his manager so that he is fired.",
+      "options": [
+        {
+          "text": "Ask your manager to correct the record about your project, with dates and files as evidence. Treat the expense issue as a separate matter, and report it through the formal channel only if you would report it for anyone.",
+          "correct": true,
+          "feedback": "This separates what you want back (credit) from the chance to hurt him. A third party judges the response, and you do not choose the size of the punishment while angry. Reporting a real breach through the proper channel is accountability. Using it as a weapon is revenge."
+        },
+        {
+          "text": "Send the expense details anonymously this week, while you are still angry enough to do it.",
+          "correct": false,
+          "feedback": "This aims at the person, not at what you lost. It will not restore your credit, and it leaves you as the sole judge of the punishment, which is when revenge goes past the mark."
+        },
+        {
+          "text": "Quietly sabotage his next project so he learns how it feels.",
+          "correct": false,
+          "feedback": "This is the escalation trap. He will feel it as larger than what he did, as people do with force they receive, and other people on the project will pay for it too."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "In 506 BC, Wu Zixu's army took the capital of Chu. King Ping, who had killed Wu's father and brother, was long dead. Wu dug up the king's tomb and whipped the corpse three hundred times. His friend Shen Baoxu, a Chu official, sent word: \"Is your revenge not too much?\"",
+      "question": "What does this episode show about revenge?",
+      "options": [
+        {
+          "text": "Revenge ends once the target is dead, so it was complete.",
+          "correct": false,
+          "feedback": "The target was already dead. The whipping reached no one who could feel it, and it did not restore the father and brother Wu had lost."
+        },
+        {
+          "text": "When the wronged person has power and judges the amount alone, revenge can pass the point where it repairs anything.",
+          "correct": true,
+          "feedback": "Wu Zixu had been wronged and had the army to act. He decided the amount himself. His friend's question, and Sima Qian's comment on the poison of resentment, mark that it had gone past repair."
+        },
+        {
+          "text": "Revenge works best when it is carried out by an army.",
+          "correct": false,
+          "feedback": "Power makes revenge possible, not wise. The story of Wu Zixu shows what happens when the person wronged is also the one who decides how far to go."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "Getting revenge will give you closure.",
+      "back": "In experiments by Carlsmith, Wilson and Gilbert, people expected punishing an offender to make them feel better. Those who punished felt worse than those who could not, because punishing kept the offender in their thoughts. Wanting revenge is a real and normal response, and the research suggests that acting on it tends to prolong the wound."
+    },
+    {
+      "type": "before-after",
+      "context": "Two people were cheated by the same business partner.",
+      "scenarioA": {
+        "label": "Hand it to a third party",
+        "text": "The first person files a complaint with the regulator, lets a lawyer pursue repayment, and sets a date after which she will stop thinking about it."
+      },
+      "scenarioB": {
+        "label": "Plan the payback",
+        "text": "The second person spends a year planning an attack on the partner's reputation. He checks the partner's social media each day and talks about little else."
+      },
+      "correctScenario": "A",
+      "explanation": "The first person pursued accountability through channels where someone else judges the amount, and she gave herself an end point. The second kept the offender in his thoughts, which is what the research found makes revenge feel worse, and he left himself as the only judge."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order these steps before acting on a wish for revenge, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Ask what you actually want back, and whether revenge can supply it"
+        },
+        {
+          "id": "b",
+          "text": "List the ways of getting it that do not depend on the other person suffering"
+        },
+        {
+          "id": "c",
+          "text": "Write down what was done to you and what it cost, in plain facts"
+        },
+        {
+          "id": "d",
+          "text": "Check who else would be hurt, and hand the amount of accountability to someone else"
+        }
+      ],
+      "correctOrder": ["c", "a", "b", "d"]
+    }
+  ],
+  "principle": {
+    "text": "Wanting revenge is normal. The person wronged is the worst judge of how much is enough.",
+    "subtext": "Ask what you want back, and let someone else set the price."
+  },
+  "reflection": "Think of a wrong you still want to answer. What exactly do you want back, and could revenge give it to you? Who besides the other person would pay?"
+}
