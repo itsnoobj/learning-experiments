@@ -7,7 +7,7 @@ import { ShareStoryButton } from '@/shared/components/ShareStoryButton';
 import { ServiceWorkerRegister } from './ServiceWorkerRegister';
 import { AuthProvider, AuthButton } from '@/modules/auth';
 import { WaitlistLink } from '@/modules/community';
-import { SITE_URL, SITE_NAME } from '@/lib/seo';
+import { SITE_URL, SITE_NAME, SITE_DESCRIPTION } from '@/lib/seo';
 import './globals.css';
 
 const ibmPlexSans = IBM_Plex_Sans({
@@ -28,8 +28,7 @@ const OG_IMAGE = '/og-image.png';
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: SITE_NAME,
-  description:
-    'Stories from history, epics, and real life to navigate workplace dynamics, relationships, and hard decisions.',
+  description: SITE_DESCRIPTION,
   manifest: '/manifest.json',
   appleWebApp: {
     capable: true,
