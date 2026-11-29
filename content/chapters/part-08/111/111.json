@@ -1,7 +1,7 @@
 {
   "id": "111",
-  "part": 7,
-  "section": "B",
+  "part": 8,
+  "section": "A",
   "title": "How Do I Handle Someone With More Power Than Me?",
   "forces": ["power"],
   "connections": ["71", "73", "74", "80"],
