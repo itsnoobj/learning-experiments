@@ -1,0 +1,95 @@
+{
+  "chapterId": "109",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "You and the finance team disagree on a launch. You want the date to hold, because you promised it to a client, and you want a larger budget. Finance wants the budget cut and does not care about the date.",
+      "options": [
+        {
+          "text": "Hold firm on both. Giving way on anything would look weak.",
+          "correct": false,
+          "feedback": "Defending everything with the same force leaves no room to agree, and it spends your credibility on points that do not need it. Begin held firm on Jerusalem, yet he gave up airbases and sent the settlements to the Knesset."
+        },
+        {
+          "text": "Say the date is the non-negotiable item, and offer flexibility on the budget schedule and the scope in return.",
+          "correct": true,
+          "feedback": "You have sorted your demands into what you cannot give and what you can trade, and you offer a trade. Sadat and Begin each held a point that mattered most to them and moved on others."
+        },
+        {
+          "text": "Split both differences down the middle so that nobody wins.",
+          "correct": false,
+          "feedback": "A half-date can break the promise to the client, and a half-budget may leave both goals unmet. Fisher and Ury warn that splitting positions hides the interests that could be met in full."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "In Fisher and Ury's account, Egypt demanded the whole Sinai and Israel wanted to keep part of it, and no map satisfied both. The interests underneath were Egypt's sovereignty and Israel's security.",
+      "question": "What made agreement possible on the Sinai?",
+      "options": [
+        {
+          "text": "Each side asked for a little less than it wanted.",
+          "correct": false,
+          "feedback": "This is the split-the-difference habit. The maps had already tried that, and none worked because both positions were defended as wholes."
+        },
+        {
+          "text": "A stronger mediator pressed one side to give up more.",
+          "correct": false,
+          "feedback": "Carter's pressure mattered, but pressure alone does not explain the Sinai arrangement. Fisher and Ury point to the interests underneath."
+        },
+        {
+          "text": "The talks moved from positions on a map to interests that could both be met: sovereignty for Egypt and security for Israel.",
+          "correct": true,
+          "feedback": "A position can be met in few ways, and an interest in many. Once the question became sovereignty and security, solutions that satisfied both appeared."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "A fair compromise means each side gives up the same amount.",
+      "back": "Equal sacrifice hides what matters. Losses weigh about twice as much as gains, so every concession feels large and we defend everything. A better rule is to concede where it costs you little and matters to them, ask for something back, and hold firm only on the few things that would change who you are."
+    },
+    {
+      "type": "before-after",
+      "context": "A supplier asks you to accept three changes: a 5 percent price rise, a new delivery day, and the removal of the quality-inspection clause. You can afford the first two. The third would put your customers at risk.",
+      "scenarioA": {
+        "label": "Hold everything",
+        "text": "You refuse all three: 'We don't move.' The supplier walks away, and you spend two months finding another one on worse terms."
+      },
+      "scenarioB": {
+        "label": "Trade cheap items, hold the one that matters",
+        "text": "You accept the price rise and the delivery day in return for a longer contract. You say once, calmly, that the inspection clause stays, and explain why. The supplier agrees."
+      },
+      "correctScenario": "B",
+      "explanation": "The second approach sorts demands into what you can give and what you cannot, makes the concessions explicit trades, and states the fixed point once with its reason. Lin Xiangru's yielding in the street and holding at the pillar followed the same split."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the steps for preparing a negotiation, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Find out what each of their demands would give them"
+        },
+        {
+          "id": "b",
+          "text": "Concede the cheap items first and ask for something back"
+        },
+        {
+          "id": "c",
+          "text": "Write 'why' beside each of your demands"
+        },
+        {
+          "id": "d",
+          "text": "Sort your demands: give freely, trade, cannot give"
+        }
+      ],
+      "correctOrder": ["c", "d", "a", "b"]
+    }
+  ],
+  "principle": {
+    "text": "Compromise is a price. Pay it where it costs little and returns much, and hold firm only on the few things that would change who we are.",
+    "subtext": "Know which of your demands are preferences, which are needs, and which are who you are."
+  },
+  "reflection": "Think of a current disagreement. Which of your demands are preferences, which are needs, and which are about who you are? Which one are you defending the hardest?"
+}
