@@ -3,15 +3,8 @@
   "part": 3,
   "section": "C",
   "title": "How Do I Hire for Judgment, Not Just Skill?",
-  "forces": [
-    "trust"
-  ],
-  "connections": [
-    "28",
-    "30",
-    "45",
-    "51"
-  ],
+  "forces": ["trust"],
+  "connections": ["28", "30", "45", "51"],
   "audio": "76.mp3",
   "visual": "76.svg",
   "sections": {

@@ -84,12 +84,7 @@
           "text": "Ask each candidate to decide it live and explain their reasoning"
         }
       ],
-      "correctOrder": [
-        "a",
-        "d",
-        "c",
-        "b"
-      ]
+      "correctOrder": ["a", "d", "c", "b"]
     }
   ],
   "principle": {
