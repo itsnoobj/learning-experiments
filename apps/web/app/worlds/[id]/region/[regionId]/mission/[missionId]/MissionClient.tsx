@@ -6,6 +6,7 @@ import { useSearchParams } from 'next/navigation';
 
 import { ChapterVisual, AudioPlayer, StoryView } from '@/modules/story';
 import type { LoadedChapter } from '@/lib/content';
+import { getKeyTakeaway } from '@/lib/articleSeo';
 
 /** Props for {@link MissionClient}. */
 export interface MissionClientProps {
@@ -63,7 +64,11 @@ function MissionClientInner({
       </section>
 
       <section className="mt-6">
-        <StoryView title={chapter.title} sections={chapter.sections} />
+        <StoryView
+          title={chapter.title}
+          sections={chapter.sections}
+          takeaway={getKeyTakeaway(chapter.sections)}
+        />
       </section>
 
       <nav className="mt-8 flex flex-col gap-3" aria-label="What to do next">
@@ -121,8 +126,22 @@ function MissionClientInner({
  * because it reads the `from` search param.
  */
 export function MissionClient(props: MissionClientProps) {
+  // `useSearchParams` makes the static export skip server rendering of the
+  // Suspense content. The fallback is what lands in the static HTML, so it
+  // carries the title and key takeaway for crawlers and answer engines.
+  const { chapter } = props;
   return (
-    <Suspense fallback={null}>
+    <Suspense
+      fallback={
+        <main className="max-w-[620px] mx-auto px-4 pb-12 pt-6">
+          <StoryView
+            title={chapter.title}
+            sections={{}}
+            takeaway={getKeyTakeaway(chapter.sections)}
+          />
+        </main>
+      }
+    >
       <MissionClientInner {...props} />
     </Suspense>
   );

@@ -53,7 +53,16 @@ const chapterSectionsSchema = z.object({
   move: chapterSectionSchema.optional(),
 });
 
-const chapterSchema = z.object({
+/** `YYYY-MM-DD` that is a real calendar date (rejects `2025-02-30`). */
+const isoDateSchema = z
+  .string()
+  .regex(/^\d{4}-\d{2}-\d{2}$/, 'publishedAt must be YYYY-MM-DD')
+  .refine((s) => {
+    const d = new Date(`${s}T00:00:00Z`);
+    return !Number.isNaN(d.getTime()) && d.toISOString().startsWith(s);
+  }, 'not a real date');
+
+export const chapterSchema = z.object({
   id: z.string().min(1),
   part: z.number().int(),
   section: z.string().min(1),
@@ -62,6 +71,8 @@ const chapterSchema = z.object({
   connections: z.array(z.string()),
   audio: z.string().min(1),
   visual: z.string().min(1),
+  /** Optional: chapters on open PRs may not have it yet. Drives Article JSON-LD dates. */
+  publishedAt: isoDateSchema.optional(),
   sections: chapterSectionsSchema,
 });
 
@@ -94,6 +105,8 @@ export interface LoadedChapter {
   visual: string;
   /** Asset filename served from `public/content/` (e.g. `31.mp3`). */
   audio: string;
+  /** Date the chapter was first published (`YYYY-MM-DD`), when known. */
+  publishedAt?: string;
   sections: ChapterSections;
 }
 
@@ -305,6 +318,7 @@ export async function loadChapter(id: string): Promise<LoadedChapter | null> {
     connections: chapter.connections,
     visual: `${id}.svg`,
     audio: `${id}.mp3`,
+    publishedAt: chapter.publishedAt,
     sections: chapter.sections,
   };
 }

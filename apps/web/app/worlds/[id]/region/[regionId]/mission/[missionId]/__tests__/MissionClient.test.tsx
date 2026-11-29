@@ -3,8 +3,14 @@ import { render, screen } from '@testing-library/react';
 import { MissionClient } from '../MissionClient';
 import type { LoadedChapter } from '@/lib/content';
 
+const search = vi.hoisted(() => ({ suspend: false }));
+
 vi.mock('next/navigation', () => ({
-  useSearchParams: () => new URLSearchParams(),
+  useSearchParams: () => {
+    // A never-resolving promise makes Suspense show its fallback, like the static export does.
+    if (search.suspend) throw new Promise(() => {});
+    return new URLSearchParams();
+  },
 }));
 
 const chapter: LoadedChapter = {
@@ -37,6 +43,19 @@ describe('MissionClient', () => {
     expect(
       screen.getByRole('heading', { level: 1, name: 'Why Do I Compare?' }),
     ).toBeInTheDocument();
+  });
+
+  it('shows the principle text as the key takeaway', () => {
+    render(<MissionClient {...baseProps} />);
+    expect(screen.getByRole('complementary', { name: 'Key takeaway' })).toHaveTextContent(
+      'Comparison steals joy.',
+    );
+  });
+
+  it('omits the takeaway when the chapter has no principle', () => {
+    const sections = { situation: chapter.sections.situation };
+    render(<MissionClient {...baseProps} chapter={{ ...chapter, sections }} />);
+    expect(screen.queryByRole('complementary', { name: 'Key takeaway' })).not.toBeInTheDocument();
   });
 
   it('renders the quiz link', () => {
@@ -75,6 +94,22 @@ describe('MissionClient', () => {
   it('shows chapter number in nav', () => {
     render(<MissionClient {...baseProps} />);
     expect(screen.getByText('Chapter 3')).toBeInTheDocument();
+  });
+});
+
+describe('MissionClient fallback (what the static HTML contains)', () => {
+  it('shows the title and key takeaway while the client content is suspended', () => {
+    search.suspend = true;
+    try {
+      render(<MissionClient {...baseProps} />);
+      expect(screen.getByRole('heading', { level: 1, name: 'Why Do I Compare?' })).toBeVisible();
+      expect(screen.getByRole('complementary', { name: 'Key takeaway' })).toHaveTextContent(
+        'Comparison steals joy.',
+      );
+      expect(screen.queryByRole('link', { name: /test your understanding/i })).toBeNull();
+    } finally {
+      search.suspend = false;
+    }
   });
 });
 
