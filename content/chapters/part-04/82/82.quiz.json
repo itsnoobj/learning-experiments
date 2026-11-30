@@ -1,0 +1,95 @@
+{
+  "chapterId": "82",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "At 4:50 on a Friday, your payments provider shows a red status and two customers have posted about failed charges. You do not know the cause or how many people are affected. A senior colleague says, \"Let's wait until we have the logs. If we act on a rumor we'll just cause panic.\"",
+      "options": [
+        {
+          "text": "Agree to wait for the logs. A decision made on a rumor is worse than a short delay, and the team can then act on solid facts.",
+          "correct": false,
+          "feedback": "This treats waiting as the safe choice, and it isn't. Every minute without a response is a minute the problem may grow and customers go unanswered. The logs may take an hour, and nothing in that hour has to depend on them. The cheap steps, such as naming an owner and opening a channel, cost almost nothing even if the report turns out to be wrong."
+        },
+        {
+          "text": "Declare a full emergency: shut down checkout, wake the whole company, and tell customers the system is down.",
+          "correct": false,
+          "feedback": "This swings to the other extreme. Shutting down checkout is an expensive step that is hard to undo, and it is taken on the weakest evidence. Rostron did not stop the ship's normal business for the whole night. He chose steps that cost little if the message was wrong, and he kept checking the message while they ran."
+        },
+        {
+          "text": "Start the cheap, reversible steps now: open an incident channel, name one owner, pause deployments, and ask one person to confirm the scope. Tell affected customers you are aware, and set an update time.",
+          "correct": true,
+          "feedback": "This is Rostron's pattern. Prepare for the likely case while the facts are still arriving. Each step is easy to undo if the report is wrong, and each saves time if it is right. The early message to customers does what the rockets did, which is to let people know that help is on the way. The scope check runs in parallel with the preparation and does not hold it up."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "Captain Rostron gave the order to turn his ship toward the Titanic's position before he asked the wireless operator whether the message was certain. He then asked twice, and kept preparing while he waited for the answer.",
+      "question": "Why was it sound to turn first and verify second?",
+      "options": [
+        {
+          "text": "The costs were uneven. If the message was wrong, the turn cost a few hours. If it was right, waiting could cost lives. So the reversible step came first, and verification ran at the same time.",
+          "correct": true,
+          "feedback": "When a false alarm is cheap and a missed alarm is expensive, acting on weak evidence is the sound choice. Rostron did not skip the check. He asked the operator twice. He simply refused to let the check delay a move that was easy to reverse."
+        },
+        {
+          "text": "He trusted the operator completely and saw no reason to verify the message at all.",
+          "correct": false,
+          "feedback": "He did verify. He asked the operator twice whether the message was certain. The difference was in the order: he turned the ship first and checked while it was already moving. Trusting the operator completely would also have left him with no plan for the ice."
+        },
+        {
+          "text": "Captains are required to answer any distress call at once, whatever the risk, so he had no decision to make.",
+          "correct": false,
+          "feedback": "He had many decisions to make. He chose the speed, the extra lookouts and the course through the ice, and he arranged doctors, blankets and gangways before he knew how many survivors there would be. The story is about how he used the early minutes, not about rules."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "The responsible way to handle a crisis is to gather complete information first and act only when you are sure.",
+      "back": "Waiting for complete information is itself a decision, and it usually gives the problem the early minutes, when preparation is cheapest. Rostron had an unconfirmed message, no idea of the damage, and a field of ice ahead. He turned the ship, doubled the lookouts, and gave orders for doctors, blankets, ropes and rockets while he was still learning the facts. Gary Klein's studies of fireground commanders found a similar habit. Experienced commanders recognized a familiar type of situation, took the first workable plan, and adjusted as it changed."
+    },
+    {
+      "type": "before-after",
+      "context": "Two leaders receive the same alert on a Friday afternoon: an unconfirmed report that a key system is failing for some customers.",
+      "scenarioA": {
+        "label": "Prepare while verifying",
+        "text": "The leader says, \"We'll treat this as serious until we know otherwise.\" She opens an incident channel, names an owner for the next hour, pauses deployments, and sends a short note to affected customers with a time for the next update. One engineer confirms the scope in parallel. The plan is adjusted as facts arrive."
+      },
+      "scenarioB": {
+        "label": "Verify, then prepare",
+        "text": "The leader says, \"Let's get the logs first and decide after that.\" The team waits for the numbers. Customers hear nothing for an hour. When the scope is finally clear, the incident channel is opened and the owners are paged, and the first response starts from zero."
+      },
+      "correctScenario": "A",
+      "explanation": "Both leaders want facts. The difference is what they do while the facts are coming. The first leader makes the cheap, reversible moves early and verifies in parallel, so nothing is lost if the report is wrong and a lot is gained if it is right. The second leader treats certainty as a precondition for any action, and that hands the early minutes to the problem."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order Rostron's response from the first step to the last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Ask the wireless operator, twice, whether he is certain of the message"
+        },
+        {
+          "id": "b",
+          "text": "Each officer reports that his preparations are complete"
+        },
+        {
+          "id": "c",
+          "text": "Order the ship turned toward the Titanic's position"
+        },
+        {
+          "id": "d",
+          "text": "Brief the department heads on doctors, gangways, blankets and rockets"
+        }
+      ],
+      "correctOrder": ["c", "a", "d", "b"]
+    }
+  ],
+  "principle": {
+    "text": "In a crisis, prepare for the most likely case while you verify the facts. Waiting for certainty hands the early minutes to the problem.",
+    "subtext": "Make the cheap, reversible moves first, and keep correcting course while the ship is already moving."
+  },
+  "reflection": "Think of a time when something went wrong and you waited for clearer information before acting. What could you have started in the first ten minutes that would have cost almost nothing if the report had been wrong?"
+}

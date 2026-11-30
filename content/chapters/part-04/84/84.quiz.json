@@ -1,0 +1,95 @@
+{
+  "chapterId": "84",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "You have decided to let go of a salesperson who has missed target for four quarters. They know the target, they have had written goals and a performance plan, and nothing has changed. It is Monday morning, and you are dreading the conversation.",
+      "options": [
+        {
+          "text": "Open with a general talk about how the last year has gone and hope they reach the conclusion themselves, so that you do not have to say it.",
+          "correct": false,
+          "feedback": "This is the mum effect at work. We soften and delay bad news so that we do not have to deliver it. The person leaves the meeting unsure whether they have been fired, and the real conversation has to happen again. The vagueness feels kind to you and is hard on them."
+        },
+        {
+          "text": "Meet in private, say the decision in your first sentence, give the reason once, and bring a one-page summary of the last day, pay, benefits and what the team will be told.",
+          "correct": true,
+          "feedback": "This follows the shape of Lincoln's order, which stated the decision and nothing more because the reasons had been given earlier. A direct opening spares the person the anxiety of waiting. One reason, said once, is enough. Having the practical details ready shows that you took the decision seriously."
+        },
+        {
+          "text": "Send the news in an email on Friday evening, so that the person has the weekend to take it in before you see them.",
+          "correct": false,
+          "feedback": "Email feels easier for us, and it shifts the cost to the other person. They read the worst news of their year alone, with nobody to ask. A decision this large deserves a person's voice and a chance to respond. The person should also hear it before the rest of the team does."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "General Order 182 relieved McClellan in one short sentence. It gave no reasons and no criticism. McClellan had already heard Lincoln's concerns in person, and in writing in an October letter. He was allowed to stay a few days to hand over the army, and troops along his route were turned out in compliment.",
+      "question": "Why does a short, plain order help to preserve dignity without weakening the decision?",
+      "options": [
+        {
+          "text": "It hides the real reason, so the person never has to hear what went wrong.",
+          "correct": false,
+          "feedback": "The reasons were not hidden. Lincoln had given them directly, in a private conversation and in a letter. The order was short because the case had already been made. Keeping reasons from the person would remove the fairness that makes the exit bearable."
+        },
+        {
+          "text": "It leaves the door open, so that the person can hope to be reinstated if things improve.",
+          "correct": false,
+          "feedback": "The decision was final, and the order said so. Leaving hope in a final decision is a form of the mum effect. It looks kind and prolongs the pain. Dignity does not need uncertainty."
+        },
+        {
+          "text": "The reasons had already been given to him directly, so the final act only had to state the decision. Nothing in it added humiliation, and the standard had been clear for weeks.",
+          "correct": true,
+          "feedback": "The order was the last step of a process, not the whole of it. The person had heard the standard, had time to meet it, and received a decision that announced the result and made no accusations. The same shape appears in Taizu's banquet, where the reason was stated honestly and the person left with his honor intact."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "Being kind when firing someone means softening the message until the person leaves the room feeling okay.",
+      "back": "Softening usually makes the experience worse. When the message is vague, the person leaves unsure whether they are being let go, and they may spend days or weeks hoping, asking and bargaining. Rosen and Tesser's 1970 work on the mum effect describes our tendency to avoid delivering bad news, and that tendency is about our comfort, not theirs. Kindness here means being clear, giving the reason once, keeping the process fair, and letting the person leave with their standing intact. Lincoln's order was short and plain, and McClellan had known the standard for weeks."
+    },
+    {
+      "type": "before-after",
+      "context": "Two managers end a working relationship with a person who has not met the standard of the role.",
+      "scenarioA": {
+        "label": "Standard first, short decision",
+        "text": "Over several weeks the manager tells the person in person and in writing what the role needs and by when. When the date passes without change, the manager says in the first sentence that the employment is ending, gives the reason once, allows time to hand over the work, and tells the team only what has been agreed."
+      },
+      "scenarioB": {
+        "label": "Vague signals, sudden exit",
+        "text": "For months the manager hints that things could be better but never names a standard. One afternoon the person is called into a meeting where the manager lists every shortcoming of the past year, and is then escorted from the building the same day. The team is told nothing until the following week."
+      },
+      "correctScenario": "A",
+      "explanation": "Both managers reach the same decision. The first spends the weeks before the meeting making the standard clear and keeps the final conversation short and plain. The second has done none of that and then tries to justify the decision by listing faults, which humiliates the person and teaches the team that nobody is told where they stand until it is too late."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order Lincoln's handling of McClellan from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Issue a short order that states the decision and makes no accusation"
+        },
+        {
+          "id": "b",
+          "text": "Tell him in person and in writing what is expected and how to advance"
+        },
+        {
+          "id": "c",
+          "text": "Allow a few days for the handover and have troops turned out to honor him as he leaves"
+        },
+        {
+          "id": "d",
+          "text": "Set a test and wait to see whether he passes it"
+        }
+      ],
+      "correctOrder": ["b", "d", "a", "c"]
+    }
+  ],
+  "principle": {
+    "text": "A person can lose a role without losing their dignity. Dignity comes from a clear standard, an honest reason, and an exit that lets them hold their head up.",
+    "subtext": "Firm and cruel are different things. The decision can be final while the delivery stays kind."
+  },
+  "reflection": "Think of a decision about someone's role that you have been delaying. Has the person heard the standard clearly, in person and in writing? What would you want the last conversation to feel like for them?"
+}
