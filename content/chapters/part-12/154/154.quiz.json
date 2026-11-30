@@ -11,12 +11,12 @@
           "feedback": "Thoreau's total isolation is a myth. He walked to the village every day or two, ate with family and friends, and had more visitors at Walden than at any other time of his life. A week of silence would also leave Dana facing the quiet that Pascal said many people cannot stay in."
         },
         {
-          "text": "Keep everything as it is and resolve to ignore the phone. If the report matters to her, willpower should be enough to leave the chat alone.",
+          "text": "Keep everything as it is and resolve to ignore the phone, since willpower should be enough if the report matters to her.",
           "correct": false,
           "feedback": "Stothart and colleagues found that students made more errors after a call or text even when they did not pick up the phone. Notifications give an instant reward, so leaving the phone in reach makes the cheapest option the distracting one. Thoreau changed what was cheap by putting the village a walk away."
         },
         {
-          "text": "Block two 90-minute sessions with the phone in another room, name two people who may still reach her, and read messages at noon and five.",
+          "text": "Block two 90-minute sessions with the phone in another room, name two people who may still reach her, and check messages at noon and five.",
           "correct": true,
           "feedback": "This copies Thoreau's design. Distance acts as a filter, a short list of chosen visitors plays the role of his three chairs, and fixed village times keep contact on her terms."
         }
@@ -33,7 +33,7 @@
           "feedback": "The text says the opposite. He went to the village often, kept three chairs for friendship and society, and recorded twenty-five or thirty people in his cabin at once. Fear of people does not explain a man who counted his visitors."
         },
         {
-          "text": "He used distance as a filter, so trivial callers dropped away while the people, news and work he valued still got through.",
+          "text": "He used distance as a filter, so trivial callers dropped away while the people, news and work he valued still reached him when he chose.",
           "correct": true,
           "feedback": "Incentives pulled at his attention then as now: the gossip, the visitors, the railroad. He shaped the cost of reaching him so that what got through was worth the walk. That is attention protected by design."
         },
@@ -47,7 +47,7 @@
     {
       "type": "card-flip",
       "front": "I can only focus if I get away from everything.",
-      "back": "Total escape is a myth about Thoreau, and many people find empty quiet hard to stay in. At Walden he went to the village every day or two and had more visitors than at any other time of his life. What he changed was the cost of reaching him. Put distance, set times and a short list of chosen visitors between you and the pull, then use the quiet for one task."
+      "back": "Total escape is a myth about Thoreau, and some people find empty quiet hard to stay in. At Walden he went to the village every day or two and had more visitors than at any other time of his life. What he changed was the cost of reaching him. Put distance, set times and a short list of chosen visitors between you and the pull, then use the quiet for one task."
     },
     {
       "type": "before-after",

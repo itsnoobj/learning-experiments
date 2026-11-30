@@ -16,9 +16,9 @@
           "feedback": "Nobody is saying a good monitor is wrong. Diderot's warning is about the chain that follows one purchase, and a reasonable response targets the chain. Selling the monitor treats the symptom and ignores the process."
         },
         {
-          "text": "List what each item added, price the rest of the set before buying more, and hold any follow-on purchase for 14 days before deciding.",
+          "text": "List what each item added, price the rest of the set before buying more, and hold every follow-on purchase for 14 days before deciding.",
           "correct": true,
-          "feedback": "He pauses the sequence. Dhar, Huber and Khan found that a break in the process weakened shopping momentum, and pricing the whole set shows the real cost of the first piece."
+          "feedback": "He pauses the sequence. Dhar, Huber and Khan found that a separate source of money weakened shopping momentum, and pricing the whole set shows the real cost of the first piece. The 14-day hold is our suggestion for the same effect."
         }
       ]
     },
@@ -40,14 +40,14 @@
         {
           "text": "Goods were scarce in 1760s Paris, which forced him to buy each piece while stock lasted, so the chain came from a shortage.",
           "correct": false,
-          "feedback": "Nothing in the essay describes a shortage. Each purchase fills a visible gap: a clock above the desk, a writing desk in the corner. The scarcity at work is the feeling of an incomplete set, and no empty shelf in the shops was involved."
+          "feedback": "Nothing in the essay describes a shortage. Each purchase fills a visible gap: a clock above the desk, a writing desk in the corner. The gap he felt was in his room, not in the shops."
         }
       ]
     },
     {
       "type": "card-flip",
       "front": "I'll just buy one more thing to finish the look.",
-      "back": "Diderot's gown led to a desk, a clock, paintings and debt. Dhar, Huber and Khan (2007) found that a first purchase raised the chance of a second, unrelated one, and that a break in the process weakened the effect. Price the whole set before you buy the first piece, wait on follow-on items, and keep one worn thing as a reminder."
+      "back": "Diderot's gown led to a desk, a clock, paintings and debt. Dhar, Huber and Khan (2007) found that a first purchase raised the chance of a second, unrelated one, and that a separate source of money weakened the effect. Price the whole set before you buy the first piece, wait on follow-on items, and keep one worn thing as a reminder."
     },
     {
       "type": "before-after",

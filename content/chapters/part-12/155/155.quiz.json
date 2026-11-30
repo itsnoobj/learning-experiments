@@ -8,10 +8,10 @@
         {
           "text": "Ask the team to ban it, since Thamus warned that a tool like this creates forgetfulness and the loss of skill is certain to follow.",
           "correct": false,
-          "feedback": "Thamus is a character in Socrates's myth, not evidence. The one famous study of this idea, Sparrow's 2011 \"Google effect\" on memory, did not replicate in 2018. A ban also throws away real benefits when the problem is how Priya uses the tool."
+          "feedback": "Thamus is a character in Socrates's myth, not evidence. A much-cited study of this idea, Sparrow's 2011 \"Google effects on memory\" paper, had its first experiment fail to replicate in 2018, so the evidence is unsettled. A ban also throws away real benefits when the problem is how Priya uses the tool."
         },
         {
-          "text": "Use it for chosen jobs, write her own outline first, and explain each result aloud in her own words before she sends it on.",
+          "text": "Use it for chosen jobs, write her own outline first, and explain each result aloud in her own words before she sends it to her manager.",
           "correct": true,
           "feedback": "She keeps the say over how the tool is used and tests herself against the illusion of knowing that Fisher, Goddu and Keil found. If she cannot explain the paragraph, she has borrowed it without keeping it."
         },
@@ -38,16 +38,16 @@
           "feedback": "Fear can exaggerate a danger, and incentives can exaggerate a benefit. Thamus is not shown as panicking. He names a specific risk, the look of wisdom without the substance, and a fair reader weighs both sides."
         },
         {
-          "text": "Someone who gains from a tool's adoption may overstate its benefits, so weigh each claim by who stands to gain from it.",
+          "text": "A maker may overstate a tool's benefits out of attachment or gain, so weigh each claim by who benefits if people accept it as true.",
           "correct": true,
-          "feedback": "That is the incentive in the story. Theuth profits from letters being adopted, and today a maker usually earns more as we use the tool more. This does not make the tool bad. It means we need a check that does not rely on the maker's account."
+          "feedback": "That is the incentive in the story. Theuth is the inventor, so he is attached to letters, and today a maker often earns more as we use the tool more. This does not make the tool bad. It means we need a check that does not rely on the maker's account."
         }
       ]
     },
     {
       "type": "card-flip",
       "front": "A tool that finds anything makes me smarter.",
-      "back": "Fisher, Goddu and Keil (2015) ran nine experiments and found that searching online raised people's ratings of their own knowledge, even on unrelated questions. Easy access can feel like understanding. The 2011 Google-effect finding on memory did not replicate in 2018, so the evidence on memory is mixed. Test yourself: close the tool and explain the answer in three sentences."
+      "back": "Fisher, Goddu and Keil (2015) ran nine experiments and found that searching online raised people's ratings of their own knowledge, even on unrelated questions. Easy access can feel like understanding. A 2018 replication of one of Sparrow's 2011 \"Google effects on memory\" experiments failed, so the memory evidence is unsettled. Test yourself: close the tool and explain the answer in three sentences."
     },
     {
       "type": "before-after",
@@ -89,7 +89,7 @@
   ],
   "principle": {
     "text": "A tool serves you only while you keep the skills and the say over how it is used.",
-    "subtext": "Its maker is a poor judge of either."
+    "subtext": "Its maker is not always the best judge of either."
   },
   "reflection": "Which skill would you most regret losing, and what is one job you will keep doing without the tool this month?"
 }
