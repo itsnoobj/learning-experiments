@@ -1,0 +1,35 @@
+{
+  "id": "79",
+  "publishedAt": "2026-11-28",
+  "part": 4,
+  "section": "A",
+  "title": "How Do I Build a Culture, Not Just Set Rules?",
+  "forces": ["incentives"],
+  "connections": ["8", "43", "44", "53"],
+  "audio": "79.mp3",
+  "visual": "79.svg",
+  "sections": {
+    "situation": {
+      "content": "You wrote the values slide. You published the code of conduct, the expense policy, and the review process. Yet what people actually do in the corridors, in late emails, and at the end of a long quarter doesn't match any of it. Someone hired six weeks ago has already picked up the real rules, and none of them are written down. You suspect that the gap between the poster and the practice is the actual problem."
+    },
+    "story": {
+      "title": "The Story",
+      "content": "The Analects is a collection of sayings and conversations of Confucius, the teacher and sometime adviser who lived in China around 500 BC, gathered by his students. In one short passage, a powerful man brings him a problem.\n\nThe man is Ji Kangzi, head of the Ji family in the state of Lu. Lu has a duke, but in practice the Ji family and two other clans hold the power. The Analects shows how openly they use it. In another passage, Confucius is appalled to find the Ji family staging, in its own courtyard, a ritual dance reserved for royalty. If this can be tolerated, he says, what can't be?\n\nNow Ji Kangzi has a problem of his own. Thieves are plaguing the state. He asks Confucius what to do.\n\nThe expected answer is easy to guess. Make the laws harsher. Post more guards. Raise the penalties. That is what rule-making looks like, and Ji Kangzi has the authority to do all of it. Any adviser at the time would have supplied a list.\n\nConfucius answers in one sentence. If you yourself were not greedy, he says, your people would not steal, even if you paid them to.\n\nThat is the whole exchange. The Analects records no reply from Ji Kangzi.\n\nIn another conversation, Ji Kangzi asks whether he should execute those who ignore the Way in order to bring the rest into line. Confucius says that this isn't how governing works. If you want what is good, he says, the people will be good. A leader's character is like the wind, and the character of the people is like grass. When the wind blows across the grass, it bends.\n\nElsewhere he puts it more bluntly: when a ruler is upright, things get done without orders, and when he is not, orders are ignored.\n\nBehind both answers is a view Confucius states elsewhere in the same book. Lead people with laws and punishments, and they will try to avoid the punishment but will have no sense of shame. Lead them by example and shared custom, and they will develop shame and correct themselves.\n\nThe point is not that rules are useless, or that Confucius was naive about thieves. It is that people read the leader first and the rulebook second. In Confucius's view, the thieves of Lu were not confused about the law. They were reading the people at the top."
+    },
+    "contrast": {
+      "title": "The Contrast",
+      "content": "In September 2006, Alan Mulally arrived at Ford from Boeing to run a company in deep trouble. He asked his executives to rate their projects green, yellow or red at a weekly review. Every chart was green. Mark Fields, who ran Ford's Americas business, later said that in that culture, reporting bad news meant you were done. Then Fields put up a red chart: the Edge launch had a problem. The room went silent and the chairs moved away. Mulally began to clap and asked who could help. By most accounts, red and yellow charts soon appeared. Nothing in the rulebook had changed. What people had watched was what the new boss did with his first piece of bad news, and it taught them more than any policy."
+    },
+    "principle": {
+      "content": "Rules say what is forbidden. Culture is what the leader does, rewards, and tolerates when the rulebook is silent. People learn it by watching, and they learn it faster than they read. The thing to change first is not the policy but the example."
+    },
+    "psychology": {
+      "title": "Why It Happens",
+      "content": "People take their cues about acceptable behavior from what others around them do, not from what a policy says. These are descriptive norms. At Arizona's Petrified Forest National Park, researchers found that a sign saying many visitors take wood was linked to more theft than a sign simply asking people not to, because it advertised that taking wood was common.\n\nIncentives work the same way. In a well-known study of Israeli daycare centres, adding a fine for picking children up late led to more late pickups. Parents had treated lateness as a social wrong. The fine turned it into a price they were willing to pay. A rule can change what an act means, not just what it costs.\n\nLeaders matter because they set the reference point. Albert Bandura's work on social learning shows that we copy behavior that appears to be rewarded and avoid behavior that appears to be punished. The first test case, when someone breaks a rule or tells an uncomfortable truth, is read like a signal flare. Everyone sees what happened, and the story travels farther than the policy does.\n\nThat is why one moment of a leader clapping for bad news can outweigh a year of memos about openness. The felt experience of watching someone get away with something, or get punished for honesty, is vivid. A written value is abstract. The vivid thing wins."
+    },
+    "move": {
+      "title": "The Move",
+      "content": "1. Write down the three behaviors you most want. Next to each, write what actually gets rewarded on your team today. Where the two columns disagree, the second column is your culture, and it is the one to change.\n\n2. Do one of those behaviors visibly this week, in front of the people who copy you. A small, public act outweighs a long email, because people can picture it.\n\n3. Watch for the first test. When someone brings bad news or admits a mistake, your first ten seconds of reaction are the policy. Decide in advance what you'll say.\n\n4. Tell one short story about a person who did the right thing and what happened next. Stories travel better than rules, and new hires will repeat them long after they've forgotten the handbook.\n\n5. Pick one rule that people routinely ignore. Ask why. Enforce it, change it, or delete it. An unenforced rule teaches that rules are optional.\n\n6. Ask a recent hire what they've figured out about \"how things work here.\" Listen without correcting. Their answer is a readout of the culture you actually have."
+    }
+  }
+}

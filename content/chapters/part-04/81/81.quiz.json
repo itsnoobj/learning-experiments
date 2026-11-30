@@ -1,0 +1,95 @@
+{
+  "chapterId": "81",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "You approved a launch date over a test lead's objection that testing wasn't finished. The launch failed in front of a major client. In the leadership meeting, the VP asks what went wrong. The test lead, who did raise the concern, is sitting across the table.",
+      "options": [
+        {
+          "text": "Explain that the date was set by the client contract and that testing resources were tight, so the team had little room to maneuver.",
+          "correct": false,
+          "feedback": "Every point may be true, and the answer is still a deflection. It spreads responsibility over a contract and a budget, and it leaves the test lead exposed with the one person who warned you. The team will conclude that raising concerns doesn't protect you, and that you'll move the blame when it matters."
+        },
+        {
+          "text": "Say that you made the call to launch on that date, that a concern was raised and you decided to go ahead, and that you'll bring a review of what to change.",
+          "correct": true,
+          "feedback": "This is Eisenhower's sentence: the decision was mine. It also credits the test lead's warning, which makes raising concerns safe next time. The review that follows covers what went wrong without hiding behind it. Taking the blame for a decision doesn't mean skipping the lessons."
+        },
+        {
+          "text": "Say 'we all made this call together and we all share responsibility', and move on to next steps.",
+          "correct": false,
+          "feedback": "It sounds generous and is the cheapest form of accountability. 'We all' means nobody, and it isn't true: you made the decision. The test lead knows it, and so does the room. Shared blame without a named owner teaches the team that no one will stand behind a call."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "On June 5, 1944, before the invasion of Normandy began, Eisenhower wrote a note announcing its failure and saying that any blame was his alone. He never needed to use it.",
+      "question": "Why did Eisenhower write the note before the outcome was known?",
+      "options": [
+        {
+          "text": "He decided in advance that the decision was his whatever happened, which protected the people carrying out his orders.",
+          "correct": true,
+          "feedback": "Writing it before the result made the commitment real. If the invasion had failed, the pull toward finding someone to blame would have been strong. He had already decided who would carry it. The note also credits the troops, air and naval forces, which separates the quality of the decision from the courage of the people who carried it out."
+        },
+        {
+          "text": "He wanted a record that the weather forecast was to blame if the invasion failed.",
+          "correct": false,
+          "feedback": "The note blames no one. It doesn't mention the forecast or the weather at all. The most available excuse is the one thing he left out."
+        },
+        {
+          "text": "He doubted the plan and was preparing to call it off if conditions got worse.",
+          "correct": false,
+          "feedback": "He had already given the order. The note was written after the decision, as an acknowledgment of what the decision might cost. It's not a sign of wavering, but of owning a choice he had already made."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "If a leader takes the blame for a failure, they're excusing the people who made the mistake.",
+      "back": "Absorbing blame is different from excusing performance. Zhuge Liang had Ma Su executed for ignoring his orders, and in the same week asked to be demoted three ranks because he had chosen Ma Su. Two separate questions were answered separately: who carried out the failure, and who made the decision. Leaders who own the decision make it safe for people to report problems, and then the real lessons surface. Leaders who deflect get quiet teams and repeat failures."
+    },
+    {
+      "type": "before-after",
+      "context": "A sales launch missed its target. The leader had cut the training budget before it began.",
+      "scenarioA": {
+        "label": "The deflection",
+        "text": "'The launch missed because the team didn't execute the plan properly. The training budget was tight, but that's no excuse for the gaps we saw.'"
+      },
+      "scenarioB": {
+        "label": "The ownership",
+        "text": "'I cut the training budget and ran the launch on the timeline I chose. That's on me. Let's look at what the team needs differently next time.'"
+      },
+      "correctScenario": "B",
+      "explanation": "Scenario A mentions the budget in a way that quietly points at the team. Scenario B names the decision and the decider, then moves to the learning. The team in B hears that raising a concern about resources is safe. The team in A hears that the leader will find someone else when it matters."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the parts of a note that takes responsibility, as Eisenhower wrote it, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "State plainly what happened"
+        },
+        {
+          "id": "b",
+          "text": "Say the decision was made on the best information available"
+        },
+        {
+          "id": "c",
+          "text": "Credit the people who carried it out"
+        },
+        {
+          "id": "d",
+          "text": "Own it: any blame is mine alone"
+        }
+      ],
+      "correctOrder": ["a", "b", "c", "d"]
+    }
+  ],
+  "principle": {
+    "text": "A leader who owns the decision protects the people who acted in good faith, and makes it safe to bring problems early.",
+    "subtext": "Absorbing blame is not skipping the lesson. It is deciding, before the outcome, who carries the weight."
+  },
+  "reflection": "Think of the last time something went wrong on a decision you made or approved. What did you say first, and to whom? What would it have taken to say 'that was my call' in the same sentence?"
+}

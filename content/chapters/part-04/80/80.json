@@ -1,0 +1,35 @@
+{
+  "id": "80",
+  "publishedAt": "2026-11-28",
+  "part": 4,
+  "section": "B",
+  "title": "How Do I Influence Without Authority?",
+  "forces": ["power", "trust"],
+  "connections": ["47", "51", "58", "71"],
+  "audio": "80.mp3",
+  "visual": "80.svg",
+  "sections": {
+    "situation": {
+      "content": "You see the problem and you have a solution, but you don't manage the people who would have to act on it. Engineering won't prioritize it, finance won't sign off, and the other team's lead doesn't report to you. Memos get ignored, and a direct ask gets a polite \"let's circle back.\" You're expected to get results from people who owe you nothing, and you can feel the gap between what you're accountable for and what you control."
+    },
+    "story": {
+      "title": "The Story",
+      "content": "According to the Roman historian Livy, who wrote about 450 years after the events, Rome in 494 BC was in trouble. It was a young republic run by a small class of wealthy families, the patricians, who held the Senate. The commoners, the plebeians, did most of the fighting and farming, and many were crushed by debt. Some had been enslaved for unpaid loans.\n\nAfter one more round of broken promises, the plebeian soldiers refused to serve and, in Livy's account, simply left. They marched to a hill beyond the river Anio, about three miles from Rome, later called the Sacred Mount. They fortified a camp and took only what they needed. For several days no one on either side lifted a weapon. Rome stood half-empty, and each side was afraid of the other.\n\nThe Senate had power but no way to use it. Soldiers who have walked out do not respond to orders. So the Senate sent Menenius Agrippa, an eloquent man whom the plebs liked, Livy says, because he came from plebeian roots. He had no army, no new law to announce and no right to command anyone. He had words and a way in.\n\nMenenius went to the camp and told a story. In the old days, he said, the parts of the human body did not work together as they do now. Each had its own mind and voice. The hands, mouth and teeth grew angry: they did all the work, while the belly sat in the middle doing nothing but enjoying what they brought. So they went on strike. The hands would carry no food. The mouth would not take it. The teeth would not chew. Their plan was to starve the belly into submission. Instead, the whole body began to waste away. The limbs finally saw that the belly had not been idle. It took in the food and sent it back out as blood to every part of the body.\n\nMenenius said no more than he needed to. He let them see that the story was about Rome. In Livy's words, it is said to have turned their minds.\n\nThe story did not win the day alone. Livy reports that the two sides then made terms, and the plebs returned only after they were given their own officials, the tribunes of the people, with protection from the patricians. The fable opened the door. The real concession brought them through it.\n\nAll of this is the traditional account. Livy wrote centuries later, and historians debate the details. The tale has lasted because the method is clear: go to them, tell a story, let them finish it, and back it with something real."
+    },
+    "contrast": {
+      "title": "The Contrast",
+      "content": "Haudenosaunee (Iroquois) oral tradition tells of the Great Peacemaker, Deganawida, and his companion Hiawatha, who carried a message of peace among warring nations in what is now upstate New York. Historians disagree about when this happened, and there are many versions of the tale. In it, the hardest person to persuade is Tadodaho, an Onondaga leader whom everyone feared, often described as having snakes in his hair. The two men do not defeat him. They go to him, and in the best-known tellings they ease his torment and ask him to become keeper of the central council fire of the new league. The one who might have blocked the union is given a seat at its center. Influence comes from offering the other side a role they can accept."
+    },
+    "principle": {
+      "content": "Authority lets us order a result. Without it, we move people by meeting them where they stand, showing how the problem looks from their side, and letting them reach the conclusion themselves. A story they can finish does more than an argument they have to defend against."
+    },
+    "psychology": {
+      "title": "Why It Happens",
+      "content": "When someone with no authority gives an order, the listener hears a threat to their freedom. Psychological reactance, a pattern described by Jack Brehm, makes people push back against pressure even when they would otherwise agree. A direct demand from a peer often makes the yes harder to get.\n\nStories lower that resistance. Research on narrative transportation by Melanie Green and Timothy Brock found that people absorbed in a story spend less effort arguing against it and tend to take on its conclusions. A fable lets listeners draw the conclusion, and a conclusion we draw ourselves feels like our own idea.\n\nInterests matter more than positions. Roger Fisher and William Ury argue in Getting to Yes that what people say they want is usually a position, and beneath it sits an interest such as safety, credit, workload or fairness. Menenius did not argue the debt law. He spoke to what the plebs feared: being used and unthanked.\n\nTrust finishes the job. Influence without authority runs on credibility, which comes from being seen as both competent and caring about the other party's goals. Menenius had the first from his speaking and the second from his birth. Where both are missing, even a perfect story reads as manipulation, and people feel it in their stomachs before they can name it."
+    },
+    "move": {
+      "title": "The Move",
+      "content": "1. Map the decision: who can say yes, who can block, and what each of them cares about. Write down their interest, not their title. The map shows you whose problem you are really solving.\n\n2. Go to their ground. Ask for fifteen minutes at their desk or join the meeting they already have. Menenius went to the camp, and the walk itself told the plebs they were being taken seriously.\n\n3. Open with a question or a short story, not a demand. \"Here's what happened the last time we shipped late\" lands better than \"you need to prioritize this.\"\n\n4. Make the ask small and specific, and give them a role: reviewer, owner of one piece, the person who gets the credit. People support what they are part of.\n\n5. Offer something real. Livy says the fable alone did not end the secession. A concrete concession did. A story with nothing behind it feels like a pitch.\n\n6. Close the loop in public. Thank them by name where their own boss can see it. The next ask will be easier because this one was remembered."
+    }
+  }
+}

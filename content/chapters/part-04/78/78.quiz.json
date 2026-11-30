@@ -1,0 +1,95 @@
+{
+  "chapterId": "78",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "A key client has said she'll leave unless a fix ships in ten days. Your team of six is already stretched. You need effort now, but you've watched what panic does to quality, and you suspect this team will notice if you hide how serious it is.",
+      "options": [
+        {
+          "text": "Tell them the real stake (the client, the date), give each person a specific first task for tomorrow, and say when you'll check in.",
+          "correct": true,
+          "feedback": "This is the Churchill structure: say the hard thing plainly, then attach a task. The stake gives the work meaning, and the first task gives the fear somewhere to go. A check-in time turns open-ended dread into a rhythm. People can handle a serious situation when they know what their hands should be doing."
+        },
+        {
+          "text": "Announce that this is the top priority and everyone is on call until it's done, with a call every morning at 8.",
+          "correct": false,
+          "feedback": "This transmits intensity without direction. 'Everyone on call until it's done' has no end and no task, which is exactly what panic is made of. Expect people to work longer and think narrower, and to say less about problems because everyone looks scared."
+        },
+        {
+          "text": "Keep the client threat to yourself. Say 'let's push on this one' and quietly assign extra work.",
+          "correct": false,
+          "feedback": "It feels kind, but people read tone and workload. They'll sense something is wrong without being told what, and uncertain people tend to assume the worst. When they learn later how serious it was, the lesson they take is that you hide things. Honest urgency requires honest stakes."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "In May 1940, Churchill's first speech as Prime Minister described a long ordeal with no promise of an easy end. Yet it steadied the chamber rather than spooking it.",
+      "question": "What made the speech create urgency without panic?",
+      "options": [
+        {
+          "text": "He downplayed the danger so that people would stop feeling afraid and could think clearly.",
+          "correct": false,
+          "feedback": "He did the opposite. 'Blood, toil, tears and sweat' and 'many long months of struggle and suffering' left no room to think the threat was small. Downplaying would have bought a moment of ease at the price of trust."
+        },
+        {
+          "text": "He used the most dramatic language he could find, so that the threat felt as big as it really was.",
+          "correct": false,
+          "feedback": "Vivid words alone raise fear. A threat described with no way to act on it pushes people toward denial or paralysis, as research on fear appeals shows. What steadied the room was not the size of the language but the structure of the message."
+        },
+        {
+          "text": "He named the danger honestly and, in the same speech, gave it a task and an aim: wage war by sea, land and air, and the goal is victory.",
+          "correct": true,
+          "feedback": "Fear becomes urgency when it has somewhere to go. Churchill gave the room an honest picture and then an answer to 'what do we do?' The truth made the speech credible, and the task made it usable."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "The best way to get people moving is to make them feel the full weight of what could go wrong.",
+      "back": "Fear appeals work only when paired with a believable action. Without one, people deny the threat, avoid the topic, or freeze. Churchill told the Commons the truth about the danger in May 1940 and in the same speech gave them a task. Captain Sullenberger told the cabin to brace and put their heads down. In both, the stakes were enormous and the instructions were small and doable. Weight without a handle just makes people heavy."
+    },
+    {
+      "type": "before-after",
+      "context": "A manager announces a hard deadline to the team.",
+      "scenarioA": {
+        "label": "The concrete push",
+        "text": "'If we miss the 14th, we lose the pilot, which is about a third of next quarter's revenue. Here's who does what by Wednesday. We'll sync for ten minutes at 10 each morning, and after the 14th everyone gets two recovery days.'"
+      },
+      "scenarioB": {
+        "label": "The general alarm",
+        "text": "'This launch is make-or-break. I need everyone's absolute best. We can't afford any slips. Whatever it takes, we get this done.'"
+      },
+      "correctScenario": "A",
+      "explanation": "Scenario A names the stake with a real number, attaches tasks and a rhythm, and gives the push an end. Scenario B has the same intensity but nothing to do with it, so people fill the gap with worry and overwork. 'Whatever it takes' invites the team to guess what that means, and under stress people guess large."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the steps for urgency without panic, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Name the danger plainly, with the real date and number"
+        },
+        {
+          "id": "b",
+          "text": "Give each person a first task they can start today"
+        },
+        {
+          "id": "c",
+          "text": "State the aim so the tasks have a purpose"
+        },
+        {
+          "id": "d",
+          "text": "Set an end date and a recovery plan for the push"
+        }
+      ],
+      "correctOrder": ["a", "b", "c", "d"]
+    }
+  ],
+  "principle": {
+    "text": "Panic is a threat with nothing to do. Urgency is the same threat with a next step attached.",
+    "subtext": "Tell the truth about the danger, then give people a task they can start in the next hour. The facts create the urgency. The task creates the calm."
+  },
+  "reflection": "Think of the last time you told a team something was urgent. What did they do in the next hour? If you had attached one specific task to each person, what would have been different?"
+}

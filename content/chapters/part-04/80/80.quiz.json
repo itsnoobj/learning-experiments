@@ -1,0 +1,95 @@
+{
+  "chapterId": "80",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "You lead a small data team. You've found a data-quality problem in a pipeline owned by another team, and it makes your analysis unreliable. Their manager doesn't report to you and is overloaded. You've already sent two emails with no reply.",
+      "options": [
+        {
+          "text": "Escalate to their director, copying your own boss, so the issue is formally on record.",
+          "correct": false,
+          "feedback": "Escalation can work, but it spends goodwill and often triggers reactance. The overloaded manager will hear it as an accusation, and cooperation after a public escalation tends to be minimal and slow. It's an option for later, not a first move."
+        },
+        {
+          "text": "Send a third email in bold: 'This is critical. Please fix by Friday.'",
+          "correct": false,
+          "feedback": "Urgency on your side is not urgency on theirs. A third demand from someone with no authority reads as pressure, and people who feel pressured protect their time. The email repeats what the first two did: it states your need, not their interest."
+        },
+        {
+          "text": "Ask for fifteen minutes at their stand-up. Show how the bad data shows up in a number their team reports upward, propose a small fix you'll help write, and offer to credit them.",
+          "correct": true,
+          "feedback": "This follows Menenius: go to their ground, speak to what they care about (their numbers and reputation), and make the ask small with a real offer attached. When the problem is framed as theirs too, the conclusion feels like their idea, not your demand."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "The Roman Senate could not order the plebeian soldiers back. Menenius Agrippa walked into their camp and told them a story about a body whose limbs went on strike against the belly. The plebs returned to Rome.",
+      "question": "Why did a fable succeed where the Senate's authority could not?",
+      "options": [
+        {
+          "text": "The plebs were afraid of the Senate's army and the story gave them a face-saving way to give in.",
+          "correct": false,
+          "feedback": "In Livy's account the plebs were the army. They had walked out, and the Senate had no force to threaten them with. What the Senate lacked was a way to reach them, not a way to scare them."
+        },
+        {
+          "text": "He let them see their own situation in a story and reach the conclusion themselves, and he came as someone from their own origins who met them in their camp.",
+          "correct": true,
+          "feedback": "Credibility, location and method all mattered. A story avoids the reactance that an order triggers, because the listener finishes the thought. He was also believed, as Livy tells it, because he came from them. And the real terms (tribunes) came after, which is why the story could stick."
+        },
+        {
+          "text": "He offered them land and debt relief inside his speech, so they had a practical reason to return.",
+          "correct": false,
+          "feedback": "The speech was a fable, not an offer. In Livy, the concession of their own officials, the tribunes, came through negotiation afterwards. The fable opened the conversation. Without the later concession, it's likely the plebs would not have stayed."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "Without formal authority, the way to influence is to make the strongest, most logical case and wait for people to come around.",
+      "back": "A strong argument aimed at someone's position often triggers resistance, especially when it comes from a peer. People respond to what is in it for them: their fears, their credit, their workload. Stories help because listeners finish the thought themselves, and a conclusion we reach on our own feels like ours. Menenius didn't argue the case for the Senate. He told the plebs a story about a body, let them see Rome in it, and then a real concession sealed the deal. Logic opens a door only if the other person is willing to walk through it."
+    },
+    {
+      "type": "before-after",
+      "context": "You need another team to share its data with you.",
+      "scenarioA": {
+        "label": "The story and the offer",
+        "text": "'Last quarter we reported a number to leadership that turned out wrong because we couldn't see the source data. I'd like to make sure your team doesn't get blamed next time. Could I sit with you for fifteen minutes and set up a shared view? I'll do the setup work.'"
+      },
+      "scenarioB": {
+        "label": "The demand",
+        "text": "'Per leadership's priorities, I need access to your datasets by Friday. Please confirm receipt of this request.'"
+      },
+      "correctScenario": "A",
+      "explanation": "Scenario B borrows authority that isn't yours and invites a delay. Scenario A starts with a shared problem, names what the other team gains, makes the ask small, and takes on part of the work. It goes to their ground and speaks to their interest. Same request, but one version gives them a reason to say yes."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order Menenius Agrippa's approach, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Go to where they are, in their camp"
+        },
+        {
+          "id": "b",
+          "text": "Tell a story about a body whose parts turn on one another"
+        },
+        {
+          "id": "c",
+          "text": "Let them see the parallel to their own situation"
+        },
+        {
+          "id": "d",
+          "text": "Back it with a real concession so the agreement holds"
+        }
+      ],
+      "correctOrder": ["a", "b", "c", "d"]
+    }
+  ],
+  "principle": {
+    "text": "Authority lets us order a result. Without it, we move people by meeting them where they stand and letting them reach the conclusion themselves.",
+    "subtext": "Go to their ground, speak to their interest, and back the story with something real."
+  },
+  "reflection": "Think of someone whose cooperation you need but whose work you don't control. What do they actually care about this quarter? What story, offer or role would make your request look like it serves that?"
+}

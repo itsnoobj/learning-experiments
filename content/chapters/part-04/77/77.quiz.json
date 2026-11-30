@@ -1,0 +1,95 @@
+{
+  "chapterId": "77",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "Your company has just lost its largest client. In the team meeting, someone asks, 'Are we safe?' You honestly don't know: a replacement deal might close, or layoffs might follow. Eight people are watching your face.",
+      "options": [
+        {
+          "text": "'We'll be fine. I've seen worse than this.' People need calm, and a confident answer buys the team a few weeks of focus.",
+          "correct": false,
+          "feedback": "Calm bought with a guess comes due later. If the next news is bad, you've spent your credibility as well as the team's trust, and people learn to discount your reassurance. Sounding certain feels like leadership in the moment. It becomes a liability the day the forecast is wrong."
+        },
+        {
+          "text": "'I can't discuss anything until I know more.' You'd rather say nothing than say something wrong.",
+          "correct": false,
+          "feedback": "Silence is not neutral. A team that hears nothing assumes the worst and fills the gap with rumor, which spreads faster than your eventual update. Refusing to speak protects you from being wrong, but it leaves the team alone with the uncertainty."
+        },
+        {
+          "text": "'Here's what I know: we lost the client, and these two deals are in play. Here's what I don't know: whether cuts follow. I'm doing X this week, and I'll update you Thursday either way.'",
+          "correct": true,
+          "feedback": "This is Moses' move. You give the direction (what we're working on), the next step (X), and a date, and you're honest about the gap. People can tolerate not knowing the ending when they know what happens next and when they'll hear more. The Thursday update matters even if there's no news, because it shows the signal system works."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "In the wilderness, Moses' people complained about the lack of food and the lack of a plan. He could not tell them where the journey would end or how long any stop would last. Yet the camp kept moving, stopping, and moving again for forty years.",
+      "question": "Why did 'what do we do today?' hold the camp together when 'when do we arrive?' could not?",
+      "options": [
+        {
+          "text": "It turned an unanswerable question into an answerable one. People can live with an unknown ending when the direction stays fixed and the next step is clear.",
+          "correct": true,
+          "feedback": "Uncertainty is hardest to bear when it's total. Moses couldn't shrink the unknown, but he could shrink what people had to carry: pack or stay, move or rest, with the same direction every day. A leader who can't answer the big question honestly should answer the small one reliably."
+        },
+        {
+          "text": "Detailed timelines. People could see exactly when each stage would end, so they felt in control.",
+          "correct": false,
+          "feedback": "The story is the opposite. A stop might last two days or a year, and nobody knew in advance. What gave the camp stability wasn't a schedule but a reliable signal, a fixed destination, and a rule for what to do when the signal changed."
+        },
+        {
+          "text": "He had already seen the land and could describe it in convincing detail.",
+          "correct": false,
+          "feedback": "Moses sees the land only at the very end of his life, from a mountain, and does not enter it. He led for forty years on direction and signal, not on knowledge of the destination. That is the point: leading under uncertainty doesn't require having been there."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "A leader who admits they don't know loses the team's confidence. Good leaders always have a confident answer.",
+      "back": "Confidence in the direction and certainty about the route are different things. Leaders feel pressure to sound sure because people read certainty as competence (the confidence heuristic). But a forecast stated as fact has to be retracted when it fails, and that costs far more than saying 'I don't know yet' did. Wayfinders on the Hōkūleʻa never saw their destination for weeks, yet they were certain about where they were heading and honest about where they were. The credible leader says what is known, what isn't, and when the team will hear more."
+    },
+    {
+      "type": "before-after",
+      "context": "A team lead addresses her group about a reorganization. The details won't be announced for weeks, and she doesn't know how her own team will be affected.",
+      "scenarioA": {
+        "label": "The confident forecast",
+        "text": "'I'm sure this will work out well for us. The new structure will be announced in Q3, and I expect everyone's role to stay about the same. There's nothing to worry about.'"
+      },
+      "scenarioB": {
+        "label": "The honest direction",
+        "text": "'Here's what I know: a new structure is coming, and our goal is to protect this team's work. Here's what I don't know: how roles will change. I'm meeting leadership on Wednesday to push for answers, and I'll tell you Thursday what I learn, even if it's nothing.'"
+      },
+      "correctScenario": "B",
+      "explanation": "Scenario A trades a short-term calm for a long-term credibility problem: if roles change, she has to retract a promise she never had grounds to make. Scenario B states a fixed direction, separates known from unknown, names a next step, and commits to a date. It is less comforting in the moment and far more stable over time."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the steps for leading when there is no map, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Fix the direction in one sentence and keep it steady"
+        },
+        {
+          "id": "b",
+          "text": "Say what is known, what is guessed, and what will be learned by when"
+        },
+        {
+          "id": "c",
+          "text": "Take the next small, reversible step"
+        },
+        {
+          "id": "d",
+          "text": "Watch the agreed signal and adjust the heading, not the destination"
+        }
+      ],
+      "correctOrder": ["a", "b", "c", "d"]
+    }
+  ],
+  "principle": {
+    "text": "Hold the direction fixed and keep the route open. Be certain about where we're heading and honest about how we'll get there.",
+    "subtext": "People don't need a leader who knows the whole road. They need one who knows the next step, says what's unknown, and moves when the signal moves."
+  },
+  "reflection": "Think of a recent moment when people looked to you for an answer you didn't have. What did you say? What would you have said if you had been willing to name what you didn't know, and when you would know more?"
+}
