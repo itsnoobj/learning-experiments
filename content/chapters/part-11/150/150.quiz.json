@@ -11,9 +11,9 @@
           "feedback": "Waiting leaves the nods as they are. In the Westgate West housing study, friendships formed between people who kept ending up near each other. Contact has to be created before it can grow, and a short awkward phase is the usual price."
         },
         {
-          "text": "Pick one weekly class at a fixed hour, learn three names there, and decide after four visits whether it suits her.",
+          "text": "Pick one weekly class at a fixed hour, learn three names there, and only after four visits decide whether it suits her.",
           "correct": true,
-          "feedback": "Repetition in one place gives acquaintances a chance to turn into friends, as it did between neighbours at Westgate West. Names turn the faces she nods to into weak ties, and four visits is a fair trial that one awkward evening cannot ruin."
+          "feedback": "Repetition in one place gives acquaintances a chance to turn into friends, as it did between neighbours at Westgate West. Names turn the faces she nods to into weak ties. Four visits is an arbitrary number, but it gives one awkward evening less weight."
         },
         {
           "text": "Go to a different event every night for a month to meet as many people as possible, then keep the ones who click.",
@@ -35,7 +35,7 @@
         {
           "text": "Belonging depends on income, so the younger generation left the old ways because it wanted better pay and more freedom.",
           "correct": false,
-          "feedback": "Nothing in the Roseto record points to pay. The 1992 follow-up linked the rise in heart attack deaths to the erosion of close family and community ties, with no data on wages as the cause."
+          "feedback": "The researchers pointed to loosening family and community ties, not to pay. The 1992 follow-up linked the rise in heart attack deaths to the erosion of those ties."
         },
         {
           "text": "Belonging is kept up by shared habits, so when a new generation changed what it did, the shared structure slowly thinned.",
@@ -47,7 +47,7 @@
     {
       "type": "card-flip",
       "front": "I need to feel like I belong before I join anything.",
-      "back": "Belonging often follows contact. At Westgate West in 1950, next-door neighbours chose each other far more often than people living 88 feet apart. Walton and Cohen (2011) found that telling first-year students that worries about belonging are common and fade helped the students they studied, though the sample was small. Go first, pick one recurring place, and let the feeling catch up."
+      "back": "Belonging may follow contact. At Westgate West in 1950, next-door neighbours chose each other far more often than people living 88 feet apart. Walton and Cohen (2011) found that telling first-year students that worries about belonging are common and fade helped the students they studied, though the sample was small. Contact first, with one recurring place, gives the feeling something to build on."
     },
     {
       "type": "before-after",
@@ -69,19 +69,19 @@
       "items": [
         {
           "id": "a",
-          "text": "Researchers predict the advantage will fade as young Rosetans drop old ways (1963)"
+          "text": "After this first study, the researchers predict the advantage will fade as young Rosetans drop old ways"
         },
         {
           "id": "b",
-          "text": "A local doctor says he hardly ever sees heart attacks in patients under 50"
+          "text": "A local doctor remarks that heart disease seems rarer in Roseto than in nearby Bangor"
         },
         {
           "id": "c",
-          "text": "A review of death certificates finds Roseto's rate rose to Bangor's after 1965"
+          "text": "A review of death certificates finds Roseto's rate rose to Bangor's level between 1965 and 1974"
         },
         {
           "id": "d",
-          "text": "A study finds Roseto's death rate was under half that of four nearby towns (1955-61)"
+          "text": "Researchers find that Roseto's heart attack death rate in 1955-61 was under half that of four nearby towns"
         }
       ],
       "correctOrder": ["b", "d", "a", "c"]

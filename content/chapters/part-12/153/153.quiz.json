@@ -8,7 +8,7 @@
         {
           "text": "Resolve to try harder every evening and rely on remembering how bad it will feel to miss the end-of-month deadline.",
           "correct": false,
-          "feedback": "This leaves the situation as it was and asks tomorrow's tired self to be stronger. Pronin and colleagues found that people treat future selves like other people, so a plan like this may underrate how that self will feel."
+          "feedback": "This leaves the evening as it was and asks tomorrow's tired self to be stronger. The commitment studies in the chapter worked by changing the setting or adding a cost, not by asking for more resolve."
         },
         {
           "text": "Leave her phone in another room each evening, tell her supervisor the date, and set a Friday check-in with a peer.",
@@ -24,30 +24,30 @@
     },
     {
       "type": "spot-the-force",
-      "situation": "Hugo had missed one delivery date by more than a year. His publisher then set a new date with a financial penalty. In his wife's account, Hugo bought ink and a large grey knitted garment and locked his clothes away.",
+      "situation": "Hugo had let a delivery date pass by more than a year. His publisher then set a new date with a financial penalty. In his wife's account, Hugo bought ink and a large grey knitted garment and locked his clothes away.",
       "question": "What made the plan work, as far as the sources show?",
       "options": [
         {
-          "text": "Fear of a penalty, together with a change that made going out costly, so the escape was blocked.",
+          "text": "Fear of a penalty, plus a change that made going out costly, so the escape was blocked.",
           "correct": true,
           "feedback": "The penalty of a thousand francs a week supplied the fear and the incentive, and the locked clothes, if the account is true, removed the easy exit. Adèle's text is the only source for the clothes."
         },
         {
-          "text": "He felt a burst of inspiration after the July Revolution and no longer needed any outside pressure.",
+          "text": "He felt a burst of inspiration after the July Revolution and no longer needed any outside pressure at all.",
           "correct": false,
-          "feedback": "The sources point the other way. Universalis says he shut himself in when threatened with financial action, and Adèle writes that he was very sad at first. The mood came later, after the first chapters."
+          "feedback": "The sources point the other way. The new agreement came first, and Adèle writes that Hugo was very sad at first and that the sadness left only after the first chapters. Inspiration, if any, came after the pressure."
         },
         {
           "text": "Ego and status: he wanted to prove that he could outwork the other writers of his generation.",
           "correct": false,
-          "feedback": "Nothing in the account says that he was competing with other writers. It describes a man who had ignored a contract for nearly two years and then arranged his room and his clothes so that he could not avoid it."
+          "feedback": "Nothing in the account says that he was competing with other writers. It describes a man who had let a delivery date pass and then arranged his room and his clothes so that he could not avoid the work."
         }
       ]
     },
     {
       "type": "card-flip",
       "front": "I'll make myself do it when the time comes.",
-      "back": "The person who decides and the person who acts are not the same in practice. Pronin, Olivola and Kennedy (2008) found that people decide for future selves much as they decide for other people. Hugo's publisher set a penalty, and in his wife's account he locked away his clothes. Demosthenes, by tradition, shaved half his head. Each changed what the later self would face. Change the situation now, while you are calm."
+      "back": "The person who decides and the person who acts may not be the same in practice. Pronin, Olivola and Kennedy (2008) found that people decide for future selves much as they decide for other people. Hugo's publisher set a penalty, and in his wife's account he locked away his clothes. Demosthenes, by tradition, shaved half his head. Each changed what the later self would face. Change the situation now, while you are calm."
     },
     {
       "type": "before-after",
@@ -61,7 +61,7 @@
         "text": "The second tells herself that she will write after dinner, keeps her phone on the desk, and tells no one the date. In month three she asks for an extension."
       },
       "correctScenario": "A",
-      "explanation": "The first writer changes what her future self will face: the likeliest escape is out of reach and someone is waiting for the work. The second writer relies on the decision she made in a calm moment, which is the plan that failed Hugo before 1830."
+      "explanation": "The first writer changes what her future self will face: the likeliest escape is out of reach and someone is waiting for the work. The second writer relies on the decision she made in a calm moment, which resembles Hugo's first contract, whose April 1829 date passed with nothing written."
     },
     {
       "type": "drag-match",

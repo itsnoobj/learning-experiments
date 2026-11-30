@@ -24,23 +24,23 @@
     },
     {
       "type": "spot-the-force",
-      "situation": "Trollope paid an old groom £5 a year extra to bring coffee at the same time every morning, and the groom was never once late. He also kept a diary ruled by the week in which he entered the pages written each day.",
+      "situation": "Trollope paid an old groom £5 a year extra to bring coffee at the same time every morning, and the groom was never once late. He also kept a diary divided into weeks in which he entered the pages written each day.",
       "question": "What did the groom and the diary do for his habit?",
       "options": [
         {
-          "text": "They supplied motivation, because being watched by a servant made him want to write more pages every day.",
+          "text": "They supplied motivation, because being watched by a servant made him want to write more pages every day than he otherwise would.",
           "correct": false,
           "feedback": "Trollope never says that he wanted to write more. He says that he made himself write, and that the diary stared back at him on idle days. Neither device depends on enthusiasm."
         },
         {
-          "text": "They paid him for pages, so that each page earned something and the writing soon paid for itself in full measure.",
-          "correct": false,
-          "feedback": "He paid the groom, and the diary was free. The pay for his books came from publishers and, by the end of 1857, had amounted to £55 in ten years. The devices were for the start of the day and the count."
+          "text": "They made the start hard to skip and idle days visible, so the habit did not depend on his mood.",
+          "correct": true,
+          "feedback": "The groom was an outside cue and a small cost, and the diary was a record that exposed idle days. Charness and Gneezy found that paying people to attend a gym for a month raised later attendance for those who had not gone regularly, which is a related idea."
         },
         {
-          "text": "They made the start hard to skip and the lapses visible, so the habit did not depend on his mood that day.",
-          "correct": true,
-          "feedback": "The groom was an outside cue and cost, and the diary was a record that exposed idle days. Charness and Gneezy found that paying people to attend a gym for a month raised later attendance for students who had not gone regularly, which is a related idea."
+          "text": "They rewarded each page as he finished it, so writing became pleasant and the habit automatic within weeks.",
+          "correct": false,
+          "feedback": "Neither device rewarded pages. He paid the groom, and the diary was a record that demanded more work after an idle day. Trollope also does not claim that the habit became effortless, and he wrote that a week with too few pages was a blister to his eye."
         }
       ]
     },
@@ -65,7 +65,7 @@
     },
     {
       "type": "drag-match",
-      "instruction": "Order these items by date, from earliest to latest, to see how the 21-day claim met the evidence:",
+      "instruction": "Order these items by date, from earliest to latest, to follow how the 21-day claim met the evidence:",
       "items": [
         {
           "id": "a",
@@ -81,7 +81,7 @@
         },
         {
           "id": "d",
-          "text": "Trollope's Autobiography records a routine of 250 words every quarter of an hour"
+          "text": "Trollope's Autobiography, published in 1883, records a routine of 250 words every quarter of an hour"
         }
       ],
       "correctOrder": ["d", "b", "a", "c"]
