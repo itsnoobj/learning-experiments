@@ -33,12 +33,12 @@
           "feedback": "Status and ego raise the price of help. The higher you stand, the more it can seem to say about you. Fisher and colleagues describe aid as a possible threat to self-esteem, strongest where the skill matters most to us. The sources do not say how Owens felt."
         },
         {
-          "text": "A shortage of time: with only one attempt left, he could not afford to stop and listen to anyone, whoever it was.",
+          "text": "A shortage of time: with only one attempt left, he could not afford to stop and listen to anyone, whoever it was or however sensible the advice.",
           "correct": false,
           "feedback": "Time pressure is real, but it makes help more valuable, not less. A jumper with a single attempt left has the most to gain from a quick adjustment to the takeoff mark."
         },
         {
-          "text": "A lack of skill: he had never learned to judge his own run-up and could not tell whether any advice was sound.",
+          "text": "A lack of skill: he had never learned to judge his own run-up and could not tell whether any advice from a stranger was sound.",
           "correct": false,
           "feedback": "He held the world record in the event, so lack of skill does not explain why help would feel costly. Status does."
         }
