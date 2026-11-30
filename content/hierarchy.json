@@ -299,7 +299,16 @@
       "worldName": "The Horizon",
       "landscape": "road",
       "accent": "#DAA520",
-      "regions": []
+      "regions": [
+        {
+          "id": "A",
+          "title": "Crossroads",
+          "description": "Staying or leaving, ambition and contentment, legacy and the people who matter.",
+          "emoji": "🧭",
+          "terrain": "crossroads",
+          "missions": ["122", "123", "124", "125"]
+        }
+      ]
     }
   ]
 }
