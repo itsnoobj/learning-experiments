@@ -304,6 +304,10 @@ export function WorldLandscape({ worlds }: WorldLandscapeProps) {
     pos: POSITIONS[index] ?? serpentinePosition(index),
   }));
 
+  // Grow the canvas for worlds beyond the curated positions so none is clipped
+  // (the last world's name, tagline and count sit up to ~70px below its point).
+  const height = Math.max(1300, Math.max(...placed.map(({ pos }) => pos.y)) + 100);
+
   return (
     <div
       style={{
@@ -314,13 +318,13 @@ export function WorldLandscape({ worlds }: WorldLandscapeProps) {
     >
       <style>{`@keyframes zone-pulse { 0%, 100% { opacity: 0.6; } 50% { opacity: 0.3; } }`}</style>
       <svg
-        viewBox="0 0 500 1300"
+        viewBox={`0 0 500 ${height}`}
         preserveAspectRatio="xMidYMid meet"
         style={{ width: '100%', height: 'auto', display: 'block' }}
         role="img"
         aria-label="World map — choose a world to explore"
       >
-        <rect x={0} y={0} width={500} height={1300} fill="#16140f" rx={16} />
+        <rect x={0} y={0} width={500} height={height} fill="#16140f" rx={16} />
 
         {/* Squiggly trails between adjacent worlds. */}
         {placed.slice(0, -1).map(({ pos }, i) => {
