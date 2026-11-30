@@ -1,0 +1,95 @@
+{
+  "chapterId": "66",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "Your team just finished a one-hour kickoff. Everyone said they were aligned on 'making checkout faster.' You suspect the phrase means three different things to three people: page load time to engineering, fewer steps to design, and quicker payouts to merchants to finance. The meeting is over and people are already leaving.",
+      "options": [
+        {
+          "text": "Let it go. Nobody objected, and reopening a topic everyone just agreed on will burn the goodwill from a smooth meeting.",
+          "correct": false,
+          "feedback": "The smoothness is the warning sign. In the elephant story, every group agreed with the sentence 'this is an elephant,' and the disagreement only appeared when someone asked what an elephant was like. Silence after a vague phrase often means nobody has been asked a question yet, not that everyone sees the same thing."
+        },
+        {
+          "text": "Send a detailed recap that spells out the goal as you understand it, and ask people to reply only if they disagree.",
+          "correct": false,
+          "feedback": "A recap transmits your picture, and replies only come from people who already know their picture differs from yours. The person holding the trunk and the person holding the tail will both read 'elephant' as confirming what they touched. Checking requires each person to produce their own version, not react to yours."
+        },
+        {
+          "text": "Ask everyone to write one sentence on what 'faster checkout' will look like when it ships, then read them aloud before anyone leaves.",
+          "correct": true,
+          "feedback": "This is the king's question: what is it actually like? It surfaces three pictures in two minutes while the cost of correcting them is still near zero. Writing before talking matters too, because it stops the first confident answer from becoming everyone else's answer."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "Three groups all signed up for 'customer first.' Engineering delayed a launch to fix bugs, design held it for another round of polish, and sales promised the original date to a major customer. Each group believes it honored the agreement, and each is irritated with the others.",
+      "question": "What best explains why three groups acting in good faith produced three conflicting results?",
+      "options": [
+        {
+          "text": "Two of the groups were quietly protecting their own budgets and used the slogan as cover.",
+          "correct": false,
+          "feedback": "Bad faith is the tempting explanation because it gives us someone to blame. But the pattern appears even when everyone is sincere. Nobody in the elephant story was lying either, and each report was accurate about the part they touched."
+        },
+        {
+          "text": "Each group read the shared phrase through its own incentives and measure of success, so 'customer first' became a different job for each of them.",
+          "correct": true,
+          "feedback": "A slogan has no meaning until someone applies it, and people apply it using what they are paid on and what they already do. Quality, polish, and a kept promise are all honest readings of 'customer first.' Different incentives turn one sentence into three different pictures."
+        },
+        {
+          "text": "The goal was too broad. With a narrower goal, the groups would have read it the same way.",
+          "correct": false,
+          "feedback": "Narrowing helps a little, but it does not solve the problem. 'Faster checkout' is narrow and still splits three ways. What closes the gap is making each person's picture visible and checking it against the others, not shrinking the sentence."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "If everyone in the room agrees, the team is aligned.",
+      "back": "Agreement on a phrase is not alignment on its meaning. In Elizabeth Newton's 1990 tapping study, people tapped out well-known songs and predicted listeners would name about 50 percent of them. Listeners named 3 of 120, or 2.5 percent. The tapper hears the whole song, so they cannot imagine hearing only knocking. A goal statement works the same way: the person who wrote it hears the full picture, and everyone else hears words. Alignment shows up only when each person describes the picture in their own words, and the descriptions match."
+    },
+    {
+      "type": "before-after",
+      "context": "Two ways to end a project kickoff. The goal is the same in both. The difference is what happens in the last five minutes.",
+      "scenarioA": {
+        "label": "Check the pictures",
+        "text": "The lead asks everyone to write one sentence on what will be true when the project is done. The sentences are read aloud. Engineering wrote 'page loads in under two seconds,' design wrote 'checkout takes three steps,' and finance wrote 'merchants are paid next day.' The team spends ten minutes deciding which one comes first and what each team will give up. They repeat the exercise at the one-third point."
+      },
+      "scenarioB": {
+        "label": "Confirm the agreement",
+        "text": "The lead summarizes the goal, asks 'Are we all aligned?' and gets nods. The meeting ends early and everyone feels good. Three weeks later, design delivers a three-step flow that loads slowly, engineering delivers a fast flow with seven steps, and finance learns that payouts were never scoped."
+      },
+      "correctScenario": "A",
+      "explanation": "The second version feels better in the room and costs far more later. The first version spends ten uncomfortable minutes up front to find the mismatch while it is still just words on paper. Alignment is not a state the team reaches in the meeting. It is a check repeated as the work moves."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order how a false alignment plays out, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Everyone agrees to a shared phrase in the meeting"
+        },
+        {
+          "id": "b",
+          "text": "Each person reads the phrase through their own role and metrics"
+        },
+        {
+          "id": "c",
+          "text": "Teams work in parallel and each team's output looks like progress"
+        },
+        {
+          "id": "d",
+          "text": "The pieces meet at integration, and the mismatch appears"
+        }
+      ],
+      "correctOrder": ["a", "b", "c", "d"]
+    }
+  ],
+  "principle": {
+    "text": "Alignment is not agreement on a word. It is the same picture in every head, and pictures drift as soon as people return to their own part of the elephant.",
+    "subtext": "Agreement is cheap and happens in the meeting. Alignment shows up weeks later, when everyone builds what they pictured."
+  },
+  "reflection": "Think of a project where everyone agreed at the start and was surprised at the end. What was the phrase everyone nodded at, and what did you each picture when you heard it? What question would have exposed the difference on day one?"
+}

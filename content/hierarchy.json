@@ -133,7 +133,16 @@
       "worldName": "The Campfire",
       "landscape": "campsite",
       "accent": "#E67E22",
-      "regions": []
+      "regions": [
+        {
+          "id": "A",
+          "title": "Alignment & Ownership",
+          "description": "Why agreement fades and problems go unowned. Getting a team to pull the same way.",
+          "emoji": "🔥",
+          "terrain": "camp-circle",
+          "missions": ["66", "67", "68", "69"]
+        }
+      ]
     },
     {
       "id": 4,

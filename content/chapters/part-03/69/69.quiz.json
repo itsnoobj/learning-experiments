@@ -1,0 +1,95 @@
+{
+  "chapterId": "69",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "Your best engineer closes twice as many tickets as anyone else and is rated top of the team. Lately the team's total output has been flat. Reviews of the engineer's work take longer, the juniors have stopped asking questions in the channel, and two people have started routing their work around them. At the next review, the engineer's numbers will look excellent again.",
+      "options": [
+        {
+          "text": "Give the engineer a bigger share of the hard problems. Their output is the best on the team, so concentrating work with them is the quickest way to raise the total.",
+          "correct": false,
+          "feedback": "This is the 100-point game applied to the team. More work flows to the star, and the rest of the team gets fewer chances to grow. Flat team output next to a rising individual number is a sign that the star's work is replacing others' work, not adding to it."
+        },
+        {
+          "text": "Reduce the star's ratings so the numbers match the flat team result, as a signal that individual output is not what you value.",
+          "correct": false,
+          "feedback": "This punishes the number without changing what produces it. The star will likely read the signal as unfair, and the structure that rewards individual output remains. The 1967 76ers show a better fix: Chamberlain was asked to do something different with his talent, not to have less of it."
+        },
+        {
+          "text": "Add 'how others' work improved' to the engineer's role and review, and give two other people the next visible problem with the engineer as a resource.",
+          "correct": true,
+          "feedback": "This changes what the number includes, which is the lever that matters. The star's contribution is measured by what happens to everyone else's work, and the visible problems are shared. Expect the first attempt to be slower. The comparison to make is the second and third."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "In 2014, researchers studying professional basketball and soccer found that adding talent improved team results up to a point, and beyond that point results got worse. In basketball, the decline was explained by weaker coordination. In baseball, where players act more independently, the effect did not appear.",
+      "question": "What is the force behind the decline when teams add more and more high performers?",
+      "options": [
+        {
+          "text": "Top performers become complacent once they are surrounded by other strong players.",
+          "correct": false,
+          "feedback": "Complacency is an individual explanation, and the finding does not depend on it. The effect shows up where players depend on each other and not in baseball, which suggests the cause lies in how the team coordinates, not in how hard each player tries."
+        },
+        {
+          "text": "Status. When many high-status people must depend on one another, rank competition crowds out coordination.",
+          "correct": true,
+          "feedback": "The effect appeared only in interdependent sports, and coordination mediated it in basketball. When people who are used to being the best must hand the ball to someone else, rank and credit become live questions. In baseball, where players mostly act alone, rank does not interfere with the work."
+        },
+        {
+          "text": "Salaries. More talented players are paid more, and the payroll limits the rest of the roster.",
+          "correct": false,
+          "feedback": "Payroll is a real constraint in sports, but the study looked at talent, not cost, and found a drop in performance tied to coordination. The pattern also does not explain why baseball stayed unaffected. The mechanism that fits the pattern is status among interdependent players."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "A team with the best individual performer will outperform a team without one.",
+      "back": "Not necessarily. In 1962, Wilt Chamberlain averaged 50.4 points a game and scored 100 in a single night. His Warriors lost the Eastern finals in seven games to Boston, who were built around Bill Russell, a defender and rebounder with a much smaller scoring line. Boston won 11 titles in 13 seasons between 1956 and 1969. The point is not that stars are bad. Chamberlain himself led the 1967 76ers past Boston after scoring less and passing more. A team's results come from how its strengths fit together, and the best individual number can come at the team's expense when the structure rewards it."
+    },
+    {
+      "type": "before-after",
+      "context": "Two ways to review the star performer at a mid-year check-in. The star's individual numbers are the best on the team in both.",
+      "scenarioA": {
+        "label": "The scoreboard",
+        "text": "The review covers tickets closed, deals won, and features shipped. The star is rated top of the team and gets the next two big projects. Juniors hear that the star's output is the model. The team's total output is not discussed, because it is a shared number."
+      },
+      "scenarioB": {
+        "label": "The team result",
+        "text": "The review puts the team's results next to individual numbers and adds one question: who got better because of this person? The star's role now includes mentoring and review quality. Two others lead the next visible projects, with the star as a resource. The star's own count drops for a quarter."
+      },
+      "correctScenario": "B",
+      "explanation": "In the scoreboard review, what is visible is what gets maximized, so the star keeps optimizing a number that the team pays for. The second review changes what counts. A star's own count may dip while the team's total rises, which is what the 1967 76ers looked like: fewer points for Chamberlain and a title for the team."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the sequence of how a team organizes itself around one star's number, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Individual output is the most visible measure, so it is the one rewarded"
+        },
+        {
+          "id": "b",
+          "text": "The star optimizes the visible number and the team routes the ball to them"
+        },
+        {
+          "id": "c",
+          "text": "Credit concentrates on the star, and others have less reason to stretch for shared goals"
+        },
+        {
+          "id": "d",
+          "text": "The star's stats rise while the team's results stay flat"
+        }
+      ],
+      "correctOrder": ["a", "b", "c", "d"]
+    }
+  ],
+  "principle": {
+    "text": "A team's results come from how its strengths fit together, not from the best strength in the room. The measure of a star in a team is what happens to everyone else's work.",
+    "subtext": "A top performer who maximizes their own output can lower the team's. One who maximizes the team's often looks worse on paper."
+  },
+  "reflection": "Who is the strongest performer you work with, and what happened to everyone else's work around them this quarter? If you are that person, what is one thing you could do this week that would make someone else's next step easier?"
+}
