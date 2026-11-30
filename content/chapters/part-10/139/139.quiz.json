@@ -1,0 +1,95 @@
+{
+  "chapterId": "139",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "Imani is leaving the company after eighteen years as head of operations. Her successor starts on Monday. She is asked what she will do on handover day.",
+      "options": [
+        {
+          "text": "Leave quietly, with no handover, so that the successor has a clean start.",
+          "correct": false,
+          "feedback": "A clean break sounds generous, and it leaves the successor without what the role needs. A handover has two parts: what the successor must know, and what the leaver will no longer decide. Washington's resignation was a planned act with words and an object."
+        },
+        {
+          "text": "Stay on as an informal adviser to every decision for a year, since people trust her.",
+          "correct": false,
+          "feedback": "This is the Qianlong pattern. The title changes and the authority stays, so the successor holds the role in name only. If she stays reachable, it should be through a narrow channel with an end date."
+        },
+        {
+          "text": "Hand over signing authority and access in a short meeting with the successor and her boss, say which decisions are no longer hers, and offer thirty days of questions.",
+          "correct": true,
+          "feedback": "She marks the end with a date and a visible act, and she states what she will no longer decide. The thirty-day window is narrow and has an end, so it supports the successor without keeping the role alive."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "The Qianlong Emperor announced that he would step down after 60 years, took the title Emperor Emeritus, and, according to Britannica, kept real power until his death in 1799.",
+      "question": "What pattern does this show?",
+      "options": [
+        {
+          "text": "A leader who gives up the role completely and stays out of the way.",
+          "correct": false,
+          "feedback": "That describes the opposite case. Qianlong kept the ability to decide, and his son's role was largely ceremonial."
+        },
+        {
+          "text": "A handover of the title without the authority, which lets the old role-holder keep an answer to the question of who he is.",
+          "correct": true,
+          "feedback": "Identity and ego are both at work. The title can be given up in public while the authority stays, and nobody has to admit that the role has not ended."
+        },
+        {
+          "text": "A handover that failed because the successor refused the job.",
+          "correct": false,
+          "feedback": "Jiaqing took the throne. The problem was that the decisions stayed with his father."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "If I give up this role, I will stop mattering.",
+      "back": "A role is one answer to the question of who you are, and it can feel like the only one. Helen Rose Fuchs Ebaugh studied people leaving roles that had defined them, and she described the exit as a process with stages. Washington gave up authority over the army on a fixed date, in public. James McHenry wrote that his hand shook and his voice faltered, so letting go cost him something visible, and he still did it."
+    },
+    {
+      "type": "before-after",
+      "context": "Two founders each announce that they are stepping down.",
+      "scenarioA": {
+        "label": "Title only",
+        "text": "The first announces her exit but keeps approving every hire and every budget through a private channel with the new CEO."
+      },
+      "scenarioB": {
+        "label": "Authority too",
+        "text": "The second names a date, hands over signing authority, tells the team which decisions now belong to the new CEO, and agrees to answer questions for thirty days."
+      },
+      "correctScenario": "B",
+      "explanation": "The second founder hands over the authority and says so in public, and her access to the new CEO is narrow and has an end date. The first has changed the title, which is the Qianlong pattern, and the new CEO cannot lead."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the steps for letting go of a role, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Hand over the authority in a visible act"
+        },
+        {
+          "id": "b",
+          "text": "Check after three months whether you still talk as though you hold the role"
+        },
+        {
+          "id": "c",
+          "text": "List the decisions and people that the role involves"
+        },
+        {
+          "id": "d",
+          "text": "Set a date and tell your successor"
+        }
+      ],
+      "correctOrder": ["c", "d", "a", "b"]
+    }
+  ],
+  "principle": {
+    "text": "A role ends when its authority has been handed over, not when its title has.",
+    "subtext": "Mark the end with a date and a visible act."
+  },
+  "reflection": "Which decisions do you still make, or still want to make, in a role that is supposed to be over? What is one visible act that would hand them over?"
+}

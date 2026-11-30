@@ -1,0 +1,95 @@
+{
+  "chapterId": "140",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "Since a colleague's funeral, Dana has woken at night thinking about her own death. She wants to do something with the thought, and not only push it away.",
+      "options": [
+        {
+          "text": "Write down which specific fear is present, such as the ending, pain, leaving people or unfinished work, and note one thing within her control for each.",
+          "correct": true,
+          "feedback": "Naming the fear makes it specific, and a specific fear can sometimes be answered with a letter, a conversation or a plan. Sacks did not remove his fear either. He wrote that he could not pretend to be without it, and he listed what he wanted to do with the time."
+        },
+        {
+          "text": "Tell herself not to think about it, since it cannot be changed.",
+          "correct": false,
+          "feedback": "Pushing the thought away is the usual response, and it leaves the fear unnamed. The thought comes back, and nothing she cared about gets said or finished."
+        },
+        {
+          "text": "Wait until the fear is gone before she looks at the subject again.",
+          "correct": false,
+          "feedback": "Sacks's essay shows the order the other way round. He looked at it with fear still present, and he wrote that his predominant feeling was gratitude. Waiting for the fear to leave first can mean never looking."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "In \"My Own Life\" (New York Times, 19 February 2015), Oliver Sacks wrote: \"I cannot pretend I am without fear. But my predominant feeling is one of gratitude.\"",
+      "question": "What does this sentence show about how he faced his death?",
+      "options": [
+        {
+          "text": "He had no fear, and the sentence is a polite way of saying so.",
+          "correct": false,
+          "feedback": "He says the opposite. He names the fear plainly, and he does not claim that it is absent."
+        },
+        {
+          "text": "Fear and gratitude were present together, and he did not wait for one to end before acting on the other.",
+          "correct": true,
+          "feedback": "The sentence holds both. He named the fear and then said what dominated, and the same essay lists what he would do with his time."
+        },
+        {
+          "text": "He hid his fear from his readers to protect them.",
+          "correct": false,
+          "feedback": "He disclosed it in a national newspaper. The essay is notable because it says what the fear is, in plain words."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "Before I can think about death calmly, I have to stop being afraid of it.",
+      "back": "Sacks wrote that he could not pretend to be without fear, and in the same essay that his predominant feeling was gratitude. He did not wait for the fear to end, and he used the time to focus on friends, work and farewells. Research on death awareness is mixed: terror management theory is contested, and one of its central findings failed to replicate in Many Labs 4. A narrower point survives: naming which fear is present makes it easier to ask what can be done about it."
+    },
+    {
+      "type": "before-after",
+      "context": "Two people have each had news that put their own death in front of them.",
+      "scenarioA": {
+        "label": "Fill every evening",
+        "text": "The first fills every evening with activity so that the subject does not come up. The conversations he meant to have are still not had a year later."
+      },
+      "scenarioB": {
+        "label": "Name it and act",
+        "text": "The second writes down what she fears, makes a short list of people to speak to and one piece of work to finish, and begins with the first name on the list."
+      },
+      "correctScenario": "B",
+      "explanation": "The second person names the fear and turns it into actions that are within her control. The first avoids the subject, which leaves the fear unnamed and the conversations unsaid. Neither approach removes the fear, and the second one changes what the fear is attached to."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the steps for looking at the subject, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Take the first action on the list"
+        },
+        {
+          "id": "b",
+          "text": "Name the specific fear"
+        },
+        {
+          "id": "c",
+          "text": "Write one thing within your control for each fear"
+        },
+        {
+          "id": "d",
+          "text": "Decide who you will speak to first"
+        }
+      ],
+      "correctOrder": ["b", "c", "d", "a"]
+    }
+  ],
+  "principle": {
+    "text": "Looking at death does not remove fear. It can change what the fear attaches to.",
+    "subtext": "Name the fear first, then decide how to spend the time."
+  },
+  "reflection": "Which specific fear comes up when you think about your own death? Is there one person you would want to speak to, or one piece of work you would want to finish, while you can?"
+}

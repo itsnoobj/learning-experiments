@@ -1,0 +1,95 @@
+{
+  "chapterId": "141",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "Nadia has just sold her company for more than she expects to spend in her lifetime. She wants to give some of it away, and she is embarrassed to notice that she also wants people to know. A friend offers three approaches.",
+      "options": [
+        {
+          "text": "Wait until retirement, then set up a foundation with her name on it.",
+          "correct": false,
+          "feedback": "This leaves the decision for later, which is where giving tends to stay, and it never examines why she wants her name on it. Feeney's rule was to give while living so that he could see what the money did."
+        },
+        {
+          "text": "Decide what the gift is for and who gets the credit, make a modest first gift this year, and review it with the recipient after twelve months.",
+          "correct": true,
+          "feedback": "She treats credit as a choice she can make on purpose, and she starts small so that she learns from the result. Atlantic's own published lessons recommend a series of small bets before big ones."
+        },
+        {
+          "text": "Give everything anonymously and at once, so that ego cannot be involved.",
+          "correct": false,
+          "feedback": "Anonymity is one tool, and it does not make the giving wiser. A single large gift with no review teaches her nothing about whether it worked. Feeney's anonymity did not mean that Atlantic gave without learning."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "Feeney's Atlantic required recipients not to reveal where the money came from. A president of Atlantic later told the New York Times that secrecy also helped raise more money, because another donor might give for the naming rights.",
+      "question": "What does this show about credit?",
+      "options": [
+        {
+          "text": "Anonymity removes ego from giving.",
+          "correct": false,
+          "feedback": "It does not. Choosing to be anonymous is itself a choice about identity and image, and it can be made for good reasons or poor ones."
+        },
+        {
+          "text": "Secrecy was only a matter of modesty and had no other purpose.",
+          "correct": false,
+          "feedback": "According to Atlantic's own president, it also had a practical purpose: leaving naming rights available to other donors."
+        },
+        {
+          "text": "Credit can be a tool as well as a reward, because it can bring in other gifts.",
+          "correct": true,
+          "feedback": "Wanting recognition is ordinary, and what matters is what the credit is used for. Feeney used anonymity to keep naming rights open, and in 1997 he used publicity to promote giving while living."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "Giving anonymously is always the purest way to give.",
+      "back": "Feeney was anonymous from 1984 until January 1997, and then Atlantic spoke openly about giving while living, because it wanted to encourage others. Experiments by Ariely, Bracha and Meier found that image motivation drives prosocial behavior, so wanting credit is ordinary. The question to ask is what you want the gift to do: help the work, show others a way to give, or tell people who you are."
+    },
+    {
+      "type": "before-after",
+      "context": "Two people with large savings each plan to give much of it away.",
+      "scenarioA": {
+        "label": "Later",
+        "text": "The first plans a large bequest, and in the meantime gives nothing, to be safe."
+      },
+      "scenarioB": {
+        "label": "Now, and in stages",
+        "text": "The second gives a modest amount now to see what it does, and plans larger gifts over ten years while she is alive to review them."
+      },
+      "correctScenario": "B",
+      "explanation": "The second person can see what the money does and adjust, which is Feeney's argument for giving while living. The first has no feedback, and a bequest is easy to postpone and hard to correct."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the steps for a first year of giving, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Review the gift with the recipient after twelve months"
+        },
+        {
+          "id": "b",
+          "text": "Decide on credit: public, anonymous or known to the recipient only"
+        },
+        {
+          "id": "c",
+          "text": "Make a modest first gift"
+        },
+        {
+          "id": "d",
+          "text": "Choose a cause where you could see a result"
+        }
+      ],
+      "correctOrder": ["d", "b", "c", "a"]
+    }
+  ],
+  "principle": {
+    "text": "Give while you are alive, so that you can see what the gift does.",
+    "subtext": "Decide in advance who gets the credit, because anonymity and publicity are both choices."
+  },
+  "reflection": "If a gift of yours were public, would you give differently? If it were secret, would you? What does your answer say about what you want the gift to do?"
+}
