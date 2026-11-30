@@ -6,17 +6,17 @@
       "situation": "Dev has taught for ten years and is moving into school leadership. Old friends say that he is becoming \"management\". He is changing how he dresses, how he speaks in meetings and how he spends his days, and he worries that they are right.",
       "options": [
         {
-          "text": "Turn down the role, since any big change will make him someone else.",
+          "text": "Turn down the role and stay in the classroom, since any big change in how he works and dresses will make him someone else.",
           "correct": false,
           "feedback": "Everyone changes, and the ship in Plutarch's story survived many new planks. Refusing change is not a way to protect a self. It only changes which parts wear out first."
         },
         {
-          "text": "Change everything at once, since the old self was holding him back.",
+          "text": "Change everything at once, the dress, the voice and the daily habits, since the old self was holding him back and the job needs a new one.",
           "correct": false,
           "feedback": "Changing all the planks together leaves nothing to compare against and no one who recognizes him. The Athenians replaced timbers one at a time, and the ship kept sailing."
         },
         {
-          "text": "Write the commitments he will keep, such as being honest with parents and being in classrooms every week, change the rest one thing at a time, and ask old friends what they see.",
+          "text": "List what he will keep, like honesty with parents and weekly classroom time, change the rest slowly, and ask friends what they see.",
           "correct": true,
           "feedback": "He separates the vow from the planks. The commitments stay fixed, the habits and style can change, and the friends' view gives him a check from outside."
         }

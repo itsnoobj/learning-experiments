@@ -6,17 +6,17 @@
       "situation": "Maya has wanted to leave her job and open a bakery for two years. She has saved four months of expenses and has worked weekends at a friend's bakery for a year. A landlord has offered her a lease. Her father says to wait until she is certain, and a friend says to quit tomorrow because there is never a perfect time.",
       "options": [
         {
-          "text": "Quit tomorrow. The friend is right that waiting is a way of never starting.",
+          "text": "Quit tomorrow, take the lease and use her savings to cover the first months. The friend is right that waiting is a way of never starting.",
           "correct": false,
           "feedback": "Preparation is not a reason to wait forever, and quitting on the spot skips the checks that make a leap survivable. Amundsen spent years on his skills and equipment, and he still told his crew at a port where each man could decline. A deadline with no worst-case plan is a gamble."
         },
         {
-          "text": "Write the worst realistic outcome, name the one gap to close (more savings), set the sign that will tell her the time has come, run a small trial, and tell her family before she quits.",
+          "text": "Name the worst realistic outcome and the one gap to close (more savings), set her trigger, run a small trial, tell her family first.",
           "correct": true,
           "feedback": "She treats the leap as a risk to shrink, as Amundsen did with dogs, skis and depots, and she names her own trigger the way he named the Cook and Peary claims. She also tells the people who matter before she commits."
         },
         {
-          "text": "Wait until she no longer feels afraid, because fear means she is not ready.",
+          "text": "Wait another year or two until the fear fades, as her father says, because fear means she is not ready.",
           "correct": false,
           "feedback": "Fear does not respond to preparation the way the real risk does. Amundsen's dogs and clothing made the journey safer, but the pole was still dangerous. Waiting for the feeling to go can run out the clock without changing the odds."
         }
@@ -28,17 +28,17 @@
       "question": "What does this suggest about timing a big risk?",
       "options": [
         {
-          "text": "He acted on a hunch and ignored the evidence in front of him.",
+          "text": "He acted on a hunch and ignored the evidence in front of him, trusting his instinct about the South Pole.",
           "correct": false,
           "feedback": "He did the opposite. The news about the North Pole was new evidence, and he changed the plan because of it. His hunch, if any, was about the South Pole, which he had already thought about before 1909."
         },
         {
-          "text": "He took the risk only because he had nothing left to lose.",
+          "text": "He took the risk only because he had nothing left to lose after the North Pole news.",
           "correct": false,
           "feedback": "He had a lot to lose: he had mortgaged his house, and he risked his backers' trust and Nansen's ship. The leap was large, and its downside was real."
         },
         {
-          "text": "He moved when new information changed the odds, and he used preparation that already existed.",
+          "text": "He moved when new information changed the odds, using preparation that already existed.",
           "correct": true,
           "feedback": "Years of skills, dogs and equipment made the new plan possible within months. The right time came from a trigger plus readiness, and neither would have been enough alone."
         }
