@@ -1,0 +1,95 @@
+{
+  "chapterId": "136",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "A founder's warehouse burned down overnight, with most of the stock and the order records. Staff are gathered in the car park. He feels a strong urge to promise that everything will be back exactly as it was by the end of the month.",
+      "options": [
+        {
+          "text": "Tell staff what remains, name one action for tomorrow, say what is not yet known, and set a date to review the plan.",
+          "correct": true,
+          "feedback": "He counts what is left, commits to a small, finishable step and is honest about uncertainty. This also leaves open whether to rebuild the same thing, a smaller one or a different one, as Honda did."
+        },
+        {
+          "text": "Promise full restoration by the end of the month, to calm everyone down and show that he is in control of the situation.",
+          "correct": false,
+          "feedback": "A promise made before the figures are known is likely to be broken. Edison's loss was put at $3 million in one headline and at about $1 million in later accounts, and the plant was not restored in a day."
+        },
+        {
+          "text": "Say nothing until the insurance position is settled, so that he does not commit to anything he cannot deliver.",
+          "correct": false,
+          "feedback": "Silence leaves staff to imagine the worst. Edison's note to the press that night promised action the next morning. He did not know the final cost, and he named one next action."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "A novelist's laptop and cloud backup were both lost, and with them a manuscript she worked on for four years. Friends tell her to start again from scratch. She finds she can think only of the opening chapter, which she keeps rewriting in her head, saying that it was perfect.",
+      "question": "Which force is most likely to be making the loss feel worse than the facts alone would?",
+      "options": [
+        {
+          "text": "Fear: she is afraid of looking incompetent in front of her publisher and her friends for losing four years of work.",
+          "correct": false,
+          "feedback": "That fear may be present, but nothing in the situation points to it. Her attention is on the lost chapter and what it says about her."
+        },
+        {
+          "text": "Ego: the manuscript is part of how she sees herself, so losing it feels like losing the person who wrote it.",
+          "correct": true,
+          "feedback": "Belk's extended-self idea describes this: what we build becomes part of our identity. The ego also wants the old version back exactly as it was, and that can block a fresh draft that may be better."
+        },
+        {
+          "text": "Incentives: her contract pays by the finished page, so the delay costs her income and she feels it.",
+          "correct": false,
+          "feedback": "The situation gives no sign of this. Her attention is on the lost version and not on payment."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "Edison is quoted as saying \"I'll start all over again tomorrow,\" so a good response to a disaster is to be back at full speed the next day.",
+      "back": "The quote shows a decision about the next morning, not a finished recovery. The plant was not restored in a day, and Edison was also taking on the Naval Consulting Board in 1915. The line \"all our mistakes are burned up\" appears in later retellings and could not be traced to a source from 1914. What is solid is the pattern: name a next action in public, then do the slower work of rebuilding."
+    },
+    {
+      "type": "before-after",
+      "context": "Two owners lose a workshop to a flood.",
+      "scenarioA": {
+        "label": "Restore the old shape",
+        "text": "The first rebuilds exactly what she had, on the same site, because anything else would feel like admitting the first plan was wrong. It takes two years and costs more than expected."
+      },
+      "scenarioB": {
+        "label": "Count what remains, then choose",
+        "text": "The second lists her tools, customers and skills, and compares three options: restore, rebuild smaller, or move into a related trade. She chooses the smaller one and reopens in three months."
+      },
+      "correctScenario": "B",
+      "explanation": "Edison rebuilt on the same site, and Honda sold the ruins and started something smaller and different. Each chose a shape on purpose. The first owner let her ego decide, since the old shape would restore her old self, whether or not it was the best option."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the steps for rebuilding after a loss, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Decide the shape: same, smaller or different"
+        },
+        {
+          "id": "b",
+          "text": "Fix the weakness that made the loss complete"
+        },
+        {
+          "id": "c",
+          "text": "List what was lost and what remains"
+        },
+        {
+          "id": "d",
+          "text": "Name one action for tomorrow and do it"
+        }
+      ],
+      "correctOrder": ["c", "d", "a", "b"]
+    }
+  ],
+  "principle": {
+    "text": "A loss takes the thing, and not everything that built it. Count what remains, then choose what to build next.",
+    "subtext": "You do not owe the old shape anything."
+  },
+  "reflection": "What have you lost, or are you afraid of losing? What remains that you could count today, and what would you build if you did not have to rebuild the old shape?"
+}

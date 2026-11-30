@@ -1,0 +1,95 @@
+{
+  "chapterId": "135",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "A designer has been working ten-hour days on a launch. On Saturday she has nothing scheduled, and she feels guilty each time she sits down. She tells herself that rest has to be earned by finishing the task list, and the list has 40 items.",
+      "options": [
+        {
+          "text": "Work through the list on Saturday and rest when it is empty, since the launch will not wait and she can recover after it ships.",
+          "correct": false,
+          "feedback": "The list is not going to be empty, so the rest keeps moving away. The Berlin students did not wait for a clear list. They kept practice to short sessions and slept as much on weekends as on weekdays."
+        },
+        {
+          "text": "Rest on Saturday only if she has a good reason, such as illness or a milestone she has already finished, and otherwise work.",
+          "correct": false,
+          "feedback": "This treats rest as an exception that needs a justification. The stronger violinists napped about 24 minutes a day on average and slept more than the comparison group, with no illness involved. Rest was part of their routine."
+        },
+        {
+          "text": "Plan rest into the week: a 90-minute focus block, an afternoon lie-down, a goal-free Saturday. Then check output.",
+          "correct": true,
+          "feedback": "She schedules rest the way the stronger Berlin students did, and she checks the guilt against evidence instead of arguing with it. The Saturday block also follows Heschel's point that some rest is not for the sake of productivity."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "A manager notices that she says \"I'm slammed\" in almost every conversation, even on quiet weeks. When a colleague mentions a free weekend, she feels a flicker of embarrassment on his behalf.",
+      "question": "Which force best explains the embarrassment?",
+      "options": [
+        {
+          "text": "Status: busyness has come to signal competence, so leisure feels like low standing.",
+          "correct": true,
+          "feedback": "Bellezza, Paharia and Keinan found that in the United States, busy people were judged to have higher status. The pattern was reversed among Italian participants, which suggests that part of the feeling is cultural."
+        },
+        {
+          "text": "Scarcity: there are not enough hours in the week to rest, and the launch has used them all.",
+          "correct": false,
+          "feedback": "The embarrassment appears even on quiet weeks, when hours are not short. The feeling is about what busyness says about a person, and not about the calendar."
+        },
+        {
+          "text": "Incentives: she is paid by the hour, so rest costs her money and being busy raises her pay.",
+          "correct": false,
+          "feedback": "Nothing in the situation says that pay depends on hours. The reaction is about how the colleague is seen, not about the cost of his time."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "If I am not working hard, I am wasting time.",
+      "back": "In the Berlin diaries, the stronger violinists practised in sessions of about 80 minutes, slept 8.6 hours a night against 7.8 for the future teachers, and napped more. They rated sleep as the only everyday activity that clearly helped their playing. The belief comes partly from the effort heuristic, which equates value with effort, and partly from busyness as a status signal. The Berlin study was small and self-reported, so it does not prove that rest improves results. It shows that high performers built rest into the day."
+    },
+    {
+      "type": "before-after",
+      "context": "Two engineers both want to produce good work this week.",
+      "scenarioA": {
+        "label": "Long unbroken days",
+        "text": "The first sits at his desk for eleven hours with the inbox open, takes a sandwich at the screen and feels guilty each time he leaves it. He sleeps six hours."
+      },
+      "scenarioB": {
+        "label": "Short blocks and real breaks",
+        "text": "The second works in two focused blocks of 80 minutes before lunch, steps away from the screen between them, lies down for twenty minutes in the afternoon and sleeps eight hours."
+      },
+      "correctScenario": "B",
+      "explanation": "The second engineer follows the pattern the Berlin students showed: focused sessions of limited length, rest between them, and more sleep. The first spends more hours at the desk and gets less recovery from them, and psychological detachment is what the research links to lower exhaustion."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the steps for resting without guilt, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Put one block with no goal or tracking in the calendar"
+        },
+        {
+          "id": "b",
+          "text": "Cap focus blocks at 60 to 90 minutes and take real breaks"
+        },
+        {
+          "id": "c",
+          "text": "Compare this week's output with last week's"
+        },
+        {
+          "id": "d",
+          "text": "Count your hard-focus hours for three days"
+        }
+      ],
+      "correctOrder": ["d", "b", "a", "c"]
+    }
+  ],
+  "principle": {
+    "text": "Rest is not what is left when the work is finished. For demanding work it is part of the schedule.",
+    "subtext": "Some rest does not have to earn its place by making you more productive."
+  },
+  "reflection": "What do you tell yourself you must finish before you can rest? What would happen if you scheduled the rest first and checked the results after a week?"
+}
