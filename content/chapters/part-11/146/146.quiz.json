@@ -8,7 +8,7 @@
         {
           "text": "Treat the thought as a prediction to test. Send a short message with a photo and a question that takes a minute to answer, and give the evening a routine.",
           "correct": true,
-          "feedback": "She tests the forecast, as Epley and Schroeder's commuters did when they talked and found it more pleasant than they had expected. The routine does what Selkirk's huts, reading and goat count did for his days. A small message asks little of either friend."
+          "feedback": "She tests the forecast, as Epley and Schroeder's commuters did when they talked and found it more pleasant than they had expected. The routine echoes Selkirk's huts, reading and goat count in Rogers's account. A small message asks little of either friend."
         },
         {
           "text": "Wait until a year of silence feels less awkward and build a new circle at work first, since an old friend has probably moved on and a late message might look needy.",
@@ -18,19 +18,19 @@
         {
           "text": "Keep every evening busy with shows and scrolling so the quiet never arrives. If the feeling goes, the problem was only the empty room.",
           "correct": false,
-          "feedback": "Noise can fill a room and leave the gap in contact where it was. Selkirk's days improved because he gave them structure and tasks, and Ryokan sent a game to a stranger. Being alone and feeling lonely are different things."
+          "feedback": "Noise can fill a room and leave the gap in contact where it was. Rogers describes Selkirk filling his days with huts, reading and goats, and Ryokan answered a stranger's gift with a game. Being alone and feeling lonely are different things."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "Selkirk spent his first eight months on the island in melancholy and fear. Then he built huts, read, sang psalms, counted the goats he killed and tamed cats. When Rogers found him he was fit, though he seemed to speak his words by halves.",
+      "situation": "Selkirk spent his first eight months on the island in melancholy and fear. Then he built huts, read, sang psalms, counted the goats he killed and tamed cats. When Rogers found him he was vigorous, though he seemed to speak his words by halves.",
       "question": "What does this suggest about solitude?",
       "options": [
         {
           "text": "Solitude is harmless in itself, so his first eight months were a weakness of character that he later overcame by willpower.",
           "correct": false,
-          "feedback": "Rogers describes terror and melancholy as an ordinary first reaction, and he did not call it weakness. Selkirk recovered through what he did with his days, and willpower alone is not what the account describes."
+          "feedback": "Rogers reports the melancholy and terror without blaming Selkirk's character, and his account does not mention willpower. It describes what Selkirk did with his days."
         },
         {
           "text": "The cats and kids filled the place of people, so a lonely person needs only animals to be content, and no other contact.",
@@ -38,9 +38,9 @@
           "feedback": "The animals helped, and Rogers says the cats also kept the rats off him. His speech after four years shows that isolation left marks, and he went back to sea with company. One account of one man does not show that animals can replace people."
         },
         {
-          "text": "Fear eased once he gave his days structure and tasks, though four years of isolation still left their mark on his speech.",
+          "text": "Fear eased as he gave his days structure and tasks, though four years of isolation still left their mark on his speech.",
           "correct": true,
-          "feedback": "Rogers describes the melancholy lifting as Selkirk built a routine, and he also notes the half-spoken words. Structure helped, and long isolation still had a cost. This is one reported case, and mostly from Rogers's own account."
+          "feedback": "Rogers reports melancholy for the first eight months, then a life of huts, reading, goats and tamed cats, and he notes the half-spoken words. His account does not prove that structure was the cause, and it is one case told mostly from Rogers's own report."
         }
       ]
     },

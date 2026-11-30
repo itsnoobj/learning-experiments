@@ -24,7 +24,7 @@
     },
     {
       "type": "spot-the-force",
-      "situation": "Chast watched her parents' savings fall as assisted living cost $14,000 a month. She told NPR, \"You do feel disgusting,\" about worrying over the money, and she wondered years later whether she should have taken them into her own house.",
+      "situation": "Chast watched her parents' savings fall as assisted living cost $14,000 a month. She told NPR, \"You do feel disgusting,\" about worrying over the money, and after they died she wondered whether she should have taken them into her own house.",
       "question": "What is the best reading of this?",
       "options": [
         {
@@ -33,7 +33,7 @@
           "feedback": "Her feelings were mixed and she said so. Money, hours and energy are limited, and counting them is part of planning the care. That does not make a caregiver cold."
         },
         {
-          "text": "Her worry shows she cared more about her inheritance than her parents, and her later doubts about not taking them in confirm that she failed them.",
+          "text": "Her worry shows she cared more about her inheritance than her parents, and her doubts after their deaths about not taking them in confirm that she failed them.",
           "correct": false,
           "feedback": "The account does not support this. She arranged a lawyer, a care home near her, paperwork and months at the bedside. Doubt after a death is common, and worry about money is not the same as caring less."
         },
@@ -69,7 +69,7 @@
       "items": [
         {
           "id": "a",
-          "text": "The family never talks about illness, money or death"
+          "text": "The family avoids talking about money or death"
         },
         {
           "id": "b",
