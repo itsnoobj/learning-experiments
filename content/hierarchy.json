@@ -299,7 +299,24 @@
       "worldName": "The Horizon",
       "landscape": "road",
       "accent": "#DAA520",
-      "regions": []
+      "regions": [
+        {
+          "id": "A",
+          "title": "Crossroads",
+          "description": "Staying or leaving, ambition and contentment, legacy and the people who matter.",
+          "emoji": "🧭",
+          "terrain": "crossroads",
+          "missions": ["122", "123", "124", "125", "126", "127"]
+        },
+        {
+          "id": "B",
+          "title": "Building a Working Life",
+          "description": "Working out what you want, earning a living, finding mentors and keeping going unseen.",
+          "emoji": "🔨",
+          "terrain": "workshop-road",
+          "missions": ["128", "129", "130", "131", "132", "133"]
+        }
+      ]
     }
   ]
 }

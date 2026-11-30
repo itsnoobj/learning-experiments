@@ -1,0 +1,95 @@
+{
+  "chapterId": "123",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "Priya reached her sales target in October. Her manager has already set a larger one for next year. She has worked long weeks for a year, sleeps badly, and feels both the pull to accept at once and a worry that she will never feel finished.",
+      "options": [
+        {
+          "text": "Accept at once and add evening hours until the new target is safe, since ambitious people do not slow down.",
+          "correct": false,
+          "feedback": "This is the string pulled too tight. In the Sona story, Sona was already straining, and pulling harder produced bleeding feet and a wish to quit. Restlessness and poor sleep are signs of effort pitched too high."
+        },
+        {
+          "text": "Turn down all targets from now on and rest for a year, since contentment means wanting nothing more.",
+          "correct": false,
+          "feedback": "This is the string left too loose. The Buddha did not tell Sona to drop effort. He told him to find the right pitch for it. Giving up all targets swaps restlessness for drift."
+        },
+        {
+          "text": "Write down what enough looks like, thank those who helped, and accept a target with a review date.",
+          "correct": true,
+          "feedback": "This keeps the ambition and tunes it. It gives her a stopping rule and treats the result as something to enjoy. Faraday did something similar when he kept his work and chose which rewards he would not chase."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "A researcher finds that people living near higher earners report lower happiness than similar people with the same income living near lower earners.",
+      "question": "Which force does this describe?",
+      "options": [
+        {
+          "text": "Status: what feels like enough depends on whom we compare ourselves with.",
+          "correct": true,
+          "feedback": "Erzo Luttmer's 2005 study found this pattern. Because the people we compare with rise, our sense of enough keeps moving too."
+        },
+        {
+          "text": "Scarcity: they feel short of money and cannot afford what their neighbors can.",
+          "correct": false,
+          "feedback": "Their incomes are the same in both groups. What differs is whom they live near."
+        },
+        {
+          "text": "Uncertainty: people near high earners worry more about whether their own income will last.",
+          "correct": false,
+          "feedback": "The finding is about comparison with neighbors, and prediction plays no part in it."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "Once I reach the next goal, I will finally feel I have enough.",
+      "back": "We adapt. Philip Brickman and Donald Campbell described a hedonic treadmill in 1971: a raise or a title feels large for a while and then becomes the new baseline. Define enough before the goal, and use some of it now. In the Sona story, the Buddha did not tell a driven monk to stop. He asked him to find the pitch of effort that sounds right."
+    },
+    {
+      "type": "before-after",
+      "context": "Two people have just reached a goal they worked on for three years.",
+      "scenarioA": {
+        "label": "Straight to the next target",
+        "text": "The first sets a bigger target the same week. He says that is what ambitious people do, and he does not thank the people who helped."
+      },
+      "scenarioB": {
+        "label": "Marking it first",
+        "text": "The second has dinner with the people who helped and writes down what the goal gave her. She then chooses the next target, with a review date and a pace she can keep up."
+      },
+      "correctScenario": "B",
+      "explanation": "Adaptation is quick, so marking the result slows it down. The second person also decides the next step with a stopping rule. The first person pulls the string tighter after each result without asking whether it still sounds right."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order these events in the Sona story, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "The Buddha asks whether a lute sounds right when its strings are too tight or too loose"
+        },
+        {
+          "id": "b",
+          "text": "Sona paces in walking meditation until his feet bleed"
+        },
+        {
+          "id": "c",
+          "text": "Sona keeps practising at a pitch of effort he can hold"
+        },
+        {
+          "id": "d",
+          "text": "Sona thinks of going home to his family's wealth"
+        }
+      ],
+      "correctOrder": ["b", "d", "a", "c"]
+    }
+  ],
+  "principle": {
+    "text": "Effort has a pitch: too high produces restlessness, and too low produces drift. Find the pitch you could keep for years.",
+    "subtext": "Decide in advance which rewards you will not chase."
+  },
+  "reflection": "What would enough look like for you, in numbers where you can use them? Is your effort pitched too tight or too slack right now, and what is one notch you could move it?"
+}

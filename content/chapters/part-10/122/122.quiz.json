@@ -1,0 +1,95 @@
+{
+  "chapterId": "122",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "Dana has run the same product for six years. A larger company has hinted at an offer, and her employer has just promised a bigger title next year. Her reasons for staying are \"I have put in so many years\" and \"they would be lost without me\". Her reasons for leaving are vague.",
+      "options": [
+        {
+          "text": "Stay another year and see, because six years of effort are already invested and leaving now would throw all of it away.",
+          "correct": false,
+          "feedback": "The years are spent whether she stays or goes. Counting them as a reason is the sunk cost effect. The useful question is what the next year holds."
+        },
+        {
+          "text": "Sort reasons into past and future, price the exit in months of expenses, talk to two people who left, set a date.",
+          "correct": true,
+          "feedback": "This turns a feeling into questions she can answer. Fan Li also planned his exit: he asked the king first, took what he needed and left by sea with his household."
+        },
+        {
+          "text": "Take the hinted offer at once, before it goes away, so that she does not keep going back and forth.",
+          "correct": false,
+          "feedback": "Levitt's coin-toss data hint that undecided people may lean too far toward staying, but they do not recommend leaving blindly. Fan Li's exit was prepared: he asked the king first and left with jewels and his household. Taking an offer that is only hinted at, without a test, a runway or a next step, moves the fear without examining it."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "A manager turns down a better job. She says it is loyalty. Yet she also says she cannot picture introducing herself without her title, or the team that calls her when something breaks.",
+      "question": "Which force is doing most of the work?",
+      "options": [
+        {
+          "text": "Incentives: the new job pays less, so staying is the sensible choice for her income and her family.",
+          "correct": false,
+          "feedback": "The offer is better, and the pay is not what she talks about. Look at what she says she cannot picture."
+        },
+        {
+          "text": "Power: she wants to keep control of the team and of the decisions it makes, and fears losing that.",
+          "correct": false,
+          "feedback": "She does not mention control. She mentions what she would be called and who would call her."
+        },
+        {
+          "text": "Identity: the role is part of how she introduces herself, so leaving feels like losing a self.",
+          "correct": true,
+          "feedback": "When a role is part of how we introduce ourselves, the loss feels larger than the gain we can picture. Loss aversion adds to it. Naming the force helps her ask whether the role is still worth what it costs."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "I have spent six years here, so leaving would waste them.",
+      "back": "Hal Arkes and Catherine Blumer described this in 1985 as the sunk cost effect. The years are gone whichever way you choose, so they say little about what the next years will be like. They can still count as experience you carry with you. The question that matters is what staying will give you next year, and what leaving will."
+    },
+    {
+      "type": "before-after",
+      "context": "Two people have wanted to leave jobs they have held for seven years.",
+      "scenarioA": {
+        "label": "A planned exit",
+        "text": "The first writes down her reasons, works out six months of expenses, and talks to two people who left similar roles. She sets a date, tells her manager in person, offers a handover and thanks the team."
+      },
+      "scenarioB": {
+        "label": "An exit made in anger",
+        "text": "The second sends a resignation by email after an argument. He has no savings plan and no next step. He says he could not take it for one more day."
+      },
+      "correctScenario": "A",
+      "explanation": "Fan Li did not walk out in anger. He wrote to the king first, was refused, and then left with his household and what he had gathered. The first person leaves in a way that keeps her options and her relationships. The second may be right to go, and he has paid more than he needed to."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order these steps for a stay-or-leave decision, as they are listed in The Move:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Set a date and a trigger for deciding"
+        },
+        {
+          "id": "b",
+          "text": "Write one reason to stay and one to leave, marking each as about the past or the future"
+        },
+        {
+          "id": "c",
+          "text": "Talk to two people who left a similar role"
+        },
+        {
+          "id": "d",
+          "text": "Price the exit in months of expenses"
+        }
+      ],
+      "correctOrder": ["b", "d", "c", "a"]
+    }
+  ],
+  "principle": {
+    "text": "A reason to stay should still sound true when you say it aloud to someone who cares about you.",
+    "subtext": "If the honest reason is fear, work on the fear first."
+  },
+  "reflection": "What is your real reason for staying or leaving, and is it about the past or the future? Who could you say it to this week?"
+}

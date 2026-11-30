@@ -1,0 +1,95 @@
+{
+  "chapterId": "132",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "A junior engineer admires a well-known researcher whose papers she has read closely. She has no introduction. She has found a gap in the researcher's latest paper and has written a one-page analysis.",
+      "options": [
+        {
+          "text": "Email a request: \"Would you be my mentor?\", with her CV and a note on where she wants to go.",
+          "correct": false,
+          "feedback": "A request for a mentor with only a CV attached asks a stranger to commit to a relationship. It gives the reader no work to check. Ramanujan asked for advice and sent results."
+        },
+        {
+          "text": "Wait until she has a larger result or a published paper to show, so the researcher takes her seriously and does not dismiss her.",
+          "correct": false,
+          "feedback": "Waiting for a perfect piece is how the day never comes. Ramanujan wrote while he was a clerk with no degree, and what Hardy judged was the page in front of him."
+        },
+        {
+          "text": "Send a short note with who she is, the one-page analysis and one small question, and write similar notes to a few others.",
+          "correct": true,
+          "feedback": "This follows the letter to Hardy: plain words about who she is, work that can be checked quickly and one small ask. Writing to several people allows for the silence that often follows."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "On 8 February 1913 Hardy replied to Ramanujan that he was exceedingly interested but needed to see proofs, and he sorted the results into three groups: already known, new but of little importance, and new and important.",
+      "question": "What did this reply do?",
+      "options": [
+        {
+          "text": "It tested whether he could back his claims with reasoning, and told him where he stood.",
+          "correct": true,
+          "feedback": "Hardy was interested without being flattering. The request for proofs was a way to learn how Ramanujan thought, and the three groups gave him specific feedback. Good mentors often start by asking for the work behind the claim."
+        },
+        {
+          "text": "It rejected the work politely and ended the exchange, since asking for proofs is a way of saying no.",
+          "correct": false,
+          "feedback": "Hardy asked for more, and Ramanujan wrote back. The correspondence continued and led to the scholarship and to Cambridge."
+        },
+        {
+          "text": "It offered Ramanujan a place at Cambridge once he sent his notebooks and a set of proofs.",
+          "correct": false,
+          "feedback": "No offer of that kind was made in this reply. Hardy asked for proofs. The Madras scholarship came in May 1913, and Ramanujan reached Cambridge in April 1914."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "Mentors only take on people who already have credentials, so I need a title first.",
+      "back": "Ramanujan was a clerk with no degree. What he had was checkable content: pages of results that Hardy and Littlewood could test themselves. Credentials are a shortcut people use when they cannot judge the work quickly. If you give them something specific to check, you give them another way to decide. Ramanujan also had local supporters who helped him find readers."
+    },
+    {
+      "type": "before-after",
+      "context": "Two people each want a mentor in the same field.",
+      "scenarioA": {
+        "label": "Specific and several",
+        "text": "The first person sends four short notes, each with one page of her work and one small question. She replies within days to the one person who answers."
+      },
+      "scenarioB": {
+        "label": "General and single",
+        "text": "The second person writes one long message to the most famous person in the field, asks for mentorship and waits for an answer before doing anything else."
+      },
+      "correctScenario": "A",
+      "explanation": "Several specific notes give the first person more chances, and each is easy to answer. A single broad request to one very busy person depends on one reply that may never come."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the steps for approaching a possible mentor, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Send it to several people and answer the first reply quickly"
+        },
+        {
+          "id": "b",
+          "text": "Write a plain note: who you are, what is enclosed, one small ask"
+        },
+        {
+          "id": "c",
+          "text": "Read the work of the people you want to learn from"
+        },
+        {
+          "id": "d",
+          "text": "Choose a piece of your work that a stranger can judge in ten minutes"
+        }
+      ],
+      "correctOrder": ["c", "d", "b", "a"]
+    }
+  ],
+  "principle": {
+    "text": "Ask with work in hand.",
+    "subtext": "Send something specific that a busy person can check quickly, and ask for one small thing."
+  },
+  "reflection": "Whose work have you read closely enough to write to them about it? What is one page of your own work that they could judge in ten minutes?"
+}
