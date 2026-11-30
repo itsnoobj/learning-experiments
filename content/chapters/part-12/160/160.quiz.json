@@ -1,0 +1,95 @@
+{
+  "chapterId": "160",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "Tomas runs a small shop. His old till system crashes about once a month and may fail for good. A supplier offers a new system that could also go wrong during the switch. He says, \"If I do nothing, nothing can go wrong.\"",
+      "options": [
+        {
+          "text": "Keep waiting until the old system fails, because a harm from the switch would be his doing and a breakdown would not.",
+          "correct": false,
+          "feedback": "This is the pull of omission bias. A breakdown that follows waiting is also an outcome of his choice, and the old system's failures are already happening."
+        },
+        {
+          "text": "Estimate how likely and how costly each failure is over the next year, then try the new system at one till first.",
+          "correct": true,
+          "feedback": "He puts both risks on the same scale and keeps the action small at first, as Montagu started with one child and the Newgate trial used six adults before the royal children."
+        },
+        {
+          "text": "Switch every till this week, because the delay has already cost money and a bold move shows commitment.",
+          "correct": false,
+          "feedback": "Boldness is not a measure of risk. The trial at Newgate and Boylston's tally in Boston each produced a result before the practice was extended."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "In 1721 Boston, opponents called inoculation murder. Boylston reported that 6 of about 280 people he inoculated died, and 844 of 5,759 townspeople who caught smallpox the usual way died.",
+      "question": "What does the comparison show about choosing between two risks?",
+      "options": [
+        {
+          "text": "Putting both risks on one scale shows the cost of waiting, which the fear of causing harm hides.",
+          "correct": true,
+          "feedback": "Roughly 2 in 100 against roughly 15 in 100 makes the cost of doing nothing visible. The figures are rough, since the inoculated were volunteers."
+        },
+        {
+          "text": "Inoculated people were safe, so acting carried no risk once Boylston began.",
+          "correct": false,
+          "feedback": "Six of those he inoculated died. The point is that both options carried risk and that one was smaller."
+        },
+        {
+          "text": "Counts mean little because volunteers differ from other people, so the feeling about each risk is the better guide.",
+          "correct": false,
+          "feedback": "The flaws in the comparison call for caution about its size. Dropping numbers for feelings returns to the omission bias that the numbers were meant to check."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "If I do nothing, at least I did not cause the harm.",
+      "back": "Ritov and Baron (1990) found in scenario studies that people were reluctant to vaccinate an imaginary child even when the vaccine's risk was much smaller than the disease's. Harm from acting feels worse than equal harm from waiting. Write waiting as an option, put both risks on one scale, and note the feeling apart from the size. This is decision psychology, not medical advice."
+    },
+    {
+      "type": "before-after",
+      "context": "Two people each weigh a risky change that they could also delay.",
+      "scenarioA": {
+        "label": "Waiting as default",
+        "text": "The first treats waiting as the safe baseline, lists only the ways the change could go wrong, and decides by how bad it would feel to be blamed if it did."
+      },
+      "scenarioB": {
+        "label": "Both as options",
+        "text": "The second writes waiting as an option with its own downside, puts both risks in a number per hundred, and tries the change on one small case first."
+      },
+      "correctScenario": "B",
+      "explanation": "The second person compares like with like and tests small first, as Montagu and Maitland did. The first lets the feeling about blame stand in for the size of the risk."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order these events from Montagu's story, earliest first:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Six prisoners are inoculated at Newgate with physicians observing"
+        },
+        {
+          "id": "b",
+          "text": "She writes from Adrianople about engrafting"
+        },
+        {
+          "id": "c",
+          "text": "Her son is inoculated at the embassy by Maitland"
+        },
+        {
+          "id": "d",
+          "text": "Her daughter is inoculated in London while physicians watch"
+        }
+      ],
+      "correctOrder": ["b", "c", "d", "a"]
+    }
+  ],
+  "principle": {
+    "text": "Doing nothing is a choice with its own odds.",
+    "subtext": "Put both risks on one scale, and try the action small before you extend it."
+  },
+  "reflection": "What would the cost of waiting look like for your decision if you wrote it as a number next to the risk of acting?"
+}

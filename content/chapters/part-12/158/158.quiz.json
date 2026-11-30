@@ -1,0 +1,95 @@
+{
+  "chapterId": "158",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "Priya has analyzed sales data for six years. Her weekly report has kept the same form since she learned it, and her turnaround time has not improved in a year. She tells her manager she feels stuck. One colleague says to put in more hours on the current process. Another says to drop her methods and rebuild everything in new software.",
+      "options": [
+        {
+          "text": "Put in more hours on the current process for another quarter, because the early gains came from effort and the effort should bring them back.",
+          "correct": false,
+          "feedback": "Fosbury practiced the straddle for most of a year and his best stayed near 5 feet 4 inches. More repetitions of an unchanged method tend to give the same result, and the plateau is information about the method."
+        },
+        {
+          "text": "Move every report to the new software this month, so that her old habits cannot pull her back.",
+          "correct": false,
+          "feedback": "A full switch gives her no baseline to compare against. Wagner let Fosbury flop in meets while he also practiced the straddle, so the old way stayed available until the new one proved itself."
+        },
+        {
+          "text": "Change one step on a low-stakes report, log the time against her usual method, and review it in two weeks.",
+          "correct": true,
+          "feedback": "This is a small variation tested against a baseline where a miss is cheap, like Fosbury lifting his hips a little higher on each attempt. The log shows whether the change helps or only feels different."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "Fosbury's coach had taught him the straddle, which is what good jumpers used. Going over the bar backwards looked foolish, and a newspaper caption compared him to a fish flopping in a boat. He kept using it, and at Oregon State his coach let him use it in meets.",
+      "question": "What does this suggest about leaving a plateau?",
+      "options": [
+        {
+          "text": "He had reached the limit of his talent, so an odd jump cost him nothing and gave him a chance of something better.",
+          "correct": false,
+          "feedback": "He had something to lose: his coach's approval and his place on the team. His jump also kept improving, which points to the straddle as the limit."
+        },
+        {
+          "text": "He changed the method in small steps as the bar rose and kept the version that worked, whatever it looked like.",
+          "correct": true,
+          "feedback": "He lifted his hips a little higher on each attempt and cleared 5 feet 10 inches, six inches above his best. Results decided what he kept, and appearances did not."
+        },
+        {
+          "text": "He chose the flop because deep foam had already made it the accepted style among jumpers by 1963.",
+          "correct": false,
+          "feedback": "The flop was still rare in 1963, and the world saw it first at the 1968 Olympics. Foam made it safe to repeat, but Fosbury found the movement himself, and his first jumps landed in wood chips."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "If I have stopped improving, I have reached my limit.",
+      "back": "A plateau can mean the method has run out of things to teach us. Wu and colleagues (2014) found in lab tasks that people with more task-related variability in their movements learned faster, and Shea and Morgan (1979) found that mixed practice gave better retention than repeating one task. Test one small change against your baseline before you decide you have hit a ceiling."
+    },
+    {
+      "type": "before-after",
+      "context": "Two guitar students have made no progress for three months.",
+      "scenarioA": {
+        "label": "Same method, more of it",
+        "text": "The first adds an hour of the same scale drills each week, plays only the pieces she already knows well, and rates her progress by how each session felt to her."
+      },
+      "scenarioB": {
+        "label": "Tested variation",
+        "text": "The second changes one thing, rotating three pieces per sitting instead of looping one, scores each session and compares the scores with last month's."
+      },
+      "correctScenario": "B",
+      "explanation": "The second student changes one variable and measures it against a baseline, as Fosbury did with his hips and the bar. The first repeats the method that stopped working and judges it by feel, which cannot show whether anything changed."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order these events from Fosbury's story, earliest first:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Coach Wagner lets him use the flop in meets while he practices the straddle"
+        },
+        {
+          "id": "b",
+          "text": "At Grants Pass he leans back over the bar and clears 5 feet 10 inches"
+        },
+        {
+          "id": "c",
+          "text": "He clears 2.24 metres on his third try in Mexico City"
+        },
+        {
+          "id": "d",
+          "text": "His best stays near 5 feet 4 inches while he practices the straddle"
+        }
+      ],
+      "correctOrder": ["d", "b", "a", "c"]
+    }
+  ],
+  "principle": {
+    "text": "When improvement stops, the method may have reached its limit.",
+    "subtext": "Vary one part where a failure costs little, and keep what the numbers support."
+  },
+  "reflection": "Which part of how you work have you never changed since you were taught, and what is the smallest variation you could test on a low-stakes task this week?"
+}
