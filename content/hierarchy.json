@@ -314,7 +314,7 @@
           "description": "Working out what you want, earning a living, finding mentors and keeping going unseen.",
           "emoji": "🔨",
           "terrain": "workshop-road",
-          "missions": ["128", "129"]
+          "missions": ["128", "129", "130", "131", "132", "133"]
         }
       ]
     }
