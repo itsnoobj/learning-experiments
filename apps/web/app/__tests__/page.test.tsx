@@ -1,6 +1,7 @@
 import { describe, it, expect, vi } from 'vitest';
 import { render, screen } from '@testing-library/react';
 import Page from '../page';
+import { SITE_NAME, SITE_URL, PUBLISHER } from '@/lib/seo';
 
 vi.mock('next/navigation', () => ({ useRouter: () => ({ push: vi.fn() }) }));
 
@@ -61,5 +62,16 @@ describe('LandingPage', () => {
     render(<Page />);
     const gameLink = screen.getByText('Play the Game').closest('a');
     expect(gameLink).toHaveAttribute('href', '/game');
+  });
+
+  it('renders WebSite and Organization JSON-LD', () => {
+    const { container } = render(<Page />);
+    const blocks = [...container.querySelectorAll('script[type="application/ld+json"]')].map((el) =>
+      JSON.parse(el.textContent ?? ''),
+    );
+    expect(blocks.map((b) => b['@type'])).toEqual(['WebSite', 'Organization']);
+    expect(blocks.every((b) => b['@context'] === 'https://schema.org')).toBe(true);
+    expect(blocks[0]).toMatchObject({ name: SITE_NAME, url: SITE_URL });
+    expect(blocks[1]).toMatchObject({ name: PUBLISHER.name, url: SITE_URL });
   });
 });

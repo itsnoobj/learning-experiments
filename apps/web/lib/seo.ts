@@ -11,6 +11,10 @@ export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://humandynami
 /** Site name used in OG tags and JSON-LD publisher fields. */
 export const SITE_NAME = 'A Field Guide to Being Human';
 
+/** One-sentence site description, shared by the root metadata and llms.txt. */
+export const SITE_DESCRIPTION =
+  'Stories from history, epics, and real life to navigate workplace dynamics, relationships, and hard decisions.';
+
 /** Publisher metadata for JSON-LD structured data. */
 export const PUBLISHER = {
   '@type': 'Organization' as const,
