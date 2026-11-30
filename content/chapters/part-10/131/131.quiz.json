@@ -6,17 +6,17 @@
       "situation": "An accountant of 46 wants to move into data analysis. She has a mortgage and a team that relies on her. She worries that at her age she would start from zero, below people ten years younger.",
       "options": [
         {
-          "text": "Run a small test: five hours a week for six weeks on one project, ask one analyst for thirty minutes, keep her job, and decide at three months.",
+          "text": "Test it: five hours a week for six weeks on one project, thirty minutes with an analyst, keep her job, decide at three months.",
           "correct": true,
           "feedback": "Ino measured latitudes while he still headed the family business, and he found a teacher soon after he retired. A small test shows her what the work is like and what she already brings, such as her knowledge of how finance teams use data."
         },
         {
-          "text": "Resign now and enrol in a full degree, because half measures never lead to a real change.",
+          "text": "Resign now and enrol in a full-time degree, since half measures never lead to a real change and a clean break forces her to focus.",
           "correct": false,
           "feedback": "This takes on the whole cost before she knows the work or whether she likes it. Ino had a long record of observation and a teacher before his first survey."
         },
         {
-          "text": "Stay. At 46 she is too old to compete.",
+          "text": "Stay. At 46 she is too old to compete with people ten years younger who have trained for this, and the mortgage is real.",
           "correct": false,
           "feedback": "Ino began his survey at 55, and Julia Child published her first cookbook at 49. Age is one factor among several, and her real question is what she can test cheaply."
         }
@@ -28,17 +28,17 @@
       "question": "What does his willingness to be the pupil show about changing careers?",
       "options": [
         {
-          "text": "Age does not matter, so anyone can master any field.",
+          "text": "Age does not matter, so anyone can master any field if they start with enough drive.",
           "correct": false,
           "feedback": "Ino had money, a retired business and a teacher who accepted him, and his case does not show that anyone can do anything. It shows what he did with those conditions."
         },
         {
-          "text": "A teacher has to be older than the pupil for learning to work.",
+          "text": "A teacher has to be older than the pupil, or the pupil will not take the lessons seriously.",
           "correct": false,
           "feedback": "Ino's teacher was younger, and the lesson was the opposite. Rank in the new field depends on what you know of it."
         },
         {
-          "text": "A change often requires accepting the beginner's role openly, which lets you get the teaching you need.",
+          "text": "A change often means taking the beginner's role openly, so you get the teaching you need.",
           "correct": true,
           "feedback": "The fear of looking incompetent can keep us out of a new field. Ino took the pupil's place, did the daily work and let his teacher check it, and that is how his skills grew."
         }

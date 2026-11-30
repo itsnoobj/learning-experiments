@@ -6,17 +6,17 @@
       "situation": "A junior engineer admires a well-known researcher whose papers she has read closely. She has no introduction. She has found a gap in the researcher's latest paper and has written a one-page analysis.",
       "options": [
         {
-          "text": "Email a request: \"Would you be my mentor?\"",
+          "text": "Email a request: \"Would you be my mentor?\", with her CV and a note on where she wants to go.",
           "correct": false,
-          "feedback": "A request for a mentor with nothing attached asks a stranger to commit to a relationship. It also gives the reader nothing to check. Ramanujan asked for advice and sent results."
+          "feedback": "A request for a mentor with only a CV attached asks a stranger to commit to a relationship. It gives the reader no work to check. Ramanujan asked for advice and sent results."
         },
         {
-          "text": "Wait until she has a larger result to show, so the researcher takes her seriously.",
+          "text": "Wait until she has a larger result or a published paper to show, so the researcher takes her seriously and does not dismiss her.",
           "correct": false,
           "feedback": "Waiting for a perfect piece is how the day never comes. Ramanujan wrote while he was a clerk with no degree, and what Hardy judged was the page in front of him."
         },
         {
-          "text": "Send a short note with who she is, the one-page analysis, and one small question about it, and write similar notes to a few other people.",
+          "text": "Send a short note with who she is, the one-page analysis and one small question, and write similar notes to a few others.",
           "correct": true,
           "feedback": "This follows the letter to Hardy: plain words about who she is, work that can be checked quickly and one small ask. Writing to several people allows for the silence that often follows."
         }
@@ -28,17 +28,17 @@
       "question": "What did this reply do?",
       "options": [
         {
-          "text": "It tested whether Ramanujan could back his claims with reasoning, and it told him exactly where he stood.",
+          "text": "It tested whether he could back his claims with reasoning, and told him where he stood.",
           "correct": true,
           "feedback": "Hardy was interested without being flattering. The request for proofs was a way to learn how Ramanujan thought, and the three groups gave him specific feedback. Good mentors often start by asking for the work behind the claim."
         },
         {
-          "text": "It rejected the work politely and ended the exchange.",
+          "text": "It rejected the work politely and ended the exchange, since asking for proofs is a way of saying no.",
           "correct": false,
           "feedback": "Hardy asked for more, and Ramanujan wrote back. The correspondence continued and led to the scholarship and to Cambridge."
         },
         {
-          "text": "It offered Ramanujan a place at Cambridge in return for his notebooks.",
+          "text": "It offered Ramanujan a place at Cambridge once he sent his notebooks and a set of proofs.",
           "correct": false,
           "feedback": "No offer of that kind was made in this reply. Hardy asked for proofs. The Madras scholarship came in May 1913, and Ramanujan reached Cambridge in April 1914."
         }

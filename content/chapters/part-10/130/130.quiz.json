@@ -6,17 +6,17 @@
       "situation": "An illustrator is offered a salaried post at an advertising agency. It pays 40 percent more than she earns now, with no ethical problem. The contract says that everything she creates while employed belongs to the agency, including personal projects, and the hours would end her evenings on her own picture book.",
       "options": [
         {
-          "text": "Decline at once. Taking any employer's money is selling out.",
+          "text": "Decline at once. Taking an employer's money means giving up the right to say what she thinks, and that is selling out.",
           "correct": false,
           "feedback": "Spinoza did not refuse money in general. He lived on lens-grinding and a small annuity. Refusing every employer is a rule, and it does not look at what this job costs."
         },
         {
-          "text": "List what the job takes in hours and ownership, ask the agency to put the terms in writing, and decide whether she can live without what it takes.",
+          "text": "List what the job costs in hours and ownership, get the terms in writing, and decide if she can live with that.",
           "correct": true,
           "feedback": "This is what Spinoza did. He named what the post would cost him in time, in freedom and in quiet, and he asked for time to think. She can then accept or decline knowing the price."
         },
         {
-          "text": "Accept it. Every job is a compromise, so there is nothing to weigh.",
+          "text": "Accept it. Every job is a compromise, so there is nothing to weigh when the pay is 40 percent higher.",
           "correct": false,
           "feedback": "Every job does have a cost, and costs differ. A clause that gives away her personal work is a specific cost, and ignoring it is how a year-long job becomes a career. Naming it first is cheap."
         }
@@ -28,17 +28,17 @@
       "question": "What does this reason show about how he made the decision?",
       "options": [
         {
-          "text": "He distrusted all authority and refused anything that came from a prince.",
+          "text": "He distrusted all authority and refused anything that came from a prince, however generous.",
           "correct": false,
           "feedback": "He praised the Elector and said that the freedom offered was what he would have wished for. His objection was to one unclear term, and not to authority itself."
         },
         {
-          "text": "He was afraid of hard work and preferred an easy life.",
+          "text": "He was afraid of the work a professor does and wanted an easy life with no duties.",
           "correct": false,
           "feedback": "He chose grinding lenses and writing a long philosophical work. His stated reasons were about protecting research time and quiet."
         },
         {
-          "text": "He tested the offer for hidden costs, including a limit on freedom that was never defined.",
+          "text": "He tested the offer for hidden costs, such as a limit on freedom that was never defined.",
           "correct": true,
           "feedback": "A promise of ample freedom is worth little if the boundary is unknown. He priced the job by its unclear terms as well as by its salary. That is a way to check what a job will ask of us before we agree."
         }

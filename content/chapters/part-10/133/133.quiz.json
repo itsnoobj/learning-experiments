@@ -6,17 +6,17 @@
       "situation": "A consultant dreads networking events. She keeps a spreadsheet of contacts ranked by how useful each might be, and she has not added a new name in two years. She feels that building a network means using people.",
       "options": [
         {
-          "text": "Attend more events and rank people more carefully, so that no time is wasted on useless contacts.",
+          "text": "Attend more events and rank people more carefully, so that no time is wasted on useless contacts and each conversation has a purpose.",
           "correct": false,
           "feedback": "Ranking people by use is the habit that makes networking feel dirty. Research by Casciaro and colleagues links instrumental networking to feelings of moral uncleanliness, and Clark and Mills found that people in friendly relationships react badly to being repaid or asked for repayment."
         },
         {
-          "text": "Send short messages to former colleagues she enjoyed working with, ask one real question about their work, and answer any request for help fully. Drop the ranking.",
+          "text": "Message former colleagues she enjoyed, ask one real question about their work, answer any request for help, and drop the ranking.",
           "correct": true,
           "feedback": "This follows Erdős's pattern of attention and shared problems, and it uses dormant ties, which research finds to be useful. It does not ask for anything, so there is nothing to feel transactional."
         },
         {
-          "text": "Stop networking and rely on the quality of her work to bring opportunities.",
+          "text": "Stop networking and rely on the quality of her work to bring opportunities, since good work is noticed anyway.",
           "correct": false,
           "feedback": "Granovetter's study found that most people who got jobs through contacts heard of them from people they saw only occasionally or rarely. Good work helps, and opportunities still travel through people who know about it."
         }
@@ -28,17 +28,17 @@
       "question": "What does this result suggest?",
       "options": [
         {
-          "text": "Close friends never help with jobs.",
+          "text": "Close friends never help with jobs, because they know the same people we do and hear the same news.",
           "correct": false,
           "feedback": "Some people did get jobs through contacts they saw often, 16.7 percent of this group. The result is about where most of the information came from, and it does not say that close friends are useless."
         },
         {
-          "text": "Strangers are more helpful than acquaintances.",
+          "text": "Strangers are more helpful than acquaintances, because they have no history with us to complicate things.",
           "correct": false,
           "feedback": "The study looked at people who had a contact, and the contacts were mostly acquaintances such as old colleagues or college friends. It did not compare strangers."
         },
         {
-          "text": "Most of the leads came from acquaintances, who belong to other circles and know things our close friends do not.",
+          "text": "Most leads came from acquaintances, who belong to other circles and know things our close friends do not.",
           "correct": true,
           "feedback": "More than 83 percent of the leads came from contacts seen occasionally or rarely. Granovetter's argument is that weak ties connect different groups, so they carry information that stays hidden within a close circle."
         }
