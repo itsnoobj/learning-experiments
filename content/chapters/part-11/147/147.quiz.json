@@ -1,0 +1,95 @@
+{
+  "chapterId": "147",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "Mina cares for her widowed father, who has early dementia, every weekday evening and at weekends. She has stopped painting, the one thing that was hers, and feels guilty even thinking about a Saturday studio class. Her brother lives two hours away and has said he will help if asked.",
+      "options": [
+        {
+          "text": "Keep going without a break until things settle. Stepping away would show she is not committed, and the class can wait until her father's needs ease.",
+          "correct": false,
+          "feedback": "Care of this kind has no end date, so \"until things settle\" may never come. Schulz and Beach found the higher risk among spouse caregivers who reported strain, and unrelieved strain is a signal to act on. Waiting also leaves her brother's offer unused."
+        },
+        {
+          "text": "Hire full-time care at once and visit on Sundays, because her time matters more than being present and guilt is only a feeling to override.",
+          "correct": false,
+          "feedback": "This swings from one extreme to the other. Chast moved her parents to assisted living and still sat by her mother's bed for months. Whether paid care is affordable or right depends on money and on what her father needs, and that needs a full look at both."
+        },
+        {
+          "text": "Log her hours for a week, ask her brother for one specific task each week, and book the class as a fixed slot with emergencies defined first.",
+          "correct": true,
+          "feedback": "She measures first, shares one concrete task and protects one hour that is hers, as Chast kept drawing. Defining emergencies in advance keeps the appointment from dissolving the first time her father asks for her."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "Chast watched her parents' savings fall as assisted living cost $14,000 a month. She told NPR, \"You do feel disgusting,\" about worrying over the money, and she wondered years later whether she should have taken them into her own house.",
+      "question": "What is the best reading of this?",
+      "options": [
+        {
+          "text": "The care had a real price, and worry about it sat beside love, so naming the cost is honest and does not cancel the care.",
+          "correct": true,
+          "feedback": "Her feelings were mixed and she said so. Money, hours and energy are limited, and counting them is part of planning the care. That does not make a caregiver cold."
+        },
+        {
+          "text": "Her worry shows she cared more about her inheritance than her parents, and her later doubts about not taking them in confirm that she failed them.",
+          "correct": false,
+          "feedback": "The account does not support this. She arranged a lawyer, a care home near her, paperwork and months at the bedside. Doubt after a death is common, and worry about money is not the same as caring less."
+        },
+        {
+          "text": "The cost proves that assisted living was the wrong choice, because the same care at home would have cost nothing.",
+          "correct": false,
+          "feedback": "Care at home has costs too, in money, hours and the caregiver's health. Chast's memoir does not claim that home care would have been free or better, and she asks the question without answering it."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "If I keep something of my own, I am a bad son or daughter.",
+      "back": "Chast drew her mother at the bedside, and she told NPR it was \"a way of being with her and of paying attention.\" Something of our own can sit inside care. Pinquart and Sörensen (2003) found more depression and stress among caregivers, and Schulz and Beach (1999) found the clearest risk among spouse caregivers reporting strain. A protected hour helps care last."
+    },
+    {
+      "type": "before-after",
+      "context": "Two adult children each care for a frail mother.",
+      "scenarioA": {
+        "label": "Count and share",
+        "text": "The first logs her hours for a week and finds 22 of them go on tasks a sibling or a paid helper could do. She hands one over and keeps Thursday evening for choir."
+      },
+      "scenarioB": {
+        "label": "Absorb it all",
+        "text": "The second takes on every task, never mentions the cost aloud and drops choir because \"Mum comes first\". By spring he dreads the phone ringing."
+      },
+      "correctScenario": "A",
+      "explanation": "The first caregiver turns a feeling of being overwhelmed into a number, shares one task and protects one hour. Chast's account shows that love and strain can both be real, and that neither cancels the other. Strain without relief is the signal to watch."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the chain of events in Chast's story, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "The family never talks about illness, money or death"
+        },
+        {
+          "id": "b",
+          "text": "Her mother falls at 93 and the parents can no longer manage"
+        },
+        {
+          "id": "c",
+          "text": "Assisted living costs $14,000 a month and the savings fall"
+        },
+        {
+          "id": "d",
+          "text": "Chast feels disgusting for worrying about money, and she draws her mother at the bedside"
+        }
+      ],
+      "correctOrder": ["a", "b", "c", "d"]
+    }
+  ],
+  "principle": {
+    "text": "Care for a parent has no end date and no fixed size, so it expands to fill whatever edges we do not set.",
+    "subtext": "We can give a great deal and still keep a few hours, a few habits and our honest feelings."
+  },
+  "reflection": "What is one thing that is yours, and what would have to be true for you to protect an hour of it this week?"
+}
