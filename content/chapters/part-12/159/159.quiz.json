@@ -6,14 +6,14 @@
       "situation": "Dana is an engineer who used to read about physics for fun. Now every hour goes to deliverables, and she cannot name anything she is curious about. Her manager says that anything not tied to goals is a distraction. A friend says she should take a month off to rediscover her passion.",
       "options": [
         {
-          "text": "Pick something that surprised her this week, give it 30 minutes with no deliverable, and work out the answer herself first.",
+          "text": "Pick something that surprised her this week, give it 30 minutes with no deliverable, and work out the answer herself before looking it up.",
           "correct": true,
-          "feedback": "This follows Feynman's pattern: a surprise, a decision to play, and a derivation of his own before consulting anyone. It fits into a normal week and needs no permission."
+          "feedback": "This follows Feynman's pattern: a surprise, a decision to play, and working out the answer himself. It fits into a normal week and needs no permission."
         },
         {
           "text": "Wait for a quiet quarter and then take a month away, because short slots are too brief for real curiosity to come back to life.",
           "correct": false,
-          "feedback": "Waiting for a free month keeps curiosity on hold. Feynman's plate episode started within a week of his decision to play, and it began with a few hours of calculation."
+          "feedback": "Waiting for a free month keeps curiosity on hold. Feynman's plate episode started within a week of his decision to play, and it began with a calculation, not a holiday."
         },
         {
           "text": "Choose a question that could become a conference talk, so that the time counts toward her goals and her manager approves of it.",
@@ -28,14 +28,14 @@
       "question": "What does this suggest about staying curious?",
       "options": [
         {
-          "text": "Curiosity returns only after a long rest, so he had to wait until his exhaustion passed.",
+          "text": "Curiosity returns only after a long rest, so he had to wait until his exhaustion had passed completely.",
           "correct": false,
           "feedback": "He still thought he was burned out when he began. The change came within a week of his decision to play."
         },
         {
-          "text": "Curiosity needs a practical payoff, which Bethe's question supplied by pushing him to justify the work.",
+          "text": "Curiosity needs a practical payoff, which Bethe's question supplied by pushing him to justify the work to others.",
           "correct": false,
-          "feedback": "Feynman refused to justify it, and he says the lack of importance was what let him continue."
+          "feedback": "Feynman refused to justify the work, and he says Bethe's reaction did not discourage him."
         },
         {
           "text": "Curiosity can restart when we drop the demand for importance and follow a surprise for its own sake.",
@@ -47,7 +47,7 @@
     {
       "type": "card-flip",
       "front": "Curiosity is a luxury for people with free time.",
-      "back": "Feynman's plate began with a few minutes of noticing and a decision to play. Gruber and colleagues (2014) found in one lab study that curiosity improved memory for the answers people wanted and for unrelated faces seen while they waited. Feynman had a secure post, so a smaller start may suit others: thirty minutes a week on a question with no deliverable."
+      "back": "Feynman's plate began with a moment of noticing and a decision to play. Gruber and colleagues (2014) found in one lab study that curiosity improved memory for the answers people wanted and for unrelated faces seen while they waited. Feynman had a secure post, so a smaller start may suit others: thirty minutes a week on a question with no deliverable."
     },
     {
       "type": "before-after",
@@ -65,26 +65,26 @@
     },
     {
       "type": "drag-match",
-      "instruction": "Order these events from Feynman's account, earliest first:",
+      "instruction": "Put these steps for following a question in the order that makes sense, first to last:",
       "items": [
         {
           "id": "a",
-          "text": "He works out the motion and finds a two-to-one ratio"
+          "text": "Check your answer against a book or an expert"
         },
         {
           "id": "b",
-          "text": "Bethe asks what the importance of it is"
+          "text": "Write the surprise down as a question"
         },
         {
           "id": "c",
-          "text": "He decides to play with physics without caring about importance"
+          "text": "Work out your own answer first, with a sketch and a guess"
         },
         {
           "id": "d",
-          "text": "Someone throws a plate in the air in the cafeteria"
+          "text": "Note the next question that the work raised"
         }
       ],
-      "correctOrder": ["c", "d", "a", "b"]
+      "correctOrder": ["b", "c", "a", "d"]
     }
   ],
   "principle": {

@@ -47,7 +47,7 @@
     {
       "type": "card-flip",
       "front": "Having more options is always better, or always worse.",
-      "back": "Iyengar and Lepper (2000) found 3 percent bought after 24 jams against 30 percent after 6. The 2010 meta-analysis by Scheibehenne, Greifeneder and Todd found a mean effect near zero, and replications failed. Chernev and colleagues (2015) found overload more likely with complex sets, unclear preferences and an effort-minimizing goal. If you know what you want, more options help. If you do not, set criteria first."
+      "back": "Iyengar and Lepper (2000) found 3 percent bought after 24 jams against 30 percent after 6. The 2010 meta-analysis by Scheibehenne, Greifeneder and Todd found a mean effect near zero, and two replication attempts found no effect. Chernev and colleagues (2015) found overload more likely with complex sets, unclear preferences and an effort-minimizing goal. If you know what you want, more options help. If you do not, set criteria first."
     },
     {
       "type": "before-after",
@@ -65,26 +65,26 @@
     },
     {
       "type": "drag-match",
-      "instruction": "Order the evidence in the story, earliest first:",
+      "instruction": "Put these steps for choosing among many good options in the order that makes sense, first to last:",
       "items": [
         {
           "id": "a",
-          "text": "A meta-analysis of 50 experiments finds an average effect of virtually zero"
+          "text": "Take the first option that passes, or decide on a fixed date"
         },
         {
           "id": "b",
-          "text": "Shoppers at Draeger's buy at 3 percent after 24 jams and 30 percent after 6"
+          "text": "Write three must-haves and what good enough means"
         },
         {
           "id": "c",
-          "text": "A replication attempt at a German supermarket finds no negative effect"
+          "text": "Cut the list using only the must-haves"
         },
         {
           "id": "d",
-          "text": "Students choose chocolate over cash at 48 percent after 6 and 12 percent after 30"
+          "text": "Close the tabs and rate your satisfaction after a week"
         }
       ],
-      "correctOrder": ["b", "d", "c", "a"]
+      "correctOrder": ["b", "c", "a", "d"]
     }
   ],
   "principle": {

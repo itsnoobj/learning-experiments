@@ -18,7 +18,7 @@
         {
           "text": "Switch every till this week, because the delay has already cost money and a bold move shows commitment.",
           "correct": false,
-          "feedback": "Boldness is not a measure of risk. The trial at Newgate and Boylston's tally in Boston each produced a result before the practice was extended."
+          "feedback": "Boldness is not a measure of risk. The Newgate trial produced a result before the practice was extended to the royal children."
         }
       ]
     },
@@ -33,7 +33,7 @@
           "feedback": "Roughly 2 in 100 against roughly 15 in 100 makes the cost of doing nothing visible. The figures are rough, since the inoculated were volunteers."
         },
         {
-          "text": "Inoculated people were safe, so acting carried no risk once Boylston began.",
+          "text": "Inoculated people were safe, so acting carried no risk once Boylston began and the debate was over.",
           "correct": false,
           "feedback": "Six of those he inoculated died. The point is that both options carried risk and that one was smaller."
         },
@@ -65,26 +65,26 @@
     },
     {
       "type": "drag-match",
-      "instruction": "Order these events from Montagu's story, earliest first:",
+      "instruction": "Put these steps for weighing two risks in the order that makes sense, first to last:",
       "items": [
         {
           "id": "a",
-          "text": "Six prisoners are inoculated at Newgate with physicians observing"
+          "text": "Try the smallest version of the action first, with someone watching"
         },
         {
           "id": "b",
-          "text": "She writes from Adrianople about engrafting"
+          "text": "Put both risks on one scale, such as out of 100 people"
         },
         {
           "id": "c",
-          "text": "Her son is inoculated at the embassy by Maitland"
+          "text": "Write waiting down as an option, with what could go wrong"
         },
         {
           "id": "d",
-          "text": "Her daughter is inoculated in London while physicians watch"
+          "text": "Find a number for each risk and note where it came from"
         }
       ],
-      "correctOrder": ["b", "c", "d", "a"]
+      "correctOrder": ["c", "d", "b", "a"]
     }
   ],
   "principle": {

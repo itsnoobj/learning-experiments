@@ -8,15 +8,15 @@
         {
           "text": "Put in more hours on the current process for another quarter, because the early gains came from effort and the effort should bring them back.",
           "correct": false,
-          "feedback": "Fosbury practiced the straddle for most of a year and his best stayed near 5 feet 4 inches. More repetitions of an unchanged method tend to give the same result, and the plateau is information about the method."
+          "feedback": "Fosbury practiced the straddle for most of a year and his best stayed at 5 feet 4 inches. More repetitions of an unchanged method tend to give the same result, and the plateau is information about the method."
         },
         {
-          "text": "Move every report to the new software this month, so that her old habits cannot pull her back.",
+          "text": "Move every report to the new software this month, so that her old habits cannot pull her back into the old process.",
           "correct": false,
           "feedback": "A full switch gives her no baseline to compare against. Wagner let Fosbury flop in meets while he also practiced the straddle, so the old way stayed available until the new one proved itself."
         },
         {
-          "text": "Change one step on a low-stakes report, log the time against her usual method, and review it in two weeks.",
+          "text": "Change one step on a low-stakes report, log the time against her usual method, and review the log in two weeks.",
           "correct": true,
           "feedback": "This is a small variation tested against a baseline where a miss is cheap, like Fosbury lifting his hips a little higher on each attempt. The log shows whether the change helps or only feels different."
         }
@@ -30,7 +30,7 @@
         {
           "text": "He had reached the limit of his talent, so an odd jump cost him nothing and gave him a chance of something better.",
           "correct": false,
-          "feedback": "He had something to lose: his coach's approval and his place on the team. His jump also kept improving, which points to the straddle as the limit."
+          "feedback": "He had something to lose: his coach's approval and his place on the team. His results also rose once he changed the method, which points to the method as the limit."
         },
         {
           "text": "He changed the method in small steps as the bar rose and kept the version that worked, whatever it looked like.",
@@ -38,7 +38,7 @@
           "feedback": "He lifted his hips a little higher on each attempt and cleared 5 feet 10 inches, six inches above his best. Results decided what he kept, and appearances did not."
         },
         {
-          "text": "He chose the flop because deep foam had already made it the accepted style among jumpers by 1963.",
+          "text": "He chose the flop because deep foam had already made it the accepted style among jumpers by 1963, so it was the obvious move.",
           "correct": false,
           "feedback": "The flop was still rare in 1963, and the world saw it first at the 1968 Olympics. Foam made it safe to repeat, but Fosbury found the movement himself, and his first jumps landed in wood chips."
         }
@@ -65,26 +65,26 @@
     },
     {
       "type": "drag-match",
-      "instruction": "Order these events from Fosbury's story, earliest first:",
+      "instruction": "Put these steps for breaking a plateau in the order that makes sense, first to last:",
       "items": [
         {
           "id": "a",
-          "text": "Coach Wagner lets him use the flop in meets while he practices the straddle"
+          "text": "Review on a set date, keeping a variation only if it beat the baseline"
         },
         {
           "id": "b",
-          "text": "At Grants Pass he leans back over the bar and clears 5 feet 10 inches"
+          "text": "Write down your measure and the date it stopped rising"
         },
         {
           "id": "c",
-          "text": "He clears 2.24 metres on his third try in Mexico City"
+          "text": "Test one small variation of one part against the old method"
         },
         {
           "id": "d",
-          "text": "His best stays near 5 feet 4 inches while he practices the straddle"
+          "text": "Pick the part of your method you have never changed since you were taught"
         }
       ],
-      "correctOrder": ["d", "b", "a", "c"]
+      "correctOrder": ["b", "d", "c", "a"]
     }
   ],
   "principle": {
