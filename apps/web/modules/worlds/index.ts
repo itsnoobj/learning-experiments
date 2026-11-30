@@ -9,3 +9,6 @@ export type { RegionListProps } from './components/RegionList';
 
 export { RegionMap } from './components/RegionMap';
 export type { RegionMapProps, RegionMapRegion } from './components/RegionMap';
+
+export { ProgressSummary } from './components/ProgressSummary';
+export type { ProgressSummaryProps } from './components/ProgressSummary';
