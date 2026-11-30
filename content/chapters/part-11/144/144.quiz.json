@@ -6,17 +6,17 @@
       "situation": "Ana's neighbor Luis lost his wife ten days ago. The funeral is over, the casseroles have stopped arriving, and the cards on his table are fewer each day. Ana wants to see him, and she is afraid of saying the wrong thing.",
       "options": [
         {
-          "text": "Text him a time, such as Thursday at six with a meal, then sit with him, let him speak first and ask about his wife.",
-          "correct": true,
-          "feedback": "She offers one specific thing, comes in person, leaves the opening to him and asks about the person who died. That avoids the themes that respondents in the Australian survey named as unhelpful, such as poor advice and lack of empathy, and it fits the scoping review's finding that support works best when it matches what the recipient needs."
-        },
-        {
-          "text": "Visit on Thursday with a book on grief and a list of ideas for the coming year, so that he has some practical advice to lean on.",
+          "text": "Visit on Thursday with a book on grief and a list of ideas for the year ahead, so that he has practical advice to lean on.",
           "correct": false,
-          "feedback": "A book and a plan are kind, and they are advice. Poor advice was one of the five themes of least helpful support in the Aoun survey. Bildad's reasoning to Job began with good intent too. Let Luis show what he needs before offering a plan."
+          "feedback": "A book and a plan are kind, and they are advice. Poor advice was one of the five themes of least helpful support in the Aoun survey. Let Luis show what he needs before offering a plan."
         },
         {
-          "text": "Call him this weekend, say that she knows how he feels because she lost her father, and tell him what helped her to get through it.",
+          "text": "Text him a time, such as Thursday at six with a meal, then sit with him, let him speak first, and ask about his wife by name.",
+          "correct": true,
+          "feedback": "She offers one specific thing, comes in person, leaves the opening to him and asks about the person who died. That avoids themes that respondents in the Australian survey named as unhelpful, such as poor advice and lack of empathy, and it fits the scoping review's finding that support works best when it matches what the recipient needs."
+        },
+        {
+          "text": "Call him this weekend, say that she knows how he feels because she lost her father, and tell him what helped her get through it.",
           "correct": false,
           "feedback": "Her own loss may be real and may help later, but opening with it turns the conversation toward her. \"I know how you feel\" can sound like a claim to a pain that is his. The scoping review found support worked best when it matched what the recipient needed."
         }
@@ -28,19 +28,19 @@
       "question": "What does this suggest about supporting a grieving person?",
       "options": [
         {
-          "text": "Silence is always the best response, so a supporter should never speak first, however long the mourner stays quiet.",
+          "text": "Speech does harm to a grieving person, so the friends were wrong to say anything and should have stayed silent throughout.",
           "correct": false,
-          "feedback": "The Talmud's rule is that comforters wait until the mourner speaks, and Job did speak. The rule leaves the opening to the mourner and does not forbid speech. The studies also say that what helps depends on what the recipient needs, which can change."
+          "feedback": "The Talmud's rule is that comforters wait until the mourner speaks, and Job did speak. The rule leaves the opening to the mourner and does not forbid speech. What Job objects to is the friends' explanation, and he answers them at length."
         },
         {
-          "text": "Presence carried the weight in the first week, and the harm came from explanations that made Job's loss a lesson.",
+          "text": "Presence carried the weight in the first week, and the harm came when the friends turned Job's loss into a lesson on his guilt.",
           "correct": true,
           "feedback": "The friends traveled, wept and stayed, and nobody in the story faults that part. Eliphaz and Bildad then argued that suffering comes from wrongdoing, and Job called them miserable comforters. The book ends with the friends told that they had not spoken rightly."
         },
         {
-          "text": "The friends were right to speak, because Job needed an account of why it happened, and they only offered it too bluntly.",
+          "text": "The friends were right to speak, because Job needed an account of why it happened, and they only offered it too bluntly at times.",
           "correct": false,
-          "feedback": "Job does not ask for an account. He answers that he could speak as they do if their places were reversed. In the Australian survey, poor advice and lack of empathy were among the least helpful support, and a gentler version of the same explanation would still answer a question he had not asked."
+          "feedback": "Job does not ask them for an account. He answers that he could speak as they do if their places were reversed. In the Australian survey, poor advice and lack of empathy were among the least helpful support, and a gentler version of the same explanation would still answer a question he had not asked."
         }
       ]
     },
@@ -89,7 +89,7 @@
   ],
   "principle": {
     "text": "Come, stay, and let the grieving person speak first.",
-    "subtext": "Explanations can wait, and most of them are better left unsaid."
+    "subtext": "Explanations can wait. Presence and follow-up come first."
   },
   "reflection": "Who around you is grieving now, and what is one specific thing you could offer them this week?"
 }

@@ -6,41 +6,41 @@
       "situation": "Dana's closest friend from university moved abroad three years ago. They used to talk every week, and now they swap a birthday message and little else. Dana keeps meaning to write, but the silence has gone on so long that a casual note feels wrong. Her sister says to wait for a free weekend and write properly. Another friend says the friendship has probably run its course.",
       "options": [
         {
-          "text": "Block out a free weekend, write a long message that explains the silence and covers three years of news, and send it when it reads well.",
+          "text": "Block out a free weekend, write a long message that explains the silence and covers three years of news, and send it only when it reads well.",
           "correct": false,
           "feedback": "A long, polished message raises the cost of the first step, and the cost is what keeps people waiting. Liu and colleagues found that people who reach out underestimate how much the other person will appreciate it, and the surprise of being remembered does much of the work. A short note carries the same signal."
+        },
+        {
+          "text": "Send a short note today with one shared memory and one question, then offer two times for a thirty-minute call when her friend replies.",
+          "correct": true,
+          "feedback": "A short note keeps the first step cheap, and two times make it easy to say yes. A call is contact, and Roberts and Dunbar found that friendships lost closeness when contact fell. Liu and colleagues also found that the friend is likely to be gladder to hear from her than she expects."
         },
         {
           "text": "Wait for the friend's next birthday message and answer it at length, since a reply feels safer than writing first after so long.",
           "correct": false,
           "feedback": "Waiting for the friend to move first leaves the friendship to drift. Roberts and Dunbar's 18-month study of 25 students found that friendships lost closeness as contact and shared activities fell. The friend may be holding back for the same reason Dana is."
-        },
-        {
-          "text": "Send a short note today with one shared memory and one question, and offer two times for a thirty-minute call.",
-          "correct": true,
-          "feedback": "A short note keeps the first step cheap, and two times make it easy to say yes. The call gives the two of them something to do together, which Roberts and Dunbar found mattered for friendships. Montaigne's four years with La Boétie ended in death, and Dana's friend is still there to answer."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "After La Boétie died, Montaigne spent years collecting his papers, writing a dedication for each piece and getting them printed. He held back one manuscript, the Discourse on Voluntary Servitude, because of the unrest of the civil wars.",
-      "question": "What does this suggest about keeping a friendship alive?",
+      "situation": "After La Boétie died, Montaigne gathered his papers, wrote a dedication for each piece and had them printed in Paris. In a note to readers he said that he was holding back two manuscripts, among them the Discourse on Voluntary Servitude, until a less unpleasant season.",
+      "question": "What does this suggest about a friendship after one friend can no longer answer?",
       "options": [
         {
-          "text": "The friendship continued through work done for the friend, which gave Montaigne a concrete way to keep acting on it.",
+          "text": "Montaigne mainly wanted attention for himself, and his friend's papers were a convenient way to put his own name in front of readers.",
+          "correct": false,
+          "feedback": "Montaigne's essay describes grief and a sense of being half of himself, and the volume he printed was La Boétie's work. We cannot read his motives with certainty, but this reading fits the evidence less well."
+        },
+        {
+          "text": "Montaigne kept acting for his friend by editing, dedicating and choosing what to publish, so the friendship stayed active.",
           "correct": true,
-          "feedback": "Printing a friend's work, dedicating it and deciding what to hold back are acts done on the friend's behalf. They kept the relationship active after talk was impossible. For living friends, a shared project or a favor for their work does the same job."
+          "feedback": "Printing a friend's work, dedicating it and deciding what to hold back are acts done on the friend's behalf. They kept the relationship active when talk was impossible. For living friends, a shared task or a message does the same job."
         },
         {
-          "text": "Montaigne wanted attention for himself, and his friend's papers were a convenient way to put his own name in front of people.",
+          "text": "The years of editing show that the friendship had already ended, since friendships need regular contact to survive.",
           "correct": false,
-          "feedback": "Montaigne's own account in the essay describes grief and a sense of being half of himself. He also withheld the Discourse, which suggests he was weighing his friend's reputation as well as his own. We cannot read his motives with certainty, but this reading fits the evidence less well."
-        },
-        {
-          "text": "A friendship needs regular contact to survive, so the years of editing show that the friendship had already ended.",
-          "correct": false,
-          "feedback": "Roberts and Dunbar did find that friendships need contact, but that finding is about living friends. Montaigne's editing is the kind of continued act that the study measures in a simpler form, such as shared activity. It shows effort, and it does not show an ending."
+          "feedback": "Roberts and Dunbar's finding about contact concerns friends who are both alive. Montaigne's editing was effort made for his friend, and he wrote that he still felt the loss as being half of himself. It shows continued attachment, not an ending."
         }
       ]
     },
@@ -61,11 +61,11 @@
         "text": "The second sends a short note with a shared memory today, offers two times for a call, and puts a monthly call in both calendars."
       },
       "correctScenario": "B",
-      "explanation": "The second person keeps the first step cheap and gives the friendship a rhythm, which is the kind of contact and shared activity that Roberts and Dunbar found friendships need. The first lets the cost of the message grow with every week of silence."
+      "explanation": "The second person keeps the first step cheap and gives the friendship a rhythm, which is the contact and shared activity that Roberts and Dunbar found friendships are sensitive to losing. The first lets the cost of the message grow with every week of silence."
     },
     {
       "type": "drag-match",
-      "instruction": "Put these events from Montaigne's story in the order they happened:",
+      "instruction": "Put these events from Montaigne's story in the order they happened, to see how long he kept working for his friend after the death:",
       "items": [
         {
           "id": "a",
@@ -81,7 +81,7 @@
         },
         {
           "id": "d",
-          "text": "La Boétie dies at Germignan after a short illness"
+          "text": "La Boétie dies at Germignan, near Bordeaux"
         }
       ],
       "correctOrder": ["b", "d", "c", "a"]
