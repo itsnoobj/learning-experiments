@@ -1,0 +1,95 @@
+{
+  "chapterId": "137",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "A rising executive was forced out after a restructuring and has taken a small advisory role in another city. Former colleagues have stopped calling. He spends his evenings drafting messages to the board and refreshing the news for word of a recall.",
+      "options": [
+        {
+          "text": "Keep drafting messages and wait to be called back, since any other plan would be giving up.",
+          "correct": false,
+          "feedback": "Su Shi was in fact recalled, but only in 1086, after years at Huangzhou, and he could not have known when. Waiting with no other plan leaves the days empty and the status loss in charge."
+        },
+        {
+          "text": "Separate the work from the rank, list what remains, start a small daily task and a project with a date, keep two friendships that are not about status, and avoid any final decisions for a few months.",
+          "correct": true,
+          "feedback": "This follows Su Shi's pattern: a plain routine on the Eastern Slope, a project of his own, friends in a boat. It treats the setback as a change of position that does not decide the person, and keeps options open."
+        },
+        {
+          "text": "Take the exile as proof that his career is over and stop trying.",
+          "correct": false,
+          "feedback": "This is the forecasting error that Gilbert and Wilson describe: overestimating how long and how hard a setback will hurt. Su Shi and Dostoevsky both went on to do their best-known work after theirs."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "After the Crow Terrace case, Su Shi lost his office, his salary and his place at court. He could still write. When he took the name Dongpo, he named himself after a hillside he farmed, not after a rank.",
+      "question": "Which force was he working against with the new name?",
+      "options": [
+        {
+          "text": "Status: losing rank leaves a vacuum where we keep comparing ourselves with those who still hold it.",
+          "correct": true,
+          "feedback": "Ebaugh describes a gap after an old role ends, in which people are unsure who they are. A name based on a place and a daily activity does not depend on rank, so the comparison has less to hold on to."
+        },
+        {
+          "text": "Scarcity: he had too little food to feed the household.",
+          "correct": false,
+          "feedback": "He was poor, and farming helped. The name was about how he described himself and not about the harvest."
+        },
+        {
+          "text": "Power: he wanted to take revenge on the officials who convicted him.",
+          "correct": false,
+          "feedback": "There is no sign of revenge in the Red Cliff piece. It speaks of the wind and the moon, which belong to no one."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "A setback that removes the life I planned means the best part of my life is over.",
+      "back": "We forecast our feelings badly, and tend to overestimate how long a bad event will hurt, as Gilbert, Wilson and colleagues found. Su Shi's exile began in 1080 and the Red Cliff pieces came in 1082. Dostoevsky wrote his brother on the day of the mock execution that life is \"in ourselves, not in what is outside us\", and then served four years of hard labour. This does not mean that exile is good. It means that the plan was one possible self, and others can be made."
+    },
+    {
+      "type": "before-after",
+      "context": "Two people each lose a position they had worked toward for ten years.",
+      "scenarioA": {
+        "label": "Rank first",
+        "text": "The first refuses everything below the lost title, keeps comparing herself with those who kept theirs, and fills the days with messages asking to be reinstated."
+      },
+      "scenarioB": {
+        "label": "Work first",
+        "text": "The second keeps a daily task with a visible result, starts a project with a date, sees a few friends who do not care about rank, and decides nothing permanent for three months."
+      },
+      "correctScenario": "B",
+      "explanation": "The second person does what Su Shi did: farms the slope, writes the piece, invites guests onto the boat. The first lets rank decide who she is, which keeps the vacuum open and the comparison running."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the steps for responding to an exile from the life you planned, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Start a project of your own with a date"
+        },
+        {
+          "id": "b",
+          "text": "Write the plan you lost as two columns: the work itself and the rank"
+        },
+        {
+          "id": "c",
+          "text": "Choose a plain daily task with a visible result"
+        },
+        {
+          "id": "d",
+          "text": "Write down how you expect to feel in three months and check it then"
+        }
+      ],
+      "correctOrder": ["b", "c", "a", "d"]
+    }
+  ],
+  "principle": {
+    "text": "A setback can take the position without taking the person. Begin with something small, daily and real.",
+    "subtext": "Let the new shape come from the work and not from the old rank."
+  },
+  "reflection": "Which part of the life you planned was the work itself, and which part was the rank? What small daily task could you start this week in the place where you are?"
+}
