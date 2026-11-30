@@ -1,0 +1,95 @@
+{
+  "chapterId": "72",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "In a one-to-one, your manager tells you that you tend to steamroll quieter colleagues in meetings. Your face goes warm, and a list of counter-examples forms instantly: you were the one who took a quiet colleague's idea to the VP last month. Your manager waits for your reply.",
+      "options": [
+        {
+          "text": "Present the counter-examples. It's important that she sees the full picture, because her view is based on a small sample.",
+          "correct": false,
+          "feedback": "The counter-examples may be true, and the sample may be small. But leading with them tells the manager that feedback gets argued, not heard, so she may stop giving it. The reflex to rebut is the sting talking. A day later you can still raise the full picture, without having shut the conversation first."
+        },
+        {
+          "text": "Say: \"Let me make sure I understand. You've seen me cut people off in recent meetings?\" Thank her, ask for one recent example, and hold your rebuttal until tomorrow.",
+          "correct": true,
+          "feedback": "Repeating the feedback back slows the reflex and shows you're listening. Thanking her keeps the channel open. Asking for an example turns a general sting into something specific you can examine. The 24-hour wait lets the threat response fade, and whatever still seems right tomorrow can be said calmly."
+        },
+        {
+          "text": "Agree immediately and apologize at length: \"You're completely right, I'm terrible at this.\" It avoids conflict and shows humility.",
+          "correct": false,
+          "feedback": "Instant surrender can look like humility but is often another defense: it ends the conversation fast and keeps the feedback from being examined. It also gives your manager nothing to work with, because neither of you has looked at what actually happened. Receiving feedback means taking it in, not making it stop."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "After Wei Zheng shames him in court, Emperor Taizong storms off wanting to kill him. His wife, Empress Zhangsun, puts on her court robes and congratulates him: a minister speaks plainly only when the ruler is wise. In the account, the anger leaves him.",
+      "question": "What did the empress actually do?",
+      "options": [
+        {
+          "text": "She argued that Wei Zheng was factually right and the emperor was wrong.",
+          "correct": false,
+          "feedback": "The story never has her take a side on the actual dispute. If she had argued the point, Taizong would likely have defended his position (and now defended it against his wife too). Her move worked precisely because she left the argument alone and spoke to its meaning."
+        },
+        {
+          "text": "She reframed what the criticism meant: from a threat to his standing into evidence of his strength as a ruler. The feeling changed because its premise changed.",
+          "correct": true,
+          "feedback": "This is reappraisal: changing what an event means in order to change the emotion it produces. The criticism is the same, but it now reads as proof that Taizong rules in a way that lets people tell him the truth. The anger had no premise left to rest on. Suppression would have required him to hold the anger down; reappraisal removed the reason for it."
+        },
+        {
+          "text": "She calmed him with flattery to distract him from the issue.",
+          "correct": false,
+          "feedback": "Flattery would have soothed him while leaving Wei Zheng a problem to solve. What she said was both a compliment and a true reinterpretation, and it kept the critic in place rather than distracting from him. The difference matters: flattery protects ego, whereas reappraisal protects the information."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "If I get defensive, it means the feedback is wrong, or at least unfair.",
+      "back": "Defensiveness signals threat, not error. It fires when something touches identity, whether the claim is accurate or not. In fact, the sting is often strongest when the feedback has some truth in it, because that's where it reaches something we care about. Taizong's rage was aimed at the minister who was most useful to him. Treat the heat as data about what matters to us, not about whether the claim is true, and look for the ten percent that holds."
+    },
+    {
+      "type": "before-after",
+      "context": "Two responses to the same feedback: \"You interrupt people in meetings.\"",
+      "scenarioA": {
+        "label": "Pause and reframe",
+        "text": "Repeats the feedback back, thanks the person, asks for one example, and takes the night to think. Returns the next day with what's true in it and one thing to try in the next meeting."
+      },
+      "scenarioB": {
+        "label": "Rebut on the spot",
+        "text": "Explains the circumstances (\"the meeting was running over\"), lists times he did the opposite, and says the feedback is based on a small sample."
+      },
+      "correctScenario": "A",
+      "explanation": "The first response gives the feedback a chance to be examined and keeps the giver willing to speak again. The second might contain true points, but it uses them to end the discussion. Defensiveness doesn't stop criticism. It stops people from telling us things, so we lose the information while keeping the problem."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order a response to hard feedback, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Take a breath and repeat the feedback back"
+        },
+        {
+          "id": "b",
+          "text": "Thank the person for saying it"
+        },
+        {
+          "id": "c",
+          "text": "Write it down and look for the part that is true"
+        },
+        {
+          "id": "d",
+          "text": "Wait a day before responding with anything substantive"
+        }
+      ],
+      "correctOrder": ["a", "b", "c", "d"]
+    }
+  ],
+  "principle": {
+    "text": "Defensiveness is the reflex of treating a mirror as an attack.",
+    "subtext": "The first reaction belongs to our ego. The second, a day later, usually belongs to us."
+  },
+  "reflection": "Recall the last criticism that made your face go warm. What part of it, even ten percent, was true? Who in your life plays the role of Wei Zheng, and do you thank them or avoid them?"
+}

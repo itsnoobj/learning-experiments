@@ -1,0 +1,35 @@
+{
+  "id": "73",
+  "publishedAt": "2026-11-28",
+  "part": 3,
+  "section": "B",
+  "title": "Why Do Teams Avoid Hard Conversations?",
+  "forces": ["fear"],
+  "connections": ["39", "50", "53", "75"],
+  "audio": "73.mp3",
+  "visual": "73.svg",
+  "sections": {
+    "situation": {
+      "content": "The project is going badly, and everyone in the meeting knows it. The lead asks, \"Are we all comfortable with this plan?\" Heads nod. You nod too. In the hallway afterwards, two colleagues each tell you, separately, that they think it will fail. Nobody said so in the room, and each of them assumed they were the only one."
+    },
+    "story": {
+      "content": "In 1974, a management professor named Jerry B. Harvey published an article called \"The Abilene Paradox: The Management of Agreement.\" It opens with a story about his own family.\n\nOn a hot afternoon, Harvey, his wife, and her parents are sitting on a porch in Coleman, Texas, playing dominoes. Nothing needs doing. Then his father-in-law suggests they drive to Abilene for dinner at a cafeteria. Abilene is 53 miles away.\n\nHarvey's first reaction is doubt. Fifty-three miles each way, in the heat, for a cafeteria meal? But his wife says it sounds like a great idea. He thinks: if she wants to go, and her father suggested it, my reluctance must be the odd one out. So he says it sounds fine to him, and adds that he hopes his mother-in-law wants to go. She says of course she does. She hasn't been to Abilene in a long time.\n\nThis is the moment the story turns on. Four adults, none of whom much wants to make this trip, each say yes because they assume the others do. None of them says what they are really thinking. The trip to Abilene is on.\n\nThe drive is hot, dusty, and long. The cafeteria food is as bad as the drive. They get home four hours later, exhausted.\n\nSomeone says, not truthfully, that it was a great trip. Then the mother-in-law admits she would rather have stayed home, and only went because the other three seemed so enthusiastic. Harvey says he went to satisfy the rest of them. His wife says she went along to keep him happy, and would have had to be crazy to want to drive out in that heat. Her father says he only suggested it because he thought the others might be bored.\n\nFour people had driven 106 miles round trip for a meal none of them wanted. Nobody had forced anyone. Nobody had disagreed. Each person acted against their own preference to honor what they believed was the group's, and that belief was wrong every time.\n\nHarvey drew a conclusion that surprised readers at the time. The problem on the porch was not conflict. It was a failure to manage agreement. In his analysis, the engine underneath was a fear of separation: the worry that being the one out of step would leave us outside the group. Saying \"sounds good\" is the cheapest way to stay inside.\n\nHarvey later cited the Watergate cover-up as a possible example. Some of the people involved said afterwards that they had private doubts and did not voice them in the meetings.",
+      "title": "The Story"
+    },
+    "contrast": {
+      "content": "Hans Christian Andersen published \"The Emperor's New Clothes\" in Denmark in 1837. He adapted it from a medieval Spanish tale of 1335 by Juan Manuel. Two swindlers tell an emperor they will weave him clothes that cannot be seen by anyone who is incompetent or stupid. There is no cloth. Each official sent to inspect the empty loom sees nothing and reports something wonderful, because each assumes he alone cannot see it. The whole city plays along as the emperor parades through the streets, until a child says he has nothing on.\n\nIt is Abilene in costume. Everyone's private view was accurate, and every public statement was false. The child was not wiser. The child was the only person with nothing to lose by saying it plainly. In a team, the equivalent is making it cheap for everyone to be the child.",
+      "title": "The Contrast"
+    },
+    "principle": {
+      "content": "Teams rarely fail from open disagreement. They fail from silent agreement, where each person's guess about what everyone else wants becomes the group's decision. Hard conversations are avoided not because they are hard, but because speaking first feels like standing alone."
+    },
+    "psychology": {
+      "content": "Several well-studied drivers keep the porch silent:\n\n1. **Pluralistic ignorance.** Each person privately doubts the plan, sees everyone else apparently agreeing, and concludes they are the odd one out. All four people on the porch held the same private view and each thought it was theirs alone.\n\n2. **Fear of separation.** Harvey argued the root cause is not fear of conflict but fear of being cut off from the group. Exclusion registers as a real threat, so the imagined cost of speaking up looms larger than the real cost of going along.\n\n3. **Preference falsification.** The economist Timur Kuran uses this term for stating views we don't hold because of social pressure. Each false \"sounds good\" adds to the apparent consensus the next person must overcome.\n\n4. **Asymmetry of costs.** Speaking costs something now and visibly: awkwardness, a raised eyebrow. Going along costs something later and diffusely: a bad trip, a failed launch, no one clearly to blame. We tend to favor the immediate cost.\n\n5. **Order effects.** The first person to speak sets the anchor. Once two people agree, the third faces social proof as well.\n\n6. **Hierarchy.** Senior people's first words weigh more. \"Does anyone object?\" from a boss tends to be heard as \"please don't.\"\n\nIt is tempting to read this as cowardice. It isn't. Nobody on the porch lied out of malice. Each person was trying to be considerate, which is exactly why the pattern is so hard to notice from the inside.",
+      "title": "Why It Happens"
+    },
+    "move": {
+      "content": "1. State our own preference first, as a preference rather than an objection: \"Honestly, I'm not sure I want to go. What does everyone else think?\" One honest sentence can break the spell, and it gives the next person permission to say what they think.\n\n2. Collect views privately before discussing: a quick written vote, a poll, or notes on index cards. Private answers show what the room really thinks before social proof forms.\n\n3. Ask \"Does anyone actually want this?\" before committing, not \"Are we all okay with this?\" The second question is built to be answered yes.\n\n4. Rotate a designated dissenter. If finding the flaw is someone's job this week, objecting stops being a social risk and becomes a role.\n\n5. Thank the first person who disagrees, visibly and right away. How the first dissent is treated decides whether there will be a second.\n\n6. After any meeting that ends in quick agreement, ask a trusted colleague what they really think. If the answer differs from what they said in the room, the plan needs another look.\n\n7. If we lead the meeting, speak last. A leader's opening view anchors the room, and everything after it turns into agreement or risk.",
+      "title": "The Move"
+    }
+  }
+}

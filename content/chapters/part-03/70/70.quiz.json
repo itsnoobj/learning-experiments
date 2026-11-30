@@ -1,0 +1,95 @@
+{
+  "chapterId": "70",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "In a roadmap meeting, the VP pushes back on your proposal to delay launch by two weeks for security testing. You've explained your reasoning twice. You notice you're making the same point with sharper wording, your jaw is tight, and two colleagues have started checking their phones.",
+      "options": [
+        {
+          "text": "Make the point a third time, more forcefully, and cite the risk numbers again. If the argument is right, backing down now would set a bad precedent.",
+          "correct": false,
+          "feedback": "This is the third shout. Repeating the same information louder adds heat, not evidence, and the listeners have already shown they heard it. When the volume rises but the content doesn't, the argument has usually shifted from 'is this right?' to 'I can't lose this.' Precedent matters, but it's a reason to be clear, not to be loud."
+        },
+        {
+          "text": "Drop it. The VP outranks you, the fight is costing goodwill, and the launch date isn't your call anyway.",
+          "correct": false,
+          "feedback": "Letting go because the moment is uncomfortable is the mirror image of the same mistake. The security risk exists whether or not the room is friendly. The empty-boat test asks whether the idea still deserves a fight on its merits, not whether the fight is pleasant. Abandoning a sound idea to escape tension is also driven by ego, just the self-protective kind."
+        },
+        {
+          "text": "Pause and ask: \"What would you need to see to be comfortable with the risk?\" Then offer a smaller version: two days of testing on the payment flow only, keeping the requirement that nothing ships without it.",
+          "correct": true,
+          "feedback": "A question turns the collision back into a shared problem and gets new information on the table. Offering a smaller version lets us bend the stalk (scope, timing) while keeping the root (nothing ships untested where the risk is highest). We stay in the fight for what matters, and let go of the part that was only about winning."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "In the Zhuangzi parable, a man is hit by an empty boat drifting on the river and pushes it away without anger. In the second telling, the same collision happens with a person sitting in the other boat. This time he shouts, shouts again, and finally curses.",
+      "question": "What changed between the two collisions?",
+      "options": [
+        {
+          "text": "Nothing about the collision itself. A person in the boat gave him someone to blame, so the event became personal and ego entered the scene.",
+          "correct": true,
+          "feedback": "The damage, the river and the bump are identical. The only variable is an imagined opponent. Once there is someone to beat, we start defending our standing instead of dealing with the problem. This is why heated arguments often feel about the idea but are really about who is in the other boat."
+        },
+        {
+          "text": "The second collision was harder, so the damage was greater and his anger was proportionate to it.",
+          "correct": false,
+          "feedback": "The parable deliberately keeps the collision the same. If the force or the damage differed, the story would only teach that bigger problems cause bigger anger, which nobody needs a parable for. The point is that identical events can produce wildly different reactions depending on whether we see a person behind them."
+        },
+        {
+          "text": "The boatman in the second boat was careless, and anger scales with the other person's fault.",
+          "correct": false,
+          "feedback": "The parable never says the boatman was at fault, and notably doesn't care. 'Is he at fault?' and 'Am I angry?' are separate questions, but the second quietly starts answering the first. Treating our anger as proof of the other person's fault is exactly the trap."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "If I truly believe in my idea, I should keep fighting for it until others see it my way. Letting go means I didn't believe in it enough.",
+      "back": "Conviction and persistence are not the same thing. Fighting harder is only useful if it adds information or changes the other person's view of the facts. Beyond that, it mostly raises the cost of changing our own mind. The oak in Aesop's fable believed in its strength and was uprooted. The reed bent its stalk and kept its root. The useful question isn't how strongly we believe the idea, but whether we'd push this hard if someone else had proposed it, and what evidence would change our mind."
+    },
+    {
+      "type": "before-after",
+      "context": "A reviewer says your onboarding flow has too many steps. Here are two ways the next five minutes could go.",
+      "scenarioA": {
+        "label": "Version one: ask, concede, keep the root",
+        "text": "Asks what the reviewer saw that made it feel long. Agrees to cut two optional steps. Keeps the identity-check step and says why: \"I'm dropping the optional steps. I'm keeping the check, because it's what lets us roll back within a day.\""
+      },
+      "scenarioB": {
+        "label": "Version two: repeat and escalate",
+        "text": "Repeats that every step is needed. Points out that last quarter's flow was longer and nobody complained. Treats any cut as setting a precedent and says the reviewer hasn't seen the full requirements."
+      },
+      "correctScenario": "A",
+      "explanation": "Version one separates the idea (a safe, reversible flow) from the posture (every step stays). It concedes what the evidence doesn't defend and says out loud what it keeps. Version two defends the posture and ends up fighting the reviewer instead of the problem. The first version is more likely to protect what matters most."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the steps of the empty-boat check, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Notice the body signal: warm face, louder voice, the same point in new words"
+        },
+        {
+          "id": "b",
+          "text": "Ask: am I answering the idea, or the person?"
+        },
+        {
+          "id": "c",
+          "text": "Swap the author: would I push this hard if a stranger had proposed it?"
+        },
+        {
+          "id": "d",
+          "text": "Decide: keep fighting on the evidence, or concede and name what we keep"
+        }
+      ],
+      "correctOrder": ["a", "b", "c", "d"]
+    }
+  ],
+  "principle": {
+    "text": "Fight for the idea, never for the self that had it.",
+    "subtext": "When the argument gets hotter but not more informative, the boat is no longer empty."
+  },
+  "reflection": "Think of the last argument where your voice rose. By the third time you made the same point, was it still about the idea? What would you have said if a stranger had proposed it, and what would have changed your mind?"
+}
