@@ -6,17 +6,17 @@
       "situation": "Marta is 68 and a senior engineer. She has just been told that a younger colleague will lead the project she once ran. At lunch she hears herself say, \"In my day we did this properly.\" She is deciding how to respond over the next few months.",
       "options": [
         {
-          "text": "Step back from new work quietly. At her age, other people should have their turn.",
+          "text": "Step back from new work quietly and let others take over the learning. At her age, other people should have their turn.",
           "correct": false,
           "feedback": "This protects her pride, and it ends her learning. A shorter time horizon tends to shift goals toward the emotional ones, and the risk is that it cancels the knowledge goals without her choosing that. Hokusai treated his age as a reason to set longer goals."
         },
         {
-          "text": "Ask the new lead what the team is trying that is new, pick one tool to learn, and tell a colleague the date by which she will have used it.",
+          "text": "Ask the new lead what is new on the team, pick one tool to learn, and tell a colleague the date she will have used it.",
           "correct": true,
           "feedback": "She turns the irritation into a question, picks a beginner's task, and sets a date that someone else can check. That is the same structure as Hokusai's postscript: a goal ahead of the age, with a test."
         },
         {
-          "text": "Spend the next months showing that the old methods were better.",
+          "text": "Spend the next months showing the team, with examples from past projects, that the old methods were better.",
           "correct": false,
           "feedback": "This defends status by treating the past as the final score. It is also the path that Erikson linked to bitterness, where unfinished business turns into contempt for the people doing the work now."
         }
@@ -28,17 +28,17 @@
       "question": "Which pair of forces is most likely behind his bitterness?",
       "options": [
         {
-          "text": "Fear of irrelevance and status that was tied to what he used to do.",
+          "text": "Fear of irrelevance, and a sense of status that was tied to the work he used to do.",
           "correct": true,
           "feedback": "His sense of worth was attached to being needed. When the role went, the loss read as a verdict on him, and contempt for the people who replaced him is one way to protect himself from that verdict."
         },
         {
-          "text": "Scarcity of money and the pull of incentives.",
+          "text": "Scarcity of money and the pull of incentives, since he lost his salary and bonuses.",
           "correct": false,
           "feedback": "Nothing in the situation points to money. His complaint is about being needed, and about what his knowledge is worth to others now."
         },
         {
-          "text": "Uncertainty about the future and a wish for more information.",
+          "text": "Uncertainty about the future and a wish for more information about what comes next.",
           "correct": false,
           "feedback": "He is not asking for information. He has already decided what the future holds for him, and that certainty is part of the problem."
         }

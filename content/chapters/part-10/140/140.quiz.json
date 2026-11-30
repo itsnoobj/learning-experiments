@@ -6,17 +6,17 @@
       "situation": "Since a colleague's funeral, Dana has woken at night thinking about her own death. She wants to do something with the thought, and not only push it away.",
       "options": [
         {
-          "text": "Write down which specific fear is present, such as the ending, pain, leaving people or unfinished work, and note one thing within her control for each.",
+          "text": "Name which fear is present (ending, pain, leaving people, unfinished work) and note one thing she controls for each.",
           "correct": true,
           "feedback": "Naming the fear makes it specific, and a specific fear can sometimes be answered with a letter, a conversation or a plan. Sacks did not remove his fear either. He wrote that he could not pretend to be without it, and he listed what he wanted to do with the time."
         },
         {
-          "text": "Tell herself not to think about it, since it cannot be changed.",
+          "text": "Tell herself not to think about it, since it cannot be changed and dwelling on it only makes the nights worse for her.",
           "correct": false,
           "feedback": "Pushing the thought away is the usual response, and it leaves the fear unnamed. The thought comes back, and nothing she cared about gets said or finished."
         },
         {
-          "text": "Wait until the fear is gone before she looks at the subject again.",
+          "text": "Wait until the fear is gone before she looks at the subject again, so that she can think about it calmly and clearly.",
           "correct": false,
           "feedback": "Sacks's essay shows the order the other way round. He looked at it with fear still present, and he wrote that his predominant feeling was gratitude. Waiting for the fear to leave first can mean never looking."
         }
@@ -28,17 +28,17 @@
       "question": "What does this sentence show about how he faced his death?",
       "options": [
         {
-          "text": "He had no fear, and the sentence is a polite way of saying so.",
+          "text": "He had no fear, and the sentence is a polite way of saying so to a public audience.",
           "correct": false,
           "feedback": "He says the opposite. He names the fear plainly, and he does not claim that it is absent."
         },
         {
-          "text": "Fear and gratitude were present together, and he did not wait for one to end before acting on the other.",
+          "text": "Fear and gratitude sat together, and he did not wait for one to end before acting.",
           "correct": true,
           "feedback": "The sentence holds both. He named the fear and then said what dominated, and the same essay lists what he would do with his time."
         },
         {
-          "text": "He hid his fear from his readers to protect them.",
+          "text": "He hid his fear from his readers to protect them, and put his gratitude forward instead.",
           "correct": false,
           "feedback": "He disclosed it in a national newspaper. The essay is notable because it says what the fear is, in plain words."
         }

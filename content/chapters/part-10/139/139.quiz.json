@@ -6,17 +6,17 @@
       "situation": "Imani is leaving the company after eighteen years as head of operations. Her successor starts on Monday. She is asked what she will do on handover day.",
       "options": [
         {
-          "text": "Leave quietly, with no handover, so that the successor has a clean start.",
+          "text": "Leave quietly, with no handover meeting or documents, so that the successor has a clean start and nobody feels watched.",
           "correct": false,
           "feedback": "A clean break sounds generous, and it leaves the successor without what the role needs. A handover has two parts: what the successor must know, and what the leaver will no longer decide. Washington's resignation was a planned act with words and an object."
         },
         {
-          "text": "Stay on as an informal adviser to every decision for a year, since people trust her.",
+          "text": "Stay on as an informal adviser to every decision for a year, since people trust her and the successor will need the support.",
           "correct": false,
           "feedback": "This is the Qianlong pattern. The title changes and the authority stays, so the successor holds the role in name only. If she stays reachable, it should be through a narrow channel with an end date."
         },
         {
-          "text": "Hand over signing authority and access in a short meeting with the successor and her boss, say which decisions are no longer hers, and offer thirty days of questions.",
+          "text": "Hand over signing authority in a short meeting, say which decisions are no longer hers, and offer thirty days of questions.",
           "correct": true,
           "feedback": "She marks the end with a date and a visible act, and she states what she will no longer decide. The thirty-day window is narrow and has an end, so it supports the successor without keeping the role alive."
         }
@@ -28,17 +28,17 @@
       "question": "What pattern does this show?",
       "options": [
         {
-          "text": "A leader who gives up the role completely and stays out of the way.",
+          "text": "A leader who gives up the role completely, hands over every decision and stays out of the way.",
           "correct": false,
           "feedback": "That describes the opposite case. Qianlong kept the ability to decide, and his son's role was largely ceremonial."
         },
         {
-          "text": "A handover of the title without the authority, which lets the old role-holder keep an answer to the question of who he is.",
+          "text": "A handover of the title but not the authority, so the old leader keeps an answer to who he is.",
           "correct": true,
           "feedback": "Identity and ego are both at work. The title can be given up in public while the authority stays, and nobody has to admit that the role has not ended."
         },
         {
-          "text": "A handover that failed because the successor refused the job.",
+          "text": "A handover that failed because the successor refused the job, so the old leader had to stay.",
           "correct": false,
           "feedback": "Jiaqing took the throne. The problem was that the decisions stayed with his father."
         }

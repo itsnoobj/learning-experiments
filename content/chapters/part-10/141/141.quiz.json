@@ -6,17 +6,17 @@
       "situation": "Nadia has just sold her company for more than she expects to spend in her lifetime. She wants to give some of it away, and she is embarrassed to notice that she also wants people to know. A friend offers three approaches.",
       "options": [
         {
-          "text": "Wait until retirement, then set up a foundation with her name on it.",
+          "text": "Wait until retirement, then set up a foundation with her name on it so that the giving is done properly and on a large scale.",
           "correct": false,
           "feedback": "This leaves the decision for later, which is where giving tends to stay, and it never examines why she wants her name on it. Feeney's rule was to give while living so that he could see what the money did."
         },
         {
-          "text": "Decide what the gift is for and who gets the credit, make a modest first gift this year, and review it with the recipient after twelve months.",
+          "text": "Decide what the gift is for and who gets the credit, make a modest first gift this year, and review it after a year.",
           "correct": true,
           "feedback": "She treats credit as a choice she can make on purpose, and she starts small so that she learns from the result before committing more."
         },
         {
-          "text": "Give everything anonymously and at once, so that ego cannot be involved.",
+          "text": "Give everything anonymously and at once, so that ego cannot be involved and the question of credit is settled for good.",
           "correct": false,
           "feedback": "Anonymity is one tool, and it does not make the giving wiser. A single large gift with no review teaches her nothing about whether it worked."
         }
@@ -28,12 +28,12 @@
       "question": "What does this show about credit?",
       "options": [
         {
-          "text": "Anonymity removes ego from giving.",
+          "text": "Anonymity removes ego from giving, since nobody can see who gave or praise the donor.",
           "correct": false,
           "feedback": "It does not. Choosing to be anonymous is itself a choice about identity and image, and it can be made for good reasons or poor ones."
         },
         {
-          "text": "Secrecy was only a matter of modesty and had no other purpose.",
+          "text": "Secrecy was only a matter of modesty and had no other purpose for the foundation.",
           "correct": false,
           "feedback": "According to Atlantic's own president, it also had a practical purpose: leaving naming rights available to other donors."
         },
