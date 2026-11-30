@@ -1,0 +1,46 @@
+/**
+ * Sentence counting for the "situation" section rule (2-4 sentences).
+ * Pure, no file system access. Used by scripts/check-missions.mjs.
+ *
+ * Heuristic, not a parser: a sentence ends at . ! or ? (plus any closing
+ * quotes or brackets) followed by whitespace and then an uppercase letter,
+ * digit or opening quote. That already skips decimals ("3.5"), since no space
+ * follows the dot, and lowercase continuations ("... ?\" she said"). Two
+ * extra guards avoid splitting after a known abbreviation ("Mr. Smith",
+ * "St. Paul") or a single initial ("J. R. Smith"). Text ending without a
+ * terminator still counts as a sentence.
+ */
+
+const ABBREVIATIONS = new Set([
+  'mr',
+  'mrs',
+  'ms',
+  'dr',
+  'prof',
+  'sr',
+  'jr',
+  'st',
+  'vs',
+  'etc',
+  'no',
+  'fig',
+  'approx',
+]);
+
+const BOUNDARY = /([.!?]+)(["'\u201d\u2019)\]]*)\s+(?=["'\u201c\u2018(\[]?[A-Z0-9])/g;
+
+export function countSentences(text) {
+  const clean = String(text ?? '').trim();
+  if (!clean) return 0;
+  let count = 1;
+  for (const m of clean.matchAll(BOUNDARY)) {
+    if (m[1] === '.') {
+      const word = clean.slice(0, m.index).match(/([A-Za-z]+)$/)?.[1] ?? '';
+      if (ABBREVIATIONS.has(word.toLowerCase()) || /^[A-Z]$/.test(word)) continue;
+    }
+    count += 1;
+  }
+  return count;
+}
+
+export const MAX_SITUATION_SENTENCES = 4;
