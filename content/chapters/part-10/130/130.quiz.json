@@ -1,0 +1,95 @@
+{
+  "chapterId": "130",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "An illustrator is offered a salaried post at an advertising agency. It pays 40 percent more than she earns now, with no ethical problem. The contract says that everything she creates while employed belongs to the agency, including personal projects, and the hours would end her evenings on her own picture book.",
+      "options": [
+        {
+          "text": "Decline at once. Taking any employer's money is selling out.",
+          "correct": false,
+          "feedback": "Spinoza did not refuse money in general. He lived on lens-grinding and a small annuity. Refusing every employer is a rule, and it does not look at what this job costs."
+        },
+        {
+          "text": "List what the job takes in hours and ownership, ask the agency to put the terms in writing, and decide whether she can live without what it takes.",
+          "correct": true,
+          "feedback": "This is what Spinoza did. He named what the post would cost him in time, in freedom and in quiet, and he asked for time to think. She can then accept or decline knowing the price."
+        },
+        {
+          "text": "Accept it. Every job is a compromise, so there is nothing to weigh.",
+          "correct": false,
+          "feedback": "Every job does have a cost, and costs differ. A clause that gives away her personal work is a specific cost, and ignoring it is how a year-long job becomes a career. Naming it first is cheap."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "In his reply to Fabritius, Spinoza wrote that he did not know where the limits of his freedom to teach would lie if he was to avoid anything that looked like disturbing the established religion.",
+      "question": "What does this reason show about how he made the decision?",
+      "options": [
+        {
+          "text": "He distrusted all authority and refused anything that came from a prince.",
+          "correct": false,
+          "feedback": "He praised the Elector and said that the freedom offered was what he would have wished for. His objection was to one unclear term, and not to authority itself."
+        },
+        {
+          "text": "He was afraid of hard work and preferred an easy life.",
+          "correct": false,
+          "feedback": "He chose grinding lenses and writing a long philosophical work. His stated reasons were about protecting research time and quiet."
+        },
+        {
+          "text": "He tested the offer for hidden costs, including a limit on freedom that was never defined.",
+          "correct": true,
+          "feedback": "A promise of ample freedom is worth little if the boundary is unknown. He priced the job by its unclear terms as well as by its salary. That is a way to check what a job will ask of us before we agree."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "If I turn down a well-paid job to protect my work, I am saying that money is bad.",
+      "back": "Spinoza earned money from lenses, and Philip Glass drove a taxi and worked as a plumber into his forties. Neither rejected income. Each separated the work that paid from the work that mattered. The question is what this job takes in hours, freedom and attention, and whether you can afford to give those up."
+    },
+    {
+      "type": "before-after",
+      "context": "Two people each get a job offer that would take most of their evenings.",
+      "scenarioA": {
+        "label": "Costs named first",
+        "text": "The first person counts the hours her own work would lose, writes down three things she will not trade, asks for the terms in writing and sets a six-month review date."
+      },
+      "scenarioB": {
+        "label": "Costs found later",
+        "text": "The second person takes the job because the pay is good and decides to sort out the details later. A year later her own work has stopped and her lease and loan now depend on the salary."
+      },
+      "correctScenario": "A",
+      "explanation": "The first person puts a price on the offer before she pays it. The second finds the price after her costs have risen to match the salary, and by then the choice is hard to reverse."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the steps for weighing a job against the work you care about, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Ask for the terms in writing"
+        },
+        {
+          "id": "b",
+          "text": "Set a review date six months out"
+        },
+        {
+          "id": "c",
+          "text": "Count the weekly hours your own work gets now and under the offer"
+        },
+        {
+          "id": "d",
+          "text": "Name the two or three things you will not trade"
+        }
+      ],
+      "correctOrder": ["c", "d", "a", "b"]
+    }
+  ],
+  "principle": {
+    "text": "Selling out has a price, and the price can be named before it is paid.",
+    "subtext": "Ask what a job takes in hours, freedom and attention."
+  },
+  "reflection": "What would the job in front of you take from your own work, in hours, in freedom and in attention? Which of those could you give up, and which could you not?"
+}

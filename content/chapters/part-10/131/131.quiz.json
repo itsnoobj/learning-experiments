@@ -1,0 +1,95 @@
+{
+  "chapterId": "131",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "An accountant of 46 wants to move into data analysis. She has a mortgage and a team that relies on her. She worries that at her age she would start from zero, below people ten years younger.",
+      "options": [
+        {
+          "text": "Run a small test: five hours a week for six weeks on one project, ask one analyst for thirty minutes, keep her job, and decide at three months.",
+          "correct": true,
+          "feedback": "Ino measured latitudes while he still ran the brewery, and he found a teacher before he left. A small test shows her what the work is like and what she already brings, such as her knowledge of how finance teams use data."
+        },
+        {
+          "text": "Resign now and enrol in a full degree, because half measures never lead to a real change.",
+          "correct": false,
+          "feedback": "This takes on the whole cost before she knows the work or whether she likes it. Ino had a long record of observation and a teacher before his first survey."
+        },
+        {
+          "text": "Stay. At 46 she is too old to compete.",
+          "correct": false,
+          "feedback": "Ino began his survey at 55, and Julia Child published her first cookbook at 49. Age is one factor among several, and her real question is what she can test cheaply."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "Ino Tadataka was 50 when he became a student of Takahashi Yoshitoki, an astronomer who was 19 years younger.",
+      "question": "What does his willingness to be the pupil show about changing careers?",
+      "options": [
+        {
+          "text": "Age does not matter, so anyone can master any field.",
+          "correct": false,
+          "feedback": "Ino had money, a retired business and a teacher who accepted him, and his case does not show that anyone can do anything. It shows what he did with those conditions."
+        },
+        {
+          "text": "A teacher has to be older than the pupil for learning to work.",
+          "correct": false,
+          "feedback": "Ino's teacher was younger, and the lesson was the opposite. Rank in the new field depends on what you know of it."
+        },
+        {
+          "text": "A change often requires accepting the beginner's role openly, which lets you get the teaching you need.",
+          "correct": true,
+          "feedback": "The fear of looking incompetent can keep us out of a new field. Ino took the pupil's place, did the daily work and let his teacher check it, and that is how his skills grew."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "Changing careers means starting again from zero.",
+      "back": "Ino brought management and money from his years running a brewery to a field where he had to learn the mathematics. Julia Child had worked in a wartime intelligence office and had cooked little before she trained in Paris. Some things carry over, and others must be learned. Not everyone has Ino's resources, so the cost of the move needs counting honestly."
+    },
+    {
+      "type": "before-after",
+      "context": "Two people both want to move into a new field.",
+      "scenarioA": {
+        "label": "All in, no test",
+        "text": "The first person resigns and spends her savings on a long course before she has spoken to anyone who works in the field."
+      },
+      "scenarioB": {
+        "label": "Small test first",
+        "text": "The second person keeps her job, spends five hours a week on a small project for six weeks, asks a practitioner for feedback and sets a three-month decision date."
+      },
+      "correctScenario": "B",
+      "explanation": "The second person learns what the work is like and what she brings before she commits. Ibarra's research on career changers describes this pattern, in which people act first and their sense of who they are follows."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the steps for testing a career change, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Set a decision date and count what you did"
+        },
+        {
+          "id": "b",
+          "text": "Run a small test of about five hours a week for six weeks"
+        },
+        {
+          "id": "c",
+          "text": "List what carries over and what must be learned"
+        },
+        {
+          "id": "d",
+          "text": "Ask someone in the new field for thirty minutes, as a beginner"
+        }
+      ],
+      "correctOrder": ["c", "d", "b", "a"]
+    }
+  ],
+  "principle": {
+    "text": "A new career draws on the old one.",
+    "subtext": "Begin with a small piece you can measure, and let the old work pay for it."
+  },
+  "reflection": "Which skills from your current work would carry into the field you are drawn to? What is the smallest test you could run in the next six weeks without leaving your job?"
+}
