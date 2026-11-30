@@ -13,12 +13,12 @@
         {
           "text": "Decide what the gift is for and who gets the credit, make a modest first gift this year, and review it with the recipient after twelve months.",
           "correct": true,
-          "feedback": "She treats credit as a choice she can make on purpose, and she starts small so that she learns from the result. Atlantic's own published lessons recommend a series of small bets before big ones."
+          "feedback": "She treats credit as a choice she can make on purpose, and she starts small so that she learns from the result before committing more."
         },
         {
           "text": "Give everything anonymously and at once, so that ego cannot be involved.",
           "correct": false,
-          "feedback": "Anonymity is one tool, and it does not make the giving wiser. A single large gift with no review teaches her nothing about whether it worked. Feeney's anonymity did not mean that Atlantic gave without learning."
+          "feedback": "Anonymity is one tool, and it does not make the giving wiser. A single large gift with no review teaches her nothing about whether it worked."
         }
       ]
     },
@@ -40,14 +40,14 @@
         {
           "text": "Credit can be a tool as well as a reward, because it can bring in other gifts.",
           "correct": true,
-          "feedback": "Wanting recognition is ordinary, and what matters is what the credit is used for. Feeney used anonymity to keep naming rights open, and in 1997 he used publicity to promote giving while living."
+          "feedback": "Wanting recognition is ordinary, and what matters is what the credit is used for. According to Atlantic's president, anonymity kept naming rights open for other donors. After the secret came out in 1997, Atlantic used the attention to promote giving while living."
         }
       ]
     },
     {
       "type": "card-flip",
       "front": "Giving anonymously is always the purest way to give.",
-      "back": "Feeney was anonymous from 1984 until January 1997, and then Atlantic spoke openly about giving while living, because it wanted to encourage others. Experiments by Ariely, Bracha and Meier found that image motivation drives prosocial behavior, so wanting credit is ordinary. The question to ask is what you want the gift to do: help the work, show others a way to give, or tell people who you are."
+      "back": "Feeney was anonymous from 1984 until January 1997. After the secret came out, Atlantic used the attention to encourage others to give while living. Experiments by Ariely, Bracha and Meier found that image motivation drives prosocial behavior, so wanting credit is ordinary. The question to ask is what you want the gift to do: help the work, show others a way to give, or tell people who you are."
     },
     {
       "type": "before-after",
