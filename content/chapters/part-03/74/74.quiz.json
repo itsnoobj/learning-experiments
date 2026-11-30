@@ -1,0 +1,95 @@
+{
+  "chapterId": "74",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "Your director proposes moving the billing system to a new vendor next month. You think the timing is dangerous: the cutover lands on quarter-close, when finance cannot afford a reconciliation gap. The rest of the team has already said yes, and the director turns to you: 'Any concerns?'",
+      "options": [
+        {
+          "text": "Say 'No, sounds good.' You can raise problems later if they actually show up, and nobody likes the person who slows a meeting down.",
+          "correct": false,
+          "feedback": "This is Bhishma in the dice hall. The one moment when the objection could change the decision passes in silence, and the group leaves with false confidence. 'Later' is too late: once the cutover starts, the same concern costs far more to act on, and you will be raising it as a critic, not as a colleague who warned them."
+        },
+        {
+          "text": "Agree in the meeting, then give the migration tasks lower priority than your other work and keep notes on every delay.",
+          "correct": false,
+          "feedback": "This is the half-commitment Duryodhana accused Bhishma of: loyal on paper, reduced in effort. It also guarantees the plan has less than a full supporter, and it makes failure more likely, which then feels like proof that you were right. Nobody can plan around a yes that does not mean yes."
+        },
+        {
+          "text": "Say it once, with specifics: 'Quarter-close is the risk. If the cutover slips into it we cannot reconcile. I'd move it a month. If you still want to go now, I'm in, and I'll take the data migration.'",
+          "correct": true,
+          "feedback": "This is disagree-and-commit done in order. The objection is specific, spoken where the decision is made, and gives the director something to weigh. The commitment is stated aloud and backed with the hardest piece of work. If the director holds the date, your effort goes into making it succeed, not into a file of evidence."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "Bhishma advised the Kauravas to return the Pandavas' share of the kingdom. When they refused, he fell silent in the dice hall, then took command of their army. Years earlier he had tied his name to a lifelong vow of loyalty to the throne.",
+      "question": "What best explains why his objection never became a clear 'no' in the room where it counted?",
+      "options": [
+        {
+          "text": "His vow had become his identity. To object publicly to the throne felt like betraying himself, so loyalty replaced voice. The objection leaked out later as half-hearted fighting.",
+          "correct": true,
+          "feedback": "When our identity is built on loyalty, speaking against the group feels like self-betrayal, not honest input. Bhishma kept the loyalty and dropped the voice. The disagreement did not vanish: it showed up as holding back in battle and, finally, as telling the enemy how to beat him."
+        },
+        {
+          "text": "He did not know what Duryodhana intended, so he had no basis for an objection until it was too late.",
+          "correct": false,
+          "feedback": "He knew. He had already urged the Kauravas to give back the Pandavas' share, and he was present for the dice game. The problem was not missing information but where and how he used it. Information that is not voiced in the decision room does not change the decision."
+        },
+        {
+          "text": "He wanted the Kaurava throne for himself and was waiting for the right moment to act.",
+          "correct": false,
+          "feedback": "In the epic, he had given up any claim to the throne long before, as part of his vow. His problem was the opposite of ambition: a commitment so total that it left no room for dissent."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "'Disagree and commit' means keeping quiet about your doubts so the team can move fast.",
+      "back": "It means the opposite of quiet. In his 2016 shareholder letter, Jeff Bezos wrote that it is not privately thinking the team is wrong and letting it go. It is a candid statement of your view, a chance for others to weigh it, and then a sincere commitment to their path. The disagreement is fully spoken before the decision, and the commitment is fully real after it. Silence is not commitment. It is Bhishma's version: a yes on the surface, and the doubt left to leak out later."
+    },
+    {
+      "type": "before-after",
+      "context": "A project lead decides to launch a beta with a feature you think is risky. Two ways to handle the next hour and the next month.",
+      "scenarioA": {
+        "label": "Speak once, then commit",
+        "text": "You tell the lead in the decision meeting: 'I think the sync feature will fail under load. I'd cut it from the beta. If we keep it, I'll build the load test myself.' The lead keeps the feature. You build the load test and write down your prediction with a date."
+      },
+      "scenarioB": {
+        "label": "Stay quiet, hedge later",
+        "text": "You say nothing in the meeting. Afterwards you tell two colleagues you think it will fail. You put the sync work at the bottom of your list, and you note each delay. When it breaks, you send a message that begins 'As I suspected.'"
+      },
+      "correctScenario": "A",
+      "explanation": "In both cases the feature might fail. Only in A does the lead hear the concern while it can change the plan, and only in A does the doubter's effort help the plan survive. B turns an honest disagreement into a quiet bet against the team, which lowers the plan's odds and leaves nothing useful behind except a scoreboard."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the steps of disagree-and-commit from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Put full effort into making the plan work and write down your prediction to review later"
+        },
+        {
+          "id": "b",
+          "text": "State your objection once, with specifics, in the meeting where the decision is made"
+        },
+        {
+          "id": "c",
+          "text": "Say aloud that you are committing: 'If the call is still yes, I'm in'"
+        },
+        {
+          "id": "d",
+          "text": "Let the decider weigh your view and make the call"
+        }
+      ],
+      "correctOrder": ["b", "d", "c", "a"]
+    }
+  ],
+  "principle": {
+    "text": "Disagreeing and committing are two separate acts, and both happen in the open. A doubt left unspoken does not disappear. It turns into half effort.",
+    "subtext": "Say the objection once, where the decision is made. Then commit as if the plan were yours."
+  },
+  "reflection": "Think of a decision you went along with while privately doubting it. Did the doubt ever reach the person who decided? How did it show up in your effort, your tone, or the stories you told about the plan afterward?"
+}

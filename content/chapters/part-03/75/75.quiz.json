@@ -1,0 +1,95 @@
+{
+  "chapterId": "75",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "You are chairing a decision meeting on shipping a redesign in two weeks. A senior colleague opens with 'I think we're ready,' and several people nod. You suspect testing is behind schedule, but nobody has mentioned it, and the room has the feel of a done deal.",
+      "options": [
+        {
+          "text": "Pause and ask everyone to write one reason this might fail on a card. Then read the cards aloud, one at a time, before anyone responds.",
+          "correct": true,
+          "feedback": "Writing first breaks the chain of adjustment: each person commits to a view before hearing the most confident voice. Reading the cards aloud makes doubts visible as a group fact, so no one is 'the person who objected.' This is the structural fix for what Schlesinger described: the circumstances of the discussion defeated his impulse to speak."
+        },
+        {
+          "text": "Ask 'Any objections?' and move on if no one speaks up.",
+          "correct": false,
+          "feedback": "This is the question that was effectively asked in the Cabinet Room. It puts the whole cost of dissent on the one person who speaks, and it treats silence as consent. Silence in a room that already leans one way mostly means people are adjusting to each other, not that they agree."
+        },
+        {
+          "text": "Go around the table starting with the most senior engineer and ask for her assessment.",
+          "correct": false,
+          "feedback": "Opening with the most senior voice sets the anchor. Everyone after her adjusts toward what she said, and a junior doubt now has to contradict rank as well as the room. If seniority matters, it works better last than first."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "Arthur Schlesinger wrote the president a memo opposing the Bay of Pigs plan. In the Cabinet Room he raised only a few timid questions. Years later he wrote that his impulse to blow the whistle was 'simply undone by the circumstances of the discussion.'",
+      "question": "What was the main force keeping a man who had already put his doubts in writing quiet at the table?",
+      "options": [
+        {
+          "text": "He lacked the information to challenge the plan, because the CIA withheld the details from him.",
+          "correct": false,
+          "feedback": "He knew enough to write a detailed memo, and so did Senator Fulbright. The problem was not access to facts but access to the conversation that mattered. Information can be fully available and still never reach the decision."
+        },
+        {
+          "text": "Status and fear of breaking the group's apparent unity. A confident room and a leader who wanted agreement made his doubt feel unwelcome.",
+          "correct": true,
+          "feedback": "Rank and the wish for unanimity raised the price of dissent in the room, even though nobody ordered silence. Each doubter looked around, saw calm faces, and concluded their own doubt was the exception. That illusion of unanimity is what Janis named as a core feature of groupthink."
+        },
+        {
+          "text": "He changed his mind after hearing the CIA's presentation and no longer had a real objection.",
+          "correct": false,
+          "feedback": "He did not change his mind. He blamed himself afterward for staying silent, which only makes sense if the doubt remained. The doubt was real. It simply was not spoken in the room."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "A committee of smart, well-informed people will catch a plan's flaws, because more eyes mean more chances to spot problems.",
+      "back": "More eyes help only if their observations reach the table. At the Bay of Pigs, the doubts existed: Schlesinger and Senator Fulbright both wrote memos against the plan. But in the discussion, confidence and the wish for unanimity won, and no one put the doubts in the same room at the same time. Groups often decide better than individuals when members state their views independently before talking. They decide worse when members adjust to one another first. The problem is the format, not the intelligence."
+    },
+    {
+      "type": "before-after",
+      "context": "A six-person committee must choose between two vendors. The most senior member has a favorite and everyone in the room knows it.",
+      "scenarioA": {
+        "label": "Talk it through in order",
+        "text": "The senior member opens: 'I like vendor 2.' Others speak in order of seniority, ending with the most junior. The chair asks 'Anyone disagree?' and, hearing nothing, records a unanimous decision for vendor 2."
+      },
+      "scenarioB": {
+        "label": "Write first, talk second",
+        "text": "Each member privately writes a ranking and the biggest risk they see. The chair collects and reads the risks aloud without names. Discussion starts from the risks, and the senior member speaks last."
+      },
+      "correctScenario": "B",
+      "explanation": "In A, each person adjusts to the voices before them, so 'unanimous' means 'nobody wanted to be first to disagree.' In B, everyone commits to a view before hearing rank, and the doubts enter the room as group facts. Same people, same information, different format, and a very different chance that the hole in the plan gets seen."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order how the Bay of Pigs failure of dissent unfolded, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "The room reads silence as agreement and the plan is approved"
+        },
+        {
+          "id": "b",
+          "text": "Doubters hold back, reluctant to break the apparent unity"
+        },
+        {
+          "id": "c",
+          "text": "Doubts exist on paper, in private memos to the president"
+        },
+        {
+          "id": "d",
+          "text": "In the Cabinet Room, confident briefers and a president who hopes for unanimity set the tone"
+        }
+      ],
+      "correctOrder": ["c", "d", "b", "a"]
+    }
+  ],
+  "principle": {
+    "text": "A committee's problem is rarely missing information. It is information that never reaches the table.",
+    "subtext": "A group decides well when dissent is someone's job, not someone's courage."
+  },
+  "reflection": "Recall a meeting where you thought 'someone else will bring this up.' Who did you assume would speak, and what made you sure they would? What would have made it easy for you to speak first?"
+}
