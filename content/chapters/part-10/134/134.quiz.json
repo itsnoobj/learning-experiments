@@ -18,7 +18,7 @@
         {
           "text": "Say nothing and carry on indefinitely, since good work always gets recognized in the end.",
           "correct": false,
-          "feedback": "Anning's credit came partly and late, and Manjhi's official road came after his death. Recognition is possible, but nothing guarantees it, and silence with no record and no review can become a trap."
+          "feedback": "Anning's credit came partly and late, and according to press reports an official road along Manjhi's route came only after his death. Recognition is possible, but nothing guarantees it, and silence with no record and no review can become a trap."
         }
       ]
     },
@@ -47,7 +47,7 @@
     {
       "type": "card-flip",
       "front": "If my work is good enough, it will eventually be noticed and credited.",
-      "back": "Sometimes it is, and often later or only in part. Anning received a tribute from the Geological Society about a year after she died, and Manjhi's road was officially built after his death. Credit follows standing and attention as well as quality. What you can control is whether the work is worth doing for its own reasons, whether you have a record of it, and whether you have set a date to decide if you should continue."
+      "back": "Sometimes it is, and often later or only in part. Anning received a tribute from the Geological Society about a year after she died, and, according to press reports, an official road along Manjhi's route was built only after his death. Credit follows standing and attention as well as quality. What you can control is whether the work is worth doing for its own reasons, whether you have a record of it, and whether you have set a date to decide if you should continue."
     },
     {
       "type": "before-after",

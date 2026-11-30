@@ -13,12 +13,12 @@
         {
           "text": "Promise full restoration by the end of the month, to calm everyone down.",
           "correct": false,
-          "feedback": "A promise made before the figures are known is likely to be broken. Edison's first loss estimates ranged from $3 million to $7 million on the same morning, and his notebooks show the rebuilding still going on the following summer."
+          "feedback": "A promise made before the figures are known is likely to be broken. Edison's loss was put at $3 million in one headline and at about $1 million in later accounts, and the plant was not restored in a day."
         },
         {
           "text": "Say nothing until the insurance position is settled, so that he does not commit to anything.",
           "correct": false,
-          "feedback": "Silence leaves staff to imagine the worst. Edison said that night that work would start the next morning. He did not know the final cost, and he named one next action."
+          "feedback": "Silence leaves staff to imagine the worst. Edison's note to the press that night promised action the next morning. He did not know the final cost, and he named one next action."
         }
       ]
     },
@@ -46,8 +46,8 @@
     },
     {
       "type": "card-flip",
-      "front": "Edison said \"I'll start all over again tomorrow,\" so a good response to a disaster is to be back at full speed the next day.",
-      "back": "The quote shows a decision about the next morning, not a finished recovery. The Edison Papers show rebuilding of the Phonograph Works still being noted in his mid-1915 notebook. The line \"all our mistakes are burned up\" appears in later retellings and could not be traced to a source from 1914. What is solid is the pattern: name a next action in public, then do the slower work of rebuilding."
+      "front": "Edison is quoted as saying \"I'll start all over again tomorrow,\" so a good response to a disaster is to be back at full speed the next day.",
+      "back": "The quote shows a decision about the next morning, not a finished recovery. The plant was not restored in a day, and Edison was also taking on the Naval Consulting Board in 1915. The line \"all our mistakes are burned up\" appears in later retellings and could not be traced to a source from 1914. What is solid is the pattern: name a next action in public, then do the slower work of rebuilding."
     },
     {
       "type": "before-after",
@@ -61,7 +61,7 @@
         "text": "The second lists her tools, customers and skills, and compares three options: restore, rebuild smaller, or move into a related trade. She chooses the smaller one and reopens in three months."
       },
       "correctScenario": "B",
-      "explanation": "Edison rebuilt on the same site, and Honda sold the ruins and started something smaller and different. Both counted what remained and chose a shape. The first owner let her ego decide, since the old shape would restore her old self, whether or not it was the best option."
+      "explanation": "Edison rebuilt on the same site, and Honda sold the ruins and started something smaller and different. Each chose a shape on purpose. The first owner let her ego decide, since the old shape would restore her old self, whether or not it was the best option."
     },
     {
       "type": "drag-match",
