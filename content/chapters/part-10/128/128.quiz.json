@@ -1,0 +1,95 @@
+{
+  "chapterId": "128",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "Priya has two job offers, one at a large firm and one at a small nonprofit. Her list of pros and cons favors the firm by a wide margin. When she reads it back, she notices that she skims the firm's column and rereads two lines under the nonprofit. Her parents say that the firm is the obvious choice.",
+      "options": [
+        {
+          "text": "Notice which lines she reread, ask whose voice they are in, and try each job cheaply by shadowing someone for a week before she decides.",
+          "correct": true,
+          "feedback": "She treats the reaction as evidence, as Darwin's outburst was, and she checks it against reality before committing. She also asks whose voice each reason is in."
+        },
+        {
+          "text": "Take the firm, since the list is the more rational record of her choice.",
+          "correct": false,
+          "feedback": "A list is only as good as the reasons that go on it, and Nisbett and Wilson found that people often cannot report what really drives their choices. Her rereading is information that the tally leaves out."
+        },
+        {
+          "text": "Take the nonprofit now, because the feeling is the real answer.",
+          "correct": false,
+          "feedback": "A feeling is a strong clue and not a verdict. The impact bias suggests that our forecasts of how we will feel are often too extreme, so she should check the feeling against a few real days of the work."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "Darwin's second note has a Marry column and a Not Marry column. In the middle of the Marry column he writes that it is intolerable to spend his life \"like a neuter bee, working, working, & nothing after all\", and \"No, no won't do\".",
+      "question": "What does this outburst show about how the decision was made?",
+      "options": [
+        {
+          "text": "The count of reasons was decisive, and the outburst was decoration.",
+          "correct": false,
+          "feedback": "The Not Marry column was long and specific, and a plain count might have gone the other way. The outburst is the part that sounds like a want."
+        },
+        {
+          "text": "A reaction to one line did more than the tally, which the list had brought into view.",
+          "correct": true,
+          "feedback": "The list gave him something to push against, and the sentence that breaks the pattern is not an item. It suggests that wants often show up as reactions to a description."
+        },
+        {
+          "text": "He did not really want to marry and was forced into it by his father.",
+          "correct": false,
+          "feedback": "The notes show his father saying soon, but they do not show that he was forced. Darwin proposed to Emma on 11 November 1838 and called it \"The day of days!\" in his journal."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "If I list every pro and con, the right answer will come out of the numbers.",
+      "back": "A list can organize reasons, but it does not weigh them for you. Nisbett and Wilson (1977) found that people often cannot say what really influenced their choices. Darwin's note reached its answer when he reacted to one line, not when he counted. Use the list to find the lines that make you react, then test those against a plain day in each option."
+    },
+    {
+      "type": "before-after",
+      "context": "Two people each try to decide what to study next.",
+      "scenarioA": {
+        "label": "Reasons only",
+        "text": "The first lists salary, demand and prestige for each field, picks the highest total, and never checks how the daily work feels."
+      },
+      "scenarioB": {
+        "label": "Reasons and reactions",
+        "text": "The second makes the list too, marks the lines that make her react, shadows someone in each field for a week, and asks a friend what she lights up about."
+      },
+      "correctScenario": "B",
+      "explanation": "The second person uses the list to bring up her reactions and then tests them in practice. The first has a tidy total, and the total may still reflect other people's wants."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the steps for finding out what you want, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Try each option cheaply before choosing"
+        },
+        {
+          "id": "b",
+          "text": "Write a page for each option, with feelings as well as facts"
+        },
+        {
+          "id": "c",
+          "text": "Set a date for deciding"
+        },
+        {
+          "id": "d",
+          "text": "Mark the lines that make you react and ask whose voice they are in"
+        }
+      ],
+      "correctOrder": ["b", "d", "a", "c"]
+    }
+  ],
+  "principle": {
+    "text": "A list tells you what you can defend. Your reaction to the list tells you what you want.",
+    "subtext": "Write the reasons down, then notice which line makes you push back."
+  },
+  "reflection": "Which line on your own list makes you react, and whose voice is it in?"
+}

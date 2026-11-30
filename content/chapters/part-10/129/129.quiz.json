@@ -1,0 +1,95 @@
+{
+  "chapterId": "129",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "Tomas's family runs a hardware shop, and everyone expects him to take it over. He wants to train as a nurse. His father says nursing pays too little and that the family has sacrificed for the shop. Tomas has not yet told him how much he wants this.",
+      "options": [
+        {
+          "text": "Say nothing until he has qualified, since his father will never accept it.",
+          "correct": false,
+          "feedback": "Silence may avoid a fight, but it leaves his father's worry about money and the family's sacrifice unanswered. Michelangelo's family changed its mind when the plan answered those worries."
+        },
+        {
+          "text": "Ask his father what he fears, show him pay figures and a named person who has done it, propose a trial year, and say what he will keep doing for the shop.",
+          "correct": true,
+          "feedback": "He treats the plan as a worry written as an instruction and answers the worry. The contract in Michelangelo's story worked in the same way, by giving the family money and standing it could accept."
+        },
+        {
+          "text": "Announce that the family's plan is selfish and that he is leaving.",
+          "correct": false,
+          "feedback": "This may be how he feels, but it turns a question about money and duty into a question about loyalty. Mencius's Shun refuses the plan and keeps the people."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "Michelangelo's contract with the Ghirlandaio brothers gave his father 24 florins over three years, in a time when apprentices usually received nothing. Condivi, in a book that Michelangelo helped to shape, says that the family beat him for drawing.",
+      "question": "What does the contract show about how the family's stance changed?",
+      "options": [
+        {
+          "text": "The family came to believe that art was a noble calling.",
+          "correct": false,
+          "feedback": "The sources do not say this. Unger notes that the money could help a family short of cash, and the contract describes a trade in a workshop."
+        },
+        {
+          "text": "Michelangelo won the argument by showing his father he was talented.",
+          "correct": false,
+          "feedback": "The contract is the evidence, and it does not record a debate. What it records is a change in the terms of saying yes."
+        },
+        {
+          "text": "The arrangement answered the family's worries about money and standing, so saying yes cost less.",
+          "correct": true,
+          "feedback": "The family got a respectable workshop and payment. Unger suggests that the money helped wear down Lodovico's resistance. Such a change in cost is often easier to make than a change of mind."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "If I follow my own path, I am betraying my family.",
+      "back": "Loyalty and a different path can both be real. Shun, in Mencius's account, refuses the plan and keeps his longing for his parents. Marcia's work on identity foreclosure suggests that commitments taken on without exploring them can be fragile. Self-determination research finds that people persist longer at what they choose. Answer your family's worry, say what you will keep doing for them, and choose the path."
+    },
+    {
+      "type": "before-after",
+      "context": "Two people each want to leave a family business for a different career.",
+      "scenarioA": {
+        "label": "Plan against plan",
+        "text": "The first says that the business is not for her and that nothing will change her mind. Her parents hear the refusal and not the reason, and the argument repeats every holiday."
+      },
+      "scenarioB": {
+        "label": "Worry and a middle step",
+        "text": "The second asks what her parents fear, brings a named mentor and a one-year trial, and says which duties she will keep. Her parents argue about the details and agree to the year."
+      },
+      "correctScenario": "B",
+      "explanation": "The second person answers the worry behind the plan and offers a step the family can accept, as the Ghirlandaio contract did for Lodovico. The first sets one plan against another, so the family has to lose in order for her to win."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the steps for talking with family about a different path, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Offer a middle step the family can accept, such as a trial year"
+        },
+        {
+          "id": "b",
+          "text": "Name the worry behind the plan and check it with the family"
+        },
+        {
+          "id": "c",
+          "text": "Set a review date to look at what has happened"
+        },
+        {
+          "id": "d",
+          "text": "Describe your path in terms they can check, and say what you will keep doing"
+        }
+      ],
+      "correctOrder": ["b", "d", "a", "c"]
+    }
+  ],
+  "principle": {
+    "text": "Treat a family's plan as a worry written as an instruction. Answer the worry, and keep the path.",
+    "subtext": "Offer a step the family can say yes to."
+  },
+  "reflection": "What is the worry behind your family's plan, and what is the smallest step toward your path that they could say yes to?"
+}

@@ -1,0 +1,94 @@
+{
+  "chapterId": "127",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "Dev has taught for ten years and is moving into school leadership. Old friends say that he is becoming \"management\". He is changing how he dresses, how he speaks in meetings and how he spends his days, and he worries that they are right.",
+      "options": [
+        {
+          "text": "Turn down the role, since any big change will make him someone else.",
+          "correct": false,
+          "feedback": "Everyone changes, and the ship in Plutarch's story survived many new planks. Refusing change is not a way to protect a self. It only changes which parts wear out first."
+        },
+        {
+          "text": "Change everything at once, since the old self was holding him back.",
+          "correct": false,
+          "feedback": "Changing all the planks together leaves nothing to compare against and no one who recognizes him. The Athenians replaced timbers one at a time, and the ship kept sailing."
+        },
+        {
+          "text": "Write the commitments he will keep, such as being honest with parents and being in classrooms every week, change the rest one thing at a time, and ask old friends what they see.",
+          "correct": true,
+          "feedback": "He separates the vow from the planks. The commitments stay fixed, the habits and style can change, and the friends' view gives him a check from outside."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "Plutarch says the Athenians replaced the ship's rotten timbers over many years, and philosophers argued about whether it was still the same ship. The Athenians kept sending it to Delos every year.",
+      "question": "What does the continuing voyage suggest about what made it Theseus's ship?",
+      "options": [
+        {
+          "text": "Its purpose, its vow, its shape and its name, as much as its wood.",
+          "correct": true,
+          "feedback": "The yearly voyage kept the ship's role intact while the planks changed. For people, commitments and purposes can play the same part that the vow played for the ship."
+        },
+        {
+          "text": "Only its original wood, so the Athenians were fooling themselves.",
+          "correct": false,
+          "feedback": "Plutarch does not say this. He says that philosophers split on the question, and that the Athenians went on treating it as the ship of Theseus."
+        },
+        {
+          "text": "Nothing, because the question has no answer and so does not matter.",
+          "correct": false,
+          "feedback": "Plutarch reports a real disagreement, and the practical question has an answer for any particular case: decide which features you are committed to keeping."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "If I change my habits, my job and my city, I am no longer me.",
+      "back": "Strohminger and Nichols found in 2014 that people judge a person's identity mostly by moral traits, such as honesty and compassion, and less by memory or many other traits. Habits, tastes and places are planks. The vow is what we value and are committed to. The end of history illusion (Quoidbach, Gilbert and Wilson, 2013) also means we expect to change less than we will, so the real task is choosing what to keep."
+    },
+    {
+      "type": "before-after",
+      "context": "Two people each change careers and move to a new city.",
+      "scenarioA": {
+        "label": "Everything at once",
+        "text": "The first changes her job, city, friends and routines in the same month and drops old contacts. A year later she says she feels like a stranger to herself."
+      },
+      "scenarioB": {
+        "label": "One plank at a time",
+        "text": "The second writes down three commitments he will keep, changes the job first and the city six months later, and keeps a weekly call with an old friend through both."
+      },
+      "correctScenario": "B",
+      "explanation": "The second person changes one plank at a time and keeps links to the old ship. Changes that touch our values are the ones that feel like losing ourselves, so he writes those down first and holds them steady."
+    },
+    {
+      "type": "matching",
+      "instruction": "Match each idea to its meaning:",
+      "pairs": [
+        {
+          "left": "A plank",
+          "right": "A skill, habit or taste that can change without changing who you are"
+        },
+        {
+          "left": "The vow",
+          "right": "The commitments you would keep through any change"
+        },
+        {
+          "left": "End of history illusion",
+          "right": "Expecting to change little in the next decade after changing a lot in the last"
+        },
+        {
+          "left": "Ashoka after Kalinga",
+          "right": "A changed aim, with the throne kept"
+        }
+      ]
+    }
+  ],
+  "principle": {
+    "text": "Replace the planks and keep the vow. We stay ourselves through the commitments we keep and the changes we can explain.",
+    "subtext": "Ask of any change what it replaces."
+  },
+  "reflection": "Which commitments would you keep through any change in the next five years, and which things that you now treat as part of you are only planks?"
+}
