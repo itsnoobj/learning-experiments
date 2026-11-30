@@ -1,0 +1,95 @@
+{
+  "chapterId": "151",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "Priya has two weeks to finish a report. A senior colleague who is also in line for the next promotion offers to read her draft and suggest changes. Priya fears that accepting will make her look less capable and that she will owe him a favour in return.",
+      "options": [
+        {
+          "text": "Decline politely, because taking a rival's advice shows doubt in her own work and leaves her in his debt.",
+          "correct": false,
+          "feedback": "Declining keeps the draft private but guards a feeling more than the report. Fisher and colleagues describe how aid can feel like a threat to self-esteem, yet Zhao and Epley found that helpers usually feel better about helping than the asker expects."
+        },
+        {
+          "text": "Accept every change he suggests, since he is senior and pushing back would look ungrateful after he offered his time.",
+          "correct": false,
+          "feedback": "Accepting everything is another way of avoiding the discomfort. Help is advice, and she can test it. Even in the stories about Owens, the point was that he used the help to jump his own jump."
+        },
+        {
+          "text": "Accept the offer, test each suggestion against her own judgement, and thank him with a detail about what it changed.",
+          "correct": true,
+          "feedback": "She takes the help and keeps the decision, and a specific thanks closes the loop without a ledger. If the advice turns out poor, she has lost little, as Owens would have lost little if he had checked a mark against his own steps."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "Owens held the world record, had won almost every meet he entered, and had just fouled twice before a crowd of more than 100,000. One more foul would end his event. In his own accounts, a German rival stepped in at that moment.",
+      "question": "What makes accepting help hardest for someone in his position?",
+      "options": [
+        {
+          "text": "A standing to protect: the better your record, the more a rival's rescue feels like proof that you are slipping.",
+          "correct": true,
+          "feedback": "Status and ego raise the price of help. The higher you stand, the more it seems to say about you. Fisher and colleagues describe this as a threat to self-esteem, and it is strongest where the skill matters most to us."
+        },
+        {
+          "text": "A shortage of time: with only one attempt left, he could not afford to stop and listen to anyone, whoever it was.",
+          "correct": false,
+          "feedback": "Time pressure is real, but it makes help more valuable, not less. A jumper with a single attempt left has the most to gain from a quick adjustment to the takeoff mark."
+        },
+        {
+          "text": "A lack of skill: he had never learned to judge his own run-up and could not tell whether any advice was sound.",
+          "correct": false,
+          "feedback": "He was the world record holder in the event and knew his run-up well. His difficulty was not technical. The pull of pride is what made the offer feel costly."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "If I accept their help, I will owe them.",
+      "back": "The sense of obligation is real. In Regan's 1971 experiment, men who were given a soft drink later bought more raffle tickets from the giver, and the effect seemed to come from pressure to reciprocate. A debt still does not have to become a ledger. Owens credited Long for years and kept up contact with his family, and Abd al-Rahman accepted a host's friendship and directions while declining his wealth. Thank the person with a detail, then repay by passing it on."
+    },
+    {
+      "type": "before-after",
+      "context": "A junior analyst is offered help with a spreadsheet model by a peer who is competing for the same project.",
+      "scenarioA": {
+        "label": "Accepts and names the help",
+        "text": "She says yes, asks the peer to check the formulas on one sheet for twenty minutes, thanks him afterwards with what he fixed, and offers to review his slides next week."
+      },
+      "scenarioB": {
+        "label": "Declines to avoid owing",
+        "text": "She says she has it covered, stays late for three nights, and submits a model with an error in one formula that the peer would have noticed."
+      },
+      "correctScenario": "A",
+      "explanation": "The first analyst takes a bounded piece of help, names what it did and leaves the relationship open, so no debt builds up. The second protects her standing at the price of her model. Zhao and Epley's studies suggest that the peer would also have been glad to help."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order these events in the long jump on 4 August 1936, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Long matches Owens's 7.87 metres in the final, and Owens answers with 7.94 and then 8.06"
+        },
+        {
+          "id": "b",
+          "text": "Owens fouls his first two qualifying jumps and needs 7.15 metres to reach the final"
+        },
+        {
+          "id": "c",
+          "text": "Long goes to the pit to congratulate Owens and the two walk arm in arm"
+        },
+        {
+          "id": "d",
+          "text": "Owens qualifies on his third jump and goes through to the afternoon final"
+        }
+      ],
+      "correctOrder": ["b", "d", "a", "c"]
+    }
+  ],
+  "principle": {
+    "text": "Accepting help is not a verdict on your ability, and it does not have to become a debt.",
+    "subtext": "Thank the person with specifics, and pay it forward."
+  },
+  "reflection": "What is one thing you have been doing the hard way to avoid owing someone, and who could you ask for a small, specific piece of help this week?"
+}

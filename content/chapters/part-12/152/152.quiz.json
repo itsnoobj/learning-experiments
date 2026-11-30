@@ -1,0 +1,95 @@
+{
+  "chapterId": "152",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "Sam wants to write for twenty minutes before work each day. He has tried three times and quit each time within two weeks, usually after a late night. One friend tells him to wait for motivation, and another says that 21 days of effort will make it automatic.",
+      "options": [
+        {
+          "text": "Tie the twenty minutes to his first coffee, mark each day on a paper chart, and judge the habit only after ten weeks.",
+          "correct": true,
+          "feedback": "This copies the shape of Trollope's method: a fixed cue, a visible count and a long horizon. Lally's volunteers took a median of 66 days to reach a plateau, and one missed day changed little."
+        },
+        {
+          "text": "Give it a full hour a day for 21 days of hard effort, then relax, because the habit will already be automatic by then.",
+          "correct": false,
+          "feedback": "The 21-day figure is usually traced to a 1960 book about patients adjusting to a changed appearance, and Lally's 2010 study found a median of 66 days. An hour is also a big load for someone who has quit three times."
+        },
+        {
+          "text": "Write only when he feels inspired, since forced writing is poor and a habit built on duty will feel hollow to him.",
+          "correct": false,
+          "feedback": "Trollope had scorn for waiting on inspiration, comparing it to a shoemaker waiting for it. He also said that a small task done daily beats occasional bursts. The wish is the least reliable part of the plan."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "Trollope paid an old groom £5 a year extra to bring coffee at the same time every morning, and the groom was never once late. He also kept a diary ruled by the week in which he entered the pages written each day.",
+      "question": "What did the groom and the diary do for his habit?",
+      "options": [
+        {
+          "text": "They supplied motivation, because being watched by a servant made him want to write more pages every day.",
+          "correct": false,
+          "feedback": "Trollope never says that he wanted to write more. He says that he made himself write, and that the diary stared back at him on idle days. Neither device depends on enthusiasm."
+        },
+        {
+          "text": "They paid him for pages, so that each page earned something and the writing soon paid for itself in full measure.",
+          "correct": false,
+          "feedback": "He paid the groom, and the diary was free. The pay for his books came from publishers and, by the end of 1857, had amounted to £55 in ten years. The devices were for the start of the day and the count."
+        },
+        {
+          "text": "They made the start hard to skip and the lapses visible, so the habit did not depend on his mood that day.",
+          "correct": true,
+          "feedback": "The groom was an outside cue and cost, and the diary was a record that exposed idle days. Charness and Gneezy found that paying people to attend a gym for a month raised later attendance for students who had not gone regularly, which is a related idea."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "A new habit takes 21 days.",
+      "back": "The 21-day figure is usually traced to a 1960 book by the plastic surgeon Maxwell Maltz, about how long patients took to adjust to a changed appearance. In Lally's 2010 study of 96 volunteers, the median time to reach a plateau of automaticity was 66 days, with a range of 18 to 254 days, measured by self-report. A 2024 review found medians of 59 to 66 days. Plan for months, and treat one missed day as minor."
+    },
+    {
+      "type": "before-after",
+      "context": "Two people begin a daily twenty-minute practice on 1 January.",
+      "scenarioA": {
+        "label": "Whenever there is time",
+        "text": "The first plans to do it whenever there is time, keeps no record, and quits the first week that a deadline hits, concluding that she lacks willpower."
+      },
+      "scenarioB": {
+        "label": "Cue and count",
+        "text": "The second does it after her first coffee and marks a paper chart each day. She misses two days in week four and returns on the third day at the usual size."
+      },
+      "correctScenario": "B",
+      "explanation": "The second person has a cue, a count and a plan for a lapse, as Trollope did with his hour and his diary. Lally's data suggest that a single missed day matters little. The first person has no cue and no record, so the first busy week ends the habit."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order these items by date, from earliest to latest, to see how the 21-day claim met the evidence:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Lally and colleagues time habit formation over 84 days and report a median of 66 days"
+        },
+        {
+          "id": "b",
+          "text": "Maltz's Psycho-Cybernetics, usually cited as the source of the 21-day figure"
+        },
+        {
+          "id": "c",
+          "text": "A review finds medians of 59 to 66 days in the four studies that reported them"
+        },
+        {
+          "id": "d",
+          "text": "Trollope's Autobiography records a routine of 250 words every quarter of an hour"
+        }
+      ],
+      "correctOrder": ["d", "b", "a", "c"]
+    }
+  ],
+  "principle": {
+    "text": "A habit that survives bad weeks is a small act with a fixed cue, a visible count and something that makes it hard to skip.",
+    "subtext": "It does not wait for you to want it."
+  },
+  "reflection": "What is one small act you could attach to an existing cue this week, and what will you use to count it?"
+}
