@@ -348,7 +348,25 @@
           "description": "Caring for aging parents, parenting without controlling, family money and fairness, belonging in a new place and accepting help.",
           "emoji": "🏡",
           "terrain": "family-table",
-          "missions": ["147", "148", "149"]
+          "missions": ["147", "148", "149", "150", "151"]
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Daily Life",
+      "tagline": "Shape the everyday",
+      "worldName": "The Village",
+      "landscape": "village",
+      "accent": "#A3C94A",
+      "regions": [
+        {
+          "id": "A",
+          "title": "Habits and Attention",
+          "description": "Habits that stick, promises to your future self, protecting attention, powerful new tools and deciding what to believe.",
+          "emoji": "🌱",
+          "terrain": "village-green",
+          "missions": ["152", "153"]
         }
       ]
     }
