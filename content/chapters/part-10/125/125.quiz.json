@@ -47,7 +47,7 @@
     {
       "type": "card-flip",
       "front": "Böll's fisherman shows that anyone can live on four lobsters and a nap.",
-      "back": "Böll's story is fiction, and a parable leaves things out: a bad season, a debt, a sick child. Its question is what work is for. The Harvard Study of Adult Development, which is observational, found that satisfaction in relationships at 50 predicted health at 80 better than cholesterol did. Neither says how much to work. Both ask what the \"then\" in the plan contains, and who is in it."
+      "back": "Böll's story is fiction, and a parable leaves things out: a bad season, a debt, a sick child. Its question is what work is for. The Harvard Study of Adult Development, which is observational, reported that satisfaction in relationships at 50 predicted health at 80 better than cholesterol did. Neither says how much to work. Both ask what the \"then\" in the plan contains, and who is in it."
     },
     {
       "type": "before-after",
@@ -65,7 +65,7 @@
     },
     {
       "type": "drag-match",
-      "instruction": "Order these steps for protecting relationships from work, from first to last:",
+      "instruction": "Order these steps for protecting relationships from work, as they are listed in The Move:",
       "items": [
         {
           "id": "a",

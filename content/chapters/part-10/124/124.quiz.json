@@ -65,7 +65,7 @@
     },
     {
       "type": "drag-match",
-      "instruction": "Order these steps for thinking about legacy, from first to last:",
+      "instruction": "Order these steps for thinking about legacy, as they are listed in The Move:",
       "items": [
         {
           "id": "a",

@@ -3,22 +3,22 @@
   "challenges": [
     {
       "type": "scenario-choice",
-      "situation": "Priya reached her sales target for the year in October. Her manager has already set a larger one for next year. She feels a pull to accept at once, and a quiet worry that she will never feel finished.",
+      "situation": "Priya reached her sales target in October. Her manager has already set a larger one for next year. She has worked long weeks for a year, sleeps badly, and feels both the pull to accept at once and a worry that she will never feel finished.",
       "options": [
         {
-          "text": "Accept immediately. Stopping, even for a week, is how people fall behind.",
+          "text": "Accept at once and add evening hours. Ambitious people do not slow down.",
           "correct": false,
-          "feedback": "This has no stopping rule. Pyrrhus described each next step as a way to the one after, and he never reached the rest he had promised himself."
+          "feedback": "This is the string pulled too tight. In the Sona story, Sona was already straining, and pulling harder produced bleeding feet and a wish to quit. Restlessness and poor sleep are signs of effort pitched too high."
         },
         {
-          "text": "Refuse all targets from now on, since contentment means wanting nothing.",
+          "text": "Turn down all targets from now on, since contentment means wanting nothing.",
           "correct": false,
-          "feedback": "In the Sona Sutta, Sona was not told to drop effort. He was told to tune it. Refusing every target is the string that is too loose."
+          "feedback": "This is the string left too loose. The Buddha did not tell Sona to drop effort. He told him to find the right pitch for it. Giving up all targets swaps restlessness for drift."
         },
         {
-          "text": "Write what enough looks like, note what she already has, mark this year's result with the people who helped, then accept a target with a review date and a pace she could keep for five years.",
+          "text": "Write what enough looks like, mark this year's result with the people who helped, then accept a target with a review date and a pace she could keep for five years.",
           "correct": true,
-          "feedback": "This is Cineas's question put into practice, with a stopping rule and a tuned pace. It treats the result as something to enjoy and not only as a launch point."
+          "feedback": "This keeps the ambition and tunes it. It gives her a stopping rule and treats the result as something to enjoy. Faraday did something similar when he kept his work and chose which rewards he would not chase."
         }
       ]
     },
@@ -28,14 +28,14 @@
       "question": "Which force does this describe?",
       "options": [
         {
+          "text": "Status: what feels like enough depends on whom we compare ourselves with.",
+          "correct": true,
+          "feedback": "Erzo Luttmer's 2005 study found this pattern. Because the people we compare with rise, our sense of enough keeps moving too."
+        },
+        {
           "text": "Scarcity: they have too little money.",
           "correct": false,
           "feedback": "Their incomes are the same in both groups. What differs is whom they live near."
-        },
-        {
-          "text": "Status: what feels like enough depends on whom we compare ourselves with.",
-          "correct": true,
-          "feedback": "Erzo Luttmer's 2005 study found this pattern. Because the people we compare with move up, our sense of enough keeps moving too."
         },
         {
           "text": "Uncertainty: they cannot predict their future income.",
@@ -47,53 +47,49 @@
     {
       "type": "card-flip",
       "front": "Once I reach the next goal, I will finally feel I have enough.",
-      "back": "We adapt. Philip Brickman and Donald Campbell described a hedonic treadmill in 1971: a raise or a title feels large for a while and then becomes the new baseline. In Plutarch's story, Pyrrhus's list of conquests had no end, and Cineas pointed out that the rest he wanted was already available. Define enough before the goal, and use some of it now."
+      "back": "We adapt. Philip Brickman and Donald Campbell described a hedonic treadmill in 1971: a raise or a title feels large for a while and then becomes the new baseline. Define enough before the goal, and use some of it now. In the Sona story, the Buddha did not tell a driven monk to stop. He asked him to find the pitch of effort that sounds right."
     },
     {
       "type": "before-after",
       "context": "Two people have just reached a goal they worked on for three years.",
       "scenarioA": {
         "label": "Straight to the next target",
-        "text": "The first sets a bigger target the same week. He says that is what ambitious people do, and he does not tell the people who helped."
+        "text": "The first sets a bigger target the same week. He says that is what ambitious people do, and he does not thank the people who helped."
       },
       "scenarioB": {
         "label": "Marking it first",
         "text": "The second has dinner with the people who helped and writes down what the goal gave her. She then chooses the next target, with a review date and a pace she can keep up."
       },
       "correctScenario": "B",
-      "explanation": "Adaptation is quick, so marking the result slows it down. The second person also decides the next step with a stopping rule. The first person is doing what Pyrrhus did, treating each result as the base for the next without enjoying it."
+      "explanation": "Adaptation is quick, so marking the result slows it down. The second person also decides the next step with a stopping rule. The first person pulls the string tighter after each result without asking whether it still sounds right."
     },
     {
       "type": "drag-match",
-      "instruction": "Order the stages of Pyrrhus's plan as Cineas drew them out in Plutarch's story, from first to last:",
+      "instruction": "Order these events in the Sona story, from first to last:",
       "items": [
         {
           "id": "a",
-          "text": "Sicily"
+          "text": "The Buddha asks whether a lute sounds right when its strings are too tight or too loose"
         },
         {
           "id": "b",
-          "text": "Macedonia and Greece"
+          "text": "Sona paces in walking meditation until his feet bleed"
         },
         {
           "id": "c",
-          "text": "Rest, drinking and long talks"
+          "text": "Sona keeps practising at a pitch of effort he can hold"
         },
         {
           "id": "d",
-          "text": "Italy"
-        },
-        {
-          "id": "e",
-          "text": "Libya and Carthage"
+          "text": "Sona thinks of going home to his family's wealth"
         }
       ],
-      "correctOrder": ["d", "a", "e", "b", "c"]
+      "correctOrder": ["b", "d", "a", "c"]
     }
   ],
   "principle": {
-    "text": "Ambition with no picture of enough has no end. Describe your enough in concrete terms, and notice how much of it you can already have.",
-    "subtext": "Effort that is tuned lasts longer than effort that is stretched."
+    "text": "Effort has a pitch: too high produces restlessness, and too low produces drift. Find the pitch you could keep for years.",
+    "subtext": "Decide in advance which rewards you will not chase."
   },
-  "reflection": "What would enough look like for you, in numbers where you can use them? Which part of it could you have this week?"
+  "reflection": "What would enough look like for you, in numbers where you can use them? Is your effort pitched too tight or too slack right now, and what is one notch you could move it?"
 }

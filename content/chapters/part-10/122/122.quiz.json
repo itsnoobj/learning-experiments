@@ -13,12 +13,12 @@
         {
           "text": "Write each reason as being about the past or the future, price the exit in months of expenses, talk to two people who left, and set a date to decide.",
           "correct": true,
-          "feedback": "This turns a feeling into questions she can answer. Fan Li also planned his exit: he asked the king first, took what he needed and went by sea to a place where he could start again."
+          "feedback": "This turns a feeling into questions she can answer. Fan Li also planned his exit: he asked the king first, took what he needed and left by sea with his household."
         },
         {
           "text": "Leave at once, so that she does not have to keep thinking about it.",
           "correct": false,
-          "feedback": "Levitt's coin-toss data hint that undecided people may lean too far toward staying, but they do not recommend leaving blindly. Fan Li's exit was prepared: he asked the king first and left with what he needed. Leaving without a test, a runway or a next step moves the fear without examining it."
+          "feedback": "Levitt's coin-toss data hint that undecided people may lean too far toward staying, but they do not recommend leaving blindly. Fan Li's exit was prepared: he asked the king first and left with jewels and his household. Leaving without a test, a runway or a next step moves the fear without examining it."
         }
       ]
     },
@@ -61,11 +61,11 @@
         "text": "The second sends a resignation by email after an argument. He has no savings plan and no next step. He says he could not take it for one more day."
       },
       "correctScenario": "A",
-      "explanation": "Fan Li did not slip away. He wrote to the king first, was refused, and then left with his household and what he had prepared. The first person leaves in a way that keeps her options and her relationships. The second may be right to go, and he has paid more than he needed to."
+      "explanation": "Fan Li did not walk out in anger. He wrote to the king first, was refused, and then left with his household and what he had gathered. The first person leaves in a way that keeps her options and her relationships. The second may be right to go, and he has paid more than he needed to."
     },
     {
       "type": "drag-match",
-      "instruction": "Order these steps for a stay-or-leave decision, from first to last:",
+      "instruction": "Order these steps for a stay-or-leave decision, as they are listed in The Move:",
       "items": [
         {
           "id": "a",
