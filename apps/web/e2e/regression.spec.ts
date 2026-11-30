@@ -101,6 +101,7 @@ test.describe('1. Navigation & Locking', () => {
   });
 
   test('clicking a locked world does not navigate', async ({ page }) => {
+    test.skip(lockedWorlds.length === 0, 'every world has authored regions');
     await page.goto('/worlds');
     const lockedWorld = page.getByRole('img', {
       name: new RegExp(`${lockedWorlds[0].worldName} — coming soon`),

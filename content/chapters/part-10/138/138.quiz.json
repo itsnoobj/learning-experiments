@@ -1,0 +1,95 @@
+{
+  "chapterId": "138",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "Marta is 68 and a senior engineer. She has just been told that a younger colleague will lead the project she once ran. At lunch she hears herself say, \"In my day we did this properly.\" She is deciding how to respond over the next few months.",
+      "options": [
+        {
+          "text": "Step back from new work quietly and let others take over the learning. At her age, other people should have their turn.",
+          "correct": false,
+          "feedback": "This protects her pride, and it ends her learning. A shorter time horizon tends to shift goals toward the emotional ones, and the risk is that it cancels the knowledge goals without her choosing that. Hokusai treated his age as a reason to set longer goals."
+        },
+        {
+          "text": "Ask the new lead what is new on the team, pick one tool to learn, and tell a colleague the date she will have used it.",
+          "correct": true,
+          "feedback": "She turns the irritation into a question, picks a beginner's task, and sets a date that someone else can check. That is the same structure as Hokusai's postscript: a goal ahead of the age, with a test."
+        },
+        {
+          "text": "Spend the next months showing the team, with examples from past projects, that the old methods were better.",
+          "correct": false,
+          "feedback": "This defends status by treating the past as the final score. It is also the path that Erikson linked to bitterness, where unfinished business turns into contempt for the people doing the work now."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "A retired manager tells his old team, \"They don't need me. Everything I know is out of date.\" Over the next year he becomes dismissive of the younger staff who took over his department.",
+      "question": "Which pair of forces is most likely behind his bitterness?",
+      "options": [
+        {
+          "text": "Fear of irrelevance, and a sense of status that was tied to the work he used to do.",
+          "correct": true,
+          "feedback": "His sense of worth was attached to being needed. When the role went, the loss read as a verdict on him, and contempt for the people who replaced him is one way to protect himself from that verdict."
+        },
+        {
+          "text": "Scarcity of money and the pull of incentives, since he lost his salary and bonuses.",
+          "correct": false,
+          "feedback": "Nothing in the situation points to money. His complaint is about being needed, and about what his knowledge is worth to others now."
+        },
+        {
+          "text": "Uncertainty about the future and a wish for more information about what comes next.",
+          "correct": false,
+          "feedback": "He is not asking for information. He has already decided what the future holds for him, and that certainty is part of the problem."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "At seventy, my best work is behind me, so the sensible plan is to protect what I have already done.",
+      "back": "Hokusai wrote the opposite at seventy-five: that nothing he drew before seventy was worthy of notice, and that he began to understand something real at seventy-three. His age was a point on a line toward 110, and he set dates for others to check. A 2002 Yale study of 660 adults found that people with more positive views of aging lived 7.5 years longer on average. That study is observational, so it shows an association and not a cause. It is still a reason to question the belief."
+    },
+    {
+      "type": "before-after",
+      "context": "Two retired teachers each want to stay useful.",
+      "scenarioA": {
+        "label": "Beginner with a date",
+        "text": "The first picks a subject she knows nothing about, gives it two hours a week, and tells a friend what she will be able to do by spring."
+      },
+      "scenarioB": {
+        "label": "Done my part",
+        "text": "The second says, \"I have done my part,\" and turns down every invitation that would make her a beginner again."
+      },
+      "correctScenario": "A",
+      "explanation": "The first teacher treats her age as a stage in a continuing project, with a goal and a test that someone else can apply. The second avoids the discomfort of being a beginner, and that choice quietly removes the knowledge goals that an open time horizon keeps alive."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the steps for the week, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Review the claim and move the date if needed"
+        },
+        {
+          "id": "b",
+          "text": "Set a date and a claim that someone can check"
+        },
+        {
+          "id": "c",
+          "text": "List three things you understand now that you did not five years ago"
+        },
+        {
+          "id": "d",
+          "text": "Spend two hours on a subject where you are a beginner"
+        }
+      ],
+      "correctOrder": ["c", "d", "b", "a"]
+    }
+  ],
+  "principle": {
+    "text": "Count your age as a stage in a project that continues, not as the end of one that has finished.",
+    "subtext": "Name something you intend to understand better in five years, and tell someone who will ask."
+  },
+  "reflection": "What do you believe about people your age that you have never checked? What would you like to understand better in five years, and who could ask you about it?"
+}

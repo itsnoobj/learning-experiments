@@ -1,0 +1,95 @@
+{
+  "chapterId": "134",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "For three years a data analyst has kept a shared dataset clean, and every project in her department depends on it. Reports cite the projects and never the dataset. Her manager's slides do not mention her. She is thinking about quitting, or about demanding a promotion in the next meeting.",
+      "options": [
+        {
+          "text": "Stop cleaning the dataset until someone notices what she does, so that the department sees what happens without it.",
+          "correct": false,
+          "feedback": "Her work would be noticed, but as a failure and not as credit. It also punishes colleagues who did nothing wrong, and it ends the work she may still think is worth doing."
+        },
+        {
+          "text": "Keep a dated record of what the dataset enabled, add a factual line naming her role to the next report, and set a review date.",
+          "correct": true,
+          "feedback": "This keeps the work going and keeps the evidence in her hands, as Anning's late records could not. It asks for credit once and factually, and the review date makes continuing a choice and not a habit."
+        },
+        {
+          "text": "Say nothing and carry on indefinitely, since good work always gets recognized in the end and a demand could cost her goodwill at work.",
+          "correct": false,
+          "feedback": "Anning's credit came partly and late, and according to press reports an official road along Manjhi's route came only after his death. Recognition is possible, but nothing guarantees it, and silence with no record and no review can become a trap."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "Everard Home's 1814 paper on the ichthyosaur named the landowner who sold it and did not mention the Annings who found it. William Conybeare presented Anning's plesiosaur to the Geological Society in 1824, according to her biographers without naming her. The Society did not admit women as Fellows until 1919.",
+      "question": "Which force best explains why her name is missing from these papers?",
+      "options": [
+        {
+          "text": "Status: credit went to people with standing in the societies and the market, and she had neither.",
+          "correct": true,
+          "feedback": "Credit followed rank and membership more than the fieldwork. Hugh Torrens describes a wider pattern in which labourers who found fossils went unnamed while the gentlemen who bought them were cited."
+        },
+        {
+          "text": "Scarcity: there were too few fossils and too little space in the journals for everyone to be named.",
+          "correct": false,
+          "feedback": "Fossils were not the limit. Naming someone in a paper costs a few words, and the choice of whom to name reflects who is considered worth naming."
+        },
+        {
+          "text": "Trust: the scientists doubted that her finds were real, so they would not put her name to them.",
+          "correct": false,
+          "feedback": "Doubt did arise once, when Cuvier questioned the plesiosaur, but the same men kept buying from her and consulting her. They trusted the fossils and still did not name the finder."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "If my work is good enough, it will eventually be noticed and credited.",
+      "back": "Sometimes it is, and often later or only in part. Anning received a tribute from the Geological Society about a year after she died, and, according to press reports, an official road along Manjhi's route was built only after his death. Credit follows standing and attention as well as quality. What you can control is whether the work is worth doing for its own reasons, whether you have a record of it, and whether you have set a date to decide if you should continue."
+    },
+    {
+      "type": "before-after",
+      "context": "Two people have spent three years on work that no one reviews.",
+      "scenarioA": {
+        "label": "Record, progress marker, review date",
+        "text": "The first keeps a dated log, picks one marker of progress each week, and has two colleagues who understand the work. In three months she will decide whether to continue."
+      },
+      "scenarioB": {
+        "label": "Wait and resent",
+        "text": "The second waits for someone to notice, keeps no record, and talks to no one about the work. Each year without praise makes him feel more certain that it is worthless."
+      },
+      "correctScenario": "A",
+      "explanation": "The first person keeps what she can control: a record, visible progress, and people who can judge the work. The second lets other people's attention decide whether the work has value, which is how the looking-glass self turns silence into doubt."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the steps for keeping going when no one notices, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Review in three months whether the work is advancing and whether this is still the right place"
+        },
+        {
+          "id": "b",
+          "text": "Write one sentence on what the work is for, without needing an audience"
+        },
+        {
+          "id": "c",
+          "text": "Put the record where someone else can find it"
+        },
+        {
+          "id": "d",
+          "text": "Keep a dated record and one weekly marker of progress"
+        }
+      ],
+      "correctOrder": ["b", "d", "a", "c"]
+    }
+  ],
+  "principle": {
+    "text": "Credit often arrives late, goes to someone else, or never comes. The work has to be worth doing without it, and the record of it has to be yours.",
+    "subtext": "Decide what the work is for before you decide who should see it."
+  },
+  "reflection": "Which of your current efforts has no audience? What is it for, in one sentence, and where is your own record of it?"
+}

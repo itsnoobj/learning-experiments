@@ -1,0 +1,95 @@
+{
+  "chapterId": "133",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "A consultant dreads networking events. She keeps a spreadsheet of contacts ranked by how useful each might be, and she has not added a new name in two years. She feels that building a network means using people.",
+      "options": [
+        {
+          "text": "Attend more events and rank people more carefully, so that no time is wasted on useless contacts and each conversation has a purpose.",
+          "correct": false,
+          "feedback": "Ranking people by use is the habit that makes networking feel dirty. Research by Casciaro and colleagues links instrumental networking to feelings of moral uncleanliness, and Clark and Mills found that people in friendly relationships react badly to being repaid or asked for repayment."
+        },
+        {
+          "text": "Message former colleagues she enjoyed, ask one real question about their work, answer any request for help, and drop the ranking.",
+          "correct": true,
+          "feedback": "This follows Erdős's pattern of attention and shared problems, and it uses dormant ties, which research finds to be useful. It does not ask for anything, so there is nothing to feel transactional."
+        },
+        {
+          "text": "Stop networking and rely on the quality of her work to bring opportunities, since good work is noticed anyway.",
+          "correct": false,
+          "feedback": "Granovetter's study found that most people who got jobs through contacts heard of them from people they saw only occasionally or rarely. Good work helps, and opportunities still travel through people who know about it."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "In Granovetter's study, of the 54 job changers who found their job through a contact, 16.7 percent saw the contact often, 55.6 percent occasionally and 27.8 percent rarely.",
+      "question": "What does this result suggest?",
+      "options": [
+        {
+          "text": "Close friends never help with jobs, because they know the same people we do and hear the same news.",
+          "correct": false,
+          "feedback": "Some people did get jobs through contacts they saw often, 16.7 percent of this group. The result is about where most of the information came from, and it does not say that close friends are useless."
+        },
+        {
+          "text": "Strangers are more helpful than acquaintances, because they have no history with us to complicate things.",
+          "correct": false,
+          "feedback": "The study looked at people who had a contact, and the contacts were mostly acquaintances such as old colleagues or college friends. It did not compare strangers."
+        },
+        {
+          "text": "Most leads came from acquaintances, who belong to other circles and know things our close friends do not.",
+          "correct": true,
+          "feedback": "More than 83 percent of the leads came from contacts seen occasionally or rarely. Granovetter's argument is that weak ties connect different groups, so they carry information that stays hidden within a close circle."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "If I ask someone for help, I am using them.",
+      "back": "Clark and Mills found that in friendly relationships, people react badly to being repaid for a favor or asked for repayment. Casciaro, Gino and Kouchaki found that people who think of networking as a way to get ahead feel morally unclean. A plain request, made once and balanced with attention and credit, is a normal part of a good relationship. Keeping a ledger of favors is what makes it transactional."
+    },
+    {
+      "type": "before-after",
+      "context": "Two researchers spend a month building their networks.",
+      "scenarioA": {
+        "label": "Ledger",
+        "text": "The first researcher contacts only people who can help with her next grant. She notes what each owes her and waits for an offer in return."
+      },
+      "scenarioB": {
+        "label": "Attention and problems",
+        "text": "The second writes to six former colleagues with a real question about their work, credits two of them in a talk and answers three requests for help the same week."
+      },
+      "correctScenario": "B",
+      "explanation": "The second researcher gives attention and credit before asking for anything, and uses ties that have gone quiet. That fits Erdős's pattern, and it avoids the ledger that makes the first researcher's contacts feel like trades."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the steps for rebuilding a network without keeping score, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Credit people publicly, and review monthly whom you have not thought of"
+        },
+        {
+          "id": "b",
+          "text": "Send one a message that asks nothing and includes one real question"
+        },
+        {
+          "id": "c",
+          "text": "Answer any request for help fully and quickly"
+        },
+        {
+          "id": "d",
+          "text": "List ten people you liked working with and have lost touch with"
+        }
+      ],
+      "correctOrder": ["d", "b", "c", "a"]
+    }
+  ],
+  "principle": {
+    "text": "Give attention before you ask, and keep a relationship alive when you have nothing to ask for.",
+    "subtext": "Many of the ties that help are loose ones."
+  },
+  "reflection": "Who have you stopped hearing from that you enjoyed working with? What question could you ask them about their work this week, with nothing attached?"
+}
