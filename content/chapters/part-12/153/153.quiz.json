@@ -1,0 +1,95 @@
+{
+  "chapterId": "153",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "Lena has promised herself that she will finish a thesis chapter by the end of the month. Each evening she means to write and ends up on her phone. She is weighing three ways to keep the promise.",
+      "options": [
+        {
+          "text": "Resolve to try harder every evening and rely on remembering how bad it will feel to miss the end-of-month deadline.",
+          "correct": false,
+          "feedback": "This leaves the evening as it was and asks tomorrow's tired self to be stronger. The commitment studies in the chapter worked by changing the setting or adding a cost, not by asking for more resolve."
+        },
+        {
+          "text": "Leave her phone in another room each evening, tell her supervisor the date, and set a Friday check-in with a peer.",
+          "correct": true,
+          "feedback": "She blocks the likeliest escape, adds an outside date and a regular check, and sets all of it up while she is calm. This is the same pattern as Hugo's locked clothes and his publisher's deadline."
+        },
+        {
+          "text": "Plan a day off as a reward for finishing the whole chapter, and tell nobody, so that nobody adds more pressure.",
+          "correct": false,
+          "feedback": "A reward after the end is a long way from the Tuesday evening when the phone is in her hand. Telling nobody removes the outside date that helped Hugo, and the reward does not change what the evening offers."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "Hugo had let a delivery date pass by more than a year. His publisher then set a new date with a financial penalty. In his wife's account, Hugo bought ink and a large grey knitted garment and locked his clothes away.",
+      "question": "What made the plan work, as far as the sources show?",
+      "options": [
+        {
+          "text": "Fear of a penalty, plus a change that made going out costly, so the escape was blocked.",
+          "correct": true,
+          "feedback": "The penalty of a thousand francs a week supplied the fear and the incentive, and the locked clothes, if the account is true, removed the easy exit. Adèle's text is the only source for the clothes."
+        },
+        {
+          "text": "He felt a burst of inspiration after the July Revolution and no longer needed any outside pressure at all.",
+          "correct": false,
+          "feedback": "The sources point the other way. The new agreement came first, and Adèle writes that Hugo was very sad at first and that the sadness left only after the first chapters. Inspiration, if any, came after the pressure."
+        },
+        {
+          "text": "Ego and status: he wanted to prove that he could outwork the other writers of his generation.",
+          "correct": false,
+          "feedback": "Nothing in the account says that he was competing with other writers. It describes a man who had let a delivery date pass and then arranged his room and his clothes so that he could not avoid the work."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "I'll make myself do it when the time comes.",
+      "back": "The person who decides and the person who acts may not be the same in practice. Pronin, Olivola and Kennedy (2008) found that people decide for future selves much as they decide for other people. Hugo's publisher set a penalty, and in his wife's account he locked away his clothes. Demosthenes, by tradition, shaved half his head. Each changed what the later self would face. Change the situation now, while you are calm."
+    },
+    {
+      "type": "before-after",
+      "context": "Two writers promise a publisher a manuscript in three months.",
+      "scenarioA": {
+        "label": "Promise and block",
+        "text": "The first tells her editor the date, leaves her phone in another room from seven each evening, and sets a Friday check-in with a friend who will ask to see the pages."
+      },
+      "scenarioB": {
+        "label": "Promise and hope",
+        "text": "The second tells herself that she will write after dinner, keeps her phone on the desk, and tells no one the date. In month three she asks for an extension."
+      },
+      "correctScenario": "A",
+      "explanation": "The first writer changes what her future self will face: the likeliest escape is out of reach and someone is waiting for the work. The second writer relies on the decision she made in a calm moment, which resembles Hugo's first contract, whose April 1829 date passed with nothing written."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the events in the writing of Notre-Dame de Paris, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "The July Revolution and a lost notebook lead to a new date of 1 February 1831"
+        },
+        {
+          "id": "b",
+          "text": "Hugo signs the contract and misses the spring 1829 delivery date"
+        },
+        {
+          "id": "c",
+          "text": "Hugo writes the book in about six months and it is published in March 1831"
+        },
+        {
+          "id": "d",
+          "text": "Gosselin demands the book, and a settlement sets a penalty of a thousand francs a week"
+        }
+      ],
+      "correctOrder": ["b", "d", "a", "c"]
+    }
+  ],
+  "principle": {
+    "text": "A promise to a future self holds when the present self changes what the future self will face.",
+    "subtext": "Make the wanted act the easy one and the escape costly, while you are still calm."
+  },
+  "reflection": "What is the most likely escape from your next promise to yourself, and what could you do today to put it out of reach?"
+}

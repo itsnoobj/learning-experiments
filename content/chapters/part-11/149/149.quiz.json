@@ -1,0 +1,95 @@
+{
+  "chapterId": "149",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "Three siblings inherit their father's small repair shop. One has worked in it for fifteen years, one lent money to keep it going, and one lives abroad and needs cash. Each says \"it is not about the money\" and proposes a different split. They are weeks from not speaking.",
+      "options": [
+        {
+          "text": "Ask each to write what fair means to them, agree who decides and by when, check hours and loans against documents, and write the terms down.",
+          "correct": true,
+          "feedback": "They would be doing what the record does not show the Dasslers doing: stating what each person believes is owed, fixing the process before the outcome, and settling the facts by looking. Colquitt and colleagues found that process, respect and explanation each add to how fair people judge a situation, in workplace studies."
+        },
+        {
+          "text": "Divide everything equally at once, since equal shares are the one split nobody can call unfair, and leave the past out of it to save the peace.",
+          "correct": false,
+          "feedback": "Equal shares are one meaning of fair, and the person who worked there for fifteen years may hold another. Leaving the question unsaid is how a grievance stays alive. The Dasslers divided the firm, and the record shows no talk about what each was owed. They never reconciled."
+        },
+        {
+          "text": "Let the sibling who runs the shop decide, because he knows its value best and the others will accept the result once they see the shop do well.",
+          "correct": false,
+          "feedback": "He may know the value best, and he is also a party to the dispute. The two others lose a say in the process, which is the part that research on procedural justice says people care about. Accepting a result on trust works only if the trust is already there."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "Barbara Smit says nobody really knows why the Dasslers split. Guesses include the wives who shared a villa, Rudolf's belief that Adi had given his name to the Americans, and a remark in an air-raid shelter. The brothers never talked it through, and they never reconciled.",
+      "question": "What does the missing explanation suggest?",
+      "options": [
+        {
+          "text": "Money was clearly the cause, since the firm was divided and both brothers went on to build large companies.",
+          "correct": false,
+          "feedback": "The record does not say that money was the cause. The firm was divided, and both companies grew, but nothing shows what each brother thought he was owed."
+        },
+        {
+          "text": "When nobody says what each person thinks is owed, guesses fill the gap and trust wears away untested.",
+          "correct": true,
+          "feedback": "Smit suggests Rudolf was convinced that Adi had given his name, and nothing in the record shows the brothers testing that belief in a conversation. When a question stays silent, people tend to answer it with the worst guess."
+        },
+        {
+          "text": "A clean split is always better than a talk, since the two firms grew faster apart than they could have together.",
+          "correct": false,
+          "feedback": "Both firms did grow, and Rudolf's grandson Frank Dassler said the rivalry made both companies innovate. That tells us about the companies and little about the family: the brothers never reconciled, their employees avoided each other and the town divided."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "If everyone says it is not about the money, it is not about the money.",
+      "back": "Money carries meaning: who was needed, who was loyal, who was trusted. People care about fairness even at a cost (Henrich and colleagues, 2001), and the process matters as well as the outcome (Colquitt and colleagues, 2001, in workplaces). Ask each person to write what fair means to them, agree the process first, then settle the numbers in writing."
+    },
+    {
+      "type": "before-after",
+      "context": "Two families must divide a late mother's savings among her children.",
+      "scenarioA": {
+        "label": "Define, decide, document",
+        "text": "The first has each child write what fair means to them, agrees who decides and by when, sets the shares and writes them down with a date to review."
+      },
+      "scenarioB": {
+        "label": "Split and say nothing",
+        "text": "The second splits the money equally on the day of the funeral and says \"let us never discuss it again\", though one child quietly believes he did most of the caring."
+      },
+      "correctScenario": "A",
+      "explanation": "The first family sets the process before the outcome and states the terms, as Vincent did in his letter to Theo. The second leaves the unspoken tally in place, and the Dasslers show where an unspoken tally can lead."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the chain in the Dassler story, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Rudolf is held by the Americans and comes to believe, as Smit tells it, that Adi gave his name"
+        },
+        {
+          "id": "b",
+          "text": "The partnership ends in 1948 and the firm is divided without a shared account of why"
+        },
+        {
+          "id": "c",
+          "text": "Employees, bars and bakeries in Herzogenaurach sort themselves into two camps"
+        },
+        {
+          "id": "d",
+          "text": "In 2009 employees of Adidas and Puma play a friendly football match"
+        }
+      ],
+      "correctOrder": ["a", "b", "c", "d"]
+    }
+  ],
+  "principle": {
+    "text": "Fairness has more than one meaning: equal shares, shares by contribution and shares by need.",
+    "subtext": "Agree the meaning and the process first, the numbers second, and write both down."
+  },
+  "reflection": "Which meaning of fair are you using in your own dispute, and have you asked the other person which one they use?"
+}
