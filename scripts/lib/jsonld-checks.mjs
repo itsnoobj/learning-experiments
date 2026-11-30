@@ -105,10 +105,17 @@ export function checkJsonLdPage(html, { expect, siteUrl, pathExists }) {
   return { errors, types };
 }
 
-/** llms.txt must start with an H1 and link every available mission URL. */
+const LLMS_MAX_LINE = 300;
+
+/** llms.txt must start with an H1, link every available mission URL, and keep lines short. */
 export function checkLlmsTxt(text, missionUrls) {
   const errors = [];
   if (!text.startsWith('# ')) errors.push('llms.txt does not start with "# "');
+  text.split('\n').forEach((line, i) => {
+    if (line.length > LLMS_MAX_LINE) {
+      errors.push(`llms.txt line ${i + 1} is ${line.length} chars (max ${LLMS_MAX_LINE})`);
+    }
+  });
   for (const url of missionUrls) {
     if (!text.includes(`](${url})`)) errors.push(`llms.txt has no link to ${url}`);
   }

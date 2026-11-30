@@ -14,6 +14,7 @@
 import { existsSync, readFileSync, readdirSync } from 'fs';
 import { join, dirname } from 'path';
 import { fileURLToPath } from 'url';
+import { countSentences, MAX_SITUATION_SENTENCES } from './lib/situation-length.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, '..');
@@ -113,6 +114,10 @@ for (const id of idsToCheck) {
         }
         for (const sec of RECOMMENDED_SECTIONS) {
           if (!chapter.sections[sec]?.content) warnings.push(`Missing recommended section: "${sec}"`);
+        }
+        const situationSentences = countSentences(chapter.sections.situation?.content);
+        if (situationSentences > MAX_SITUATION_SENTENCES) {
+          warnings.push(`Situation has ${situationSentences} sentences (rule: 2-${MAX_SITUATION_SENTENCES})`);
         }
         const present = ALL_SECTIONS.filter(s => chapter.sections[s]?.content);
         checks.sections = `${present.length}/${ALL_SECTIONS.length} (${present.join(', ')})`;
