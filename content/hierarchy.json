@@ -366,7 +366,15 @@
           "description": "Habits that stick, promises to your future self, protecting attention, powerful new tools and deciding what to believe.",
           "emoji": "🌱",
           "terrain": "village-green",
-          "missions": ["152", "153"]
+          "missions": ["152", "153", "154", "155", "156"]
+        },
+        {
+          "id": "B",
+          "title": "Money, Mastery and Risk",
+          "description": "Spending and status, getting past a plateau, staying curious, weighing risks and choosing among too many options.",
+          "emoji": "💰",
+          "terrain": "market-lane",
+          "missions": ["157"]
         }
       ]
     }
