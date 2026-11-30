@@ -325,6 +325,24 @@
           "missions": ["135", "136", "137", "138", "139", "140", "141"]
         }
       ]
+    },
+    {
+      "id": 11,
+      "title": "Close Relationships",
+      "tagline": "Keep people close",
+      "worldName": "The Hearth",
+      "landscape": "hearth",
+      "accent": "#E0607E",
+      "regions": [
+        {
+          "id": "A",
+          "title": "Friends and Partners",
+          "description": "Keeping a friendship alive, apologizing, supporting someone who grieves, sustaining a long partnership and facing loneliness.",
+          "emoji": "🤝",
+          "terrain": "fireside",
+          "missions": ["142", "143", "144", "145"]
+        }
+      ]
     }
   ]
 }
