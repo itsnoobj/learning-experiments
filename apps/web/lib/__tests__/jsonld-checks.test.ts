@@ -103,6 +103,12 @@ describe('checkLlmsTxt', () => {
   it('fails without a heading or a mission link', () => {
     expect(checkLlmsTxt('Guide\n', [url])).toHaveLength(2);
   });
+
+  it('fails when a line is longer than 300 characters', () => {
+    const errors = checkLlmsTxt(`# Guide\n\n- [One](${url}): ${'x'.repeat(300)}\n`, [url]);
+    expect(errors).toHaveLength(1);
+    expect(errors[0]).toContain('line 3');
+  });
 });
 
 describe('checkChapterBody', () => {
