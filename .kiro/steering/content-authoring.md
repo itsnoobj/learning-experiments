@@ -20,6 +20,8 @@ Content is JSON under `content/`. The app reads it at build time. Illustrations 
 Fields: `id`, `part` (number), `section`, `title`, `forces` (at least one), `connections`, `audio`, `visual`, and `sections`.
 `sections` is an object keyed by type (not an array). Required: `situation`. Optional: `story`, `contrast`, `principle`, `psychology`, `trap`, `move`. Each is `{ title?, content }`.
 
+Situation length: aim for 2-4 sentences in new chapters. `npm run check-missions` warns only above 12 sentences (`MAX_SITUATION_SENTENCES` in `scripts/lib/situation-length.mjs`). Many existing chapters run 5-11 and do not warn.
+
 ## Quiz JSON
 
 Fields: `chapterId`, `challenges` (at least one), `principle: { text, subtext? }`, `reflection`.
