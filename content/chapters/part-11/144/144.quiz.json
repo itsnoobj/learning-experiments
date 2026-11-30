@@ -1,0 +1,95 @@
+{
+  "chapterId": "144",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "Ana's neighbor Luis lost his wife ten days ago. The funeral is over, the casseroles have stopped arriving, and the cards on his table are fewer each day. Ana wants to see him, and she is afraid of saying the wrong thing.",
+      "options": [
+        {
+          "text": "Text him a time, such as Thursday at six with a meal, then sit with him, let him speak first and ask about his wife.",
+          "correct": true,
+          "feedback": "She offers one specific thing, comes in person, leaves the opening to him and asks about the person who died. That avoids the themes that respondents in the Australian survey named as unhelpful, such as poor advice and lack of empathy, and it fits the scoping review's finding that support works best when it matches what the recipient needs."
+        },
+        {
+          "text": "Visit on Thursday with a book on grief and a list of ideas for the coming year, so that he has some practical advice to lean on.",
+          "correct": false,
+          "feedback": "A book and a plan are kind, and they are advice. Poor advice was one of the five themes of least helpful support in the Aoun survey. Bildad's reasoning to Job began with good intent too. Let Luis show what he needs before offering a plan."
+        },
+        {
+          "text": "Call him this weekend, say that she knows how he feels because she lost her father, and tell him what helped her to get through it.",
+          "correct": false,
+          "feedback": "Her own loss may be real and may help later, but opening with it turns the conversation toward her. \"I know how you feel\" can sound like a claim to a pain that is his. The scoping review found support worked best when it matched what the recipient needed."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "Job's friends came from their own homes, wept, sat with him on the ground for seven days and seven nights, and spoke no word. The trouble in the book begins when they start to explain why it happened.",
+      "question": "What does this suggest about supporting a grieving person?",
+      "options": [
+        {
+          "text": "Silence is always the best response, so a supporter should never speak first, however long the mourner stays quiet.",
+          "correct": false,
+          "feedback": "The Talmud's rule is that comforters wait until the mourner speaks, and Job did speak. The rule leaves the opening to the mourner and does not forbid speech. The studies also say that what helps depends on what the recipient needs, which can change."
+        },
+        {
+          "text": "Presence carried the weight in the first week, and the harm came from explanations that made Job's loss a lesson.",
+          "correct": true,
+          "feedback": "The friends traveled, wept and stayed, and nobody in the story faults that part. Eliphaz and Bildad then argued that suffering comes from wrongdoing, and Job called them miserable comforters. The book ends with the friends told that they had not spoken rightly."
+        },
+        {
+          "text": "The friends were right to speak, because Job needed an account of why it happened, and they only offered it too bluntly.",
+          "correct": false,
+          "feedback": "Job does not ask for an account. He answers that he could speak as they do if their places were reversed. In the Australian survey, poor advice and lack of empathy were among the least helpful support, and a gentler version of the same explanation would still answer a question he had not asked."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "I should find the right words before I get in touch.",
+      "back": "Eliphaz had words ready, and they did not help. In the Australian survey of 678 bereaved people, insensitivity, poor advice and lack of empathy were among five themes of unhelpful support, and so was support that was expected and never came. Send one plain sentence that names the loss, offer one specific thing, and follow up at two weeks, six weeks and the first anniversary."
+    },
+    {
+      "type": "before-after",
+      "context": "Two people support a friend whose father died last month.",
+      "scenarioA": {
+        "label": "Advice, then absence",
+        "text": "The first sends a long message of reasons and advice within days, explains that the death had a purpose, then gets busy and is not in touch again until the anniversary."
+      },
+      "scenarioB": {
+        "label": "Presence, then follow-up",
+        "text": "The second sends two plain lines in the first week, brings dinner on a named day, sits and listens, and marks two weeks, six weeks and the anniversary in the calendar."
+      },
+      "correctScenario": "B",
+      "explanation": "The second person arrives, stays, lets the friend lead and keeps coming back, which avoids the themes that bereaved people named as unhelpful: poor advice, insensitivity and expected support that never arrived. The first repeats Eliphaz and Bildad."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Put the visit in the order the Book of Job gives, to see where the silence came and where the explaining began:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Job opens his mouth first and says, \"Let the day perish wherein I was born\""
+        },
+        {
+          "id": "b",
+          "text": "Eliphaz speaks and asks who ever perished, being innocent"
+        },
+        {
+          "id": "c",
+          "text": "The friends sit with Job on the ground for seven days and seven nights without a word"
+        },
+        {
+          "id": "d",
+          "text": "The friends see Job from far off and do not recognize him, and they weep aloud and tear their robes"
+        }
+      ],
+      "correctOrder": ["d", "c", "a", "b"]
+    }
+  ],
+  "principle": {
+    "text": "Come, stay, and let the grieving person speak first.",
+    "subtext": "Explanations can wait, and most of them are better left unsaid."
+  },
+  "reflection": "Who around you is grieving now, and what is one specific thing you could offer them this week?"
+}

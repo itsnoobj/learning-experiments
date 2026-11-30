@@ -1,0 +1,95 @@
+{
+  "chapterId": "145",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "Mina and Rob have been together for fourteen years. Their evenings are mostly logistics and screens, and they keep saying that they should try something new but never put it in the calendar. Mina wants a way to start that does not need a big conversation.",
+      "options": [
+        {
+          "text": "Plan a week-long trip next year and spend the months before it saving, since one big event should refresh the whole relationship.",
+          "correct": false,
+          "feedback": "A trip is a good idea, and it leaves eleven months with nothing new. Aron's experiments showed a lift from a seven-minute novel task done together, so small and soon works. Shen Fu and Yun's inventions, such as lotus tea and the temple outing, were small and frequent."
+        },
+        {
+          "text": "Agree to a weekly review of chores and money so that nothing builds up, and treat that meeting as their main time for the relationship.",
+          "correct": false,
+          "feedback": "A review may help the household, and it adds to the logistics that already fill their evenings. Neither Aron's nor Gable's studies measured a chore meeting. In the memoir, Yun and Shen Fu made practical plans together and also made play."
+        },
+        {
+          "text": "Book one new hour together this week, such as an unfamiliar walking route, and ask two questions whenever Rob shares good news.",
+          "correct": true,
+          "feedback": "A novel hour done together matches Aron's finding about shared exciting activity, and the two questions are the active, constructive responding that Gable found linked to relationship well-being. Both are small enough to start this week."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "On the last morning before Yun left for Wuxi, ill and parting from her children, she and Shen Fu ate warm congee. She smiled and said that if this were an opera, it could be called The Story of Eating Congee, recalling the congee she had hidden for him twenty-five years earlier. Shen Fu writes that they were heartbroken and could say little.",
+      "question": "What does this suggest about a long partnership?",
+      "options": [
+        {
+          "text": "The joke was a way of dodging the grief, so it shows that Yun could not bring herself to face the parting.",
+          "correct": false,
+          "feedback": "Shen Fu records that both of them were heartbroken and that he could do little more than ask her not to cry. The joke sits beside the grief. The memoir is one man's account, so we read her intentions through him."
+        },
+        {
+          "text": "A shared story from early in a marriage can carry meaning in a hard moment, because both people hold it.",
+          "correct": true,
+          "feedback": "The congee joke began when they were about 13, traveled around the family and came back at the parting. Its meaning depended on two people sharing the memory. A stock of private stories is something a couple can build before a hard year arrives."
+        },
+        {
+          "text": "Couples last when they steer clear of painful subjects, and the joke let the two of them skip over the parting.",
+          "correct": false,
+          "feedback": "They had just spent two days arranging where the children would live and where Yun would stay, so they faced the practical parting directly. The joke added to that. Avoidance is a poor fit for the scene."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "A good marriage is one where the partners never argue.",
+      "back": "John and Abigail Adams disagreed in writing about women's place in the new laws in 1776. John laughed it off and called her saucy, and Abigail answered in May that he was not very generous to the Ladies. They kept writing, and more than 1,100 of their letters survive. In this partnership the disagreement was stated plainly and answered. Choose one recurring disagreement and put it in a short letter."
+    },
+    {
+      "type": "before-after",
+      "context": "Two couples face a hard year with a move and a new job.",
+      "scenarioA": {
+        "label": "Planned together",
+        "text": "The first writes down who does what for three months, keeps one shared ritual such as an evening walk, and sets a date to review how they are doing."
+      },
+      "scenarioB": {
+        "label": "Handled separately",
+        "text": "The second divides the tasks without discussing them, drops the evening walk to save time, and agrees to talk when things calm down."
+      },
+      "correctScenario": "A",
+      "explanation": "The first couple plans together, as Yun and Shen Fu did in the two days before the parting, and keeps a small ritual that holds the pair together under strain. The second saves time and gives up the shared hour that would have carried them through."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Put these moments from Shen Fu's memoir in the order they happened:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Yun and Shen Fu part over warm congee before dawn"
+        },
+        {
+          "id": "b",
+          "text": "Yun dies in 1803 after 23 years of marriage"
+        },
+        {
+          "id": "c",
+          "text": "Yun hides warm congee for Shen Fu after a cousin's wedding"
+        },
+        {
+          "id": "d",
+          "text": "Yun and Shen Fu marry in 1780"
+        }
+      ],
+      "correctOrder": ["c", "d", "a", "b"]
+    }
+  ],
+  "principle": {
+    "text": "A long partnership is held together by shared stories and by things you keep making together.",
+    "subtext": "Disagreements stay survivable when they are said plainly and answered."
+  },
+  "reflection": "What are the three stories you and your partner tell most, and when did you last tell one?"
+}

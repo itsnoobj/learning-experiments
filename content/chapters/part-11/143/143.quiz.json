@@ -1,0 +1,95 @@
+{
+  "chapterId": "143",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "Sam, a team lead, forwarded a colleague's unfinished proposal to a client before she had approved it, and the client noticed the gaps. She has been polite but cool since. He wants to apologize in a way that repairs the damage, and he has two days before they next work together.",
+      "options": [
+        {
+          "text": "Open with the reasons: the client was pressing, the deadline was close and he thought the draft was nearly done. Then ask whether she can forgive him.",
+          "correct": false,
+          "feedback": "This leads with an explanation and ends with a request for forgiveness. In Lewicki, Polin and Lount's experiments, the request for forgiveness ranked last, and an explanation ranked below acknowledging responsibility and offering repair. Opening with reasons sounds like a defense."
+        },
+        {
+          "text": "Say that he sent it without her approval and that it cost her credibility with the client, then offer to call the client himself on Monday.",
+          "correct": true,
+          "feedback": "He names the act, names the cost to her, and attaches a repair with a date. Those are the elements that rated highest in the study, acknowledging responsibility first and an offer of repair second. Like the Crown's apology to Waikato, he is specific about what happened."
+        },
+        {
+          "text": "Send a warm message that says he hopes they can put it behind them, and book a team lunch so that the mood improves without a hard conversation.",
+          "correct": false,
+          "feedback": "This skips the acknowledgment and the repair, so the colleague is left with a gesture and no admission. A group lunch changes the atmosphere and leaves what happened unspoken. Brandt's gesture worked at the place where the harm happened, and it asked for nothing."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "Brandt spent the Nazi years in exile and was not personally responsible for the crimes committed in the Warsaw Ghetto. At the Ghetto Heroes monument he knelt on behalf of his country, in silence, in front of the press, and 48 percent of the West Germans polled who had seen the picture called it exaggerated.",
+      "question": "What does this suggest about apology?",
+      "options": [
+        {
+          "text": "An apology only works when the person is personally guilty, so Brandt's kneeling was political theater and nothing more.",
+          "correct": false,
+          "feedback": "People can answer for what their role or group did. Brandt held office in a state that had committed the crimes, and the sources describe the gesture as unplanned and as costly at home. The treaty gave it a political setting, and that does not make it empty."
+        },
+        {
+          "text": "A silent gesture replaces words, so the person apologizing never has to say what was done or what it cost anyone.",
+          "correct": false,
+          "feedback": "Brandt's gesture was specific in place, since he knelt at the ghetto monument, and Polish state media still gave it little attention. The Crown's apology to Waikato names each act in writing. Silence worked for Brandt because the setting spoke, and it is a hard model to copy."
+        },
+        {
+          "text": "An apology can carry weight when the giver pays a visible cost and does it at the place where the harm happened.",
+          "correct": true,
+          "feedback": "Brandt asked for the monument stop in the program, knelt on the stone and said nothing, and the poll shows that many West Germans disliked it. Whether it repaired anything was up to others, and some of the answer came years later."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "A good apology starts by explaining how it happened.",
+      "back": "In Lewicki, Polin and Lount's 2016 experiments, acknowledging responsibility counted most, an offer of repair came second, an explanation ranked lower and the request for forgiveness ranked last. Start by naming what you did and what it cost the other person, then offer a repair with a date. If you add an explanation, keep it to one sentence after the acknowledgment."
+    },
+    {
+      "type": "before-after",
+      "context": "Two people apologize to a colleague for missing a deadline that cost her a client meeting.",
+      "scenarioA": {
+        "label": "Specific and committed",
+        "text": "The first says exactly what he missed and what it cost her, offers to write to the client that afternoon, and sets a date to check how it went."
+      },
+      "scenarioB": {
+        "label": "Vague and self-focused",
+        "text": "The second describes how busy the month was, says he hopes she can forgive him, and suggests that they move on from it."
+      },
+      "correctScenario": "A",
+      "explanation": "The first acknowledges responsibility, names the cost and offers a repair, which rated highest in the study. The second leads with an explanation and asks for forgiveness, which rated lowest, and leaves the colleague with nothing done."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order these parts of an apology from the one that counted most to the one that counted least in the Lewicki study:",
+      "items": [
+        {
+          "id": "a",
+          "text": "\"Please say that you forgive me.\""
+        },
+        {
+          "id": "b",
+          "text": "\"I was wrong to send the file without your approval.\""
+        },
+        {
+          "id": "c",
+          "text": "\"I was rushing because the client wanted it by noon.\""
+        },
+        {
+          "id": "d",
+          "text": "\"I will send the client a correction by Friday.\""
+        }
+      ],
+      "correctOrder": ["b", "d", "c", "a"]
+    }
+  ],
+  "principle": {
+    "text": "An apology repairs when it names the act, costs the giver something, and comes with something done.",
+    "subtext": "The other person decides what it is worth, and the answer can take years."
+  },
+  "reflection": "Whom do you owe an apology to, and what could you do this week that would show you understand what it cost them?"
+}

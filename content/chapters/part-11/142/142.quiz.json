@@ -1,0 +1,95 @@
+{
+  "chapterId": "142",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "Dana's closest friend from university moved abroad three years ago. They used to talk every week, and now they swap a birthday message and little else. Dana keeps meaning to write, but the silence has gone on so long that a casual note feels wrong. Her sister says to wait for a free weekend and write properly. Another friend says the friendship has probably run its course.",
+      "options": [
+        {
+          "text": "Block out a free weekend, write a long message that explains the silence and covers three years of news, and send it when it reads well.",
+          "correct": false,
+          "feedback": "A long, polished message raises the cost of the first step, and the cost is what keeps people waiting. Liu and colleagues found that people who reach out underestimate how much the other person will appreciate it, and the surprise of being remembered does much of the work. A short note carries the same signal."
+        },
+        {
+          "text": "Wait for the friend's next birthday message and answer it at length, since a reply feels safer than writing first after so long.",
+          "correct": false,
+          "feedback": "Waiting for the friend to move first leaves the friendship to drift. Roberts and Dunbar's 18-month study of 25 students found that friendships lost closeness as contact and shared activities fell. The friend may be holding back for the same reason Dana is."
+        },
+        {
+          "text": "Send a short note today with one shared memory and one question, and offer two times for a thirty-minute call.",
+          "correct": true,
+          "feedback": "A short note keeps the first step cheap, and two times make it easy to say yes. The call gives the two of them something to do together, which Roberts and Dunbar found mattered for friendships. Montaigne's four years with La Boétie ended in death, and Dana's friend is still there to answer."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "After La Boétie died, Montaigne spent years collecting his papers, writing a dedication for each piece and getting them printed. He held back one manuscript, the Discourse on Voluntary Servitude, because of the unrest of the civil wars.",
+      "question": "What does this suggest about keeping a friendship alive?",
+      "options": [
+        {
+          "text": "The friendship continued through work done for the friend, which gave Montaigne a concrete way to keep acting on it.",
+          "correct": true,
+          "feedback": "Printing a friend's work, dedicating it and deciding what to hold back are acts done on the friend's behalf. They kept the relationship active after talk was impossible. For living friends, a shared project or a favor for their work does the same job."
+        },
+        {
+          "text": "Montaigne wanted attention for himself, and his friend's papers were a convenient way to put his own name in front of people.",
+          "correct": false,
+          "feedback": "Montaigne's own account in the essay describes grief and a sense of being half of himself. He also withheld the Discourse, which suggests he was weighing his friend's reputation as well as his own. We cannot read his motives with certainty, but this reading fits the evidence less well."
+        },
+        {
+          "text": "A friendship needs regular contact to survive, so the years of editing show that the friendship had already ended.",
+          "correct": false,
+          "feedback": "Roberts and Dunbar did find that friendships need contact, but that finding is about living friends. Montaigne's editing is the kind of continued act that the study measures in a simpler form, such as shared activity. It shows effort, and it does not show an ending."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "If a friendship is real, it will survive years of silence without any effort.",
+      "back": "Friendships depend on upkeep more than family ties do. In Roberts and Dunbar's 18-month study of 25 students, friendships lost emotional closeness when contact and shared activities fell. Liu and colleagues found that people underestimate how much a short, unexpected note is appreciated. Start with one short message that asks for nothing, then add a recurring call or a shared task."
+    },
+    {
+      "type": "before-after",
+      "context": "Two people want to keep a friend who has moved to another city.",
+      "scenarioA": {
+        "label": "Waiting for the right moment",
+        "text": "The first waits for a free weekend, drafts a long message that apologizes for the silence and asks to hear everything, and does not send it."
+      },
+      "scenarioB": {
+        "label": "A small repeating act",
+        "text": "The second sends a short note with a shared memory today, offers two times for a call, and puts a monthly call in both calendars."
+      },
+      "correctScenario": "B",
+      "explanation": "The second person keeps the first step cheap and gives the friendship a rhythm, which is the kind of contact and shared activity that Roberts and Dunbar found friendships need. The first lets the cost of the message grow with every week of silence."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Put these events from Montaigne's story in the order they happened:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Montaigne's Essays appear at Bordeaux with 29 of La Boétie's sonnets"
+        },
+        {
+          "id": "b",
+          "text": "Montaigne and La Boétie meet at a large city gathering"
+        },
+        {
+          "id": "c",
+          "text": "A Paris printer publishes La Boétie's translations and verse with Montaigne's dedications"
+        },
+        {
+          "id": "d",
+          "text": "La Boétie dies at Germignan after a short illness"
+        }
+      ],
+      "correctOrder": ["b", "d", "c", "a"]
+    }
+  ],
+  "principle": {
+    "text": "A friendship across distance runs on small acts that repeat: a message, a call, a shared task.",
+    "subtext": "Say the specific thing while your friend can still hear it."
+  },
+  "reflection": "Which friend would you most regret losing to silence, and what is the smallest message you could send them today?"
+}
