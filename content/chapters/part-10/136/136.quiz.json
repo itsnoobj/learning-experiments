@@ -6,17 +6,17 @@
       "situation": "A founder's warehouse burned down overnight, with most of the stock and the order records. Staff are gathered in the car park. He feels a strong urge to promise that everything will be back exactly as it was by the end of the month.",
       "options": [
         {
-          "text": "Tell staff what remains (people, customer relationships, whatever records survive), name one action for tomorrow, say what is not yet known, and set a date to review the plan.",
+          "text": "Tell staff what remains, name one action for tomorrow, say what is not yet known, and set a date to review the plan.",
           "correct": true,
           "feedback": "He counts what is left, commits to a small, finishable step and is honest about uncertainty. This also leaves open whether to rebuild the same thing, a smaller one or a different one, as Honda did."
         },
         {
-          "text": "Promise full restoration by the end of the month, to calm everyone down.",
+          "text": "Promise full restoration by the end of the month, to calm everyone down and show that he is in control of the situation.",
           "correct": false,
           "feedback": "A promise made before the figures are known is likely to be broken. Edison's loss was put at $3 million in one headline and at about $1 million in later accounts, and the plant was not restored in a day."
         },
         {
-          "text": "Say nothing until the insurance position is settled, so that he does not commit to anything.",
+          "text": "Say nothing until the insurance position is settled, so that he does not commit to anything he cannot deliver.",
           "correct": false,
           "feedback": "Silence leaves staff to imagine the worst. Edison's note to the press that night promised action the next morning. He did not know the final cost, and he named one next action."
         }
@@ -28,17 +28,17 @@
       "question": "Which force is most likely to be making the loss feel worse than the facts alone would?",
       "options": [
         {
-          "text": "Fear of looking incompetent in front of her publisher.",
+          "text": "Fear: she is afraid of looking incompetent in front of her publisher and her friends for losing four years of work.",
           "correct": false,
           "feedback": "That fear may be present, but nothing in the situation points to it. Her attention is on the lost chapter and what it says about her."
         },
         {
-          "text": "Ego: the manuscript has become part of how she sees herself, so its loss feels like losing the person who wrote it.",
+          "text": "Ego: the manuscript is part of how she sees herself, so losing it feels like losing the person who wrote it.",
           "correct": true,
           "feedback": "Belk's extended-self idea describes this: what we build becomes part of our identity. The ego also wants the old version back exactly as it was, and that can block a fresh draft that may be better."
         },
         {
-          "text": "Incentives: her contract pays by the finished page, so the delay costs her income.",
+          "text": "Incentives: her contract pays by the finished page, so the delay costs her income and she feels it.",
           "correct": false,
           "feedback": "The situation gives no sign of this. Her attention is on the lost version and not on payment."
         }

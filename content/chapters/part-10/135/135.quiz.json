@@ -6,17 +6,17 @@
       "situation": "A designer has been working ten-hour days on a launch. On Saturday she has nothing scheduled, and she feels guilty each time she sits down. She tells herself that rest has to be earned by finishing the task list, and the list has 40 items.",
       "options": [
         {
-          "text": "Work through the list on Saturday, and rest when it is empty.",
+          "text": "Work through the list on Saturday and rest when it is empty, since the launch will not wait and she can recover after it ships.",
           "correct": false,
           "feedback": "The list is not going to be empty, so the rest keeps moving away. The Berlin students did not wait for a clear list. They kept practice to short sessions and slept as much on weekends as on weekdays."
         },
         {
-          "text": "Rest on Saturday only if she has a good reason, such as illness.",
+          "text": "Rest on Saturday only if she has a good reason, such as illness or a milestone she has already finished, and otherwise work.",
           "correct": false,
           "feedback": "This treats rest as an exception that needs a justification. The stronger violinists napped about 24 minutes a day on average and slept more than the comparison group, with no illness involved. Rest was part of their routine."
         },
         {
-          "text": "Plan the rest as part of the week: one focus block of 90 minutes or less in the morning, an afternoon lie-down, and a Saturday block with no goals. Then check next week whether her output changed.",
+          "text": "Plan rest into the week: a 90-minute focus block, an afternoon lie-down, a goal-free Saturday. Then check output.",
           "correct": true,
           "feedback": "She schedules rest the way the stronger Berlin students did, and she checks the guilt against evidence instead of arguing with it. The Saturday block also follows Heschel's point that some rest is not for the sake of productivity."
         }
@@ -28,17 +28,17 @@
       "question": "Which force best explains the embarrassment?",
       "options": [
         {
-          "text": "Status: busyness has come to signal competence and being in demand, so leisure feels like low standing.",
+          "text": "Status: busyness has come to signal competence, so leisure feels like low standing.",
           "correct": true,
           "feedback": "Bellezza, Paharia and Keinan found that in the United States, busy people were judged to have higher status. The pattern was reversed among Italian participants, which suggests that part of the feeling is cultural."
         },
         {
-          "text": "Scarcity: there are not enough hours in the week to rest.",
+          "text": "Scarcity: there are not enough hours in the week to rest, and the launch has used them all.",
           "correct": false,
           "feedback": "The embarrassment appears even on quiet weeks, when hours are not short. The feeling is about what busyness says about a person, and not about the calendar."
         },
         {
-          "text": "Incentives: she is paid by the hour, so rest costs her money.",
+          "text": "Incentives: she is paid by the hour, so rest costs her money and being busy raises her pay.",
           "correct": false,
           "feedback": "Nothing in the situation says that pay depends on hours. The reaction is about how the colleague is seen, not about the cost of his time."
         }

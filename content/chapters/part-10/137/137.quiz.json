@@ -6,17 +6,17 @@
       "situation": "A rising executive was forced out after a restructuring and has taken a small advisory role in another city. Former colleagues have stopped calling. He spends his evenings drafting messages to the board and refreshing the news for word of a recall.",
       "options": [
         {
-          "text": "Keep drafting messages and wait to be called back, since any other plan would be giving up.",
+          "text": "Keep drafting messages to the board and checking the news for a recall, since any other plan would be giving up on what he has earned.",
           "correct": false,
           "feedback": "Su Shi was in fact recalled, but only in 1086, after years at Huangzhou, and he could not have known when. Waiting with no other plan leaves the days empty and the status loss in charge."
         },
         {
-          "text": "Separate the work from the rank, list what remains, start a small daily task and a project with a date, keep two friendships that are not about status, and avoid any final decisions for a few months.",
+          "text": "Separate the work from the rank, start a daily routine and a dated project, keep two friends, and delay big decisions.",
           "correct": true,
           "feedback": "This follows Su Shi's pattern: a plain routine on the Eastern Slope, a project of his own, friends in a boat. It treats the setback as a change of position that does not decide the person, and keeps options open."
         },
         {
-          "text": "Take the exile as proof that his career is over and stop trying.",
+          "text": "Take the exile as proof that his career is over, stop trying, and wait for whatever small advisory work turns up.",
           "correct": false,
           "feedback": "This is the forecasting error that Gilbert and Wilson describe: overestimating how long and how hard a setback will hurt. Su Shi and Dostoevsky both went on to do their best-known work after theirs."
         }
@@ -28,17 +28,17 @@
       "question": "Which force was he working against with the new name?",
       "options": [
         {
-          "text": "Status: losing rank leaves a vacuum where we keep comparing ourselves with those who still hold it.",
+          "text": "Status: losing rank leaves a vacuum in which we keep comparing ourselves with those who still hold it.",
           "correct": true,
           "feedback": "Ebaugh describes a gap after an old role ends, in which people are unsure who they are. A name based on a place and a daily activity does not depend on rank, so the comparison has less to hold on to."
         },
         {
-          "text": "Scarcity: he had too little food to feed the household.",
+          "text": "Scarcity: he had too little food to feed the household, so the name was about the harvest he needed.",
           "correct": false,
           "feedback": "He was poor, and farming helped. The name was about how he described himself and not about the harvest."
         },
         {
-          "text": "Power: he wanted to take revenge on the officials who convicted him.",
+          "text": "Power: he wanted to take revenge on the officials who convicted him, and to show he could still shape opinion.",
           "correct": false,
           "feedback": "There is no sign of revenge in the Red Cliff piece. It speaks of the wind and the moon, which belong to no one."
         }
