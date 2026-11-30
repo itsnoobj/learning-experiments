@@ -30,3 +30,7 @@ jobs:
       - run: npx vitest run --coverage
         working-directory: apps/web
       - run: npm run check-missions
+      # Build and structured-data check here so failures show on the PR, not after merge.
+      - run: npx next build
+        working-directory: apps/web
+      - run: npm run check-jsonld
