@@ -6,17 +6,17 @@
       "situation": "Priya reached her sales target in October. Her manager has already set a larger one for next year. She has worked long weeks for a year, sleeps badly, and feels both the pull to accept at once and a worry that she will never feel finished.",
       "options": [
         {
-          "text": "Accept at once and add evening hours. Ambitious people do not slow down.",
+          "text": "Accept at once and add evening hours until the new target is safe, since ambitious people do not slow down.",
           "correct": false,
           "feedback": "This is the string pulled too tight. In the Sona story, Sona was already straining, and pulling harder produced bleeding feet and a wish to quit. Restlessness and poor sleep are signs of effort pitched too high."
         },
         {
-          "text": "Turn down all targets from now on, since contentment means wanting nothing.",
+          "text": "Turn down all targets from now on and rest for a year, since contentment means wanting nothing more.",
           "correct": false,
           "feedback": "This is the string left too loose. The Buddha did not tell Sona to drop effort. He told him to find the right pitch for it. Giving up all targets swaps restlessness for drift."
         },
         {
-          "text": "Write what enough looks like, mark this year's result with the people who helped, then accept a target with a review date and a pace she could keep for five years.",
+          "text": "Write down what enough looks like, thank those who helped, and accept a target with a review date.",
           "correct": true,
           "feedback": "This keeps the ambition and tunes it. It gives her a stopping rule and treats the result as something to enjoy. Faraday did something similar when he kept his work and chose which rewards he would not chase."
         }
@@ -33,12 +33,12 @@
           "feedback": "Erzo Luttmer's 2005 study found this pattern. Because the people we compare with rise, our sense of enough keeps moving too."
         },
         {
-          "text": "Scarcity: they have too little money.",
+          "text": "Scarcity: they feel short of money and cannot afford what their neighbors can.",
           "correct": false,
           "feedback": "Their incomes are the same in both groups. What differs is whom they live near."
         },
         {
-          "text": "Uncertainty: they cannot predict their future income.",
+          "text": "Uncertainty: people near high earners worry more about whether their own income will last.",
           "correct": false,
           "feedback": "The finding is about comparison with neighbors, and prediction plays no part in it."
         }

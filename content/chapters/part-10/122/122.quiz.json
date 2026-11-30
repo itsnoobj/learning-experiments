@@ -6,19 +6,19 @@
       "situation": "Dana has run the same product for six years. A larger company has hinted at an offer, and her employer has just promised a bigger title next year. Her reasons for staying are \"I have put in so many years\" and \"they would be lost without me\". Her reasons for leaving are vague.",
       "options": [
         {
-          "text": "Stay, because six years of effort should not be wasted.",
+          "text": "Stay another year and see, because six years of effort are already invested and leaving now would throw all of it away.",
           "correct": false,
           "feedback": "The years are spent whether she stays or goes. Counting them as a reason is the sunk cost effect. The useful question is what the next year holds."
         },
         {
-          "text": "Write each reason as being about the past or the future, price the exit in months of expenses, talk to two people who left, and set a date to decide.",
+          "text": "Sort reasons into past and future, price the exit in months of expenses, talk to two people who left, set a date.",
           "correct": true,
           "feedback": "This turns a feeling into questions she can answer. Fan Li also planned his exit: he asked the king first, took what he needed and left by sea with his household."
         },
         {
-          "text": "Leave at once, so that she does not have to keep thinking about it.",
+          "text": "Take the hinted offer at once, before it goes away, so that she does not keep going back and forth.",
           "correct": false,
-          "feedback": "Levitt's coin-toss data hint that undecided people may lean too far toward staying, but they do not recommend leaving blindly. Fan Li's exit was prepared: he asked the king first and left with jewels and his household. Leaving without a test, a runway or a next step moves the fear without examining it."
+          "feedback": "Levitt's coin-toss data hint that undecided people may lean too far toward staying, but they do not recommend leaving blindly. Fan Li's exit was prepared: he asked the king first and left with jewels and his household. Taking an offer that is only hinted at, without a test, a runway or a next step, moves the fear without examining it."
         }
       ]
     },
@@ -28,17 +28,17 @@
       "question": "Which force is doing most of the work?",
       "options": [
         {
-          "text": "Incentives: the pay at the new job is lower.",
+          "text": "Incentives: the new job pays less, so staying is the sensible choice for her income and her family.",
           "correct": false,
           "feedback": "The offer is better, and the pay is not what she talks about. Look at what she says she cannot picture."
         },
         {
-          "text": "Power: she wants to control the team.",
+          "text": "Power: she wants to keep control of the team and of the decisions it makes, and fears losing that.",
           "correct": false,
           "feedback": "She does not mention control. She mentions what she would be called and who would call her."
         },
         {
-          "text": "Identity: the role has become part of how she describes herself, so leaving feels like losing a self along with a job.",
+          "text": "Identity: the role is part of how she introduces herself, so leaving feels like losing a self.",
           "correct": true,
           "feedback": "When a role is part of how we introduce ourselves, the loss feels larger than the gain we can picture. Loss aversion adds to it. Naming the force helps her ask whether the role is still worth what it costs."
         }

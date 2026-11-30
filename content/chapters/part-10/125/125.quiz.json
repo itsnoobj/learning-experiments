@@ -6,17 +6,17 @@
       "situation": "Sam has missed three dinners this month for deadlines, and he promises that he will make it up when the project ships. A colleague says that \"when it is over\" is always a few weeks away. His partner has not complained, and she has stopped asking when he will be home.",
       "options": [
         {
-          "text": "Wait until the project ships. The deadline is real, and the dinners can be made up afterwards.",
+          "text": "Wait until the project ships, then take her out for a long weekend. The deadline is real, and the dinners can be made up afterwards.",
           "correct": false,
           "feedback": "Work arrives with deadlines and relationships do not, so the later date keeps moving. Her silence may mean she has stopped expecting him, which is a cost of its own."
         },
         {
-          "text": "Put a fixed block with her in the calendar for the next four weeks, set a daily boundary, ask how it is for her when he works like this, and say when the stretch ends.",
+          "text": "Put a fixed block with her in the calendar for the next four weeks, ask how it is for her, and say when the stretch ends.",
           "correct": true,
           "feedback": "This protects the relationship before the work fills the calendar. Naming the end date and asking her question treats her as a partner in the stretch and not as someone waiting for it to finish."
         },
         {
-          "text": "Work harder to finish early, then take a long holiday together.",
+          "text": "Work harder for two weeks to finish early, then take a long holiday together as a proper repair.",
           "correct": false,
           "feedback": "Working harder is more tunneling, and a holiday later does not repair the weeks in between. The weekly blocks matter more than the single large one."
         }
@@ -28,17 +28,17 @@
       "question": "Which mechanism is at work?",
       "options": [
         {
-          "text": "Overconfidence: she believes she can do everything.",
+          "text": "Overconfidence: she believes she can handle the deadline and her friendships without any cost.",
           "correct": false,
-          "feedback": "Her problem is that attention has narrowed, and nothing suggests she thinks she can do everything."
+          "feedback": "Her problem is that attention has narrowed, and nothing suggests she believes she can handle everything."
         },
         {
-          "text": "Envy: she wants what her friend has.",
+          "text": "Envy: she compares her busy nights with her friend's easier life and feels left behind.",
           "correct": false,
           "feedback": "Nothing in the situation involves comparison with the friend."
         },
         {
-          "text": "Tunneling: when time feels scarce, attention narrows to the most pressing problem and what is not urgent drops out.",
+          "text": "Tunneling: scarce time narrows attention to the most pressing problem, so the call drops out.",
           "correct": true,
           "feedback": "Mullainathan and Shafir describe this in their book Scarcity. The call from a friend has no deadline, so it does not win. A fixed time in the calendar gives it one."
         }

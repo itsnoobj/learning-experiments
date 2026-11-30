@@ -6,17 +6,17 @@
       "situation": "Marcus is retiring after thirty years. A donor offers to name a lecture hall after him. He also worries that his methods will disappear. A younger colleague asks whether he could spend an hour a week teaching them before he goes.",
       "options": [
         {
-          "text": "Write one sentence for what he wants still going after he leaves, choose people to carry it, teach his methods, and let the hall be a minor matter.",
+          "text": "State what should continue, choose people to carry it, teach his methods, and treat the hall as minor.",
           "correct": true,
           "feedback": "A monument announces a person, and a contribution continues without them. In Diodorus's account the king's works were meant to be looked at, and the temple's great statue lies broken today. What other people can use outlasts what they can only look at."
         },
         {
-          "text": "Accept the hall, since a visible monument is the only reliable way to be remembered.",
+          "text": "Accept the hall, since a visible monument is the most reliable way to be remembered, and put his methods in a binder.",
           "correct": false,
-          "feedback": "Ozymandias is the warning. A monument depends on attention, which fades, and Shelley's poem is about what happens to even the largest one."
+          "feedback": "Ozymandias is the warning. A monument depends on attention, which fades, and Shelley's poem is about what happens to even the largest one. A binder of methods that no one has been taught to use fades in the same way."
         },
         {
-          "text": "Decline everything and tell himself that thinking about legacy is vanity.",
+          "text": "Decline the hall and the teaching hour, and tell himself that thinking about legacy is only vanity.",
           "correct": false,
           "feedback": "The wish to leave something behind is common, and Erikson called concern for the next generation a task of midlife. Pretending it is absent does not stop it, and it leaves the wish without a direction."
         }
@@ -28,7 +28,7 @@
       "question": "Which force is most visible?",
       "options": [
         {
-          "text": "Scarcity: the team has too few resources.",
+          "text": "Scarcity: the team is short of time and money, so he keeps checking that the reports go out.",
           "correct": false,
           "feedback": "Nothing in the situation points to a shortage of resources. The concern is where the name appears."
         },
@@ -38,9 +38,9 @@
           "feedback": "Checking the name instead of the work suggests a monument-building impulse. Terror management research links reminders of mortality to a stronger need to protect our self-image."
         },
         {
-          "text": "Incentives: he is paid per report.",
+          "text": "Incentives: he hopes to be paid or hired again if his name stays on the reports.",
           "correct": false,
-          "feedback": "He is retired, and his concern is credit and not payment."
+          "feedback": "He is retired, and his concern is credit, not payment."
         }
       ]
     },
