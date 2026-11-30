@@ -5,7 +5,9 @@ import { ThemeProvider } from './theme-provider';
 import { ThemeToggle } from '@/shared/components/ThemeToggle';
 import { ShareStoryButton } from '@/shared/components/ShareStoryButton';
 import { ServiceWorkerRegister } from './ServiceWorkerRegister';
-import { SITE_URL, SITE_NAME } from '@/lib/seo';
+import { AuthProvider, AuthButton } from '@/modules/auth';
+import { WaitlistLink } from '@/modules/community';
+import { SITE_URL, SITE_NAME, SITE_DESCRIPTION } from '@/lib/seo';
 import './globals.css';
 
 const ibmPlexSans = IBM_Plex_Sans({
@@ -26,8 +28,7 @@ const OG_IMAGE = '/og-image.png';
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: SITE_NAME,
-  description:
-    'Stories from history, epics, and real life to navigate workplace dynamics, relationships, and hard decisions.',
+  description: SITE_DESCRIPTION,
   manifest: '/manifest.json',
   appleWebApp: {
     capable: true,
@@ -83,6 +84,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               top: '1rem',
               right: '6.5rem',
               zIndex: 50,
+              display: 'flex',
+              gap: '0.3rem',
             }}
           >
             <Link
@@ -92,7 +95,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 fontWeight: 600,
                 color: 'var(--color-text-dim)',
                 textDecoration: 'none',
-                padding: '0.4rem 0.7rem',
+                padding: '0.4rem 0.55rem',
                 border: '1px solid var(--color-border)',
                 borderRadius: '9999px',
                 background: 'var(--color-surface)',
@@ -101,10 +104,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             >
               Why this?
             </Link>
+            <WaitlistLink />
+            <AuthButton />
           </nav>
           <ThemeToggle />
           <ShareStoryButton />
-          {children}
+          <AuthProvider>{children}</AuthProvider>
         </ThemeProvider>
       </body>
     </html>
