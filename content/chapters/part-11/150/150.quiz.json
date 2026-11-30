@@ -1,0 +1,95 @@
+{
+  "chapterId": "150",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "Dana moved to a new city three months ago. She nods to the same neighbours on the stairs, has joined nothing, and tells herself that she will get involved once she feels like she belongs. A coworker says to just show up everywhere, and her sister says to give it time.",
+      "options": [
+        {
+          "text": "Wait for friendships to form on their own, because pushing contact feels fake and people can tell when you are trying too hard.",
+          "correct": false,
+          "feedback": "Waiting leaves the nods as they are. In the Westgate West housing study, friendships formed between people who kept ending up near each other. Contact has to be created before it can grow, and a short awkward phase is the usual price."
+        },
+        {
+          "text": "Pick one weekly class at a fixed hour, learn three names there, and only after four visits decide whether it suits her.",
+          "correct": true,
+          "feedback": "Repetition in one place gives acquaintances a chance to turn into friends, as it did between neighbours at Westgate West. Names turn the faces she nods to into weak ties. Four visits is an arbitrary number, but it gives one awkward evening less weight."
+        },
+        {
+          "text": "Go to a different event every night for a month to meet as many people as possible, then keep the ones who click.",
+          "correct": false,
+          "feedback": "A different room each night means no one sees her twice. Roseto's ties grew out of a feast, clubs and families that met again and again, and a shared routine only works if it repeats."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "In 1963 the Roseto researchers wrote that interviews with Rosetans aged 25 to 35 and with teenagers showed they were ready to give up old community ways for the habits of neighbouring towns. They predicted that the town's low heart attack death rate would not last.",
+      "question": "What does this suggest about how a place keeps its sense of belonging?",
+      "options": [
+        {
+          "text": "Belonging is a property of the town itself, so the protection should have lasted whoever lived there and whatever they did.",
+          "correct": false,
+          "feedback": "The researchers expected the opposite. They tied the town's advantage to what its people did, such as three-generation households and local shops, and they predicted it would fade when those habits did."
+        },
+        {
+          "text": "Belonging depends on income, so the younger generation left the old ways because it wanted better pay and more freedom.",
+          "correct": false,
+          "feedback": "The researchers pointed to loosening family and community ties, not to pay. The 1992 follow-up linked the rise in heart attack deaths to the erosion of those ties."
+        },
+        {
+          "text": "Belonging is kept up by shared habits, so when a new generation changed what it did, the shared structure slowly thinned.",
+          "correct": true,
+          "feedback": "That is the claim the 1992 review tested. Roseto's lower heart attack death rate lasted about thirty years and then rose to the neighbouring town's level as the town moved away from its old routines. The causal link is still debated."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "I need to feel like I belong before I join anything.",
+      "back": "Belonging may follow contact. At Westgate West in 1950, next-door neighbours chose each other far more often than people living 88 feet apart. Walton and Cohen (2011) found that telling first-year students that worries about belonging are common and fade helped the students they studied, though the sample was small. Contact first, with one recurring place, gives the feeling something to build on."
+    },
+    {
+      "type": "before-after",
+      "context": "Two people moved to the same town in March.",
+      "scenarioA": {
+        "label": "Spread thin",
+        "text": "The first signs up for five groups in the first month, goes to each of them once, and decides after two weeks that none of them is her crowd."
+      },
+      "scenarioB": {
+        "label": "Repeated and small",
+        "text": "The second goes to one Thursday class for six weeks, learns three classmates' names, and invites two of them for tea on the first Sunday of the month."
+      },
+      "correctScenario": "B",
+      "explanation": "The second person gives acquaintance time to build, in one place, with a small event of her own that repeats. The Rosetans did the same on a larger scale with a feast and clubs. The first person never sees anyone twice, so no routine can form."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the steps by which the Roseto claim was built and tested, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "After this first study, the researchers predict the advantage will fade as young Rosetans drop old ways"
+        },
+        {
+          "id": "b",
+          "text": "A local doctor remarks that heart disease seems rarer in Roseto than in nearby Bangor"
+        },
+        {
+          "id": "c",
+          "text": "A review of death certificates finds Roseto's rate rose to Bangor's level between 1965 and 1974"
+        },
+        {
+          "id": "d",
+          "text": "Researchers find that Roseto's heart attack death rate in 1955-61 was under half that of four nearby towns"
+        }
+      ],
+      "correctOrder": ["b", "d", "a", "c"]
+    }
+  ],
+  "principle": {
+    "text": "Belonging is built from small shared routines that turn a stranger into someone who is expected.",
+    "subtext": "It has to be kept up, and it fades when the routines stop."
+  },
+  "reflection": "Which one place could you visit at the same time every week for the next month, and whose name will you learn there first?"
+}
