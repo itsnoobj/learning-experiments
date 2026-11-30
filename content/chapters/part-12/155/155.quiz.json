@@ -1,0 +1,95 @@
+{
+  "chapterId": "155",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "Priya's team has started using an AI writing assistant. She now asks it for the first draft of every report, and last week she could not explain a paragraph in her own report when her manager asked about it. One colleague says the tool should be banned, and another says anyone who resists it is a dinosaur.",
+      "options": [
+        {
+          "text": "Ask the team to ban it, since Thamus warned that a tool like this creates forgetfulness and the loss of skill is certain to follow.",
+          "correct": false,
+          "feedback": "Thamus is a character in Socrates's myth, not evidence. The one famous study of this idea, Sparrow's 2011 \"Google effect\" on memory, did not replicate in 2018. A ban also throws away real benefits when the problem is how Priya uses the tool."
+        },
+        {
+          "text": "Use it for chosen jobs, write her own outline first, and explain each result aloud in her own words before she sends it on.",
+          "correct": true,
+          "feedback": "She keeps the say over how the tool is used and tests herself against the illusion of knowing that Fisher, Goddu and Keil found. If she cannot explain the paragraph, she has borrowed it without keeping it."
+        },
+        {
+          "text": "Use it for every draft, because the Luddites lost, tools like this always spread, and explaining each paragraph matters less than speed.",
+          "correct": false,
+          "feedback": "The Luddites' dispute was about who decided how machines were used, and winning or losing does not settle that question. Priya's manager has just shown that being unable to explain her own report has a cost."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "In Plato's Phaedrus, Thamus tells Theuth that the inventor of an art is not always the best judge of its use, because a father loves his own children and credits them with a power they lack. Theuth had claimed that letters would make the Egyptians wiser.",
+      "question": "What does this suggest about advice on a new tool?",
+      "options": [
+        {
+          "text": "The maker has studied the tool longest and knows its effects best, so Theuth's claim about letters deserves the most weight.",
+          "correct": false,
+          "feedback": "Knowing a tool well and judging its effect on users are different skills. Thamus's point is that the inventor's love for his creation can distort the judgment. Experience with building the tool does not remove that pull."
+        },
+        {
+          "text": "Anyone who warns about a tool is acting out of fear, so Thamus's objection can be set aside as an anxious reaction to something new.",
+          "correct": false,
+          "feedback": "Fear can exaggerate a danger, and incentives can exaggerate a benefit. Thamus is not shown as panicking. He names a specific risk, the look of wisdom without the substance, and a fair reader weighs both sides."
+        },
+        {
+          "text": "Someone who gains from a tool's adoption may overstate its benefits, so weigh each claim by who stands to gain from it.",
+          "correct": true,
+          "feedback": "That is the incentive in the story. Theuth profits from letters being adopted, and today a maker usually earns more as we use the tool more. This does not make the tool bad. It means we need a check that does not rely on the maker's account."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "A tool that finds anything makes me smarter.",
+      "back": "Fisher, Goddu and Keil (2015) ran nine experiments and found that searching online raised people's ratings of their own knowledge, even on unrelated questions. Easy access can feel like understanding. The 2011 Google-effect finding on memory did not replicate in 2018, so the evidence on memory is mixed. Test yourself: close the tool and explain the answer in three sentences."
+    },
+    {
+      "type": "before-after",
+      "context": "Two workers get the same new tool, which offers to draft their client emails.",
+      "scenarioA": {
+        "label": "Own draft first",
+        "text": "The first writes a short version herself, uses the tool to improve it, and explains the final email to a colleague aloud before sending. She also asks her manager what the company's rules are on client data."
+      },
+      "scenarioB": {
+        "label": "Tool writes everything",
+        "text": "The second lets the tool write every email and sends each one after a skim. After a month he cannot say what he would have written himself, and he has never asked how the vendor uses the client data he pastes in."
+      },
+      "correctScenario": "A",
+      "explanation": "The first worker keeps the skill and the say over the tool's terms. Her own draft and spoken explanation guard against borrowing answers without keeping them, and her question about data addresses who gains from her use."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Put the steps of Thamus's argument against letters in order, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "They seem to know a great deal while knowing little"
+        },
+        {
+          "id": "b",
+          "text": "Learners trust the written marks and stop using their own memories"
+        },
+        {
+          "id": "c",
+          "text": "Theuth loves his invention and credits it with a power it lacks"
+        },
+        {
+          "id": "d",
+          "text": "Forgetfulness grows in the learners' souls"
+        }
+      ],
+      "correctOrder": ["c", "b", "d", "a"]
+    }
+  ],
+  "principle": {
+    "text": "A tool serves you only while you keep the skills and the say over how it is used.",
+    "subtext": "Its maker is a poor judge of either."
+  },
+  "reflection": "Which skill would you most regret losing, and what is one job you will keep doing without the tool this month?"
+}

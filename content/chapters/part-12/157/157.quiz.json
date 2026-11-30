@@ -1,0 +1,95 @@
+{
+  "chapterId": "157",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "Sam bought a premium monitor and loved it. Within a month he has also bought a standing desk, a new chair and a lamp to go with it, and he is eyeing a new rug. His budget is stretched, and a friend tells him to treat himself since he has already come this far.",
+      "options": [
+        {
+          "text": "Keep buying until the room matches, because a half-finished setup would look worse than a finished one and the money is already spent.",
+          "correct": false,
+          "feedback": "That is the chain Diderot described. The money already spent is gone either way, and a finished room sets a new standard that the next object will break. The setup will look incomplete again once something else is added."
+        },
+        {
+          "text": "Sell the monitor and go back to the old setup, because owning one nice thing is the mistake and the only safe course is to own nothing nice.",
+          "correct": false,
+          "feedback": "Nobody is saying a good monitor is wrong. Diderot's warning is about the chain that follows one purchase, and a reasonable response targets the chain. Selling the monitor treats the symptom and ignores the process."
+        },
+        {
+          "text": "List what each item added, price the rest of the set before buying more, and hold any follow-on purchase for 14 days before deciding.",
+          "correct": true,
+          "feedback": "He pauses the sequence. Dhar, Huber and Khan found that a break in the process weakened shopping momentum, and pricing the whole set shows the real cost of the first piece."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "Diderot describes his old straw chair, wooden table and tapestry as \"the most harmonious indigence.\" After the scarlet gown arrived, each old item looked wrong beside it, and he replaced them one at a time.",
+      "question": "What does this show about how one purchase can drive the next?",
+      "options": [
+        {
+          "text": "The new item became a standard of comparison, so everything near it looked shabby and each gap pulled in another purchase.",
+          "correct": true,
+          "feedback": "Status is at work: the gown set a standard, and each old object failed it. McCracken called sets of matching objects Diderot unities. Each new piece leaves a gap or a mismatch that the next piece promises to fix."
+        },
+        {
+          "text": "Diderot was careless with money, so the chain shows a personal weakness that careful people simply do not have.",
+          "correct": false,
+          "feedback": "Dhar and colleagues found shopping momentum in ordinary students, so it is not a quirk of one careless man. Diderot also wrote the essay as a joke at his own expense, so his own carelessness is part of the performance."
+        },
+        {
+          "text": "Goods were scarce in 1760s Paris, which forced him to buy each piece while stock lasted, so the chain came from a shortage.",
+          "correct": false,
+          "feedback": "Nothing in the essay describes a shortage. Each purchase fills a visible gap: a clock above the desk, a writing desk in the corner. The scarcity at work is the feeling of an incomplete set, and no empty shelf in the shops was involved."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "I'll just buy one more thing to finish the look.",
+      "back": "Diderot's gown led to a desk, a clock, paintings and debt. Dhar, Huber and Khan (2007) found that a first purchase raised the chance of a second, unrelated one, and that a break in the process weakened the effect. Price the whole set before you buy the first piece, wait on follow-on items, and keep one worn thing as a reminder."
+    },
+    {
+      "type": "before-after",
+      "context": "Two people each receive a beautiful new coat as a gift.",
+      "scenarioA": {
+        "label": "Prices the set",
+        "text": "The first writes the \"and then\" list of scarf, shoes and bag, prices the full set, decides to buy only the scarf she needs and waits two weeks on the rest."
+      },
+      "scenarioB": {
+        "label": "One thing at a time",
+        "text": "The second buys shoes the next day to match, a bag the following week and a scarf after that. Each purchase seems reasonable alone, and he never adds up the total."
+      },
+      "correctScenario": "A",
+      "explanation": "The first person names the chain before it starts and puts a pause in it. The second lets each purchase justify the next, as Diderot did, and meets the bill only at the end."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Put Diderot's chain in the order the essay follows, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "A gap above the new desk calls for a clock"
+        },
+        {
+          "id": "b",
+          "text": "A scarlet gown arrives and the old gown is gone"
+        },
+        {
+          "id": "c",
+          "text": "A fine desk replaces the wooden table"
+        },
+        {
+          "id": "d",
+          "text": "A leather armchair sends the straw chair to the antechamber"
+        }
+      ],
+      "correctOrder": ["b", "d", "c", "a"]
+    }
+  ],
+  "principle": {
+    "text": "A purchase sets a new standard for everything near it.",
+    "subtext": "Price the whole set before you buy the first piece."
+  },
+  "reflection": "What was the last thing you bought that made the rest of your things look worn, and what would you do with that feeling if you did not shop?"
+}

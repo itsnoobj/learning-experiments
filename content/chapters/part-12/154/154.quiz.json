@@ -1,0 +1,95 @@
+{
+  "chapterId": "154",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "Dana has a report due on Friday that she keeps starting and dropping. Her phone sits beside her keyboard with the chat open, and a friend suggests she book a week in a remote cabin with no signal. Her partner says she only needs more willpower.",
+      "options": [
+        {
+          "text": "Book the cabin and go completely offline for the week. Thoreau cut himself off at Walden and wrote a book, so total isolation is what works.",
+          "correct": false,
+          "feedback": "Thoreau's total isolation is a myth. He walked to the village every day or two, ate with family and friends, and had more visitors at Walden than at any other time of his life. A week of silence would also leave Dana facing the quiet that Pascal said many people cannot stay in."
+        },
+        {
+          "text": "Keep everything as it is and resolve to ignore the phone. If the report matters to her, willpower should be enough to leave the chat alone.",
+          "correct": false,
+          "feedback": "Stothart and colleagues found that students made more errors after a call or text even when they did not pick up the phone. Notifications give an instant reward, so leaving the phone in reach makes the cheapest option the distracting one. Thoreau changed what was cheap by putting the village a walk away."
+        },
+        {
+          "text": "Block two 90-minute sessions with the phone in another room, name two people who may still reach her, and read messages at noon and five.",
+          "correct": true,
+          "feedback": "This copies Thoreau's design. Distance acts as a filter, a short list of chosen visitors plays the role of his three chairs, and fixed village times keep contact on her terms."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "In Walden, Thoreau writes that inventions \"are wont to be pretty toys, which distract our attention from serious things.\" He also writes that he strolled to the village \"every day or two\" to hear the gossip, and that his company was winnowed by his distance from town.",
+      "question": "Which reading of his experiment fits this evidence best?",
+      "options": [
+        {
+          "text": "He withdrew because he feared and disliked other people, and Walden is the record of a hermit who wanted no contact with the village.",
+          "correct": false,
+          "feedback": "The text says the opposite. He went to the village often, kept three chairs for friendship and society, and recorded twenty-five or thirty people in his cabin at once. Fear of people does not explain a man who counted his visitors."
+        },
+        {
+          "text": "He used distance as a filter, so trivial callers dropped away while the people, news and work he valued still got through.",
+          "correct": true,
+          "feedback": "Incentives pulled at his attention then as now: the gossip, the visitors, the railroad. He shaped the cost of reaching him so that what got through was worth the walk. That is attention protected by design."
+        },
+        {
+          "text": "He set out to prove that one person can live with no help from anyone, which is why he kept away from his family's table and the village.",
+          "correct": false,
+          "feedback": "Thoreau did not keep away from his family's table. He sometimes dined with family and friends and, according to the Thoreau Society, took laundry home. He never presented Walden as self-sufficient survivalism, and he left after about two years."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "I can only focus if I get away from everything.",
+      "back": "Total escape is a myth about Thoreau, and many people find empty quiet hard to stay in. At Walden he went to the village every day or two and had more visitors than at any other time of his life. What he changed was the cost of reaching him. Put distance, set times and a short list of chosen visitors between you and the pull, then use the quiet for one task."
+    },
+    {
+      "type": "before-after",
+      "context": "Two people each want a clear morning for their most important work.",
+      "scenarioA": {
+        "label": "Phone on the desk",
+        "text": "The first leaves her phone beside the keyboard with notifications on and promises to ignore it. Every buzz becomes a small decision, and she answers three messages before she has written a line."
+      },
+      "scenarioB": {
+        "label": "Phone down the hall",
+        "text": "The second puts his phone in another room, lists two people who may still reach him, and reads messages at noon. He starts at nine with the door closed and finishes the section."
+      },
+      "correctScenario": "B",
+      "explanation": "The second person copies Thoreau's filter. Distance raises the cost of casual interruptions, a short list keeps the important contacts open, and set times for checking keep the village in his day without letting it run the morning."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Put the cause-and-effect chain of Thoreau's design in order, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "The people who still make the walk have decided the visit is worth the effort"
+        },
+        {
+          "id": "b",
+          "text": "Thoreau builds a cabin a mile and a half from the village"
+        },
+        {
+          "id": "c",
+          "text": "Casual callers stop coming because the walk costs them something"
+        },
+        {
+          "id": "d",
+          "text": "He has long stretches to write and still walks to town when he chooses"
+        }
+      ],
+      "correctOrder": ["b", "c", "a", "d"]
+    }
+  ],
+  "principle": {
+    "text": "Attention is protected by design.",
+    "subtext": "Put distance, fixed times and a short list of chosen visitors between you and the world."
+  },
+  "reflection": "Which three people or kinds of message deserve a chair in your day, and what would you have to move further away to give your work room?"
+}
