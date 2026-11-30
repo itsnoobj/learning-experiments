@@ -1,0 +1,95 @@
+{
+  "chapterId": "124",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "Marcus is retiring after thirty years. A donor offers to name a lecture hall after him. He also worries that his methods will disappear. A younger colleague asks whether he could spend an hour a week teaching them before he goes.",
+      "options": [
+        {
+          "text": "Write one sentence for what he wants still going after he leaves, choose people to carry it, teach his methods, and let the hall be a minor matter.",
+          "correct": true,
+          "feedback": "A monument announces a person, and a contribution continues without them. In Diodorus's account the king's works were meant to be looked at, and the temple's great statue lies broken today. What other people can use outlasts what they can only look at."
+        },
+        {
+          "text": "Accept the hall, since a visible monument is the only reliable way to be remembered.",
+          "correct": false,
+          "feedback": "Ozymandias is the warning. A monument depends on attention, which fades, and Shelley's poem is about what happens to even the largest one."
+        },
+        {
+          "text": "Decline everything and tell himself that thinking about legacy is vanity.",
+          "correct": false,
+          "feedback": "The wish to leave something behind is common, and Erikson called concern for the next generation a task of midlife. Pretending it is absent does not stop it, and it leaves the wish without a direction."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "A retired director keeps calling his old team to check that his name is still on the reports. He says he is thinking of continuity.",
+      "question": "Which force is most visible?",
+      "options": [
+        {
+          "text": "Scarcity: the team has too few resources.",
+          "correct": false,
+          "feedback": "Nothing in the situation points to a shortage of resources. The concern is where the name appears."
+        },
+        {
+          "text": "Ego: the wish to be seen and credited has taken over from the work itself.",
+          "correct": true,
+          "feedback": "Checking the name instead of the work suggests a monument-building impulse. Terror management research links reminders of mortality to a stronger need to protect our self-image."
+        },
+        {
+          "text": "Incentives: he is paid per report.",
+          "correct": false,
+          "feedback": "He is retired, and his concern is credit and not payment."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "Alfred Nobel read his own obituary, was horrified, and created the Nobel Prizes.",
+      "back": "This is a story often told, and no copy of the newspaper page seems to be cited, so some writers call it possibly apocryphal. What is documented is that Nobel signed his last will in Paris on 27 November 1895, leaving most of his fortune for prizes, and died on 10 December 1896. The lesson does not depend on the obituary: you can decide where to direct what you leave."
+    },
+    {
+      "type": "before-after",
+      "context": "Two leaders are preparing to retire from the same kind of work.",
+      "scenarioA": {
+        "label": "Building something others can use",
+        "text": "The first writes down her methods, trains three people to run the work, and asks them what would make it easier to carry on. She lets the naming question go."
+      },
+      "scenarioB": {
+        "label": "Building something to look at",
+        "text": "The second puts her name on the building and a portrait in the lobby. Her methods stay in her head, and nobody is trained to run what she built."
+      },
+      "correctScenario": "A",
+      "explanation": "The first leader makes the work usable without her. The second is building a monument, which needs attention to stay meaningful. Shelley's sonnet shows how that ends."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order these steps for thinking about legacy, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Check the sentence again in a year"
+        },
+        {
+          "id": "b",
+          "text": "Finish the sentence: \"After I leave, I want this to still be going\""
+        },
+        {
+          "id": "c",
+          "text": "Pass on one skill to someone who could use it"
+        },
+        {
+          "id": "d",
+          "text": "Name three people who could carry it on"
+        }
+      ],
+      "correctOrder": ["b", "d", "c", "a"]
+    }
+  ],
+  "principle": {
+    "text": "A monument announces a person, and a legacy continues without them. Decide what you want to still be going after you leave.",
+    "subtext": "How you are remembered is out of your hands. What you leave in use is not."
+  },
+  "reflection": "What do you want to still be going after you leave, and who could carry it? What would you have to hand over this month?"
+}

@@ -1,0 +1,95 @@
+{
+  "chapterId": "125",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "Sam has missed three dinners this month for deadlines, and he promises that he will make it up when the project ships. A colleague says that \"when it is over\" is always a few weeks away. His partner has not complained, and she has stopped asking when he will be home.",
+      "options": [
+        {
+          "text": "Wait until the project ships. The deadline is real, and the dinners can be made up afterwards.",
+          "correct": false,
+          "feedback": "Work arrives with deadlines and relationships do not, so the later date keeps moving. Her silence may mean she has stopped expecting him, which is a cost of its own."
+        },
+        {
+          "text": "Put a fixed block with her in the calendar for the next four weeks, set a daily boundary, ask how it is for her when he works like this, and say when the stretch ends.",
+          "correct": true,
+          "feedback": "This protects the relationship before the work fills the calendar. Naming the end date and asking her question treats her as a partner in the stretch and not as someone waiting for it to finish."
+        },
+        {
+          "text": "Work harder to finish early, then take a long holiday together.",
+          "correct": false,
+          "feedback": "Working harder is more tunneling, and a holiday later does not repair the weeks in between. The weekly blocks matter more than the single large one."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "A manager answers email at eleven at night because the deadline \"is all that matters right now\". She does not remember that a friend called last week and she never rang back.",
+      "question": "Which mechanism is at work?",
+      "options": [
+        {
+          "text": "Overconfidence: she believes she can do everything.",
+          "correct": false,
+          "feedback": "Her problem is that attention has narrowed, and nothing suggests she thinks she can do everything."
+        },
+        {
+          "text": "Envy: she wants what her friend has.",
+          "correct": false,
+          "feedback": "Nothing in the situation involves comparison with the friend."
+        },
+        {
+          "text": "Tunneling: when time feels scarce, attention narrows to the most pressing problem and what is not urgent drops out.",
+          "correct": true,
+          "feedback": "Mullainathan and Shafir describe this in their book Scarcity. The call from a friend has no deadline, so it does not win. A fixed time in the calendar gives it one."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "Böll's fisherman shows that anyone can live on four lobsters and a nap.",
+      "back": "Böll's story is fiction, and a parable leaves things out: a bad season, a debt, a sick child. Its question is what work is for. The Harvard Study of Adult Development, which is observational, found that satisfaction in relationships at 50 predicted health at 80 better than cholesterol did. Neither says how much to work. Both ask what the \"then\" in the plan contains, and who is in it."
+    },
+    {
+      "type": "before-after",
+      "context": "Two people each face a demanding quarter at work.",
+      "scenarioA": {
+        "label": "\"I will make it up later\"",
+        "text": "The first tells his family that things will calm down after the launch. He cancels two dinners without a new date, and the launch is followed by another one."
+      },
+      "scenarioB": {
+        "label": "A stated stretch with a fixed block",
+        "text": "The second tells his family the dates, what ends the stretch and what he will give back afterwards. He keeps one fixed evening each week and asks them how it is for them."
+      },
+      "correctScenario": "B",
+      "explanation": "Work has deadlines, and people do not, so the second person gives the relationships a time and an end date. The first relies on a later that tends to keep moving."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order these steps for protecting relationships from work, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Compare hours given to work and to people on Sunday, and adjust by one block"
+        },
+        {
+          "id": "b",
+          "text": "Ask each person how it is for them when you work like this"
+        },
+        {
+          "id": "c",
+          "text": "Name the three people who matter most"
+        },
+        {
+          "id": "d",
+          "text": "Put one fixed block with each of them in the calendar for four weeks"
+        }
+      ],
+      "correctOrder": ["c", "d", "b", "a"]
+    }
+  ],
+  "principle": {
+    "text": "Work wins the argument with relationships because its demands arrive with deadlines. Fix a time for the people who matter before the work fills the calendar.",
+    "subtext": "Decide what enough work looks like, so that it has an end."
+  },
+  "reflection": "Who have you not spent an unhurried hour with recently? What would a fixed time with them look like this week?"
+}

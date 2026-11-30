@@ -1,0 +1,99 @@
+{
+  "chapterId": "123",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "Priya reached her sales target for the year in October. Her manager has already set a larger one for next year. She feels a pull to accept at once, and a quiet worry that she will never feel finished.",
+      "options": [
+        {
+          "text": "Accept immediately. Stopping, even for a week, is how people fall behind.",
+          "correct": false,
+          "feedback": "This has no stopping rule. Pyrrhus described each next step as a way to the one after, and he never reached the rest he had promised himself."
+        },
+        {
+          "text": "Refuse all targets from now on, since contentment means wanting nothing.",
+          "correct": false,
+          "feedback": "In the Sona Sutta, Sona was not told to drop effort. He was told to tune it. Refusing every target is the string that is too loose."
+        },
+        {
+          "text": "Write what enough looks like, note what she already has, mark this year's result with the people who helped, then accept a target with a review date and a pace she could keep for five years.",
+          "correct": true,
+          "feedback": "This is Cineas's question put into practice, with a stopping rule and a tuned pace. It treats the result as something to enjoy and not only as a launch point."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "A researcher finds that people living near higher earners report lower happiness than similar people with the same income living near lower earners.",
+      "question": "Which force does this describe?",
+      "options": [
+        {
+          "text": "Scarcity: they have too little money.",
+          "correct": false,
+          "feedback": "Their incomes are the same in both groups. What differs is whom they live near."
+        },
+        {
+          "text": "Status: what feels like enough depends on whom we compare ourselves with.",
+          "correct": true,
+          "feedback": "Erzo Luttmer's 2005 study found this pattern. Because the people we compare with move up, our sense of enough keeps moving too."
+        },
+        {
+          "text": "Uncertainty: they cannot predict their future income.",
+          "correct": false,
+          "feedback": "The finding is about comparison with neighbors, and prediction plays no part in it."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "Once I reach the next goal, I will finally feel I have enough.",
+      "back": "We adapt. Philip Brickman and Donald Campbell described a hedonic treadmill in 1971: a raise or a title feels large for a while and then becomes the new baseline. In Plutarch's story, Pyrrhus's list of conquests had no end, and Cineas pointed out that the rest he wanted was already available. Define enough before the goal, and use some of it now."
+    },
+    {
+      "type": "before-after",
+      "context": "Two people have just reached a goal they worked on for three years.",
+      "scenarioA": {
+        "label": "Straight to the next target",
+        "text": "The first sets a bigger target the same week. He says that is what ambitious people do, and he does not tell the people who helped."
+      },
+      "scenarioB": {
+        "label": "Marking it first",
+        "text": "The second has dinner with the people who helped and writes down what the goal gave her. She then chooses the next target, with a review date and a pace she can keep up."
+      },
+      "correctScenario": "B",
+      "explanation": "Adaptation is quick, so marking the result slows it down. The second person also decides the next step with a stopping rule. The first person is doing what Pyrrhus did, treating each result as the base for the next without enjoying it."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the stages of Pyrrhus's plan as Cineas drew them out in Plutarch's story, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sicily"
+        },
+        {
+          "id": "b",
+          "text": "Macedonia and Greece"
+        },
+        {
+          "id": "c",
+          "text": "Rest, drinking and long talks"
+        },
+        {
+          "id": "d",
+          "text": "Italy"
+        },
+        {
+          "id": "e",
+          "text": "Libya and Carthage"
+        }
+      ],
+      "correctOrder": ["d", "a", "e", "b", "c"]
+    }
+  ],
+  "principle": {
+    "text": "Ambition with no picture of enough has no end. Describe your enough in concrete terms, and notice how much of it you can already have.",
+    "subtext": "Effort that is tuned lasts longer than effort that is stretched."
+  },
+  "reflection": "What would enough look like for you, in numbers where you can use them? Which part of it could you have this week?"
+}
