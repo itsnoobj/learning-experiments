@@ -1,6 +1,9 @@
 export { QuizShell } from './components/QuizShell';
 export type { QuizShellProps } from './components/QuizShell';
 
+export { QUIZ_REGISTRY, getChallengeMeta, renderChallenge } from './registry';
+export type { QuizChallengeType, QuizRenderContext, QuizTypeEntry } from './registry';
+
 export { ScenarioChoice } from './components/ScenarioChoice';
 export type { ScenarioChoiceProps } from './components/ScenarioChoice';
 

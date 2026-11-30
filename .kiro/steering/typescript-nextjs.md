@@ -33,7 +33,7 @@ Run from the repo root:
 
 - `lib/content.ts` imports `server-only`. Call it only from server components. Vitest stubs it (`test/stubs/server-only.ts`).
 - Supabase is optional. `getSupabase()` returns `null` without env vars; treat that as signed out and keep the site playable. Never use the service_role key.
-- Quiz types live in `packages/shared-types/src/index.ts`. The zod schema is a copy in `lib/content.ts`. Change both together.
+- Quiz challenge types live in `packages/shared-types/src/quiz.ts`. Each type also needs an entry in `modules/quiz/registry.tsx` (`tsc` fails without one).
 - Public env vars: `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY` (see `.env.example`).
 
 ## Testing gotchas

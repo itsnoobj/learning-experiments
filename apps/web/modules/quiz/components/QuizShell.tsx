@@ -3,12 +3,7 @@
 import { useEffect, useState } from 'react';
 import type { QuizChallenge } from '@field-guide/shared-types';
 import { useQuizState } from '../hooks/useQuizState';
-import { ScenarioChoice } from './ScenarioChoice';
-import { SpotTheForce } from './SpotTheForce';
-import { CardFlip } from './CardFlip';
-import { DragMatch } from './DragMatch';
-import { Matching } from './Matching';
-import { BeforeAfter } from './BeforeAfter';
+import { getChallengeMeta, renderChallenge } from '../registry';
 
 /** Props for {@link QuizShell}. */
 export interface QuizShellProps {
@@ -17,15 +12,6 @@ export interface QuizShellProps {
   /** Called with the final score once every challenge is complete. */
   onComplete: (score: number) => void;
 }
-
-const CHALLENGE_LABELS: Record<string, { icon: string; label: string }> = {
-  'scenario-choice': { icon: '🎯', label: 'Choose Wisely' },
-  'spot-the-force': { icon: '⚡', label: 'Spot the Force' },
-  'card-flip': { icon: '🃏', label: 'Flip to Learn' },
-  'drag-match': { icon: '🔀', label: 'Put in Order' },
-  matching: { icon: '🔗', label: 'Match the Pairs' },
-  'before-after': { icon: '⚖️', label: 'Who Got It Right?' },
-};
 
 const KEYFRAMES = `
 @keyframes quiz-dot-pop {
@@ -80,61 +66,7 @@ export function QuizShell({ challenges, onComplete }: QuizShellProps) {
   };
 
   const current = challenges[currentIndex];
-  const challengeInfo = current ? CHALLENGE_LABELS[current.type] : null;
-
-  const renderChallenge = (challenge: QuizChallenge) => {
-    switch (challenge.type) {
-      case 'scenario-choice':
-        return (
-          <ScenarioChoice
-            situation={challenge.situation}
-            options={challenge.options}
-            onCorrect={handleCorrect}
-          />
-        );
-      case 'spot-the-force':
-        return (
-          <SpotTheForce
-            situation={challenge.situation}
-            question={challenge.question}
-            options={challenge.options}
-            onCorrect={handleCorrect}
-          />
-        );
-      case 'card-flip':
-        return <CardFlip front={challenge.front} back={challenge.back} onCorrect={handleCorrect} />;
-      case 'drag-match':
-        return (
-          <DragMatch
-            instruction={challenge.instruction}
-            items={challenge.items}
-            correctOrder={challenge.correctOrder}
-            onCorrect={handleCorrect}
-          />
-        );
-      case 'matching':
-        return (
-          <Matching
-            instruction={challenge.instruction}
-            pairs={challenge.pairs}
-            onCorrect={handleCorrect}
-          />
-        );
-      case 'before-after':
-        return (
-          <BeforeAfter
-            context={challenge.context}
-            scenarioA={challenge.scenarioA}
-            scenarioB={challenge.scenarioB}
-            correctScenario={challenge.correctScenario}
-            explanation={challenge.explanation}
-            onCorrect={handleCorrect}
-          />
-        );
-      default:
-        return null;
-    }
-  };
+  const challengeInfo = current ? getChallengeMeta(current) : null;
 
   return (
     <div className="flex flex-col gap-6" style={{ width: '100%' }}>
@@ -223,7 +155,7 @@ export function QuizShell({ challenges, onComplete }: QuizShellProps) {
             animation: 'quiz-challenge-in 0.35s cubic-bezier(0.2, 0.8, 0.2, 1)',
           }}
         >
-          {renderChallenge(current)}
+          {renderChallenge(current, { onCorrect: handleCorrect })}
         </div>
       ) : null}
     </div>
