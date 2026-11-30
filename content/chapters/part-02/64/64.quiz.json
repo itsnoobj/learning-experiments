@@ -1,0 +1,95 @@
+{
+  "chapterId": "64",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "A colleague tells you, visibly upset, that a shared teammate 'humiliated' them in a meeting and that 'everyone saw it.' They ask you to raise it with the manager on their behalf, today. You were not in the meeting, and this is the third time they have brought you a story like this.",
+      "options": [
+        {
+          "text": "Say you are sorry it was painful, ask them to walk you through what happened, and tell them you would want to hear the other side before acting. Offer to help them raise it themselves.",
+          "correct": true,
+          "feedback": "This takes the hurt seriously and still asks for the sequence. It also separates the feeling, which you can honor right away, from the request, which you should not accept on one account. Offering to help them speak for themselves points them back to what is in their hands."
+        },
+        {
+          "text": "Go to the manager now. They are clearly hurt, and acting quickly shows support.",
+          "correct": false,
+          "feedback": "This is the rescuer's reflex. Ravana acted on one account, delivered by someone who was visibly wounded, and the cost was a war. Speed feels loyal, but it makes you the instrument of a story you have not tested, and it puts the absent teammate on trial without a hearing."
+        },
+        {
+          "text": "Tell them it is probably a misunderstanding and that they are overreacting.",
+          "correct": false,
+          "feedback": "This dismisses a real feeling, and sometimes a real injury. A person who is waved away tends to tell the story louder or to a different audience. The aim is neither to believe every claim nor to deny every claim, but to ask questions that let the facts show."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "Shurpanakha attacked Sita, was mutilated by Lakshmana, and then went to her brother Ravana as the wounded one. She faulted his rule, praised Sita's beauty, and left with his anger aimed at Rama.",
+      "question": "What was she using to move a powerful listener?",
+      "options": [
+        {
+          "text": "Incentives: she offered Ravana a clear reward for going to war.",
+          "correct": false,
+          "feedback": "There was a prize in her story, Sita, but the engine was not a bargain. A king can ignore an offer. It is much harder to ignore a sister's ruined face in front of his court. The injury did the work that a deal could not."
+        },
+        {
+          "text": "Status: she wanted a higher place in Ravana's court.",
+          "correct": false,
+          "feedback": "Nothing in the account suggests she was bidding for rank. She had come as an injured relative, not as a courtier. Her power came from being the one who had been hurt."
+        },
+        {
+          "text": "Identity: being the wounded one gave her moral standing that moved others to act and made the earlier sequence feel beside the point.",
+          "correct": true,
+          "feedback": "The injured party holds a powerful position. People hurry to defend the hurt and are slower to ask what came before. Her wound was real, which is exactly why it worked. The same structure appears in modern disputes, where a true injury is used as a standing claim on others."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "If someone is playing the victim, they are lying about being hurt.",
+      "back": "Often the hurt is real. The problem is not the pain but how it is used: as a standing claim that others must act on, with no questions allowed. Shurpanakha's injury was genuine, and so was the war that followed. A better working stance is to treat the feeling as true and the story as a claim to be examined. That keeps you kind to the person and honest about the facts, and it protects both the people who are really hurt and the people who are named."
+    },
+    {
+      "type": "before-after",
+      "context": "A teammate tells you, 'Dana is always sabotaging me.' Two ways of responding.",
+      "scenarioA": {
+        "label": "Response A",
+        "text": "'That sounds hard. Tell me what happened, and what you would like from me. I would want to hear Dana's side too before I do anything.'"
+      },
+      "scenarioB": {
+        "label": "Response B",
+        "text": "'That sounds awful. I will talk to Dana and tell her to stop.'"
+      },
+      "correctScenario": "A",
+      "explanation": "Response A holds the feeling and the request apart. It acknowledges the pain, asks for the sequence, names the missing perspective and does not promise action on one account. Response B feels supportive but makes you the instrument of an untested story, and it casts Dana as the persecutor before she has said a word."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the pattern from its start to the point where it works:",
+      "items": [
+        {
+          "id": "a",
+          "text": "The listener acts before anyone asks what came earlier"
+        },
+        {
+          "id": "b",
+          "text": "A real injury happens"
+        },
+        {
+          "id": "c",
+          "text": "The listener's anger is aimed at someone who is not in the room"
+        },
+        {
+          "id": "d",
+          "text": "The injury is told first, and told loudly, to someone with power or sympathy"
+        }
+      ],
+      "correctOrder": ["b", "d", "c", "a"]
+    }
+  ],
+  "principle": {
+    "text": "A wound is a fact. A victim story is a claim on other people's anger.",
+    "subtext": "Give the hurt your care and the story your questions: what came before, and what is being asked of me?"
+  },
+  "reflection": "Think of a time you told your own hard story in a version that began after your first move. What would the version look like that started earlier?"
+}

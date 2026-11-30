@@ -1,0 +1,35 @@
+{
+  "id": "63",
+  "publishedAt": "2026-11-28",
+  "part": 2,
+  "section": "D",
+  "title": "How Do I Deal With Passive Aggression?",
+  "forces": ["fear"],
+  "connections": ["37", "53", "60", "73"],
+  "audio": "63.mp3",
+  "visual": "63.svg",
+  "sections": {
+    "situation": {
+      "content": "A colleague says 'Sure, happy to help' and then delivers the work two days late. In the meeting your idea gets 'Interesting!' in a flat voice, and the next email opens with 'Per my last message.' Nothing is quite rude enough to point at. You leave every exchange unsure whether you are being unreasonable or being punished."
+    },
+    "story": {
+      "content": "Ramakrishna, a Bengali mystic who lived from 1836 to 1886, taught mostly through parables. This one was recorded by his followers in The Gospel of Sri Ramakrishna.\n\nA terrible, venomous snake lived in a meadow where cowherd boys grazed their cattle. Everyone kept away from it. One day a wandering holy man, a brahmachari, as such a celibate spiritual student is called, walked toward the meadow, and the boys ran to warn him. He told them not to worry, because he knew a mantra. The snake came at him fast with its hood raised. He spoke the mantra, and the snake lay at his feet like a worm.\n\nThe holy man was moved. He gave the snake a sacred word and told it to repeat the word and to harm no one. As he left, he said he would come back to see it.\n\nThe snake took the instruction to heart. It stopped biting. The cowherd boys soon noticed, and they began throwing stones. The snake did nothing. It had been told to harm no one, and it took that to include making any sign of displeasure. One day a boy caught it by the tail, swung it round and slammed it against the ground again and again, then flung it away. The boys thought it was dead and walked off.\n\nLate that night the snake came to and dragged itself into its hole, bones broken. For a year it came out only after dark, afraid of the boys, and lived on leaves and fallen fruit. It shrank to skin and bone. In giving up the bite it had also given up the warning, the one thing that had kept the boys at a distance.\n\nWhen the holy man returned, the boys told him the snake was dead. He did not believe them. He went to the hole and called the snake by the name he had given it. It crawled out and bowed. He asked why it was so thin. The snake said that since he had told it to harm no one, it ate only leaves. He said that could not be the whole reason. Then the snake remembered the boys and what they had done. Even then it excused them. They were ignorant, it said, and could not have known how much it had changed. It had kept its promise so well that it no longer thought of itself as having a right to protest.\n\nThe holy man told it that it was a fool. He had told it not to bite. He had never told it not to hiss. Ramakrishna's own gloss was that a person living among others should put on some show of fierceness to protect themselves, but should never harm anyone in anticipation of harm.",
+      "title": "The Story"
+    },
+    "contrast": {
+      "content": "In Kyoto, as the popular anecdote goes, a host who wants a guest to leave asks, 'Would you like some bubuzuke?' It is a bowl of rice with tea poured over it, traditionally served at the end of a meal, and nobody brings the rice. Both people are supposed to know the evening is over. Treat this as a folk anecdote: many people from Kyoto call it an exaggerated urban legend. It still shows a hint that works. The guest can leave without anyone being named as rude, because both sides read the signal the same way. A hint is a hiss only when the code is shared. Where it is not shared, the sender thinks they have said it, the receiver has heard nothing, and the hint becomes the bite nobody can be blamed for. That is the risk of hints at work.",
+      "title": "The Contrast"
+    },
+    "principle": {
+      "content": "Passive aggression is anger that has no safe front door, so it leaves through the side. A clear hiss, said early and in plain words, is the cheapest form of anger there is, and where even a hiss is punished, people learn to bite quietly."
+    },
+    "psychology": {
+      "content": "Passive aggression is anger that has been told it cannot be spoken. Four things feed it.\n\n1. **Fear of open conflict**: Saying 'I am angry' risks rejection, retaliation or being seen as difficult. Many people learn early, at home or in a first job, that direct disagreement is unsafe. In teams that punish open disagreement, passive aggression becomes the main channel, because it is the only one left.\n\n2. **Suppression changes the route, not the feeling**: Held-in anger leaks through actions that can be denied: lateness, silence, sarcasm, 'forgetting,' praise so faint it stings.\n\n3. **Plausible deniability protects self-image**: The sender hurts someone and keeps a clean record ('I never raised my voice'). That avoids the discomfort of cognitive dissonance, the gap between 'I am a kind person' and 'I am furious with you.'\n\n4. **Ambiguity is costly for the receiver**: Unclear social signals tend to be read as negative, so we replay the remark for hours. We cannot answer what was never said, and complaining sounds petty. Some people respond with their own sideways moves, and the conflict goes underground on both sides.\n\nFrom the inside it feels like a flat 'Fine.' and a stomach drop. The sender feels relief and innocence. The receiver feels doubt, and that doubt is part of the effect. It is also why a friendly, specific hiss, 'That bothered me,' is usually kinder than a month of silence.",
+      "title": "Why It Happens"
+    },
+    "move": {
+      "content": "1. Describe the behavior and the effect, not the motive. 'The file arrived Thursday, so I could not use it in the meeting' is hard to dispute. 'You are sabotaging me' is not.\n\n2. Invite the hiss. Ask a direct, low-threat question: 'I get the sense you may have concerns about this plan. What are they?' Many people will answer once the door is open, and a stated concern can be solved in a way a silent grudge cannot.\n\n3. Reward the plain 'no.' When someone states a disagreement directly, thank them before you respond. People repeat what is safe.\n\n4. Agree on specifics. Replace 'sure, I will try' with a day, a deliverable and a name, and put it in writing as a neutral recap, not as a trap.\n\n5. Check your own sentences. The next time you say 'Fine' or 'No problem' and do not mean it, stop and finish the sentence privately: 'I am annoyed that...' Then say the true version, briefly and without heat. A sentence like 'I was hoping for it by Wednesday' does more work than a week of sighing.\n\n6. If you lead others, show what welcome disagreement looks like. 'If you think this plan is wrong, tell me before the meeting, not after.' When the first person does, thank them in front of the group.",
+      "title": "The Move"
+    }
+  }
+}

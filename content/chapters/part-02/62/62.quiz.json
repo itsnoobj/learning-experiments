@@ -1,0 +1,95 @@
+{
+  "chapterId": "62",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "Your manager's rule is that every email to a vendor goes to them for approval first. It is Tuesday morning, a vendor needs a yes or no on a delivery date by 2 p.m., and your manager is in meetings until 4.",
+      "options": [
+        {
+          "text": "Wait until 4 and send the reply after approval. The rule is the rule, and nobody can blame you for following it.",
+          "correct": false,
+          "feedback": "This is safe for you and costly for everyone else. It is the Armada's problem in miniature: a decision the person on the spot could make waits for a signature from someone who cannot see the facts. The vendor's deadline passes, and the delay becomes your manager's next reason to check more."
+        },
+        {
+          "text": "Message your manager now: 'The vendor needs an answer by 2. I plan to confirm Thursday delivery at the price you approved last week, and I will send it at 1:30 unless you tell me otherwise.'",
+          "correct": true,
+          "feedback": "This gives your manager the one thing they need, a chance to stop it, without making the work wait. It also ties your choice to their earlier approval, so it stays inside their stated intent. Each time this works, you build a record that shortens the next review."
+        },
+        {
+          "text": "Send the reply yourself and tell your manager at 4 that it was urgent.",
+          "correct": false,
+          "feedback": "This may solve the day and damage the month. For an anxious manager, surprise is exactly what the checking is meant to prevent, so a surprise confirms the fear. The next rule will probably be tighter."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "At Plymouth, Medina Sidonia's officers urged him to attack the English fleet while the tide held it in harbour. He refused because Philip had forbidden him to engage. Philip, for his part, tried to read every dispatch and settle matters himself from Madrid.",
+      "question": "Which force best explains why Philip kept so many decisions in his own hands?",
+      "options": [
+        {
+          "text": "Fear and thin trust: a ruler who dreads being surprised tries to remove every surprise by deciding in advance, even about things he cannot see.",
+          "correct": true,
+          "feedback": "Control works as reassurance. Deciding everything feels like protection from bad news, and checking everything feels like proof that nothing is slipping. The cost is that the person closest to events cannot adapt, so the surprise Philip feared arrived anyway, in the form of orders that no longer fit."
+        },
+        {
+          "text": "Scarcity: there were so few capable officers that Philip had no choice but to decide for them.",
+          "correct": false,
+          "feedback": "Santa Cruz's death left a real gap, and the Duke was inexperienced, so scarcity played a part in that appointment. But Philip ran an entire empire this way, with many able officials. A shortage of people explains one appointment, not a style of command."
+        },
+        {
+          "text": "Status: he wanted to be known as the king who personally ran everything.",
+          "correct": false,
+          "feedback": "Some rulers do work for the display. Historians describe Philip as dedicated and hard-working rather than showy, and his control cost him time he could have used elsewhere. Control as reassurance fits the pattern better than control as performance."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "A micromanager is just someone who cares more about quality than everyone else.",
+      "back": "Care and control are different. Care asks, 'Is it right?' Control asks, 'Will I see it?' Micromanagement usually grows from anxiety about being surprised and being held accountable, not from higher standards. It tends to lower quality over time: people stop thinking for themselves, push small decisions upward, and work from orders that were written before the facts changed. A useful test is whether the checking makes the team more capable or more dependent."
+    },
+    {
+      "type": "before-after",
+      "context": "Two ways of handing over the same task: replying to a vendor about a delivery date.",
+      "scenarioA": {
+        "label": "Version one",
+        "text": "Goal: keep delivery on Thursday so the client launch holds. Limits: do not change the price or the contract terms. Anything else is your call. Tell me afterward what you decided and why."
+      },
+      "scenarioB": {
+        "label": "Version two",
+        "text": "Draft the reply and send it to me for approval. Copy me on everything the vendor writes back, and do not agree to anything I have not seen."
+      },
+      "correctScenario": "A",
+      "explanation": "Version one states the goal, the reason and the limits, then lets the person nearest the facts choose the method. Version two keeps every decision at a distance from the facts, which is how orders go stale. The first still keeps the manager in control of what matters, and it makes the checking unnecessary."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the micromanagement loop from its start to the point where it feeds itself:",
+      "items": [
+        {
+          "id": "a",
+          "text": "The team stops deciding and waits for approval"
+        },
+        {
+          "id": "b",
+          "text": "The manager feels uncertain about an outcome they are accountable for"
+        },
+        {
+          "id": "c",
+          "text": "The manager sees a passive team and checks even more"
+        },
+        {
+          "id": "d",
+          "text": "The manager steps in to check and correct the details"
+        }
+      ],
+      "correctOrder": ["b", "d", "a", "c"]
+    }
+  ],
+  "principle": {
+    "text": "Micromanagement is fear acting as management. Orders written far from the facts go stale.",
+    "subtext": "Give the goal and the reason, and let the person nearest the facts choose the method."
+  },
+  "reflection": "Think of a task you check more closely than it needs. What are you afraid will happen if you do not? What would you need to see in advance in order to let it go?"
+}
