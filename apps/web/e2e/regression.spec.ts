@@ -1,4 +1,13 @@
 import { test, expect, type Page } from '@playwright/test';
+import {
+  available,
+  firstUnavailableMissionId,
+  loadChapter,
+  loadQuiz,
+  lockedWorlds,
+  unlockedWorlds,
+  type Quiz,
+} from './hierarchy';
 
 /**
  * End-to-end regression suite for the "Field Guide to Being Human" app.
@@ -8,69 +17,68 @@ import { test, expect, type Page } from '@playwright/test';
  * cross-navigation. The app is served by a Next.js dev server already running
  * on http://localhost:3000.
  *
- * Current content facts the suite relies on (post world-reorder + renumber,
- * with all authored chapters 1-121 unlocked):
- *   - Worlds 0 "The Game Board", 1 "The Mirror", 2 "The Crowd", 3 "The Campfire",
- *     4 "The Summit", 5 "The Maze", 6 "The Crossroads", 7 "The Bridge", 8 "The Arena", 9 "The Scale" are unlocked; world 10 renders as "coming soon" (1).
- *   - World 0 has 4 regions (A-D), all unlocked. Region A "The Rules of the
- *     Game" holds missions 1-4.
- *   - Mission/chapter 1 is "Why Does Cooperation Collapse Even When Everyone
- *     Benefits?" and its quiz has 5 challenges: scenario-choice, spot-the-force,
- *     card-flip, matching, before-after.
- *   - Chapters 122+ are in the hierarchy but not yet authored, so they render a
- *     locked "coming soon" page.
+ * Content facts (world/region/mission titles, counts, ids, quiz answers) are
+ * read from content/hierarchy.json, content/available.json and the chapter and
+ * quiz json via ./hierarchy, so content changes do not require editing this
+ * file. Only UI labels ("Next →", "The Situation", ...) are hardcoded.
  */
 
-const CH1_TITLE = 'Why Does Cooperation Collapse Even When Everyone Benefits?';
-const CH1_SCENARIO = /Two competing SaaS companies are locked in a pricing war/;
-const CH1_PRINCIPLE = /The prisoner's dilemma isn't a puzzle to solve/;
-const CH1_REFLECTION = /Think of a situation where you and someone else/;
+/** The first mission of the first authored region, e.g. mission 1 in World 0 / Region A. */
+const WORLD = unlockedWorlds[0];
+const REGION = WORLD.regions[0];
+const MISSION = REGION.missions[0];
+const MISSION_PATH = `/worlds/${WORLD.id}/region/${REGION.id}/mission/${MISSION}`;
 
-/** Concept -> description pairs for mission 1's matching challenge. */
-const CH1_MATCH_PAIRS: [string, string][] = [
-  ['Kennedy-Dobrynin back-channel', 'Communication in a non-cooperative game'],
-  [
-    "WWI trench soldiers seeing each other's faces",
-    'Making identities visible to enable cooperation',
-  ],
-  ['Military rotating units to prevent truces', 'Preventing repeated-game conditions from forming'],
-  [
-    'Both sides secretly wanting the same outcome but not acting',
-    "The structure of the prisoner's dilemma",
-  ],
-  [
-    'Public removal of Cuban missiles, quiet removal of Turkish ones',
-    "Removing audience cost so cooperation doesn't look like weakness",
-  ],
-];
+const chapter = loadChapter(MISSION);
+const quiz = loadQuiz(MISSION);
+const first = quiz.challenges[0];
+const FIRST_SITUATION = (first as { situation?: string }).situation ?? '';
+const CORRECT_FIRST = first.options?.find((o) => o.correct)?.text ?? '';
+const WRONG_FIRST = first.options?.find((o) => !o.correct)?.text ?? '';
+
+// Long copy can wrap or be typed in; match on its opening words.
+const lead = (text: string) => text.slice(0, 40);
+
+/** Another authored chapter, used for the game back-link and audio tests. */
+const OTHER_CHAPTER = [...available].filter((id) => id !== MISSION).at(-1)!;
 
 /**
- * Drive the full chapter-1 quiz to completion by answering each of its five
- * challenges correctly. Leaves the browser navigating to the result page.
+ * Drive a quiz to completion by answering every challenge correctly, using the
+ * answers recorded in its quiz json. Leaves the browser navigating to the result page.
  */
-async function completeChapter1Quiz(page: Page): Promise<void> {
-  // 1) scenario-choice — the pricing war is a prisoner's dilemma.
-  await page.getByRole('button', { name: /It's a prisoner's dilemma/ }).click();
-  await page.getByRole('button', { name: 'Next →' }).click();
-
-  // 2) spot-the-force — fear of the sucker's payoff drives defection.
-  await page.getByRole('button', { name: /Fear — being the one who cooperates/ }).click();
-  await page.getByRole('button', { name: 'Next →' }).click();
-
-  // 3) card-flip — flip the card, then acknowledge.
-  await page.getByRole('button', { name: 'Flip card' }).click();
-  await page.getByRole('button', { name: /Got it/ }).click();
-
-  // 4) matching — tap each concept, then its description.
-  for (const [concept, description] of CH1_MATCH_PAIRS) {
-    await page.getByRole('button', { name: concept }).click();
-    await page.getByRole('button', { name: description }).click();
+async function completeQuiz(page: Page, q: Quiz): Promise<void> {
+  for (const c of q.challenges) {
+    switch (c.type) {
+      case 'scenario-choice':
+      case 'spot-the-force': {
+        const right = c.options!.find((o) => o.correct)!;
+        await page.getByRole('button', { name: right.text }).click();
+        await page.getByRole('button', { name: 'Next →' }).click();
+        break;
+      }
+      case 'card-flip':
+        // Flip the card, then acknowledge.
+        await page.getByRole('button', { name: 'Flip card' }).click();
+        await page.getByRole('button', { name: /Got it/ }).click();
+        break;
+      case 'matching':
+        // Tap each concept, then its description.
+        for (const { left, right } of c.pairs!) {
+          await page.getByRole('button', { name: left }).click();
+          await page.getByRole('button', { name: right }).click();
+        }
+        await page.getByRole('button', { name: 'Next →' }).click();
+        break;
+      case 'before-after': {
+        const label = (c.correctScenario === 'A' ? c.scenarioA : c.scenarioB)!.label;
+        await page.getByRole('button', { name: label }).click();
+        await page.getByRole('button', { name: 'Next →' }).click();
+        break;
+      }
+      default:
+        throw new Error(`e2e quiz driver has no handler for challenge type "${c.type}"`);
+    }
   }
-  await page.getByRole('button', { name: 'Next →' }).click();
-
-  // 5) before-after — "Breaking the structure" is the stronger response.
-  await page.getByRole('button', { name: /Breaking the structure/ }).click();
-  await page.getByRole('button', { name: 'Next →' }).click();
 }
 
 test.describe('1. Navigation & Locking', () => {
@@ -80,60 +88,62 @@ test.describe('1. Navigation & Locking', () => {
     await expect(page.getByRole('link', { name: /Play the Game/ })).toBeVisible();
   });
 
-  test('worlds page: Worlds 0-9 clickable, world 10 coming soon', async ({ page }) => {
+  test('worlds page: authored worlds clickable, the rest coming soon', async ({ page }) => {
     await page.goto('/worlds');
 
     // Unlocked worlds are interactive (role=button).
-    await expect(page.getByRole('button', { name: /The Game Board/ })).toBeVisible();
-    await expect(page.getByRole('button', { name: /The Mirror/ })).toBeVisible();
-    await expect(page.getByRole('button', { name: /The Crowd/ })).toBeVisible();
-    await expect(page.getByRole('button', { name: /The Campfire/ })).toBeVisible();
-    await expect(page.getByRole('button', { name: /The Summit/ })).toBeVisible();
-    await expect(page.getByRole('button', { name: /The Maze/ })).toBeVisible();
-    await expect(page.getByRole('button', { name: /The Crossroads/ })).toBeVisible();
-    await expect(page.getByRole('button', { name: /The Bridge/ })).toBeVisible();
-    await expect(page.getByRole('button', { name: /The Arena/ })).toBeVisible();
-    await expect(page.getByRole('button', { name: /The Scale/ })).toBeVisible();
+    for (const world of unlockedWorlds) {
+      await expect(page.getByRole('button', { name: new RegExp(world.worldName) })).toBeVisible();
+    }
 
-    // World 10 has no authored regions: role=img with "coming soon".
-    await expect(page.getByRole('img', { name: /coming soon/ })).toHaveCount(1);
+    // Worlds with no authored regions: role=img with "coming soon".
+    await expect(page.getByRole('img', { name: /coming soon/ })).toHaveCount(lockedWorlds.length);
   });
 
   test('clicking a locked world does not navigate', async ({ page }) => {
     await page.goto('/worlds');
-    const lockedWorld = page.getByRole('img', { name: /The Horizon — coming soon/ });
+    const lockedWorld = page.getByRole('img', {
+      name: new RegExp(`${lockedWorlds[0].worldName} — coming soon`),
+    });
     await expect(lockedWorld).toBeVisible();
     await lockedWorld.click({ force: true });
     await page.waitForTimeout(500);
     expect(new URL(page.url()).pathname).toBe('/worlds');
   });
 
-  test('World 0 shows all four regions unlocked', async ({ page }) => {
-    await page.goto('/worlds/0');
-    // Regions A-D are all authored/unlocked → four region buttons, none locked.
-    await expect(page.getByRole('button', { name: /missions complete/ })).toHaveCount(4);
+  test('first world shows all its regions unlocked', async ({ page }) => {
+    await page.goto(`/worlds/${WORLD.id}`);
+    // Every region is authored/unlocked → one region button each, none locked.
+    await expect(page.getByRole('button', { name: /missions complete/ })).toHaveCount(
+      WORLD.regions.length,
+    );
     await expect(page.getByRole('img', { name: /coming soon/ })).toHaveCount(0);
   });
 
-  test('Region A shows missions 1-4 clickable', async ({ page }) => {
-    await page.goto('/worlds/0/region/A');
-    // Four unlocked mission nodes (role=button, "... (chapter N)"), none locked.
-    await expect(page.getByRole('button', { name: /chapter \d+/ })).toHaveCount(4);
+  test('first region shows its missions clickable', async ({ page }) => {
+    await page.goto(`/worlds/${WORLD.id}/region/${REGION.id}`);
+    // One unlocked mission node per mission (role=button, "... (chapter N)"), none locked.
+    await expect(page.getByRole('button', { name: /chapter \d+/ })).toHaveCount(
+      REGION.missions.length,
+    );
     await expect(page.getByRole('img', { name: /coming soon/ })).toHaveCount(0);
   });
 
-  test('direct /chapter/62 shows a locked "coming soon" page (not a 404)', async ({ page }) => {
-    await page.goto('/chapter/62');
+  test('direct URL of an unauthored chapter shows a locked "coming soon" page (not a 404)', async ({
+    page,
+  }) => {
+    test.skip(firstUnavailableMissionId === undefined, 'every hierarchy mission is authored');
+    await page.goto(`/chapter/${firstUnavailableMissionId}`);
     await expect(page.getByText('🔒')).toBeVisible();
     await expect(page.getByText(/being written/)).toBeVisible();
   });
 });
 
 test.describe('2. Chapter Page', () => {
-  test('/chapter/1 renders title, illustration, audio, sections and links', async ({ page }) => {
-    await page.goto('/chapter/1');
+  test('first chapter renders title, illustration, audio, sections and links', async ({ page }) => {
+    await page.goto(`/chapter/${MISSION}`);
 
-    await expect(page.getByRole('heading', { name: CH1_TITLE })).toBeVisible();
+    await expect(page.getByRole('heading', { name: chapter.title })).toBeVisible();
     await expect(page.getByRole('img', { name: 'Chapter illustration' })).toBeVisible();
     await expect(page.getByRole('button', { name: 'Play' })).toBeVisible();
 
@@ -147,14 +157,14 @@ test.describe('2. Chapter Page', () => {
 
     // Quiz link points to the hierarchical quiz route for mission 1.
     const quizLink = page.getByRole('link', { name: /Test Your Understanding/ });
-    await expect(quizLink).toHaveAttribute('href', '/worlds/0/region/A/mission/1/quiz');
+    await expect(quizLink).toHaveAttribute('href', `${MISSION_PATH}/quiz`);
 
     // Back link to the region map.
     await expect(page.getByRole('link', { name: '← Map' })).toBeVisible();
   });
 
   test('audio Play button toggles to Pause on click', async ({ page }) => {
-    await page.goto('/chapter/1');
+    await page.goto(`/chapter/${MISSION}`);
     const playBtn = page.getByRole('button', { name: 'Play' });
     await expect(playBtn).toBeVisible();
     await playBtn.click();
@@ -164,14 +174,15 @@ test.describe('2. Chapter Page', () => {
 
 test.describe('3. Quiz Flow', () => {
   test('first challenge is a scenario-choice with situation text', async ({ page }) => {
-    await page.goto('/quiz/1');
-    await expect(page.getByText(CH1_SCENARIO)).toBeVisible();
-    await expect(page.getByRole('button', { name: /It's a prisoner's dilemma/ })).toBeVisible();
+    expect(first.type).toBe('scenario-choice');
+    await page.goto(`/quiz/${MISSION}`);
+    await expect(page.getByText(lead(FIRST_SITUATION))).toBeVisible();
+    await expect(page.getByRole('button', { name: CORRECT_FIRST })).toBeVisible();
   });
 
   test('selecting the wrong answer shows feedback and does not advance', async ({ page }) => {
-    await page.goto('/quiz/1');
-    await page.getByRole('button', { name: /The market is truly zero-sum/ }).click();
+    await page.goto(`/quiz/${MISSION}`);
+    await page.getByRole('button', { name: WRONG_FIRST }).click();
     // Feedback panel (role=status) appears...
     await expect(page.getByRole('status').filter({ hasText: /Not quite/ })).toBeVisible();
     // ...and the challenge is not solved (no Next button yet).
@@ -179,24 +190,24 @@ test.describe('3. Quiz Flow', () => {
   });
 
   test('selecting the correct answer reveals a Next button', async ({ page }) => {
-    await page.goto('/quiz/1');
-    await page.getByRole('button', { name: /It's a prisoner's dilemma/ }).click();
+    await page.goto(`/quiz/${MISSION}`);
+    await page.getByRole('button', { name: CORRECT_FIRST }).click();
     await expect(page.getByRole('button', { name: 'Next →' })).toBeVisible();
   });
 
   test('completing all challenges navigates to the result page', async ({ page }) => {
-    await page.goto('/quiz/1');
-    await completeChapter1Quiz(page);
+    await page.goto(`/quiz/${MISSION}`);
+    await completeQuiz(page, quiz);
     await page.waitForURL(/\/result/);
-    expect(page.url()).toMatch(/mission\/1\/result/);
+    expect(page.url()).toContain(`/mission/${MISSION}/result`);
   });
 });
 
 test.describe('4. Result Page', () => {
   test('result page shows principle, reflection and a continue CTA', async ({ page }) => {
-    await page.goto('/worlds/0/region/A/mission/1/result?score=5');
-    await expect(page.getByText(CH1_PRINCIPLE)).toBeVisible();
-    await expect(page.getByText(CH1_REFLECTION)).toBeVisible();
+    await page.goto(`${MISSION_PATH}/result?score=${quiz.challenges.length}`);
+    await expect(page.getByText(lead(quiz.principle.text))).toBeVisible();
+    await expect(page.getByText(lead(quiz.reflection))).toBeVisible();
     await expect(page.getByRole('button', { name: /Back to Map/ })).toBeVisible();
   });
 });
@@ -216,44 +227,46 @@ test.describe('5. Game Flow', () => {
     await expect(page.getByRole('status', { name: /Score:/ })).toBeVisible();
   });
 
-  test('/chapter/31?from=game shows a "← Game" back link (not "← Map")', async ({ page }) => {
-    await page.goto('/chapter/31?from=game');
+  test('a chapter opened with ?from=game shows a "← Game" back link (not "← Map")', async ({
+    page,
+  }) => {
+    await page.goto(`/chapter/${OTHER_CHAPTER}?from=game`);
     await expect(page.getByRole('link', { name: '← Game' })).toBeVisible();
     await expect(page.getByRole('link', { name: '← Map' })).toHaveCount(0);
   });
 });
 
 test.describe('6. Audio Graceful Degradation', () => {
-  test('/chapter/31 renders the audio player (MP3 exists)', async ({ page }) => {
-    await page.goto('/chapter/31');
+  test('an authored chapter renders the audio player (MP3 exists)', async ({ page }) => {
+    await page.goto(`/chapter/${OTHER_CHAPTER}`);
     await expect(page.getByRole('button', { name: 'Play' })).toBeVisible();
   });
 });
 
 test.describe('7. Cross-navigation', () => {
   test('chapter quiz link navigates to the quiz', async ({ page }) => {
-    await page.goto('/chapter/1');
+    await page.goto(`/chapter/${MISSION}`);
     await page.getByRole('link', { name: /Test Your Understanding/ }).click();
-    await page.waitForURL(/mission\/1\/quiz/);
-    await expect(page.getByText(CH1_SCENARIO)).toBeVisible();
+    await page.waitForURL(new RegExp(`mission/${MISSION}/quiz`));
+    await expect(page.getByText(lead(FIRST_SITUATION))).toBeVisible();
   });
 
   test('quiz completion surfaces the correct principle on the result page', async ({ page }) => {
-    await page.goto('/quiz/1');
-    await completeChapter1Quiz(page);
+    await page.goto(`/quiz/${MISSION}`);
+    await completeQuiz(page, quiz);
     await page.waitForURL(/\/result/);
-    await expect(page.getByText(CH1_PRINCIPLE)).toBeVisible();
+    await expect(page.getByText(lead(quiz.principle.text))).toBeVisible();
   });
 
   test('chapter "← Map" back link returns to the region map', async ({ page }) => {
-    await page.goto('/chapter/1');
+    await page.goto(`/chapter/${MISSION}`);
     await page.getByRole('link', { name: '← Map' }).click();
-    await page.waitForURL(/\/worlds\/0\/region\/A/);
-    await expect(page.getByRole('heading', { name: 'The Rules of the Game' })).toBeVisible();
+    await page.waitForURL(new RegExp(`/worlds/${WORLD.id}/region/${REGION.id}`));
+    await expect(page.getByRole('heading', { name: REGION.title })).toBeVisible();
   });
 
   test('game chapter "← Game" back link returns to the game', async ({ page }) => {
-    await page.goto('/chapter/31?from=game');
+    await page.goto(`/chapter/${OTHER_CHAPTER}?from=game`);
     await page.getByRole('link', { name: '← Game' }).click();
     await page.waitForURL(/\/game/);
   });

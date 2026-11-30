@@ -11,6 +11,8 @@ import type { ReactNode } from 'react';
 import { useProgressStore } from '@/store/progressStore';
 import type { World } from '@/lib/hierarchy';
 import { availableChapterIds } from '@/lib/hierarchy';
+import { getProgressStats, type Count } from '@/lib/progressStats';
+import { useHydrated } from '@/shared/lib/useHydrated';
 
 /** Props for {@link WorldLandscape}. */
 export interface WorldLandscapeProps {
@@ -173,6 +175,7 @@ function WorldZone({
   locked,
   hovered,
   navigating,
+  count,
   onHover,
   onSelect,
 }: {
@@ -183,6 +186,8 @@ function WorldZone({
   locked: boolean;
   hovered: boolean;
   navigating: boolean;
+  /** Completed / available stories, or null until hydrated (avoids SSR text mismatch). */
+  count: Count | null;
   onHover: (id: number | null) => void;
   onSelect: (id: number) => void;
 }) {
@@ -192,14 +197,20 @@ function WorldZone({
     <g
       role={locked ? 'img' : 'button'}
       tabIndex={locked ? undefined : 0}
-      aria-label={locked ? `${world.worldName} — coming soon` : `${world.worldName} — ${world.title}`}
+      aria-label={
+        locked ? `${world.worldName} — coming soon` : `${world.worldName} — ${world.title}`
+      }
       onClick={locked ? undefined : () => onSelect(world.id)}
-      onKeyDown={locked ? undefined : (e) => {
-        if (e.key === 'Enter' || e.key === ' ') {
-          e.preventDefault();
-          onSelect(world.id);
-        }
-      }}
+      onKeyDown={
+        locked
+          ? undefined
+          : (e) => {
+              if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                onSelect(world.id);
+              }
+            }
+      }
       onMouseEnter={locked ? undefined : () => onHover(world.id)}
       onMouseLeave={locked ? undefined : () => onHover(null)}
       onFocus={locked ? undefined : () => onHover(world.id)}
@@ -247,6 +258,11 @@ function WorldZone({
       >
         {world.tagline}
       </text>
+      {count && count.total > 0 && (
+        <text x={x} y={y + 68} textAnchor="middle" fontSize={10} fill="#888" opacity={0.9}>
+          {count.done} of {count.total} stories
+        </text>
+      )}
     </g>
   );
 }
@@ -265,6 +281,8 @@ export function WorldLandscape({ worlds }: WorldLandscapeProps) {
   const router = useRouter();
   const completedChapters = useProgressStore((state) => state.completedChapters);
   const completed = new Set(completedChapters);
+  const hydrated = useHydrated();
+  const stats = getProgressStats(worlds, completedChapters);
   const [hoveredId, setHoveredId] = useState<number | null>(null);
   const [navigatingId, setNavigatingId] = useState<number | null>(null);
 
@@ -336,6 +354,7 @@ export function WorldLandscape({ worlds }: WorldLandscapeProps) {
             locked={!missionIds(world).some((id) => availableChapterIds.has(id))}
             hovered={hoveredId === world.id}
             navigating={navigatingId === world.id}
+            count={hydrated ? stats.worlds[world.id] : null}
             onHover={setHoveredId}
             onSelect={handleSelect}
           />
