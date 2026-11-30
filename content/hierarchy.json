@@ -340,7 +340,15 @@
           "description": "Keeping a friendship alive, apologizing, supporting someone who grieves, sustaining a long partnership and facing loneliness.",
           "emoji": "🤝",
           "terrain": "fireside",
-          "missions": ["142", "143", "144", "145"]
+          "missions": ["142", "143", "144", "145", "146"]
+        },
+        {
+          "id": "B",
+          "title": "Family and Belonging",
+          "description": "Caring for aging parents, parenting without controlling, family money and fairness, belonging in a new place and accepting help.",
+          "emoji": "🏡",
+          "terrain": "family-table",
+          "missions": ["147", "148", "149"]
         }
       ]
     }
