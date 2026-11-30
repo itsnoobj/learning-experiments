@@ -1,0 +1,95 @@
+{
+  "chapterId": "93",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "Your department's projects keep arriving late. Your director proposes merging the design and engineering teams under one manager, saying it will fix the handoff problems. You have looked at the last ten late projects. In seven of them, work sat waiting for a legal review that has a single reviewer and no deadline. Design and engineering were not the cause. You are asked for your view at the leadership meeting.",
+      "options": [
+        {
+          "text": "Support the merge. Any structural change is better than another month of delays, and you can raise the legal review later.",
+          "correct": false,
+          "feedback": "A reorg takes months to settle, and the legal queue would still be there afterward. Raising it 'later' is also harder once leadership believes the problem has been addressed. The delay you can see in the data would continue while attention goes to the new reporting lines."
+        },
+        {
+          "text": "Show the seven examples and point out that the merge would not touch the legal review. Propose a one-month trial of a response deadline and a second reviewer, with the merge kept as an option if delays persist.",
+          "correct": true,
+          "feedback": "This locates the problem before choosing a remedy. It uses evidence, not opinion, and it offers a small, reversible change that can be measured quickly. It also leaves the director's idea open, so you are not asking anyone to lose face. A reorg stays on the table if the data later points to structure."
+        },
+        {
+          "text": "Oppose the merge, say the director has misread the cause, and ask to take over the legal review process yourself.",
+          "correct": false,
+          "feedback": "Your evidence is good, but this frames it as a contest over who is right and over who holds authority. People defend their proposals and titles, so the director is likely to dig in. Asking for control of the process also mixes a power move into a diagnosis, and it weakens the case."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "In 1957, Khrushchev moved Soviet factories from industry ministries to regional councils. Factories that needed parts from other regions now had to deal with other councils. In September 1965, the Central Committee returned industry to branch management, and the same year a reform made profitability and sales the main measures of an enterprise's success.",
+      "question": "Which explanation best accounts for why redrawing the structure did not solve the problem?",
+      "options": [
+        {
+          "text": "The regional councils were staffed by less capable managers than the ministries had been.",
+          "correct": false,
+          "feedback": "There is no sign that capability explains it. The problems the plenum named were about links between enterprises in different regions and the separation of science from production. Those come from the structure of the work and how it was planned and measured, not from the quality of individual managers."
+        },
+        {
+          "text": "The reform changed who reported to whom, but the weaknesses sat in how enterprises were planned and judged, and those followed the factories into the new structure.",
+          "correct": true,
+          "feedback": "A reorg moves authority and reporting lines. It does not change the targets, supply links and measures that decide how work flows. Soviet economists were still debating planning and management methods in the early 1960s, and the 1965 reform changed the measures of success. That was the layer the 1957 reform left alone."
+        },
+        {
+          "text": "The reform was undone only because Khrushchev's rivals wanted to reverse his legacy after he left office.",
+          "correct": false,
+          "feedback": "Politics did play a part, and the reform was about power from the start. But the problems were already visible before Khrushchev fell in 1964: the councils were merged, new coordinating bodies were added, and economists debated the system. Rivals could undo the structure because it had already failed to deliver the promised results."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "When a team is underperforming, the fastest way to fix it is to change who it reports to.",
+      "back": "A change to reporting lines is the fastest thing a leader can announce, but speed of announcement is not speed of improvement. Reporting lines decide who has authority. They do not decide what the team is measured on, what approvals it needs, or how information moves. If the cause lives in those, the problem comes along into the new structure. Khrushchev moved the factories in 1957, and by 1965 the system returned to its starting structure, with new measures of enterprise success added. Find where the work waits before you decide where the boxes go."
+    },
+    {
+      "type": "before-after",
+      "context": "Delivery has been slow for a year, and leadership wants to act. Here are two ways to begin.",
+      "scenarioA": {
+        "label": "Trace first",
+        "text": "The team follows three late deliveries from start to finish and marks every place each one waited. It changes the rule or measure at the longest wait, for example by setting a two-day limit on an approval and adding a second approver. After a month, it checks delivery time. A reorg is considered only if the data points to structure."
+      },
+      "scenarioB": {
+        "label": "Reorganize first",
+        "text": "Leadership announces a new structure: two teams merge, a new head is named, and several directors change titles. The effect on delivery is judged at the end of the quarter, once the new reporting lines are in place."
+      },
+      "correctScenario": "A",
+      "explanation": "Tracing finds the actual wait before anything is changed, and the small change can be checked within weeks and reversed if it fails. Reorganizing first spends months of attention on titles and lines while the original delay continues. If the trace shows that structure is the cause, the reorg is then well aimed."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the steps by which a reorganization fails to fix a problem, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Patches and a further reorganization follow, and the structure drifts back toward the old one"
+        },
+        {
+          "id": "b",
+          "text": "The structure is redrawn and authority moves to different people"
+        },
+        {
+          "id": "c",
+          "text": "The same rules, targets and handoffs run inside the new boxes, and the old delays return"
+        },
+        {
+          "id": "d",
+          "text": "A slow result is blamed on the structure of the organization"
+        }
+      ],
+      "correctOrder": ["d", "b", "c", "a"]
+    }
+  ],
+  "principle": {
+    "text": "A reorganization changes who reports to whom. It does not change the rules, incentives and information that decide how the work gets done.",
+    "subtext": "Find where the work waits before you decide where the boxes go."
+  },
+  "reflection": "Think of the last reorganization you lived through. What was the problem it was meant to solve? Which rule, measure or handoff stayed the same afterward?"
+}

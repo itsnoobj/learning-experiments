@@ -1,0 +1,95 @@
+{
+  "chapterId": "94",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "Six weeks ago you championed a new onboarding flow. Sign-ups are up 8%. In passing, a support lead mentions that tickets from new users have also risen and that many quit at step three. You report to leadership tomorrow and your slot is ten minutes.",
+      "options": [
+        {
+          "text": "Present the sign-up gain and mention that the extra tickets are probably a side effect of having more users.",
+          "correct": false,
+          "feedback": "This explains the troubling number away before checking it. If tickets rose faster than sign-ups, the flow may be hurting, and the 'side effect' story would hide that. Treating good news as a finding and bad news as noise is the pattern that kept the Dreyfus verdict in place."
+        },
+        {
+          "text": "Before drafting, write down what result would show the flow is hurting. Then pull the ticket and step-three drop-off data, compare them with the sign-up gain, and report both with what each means.",
+          "correct": true,
+          "feedback": "Naming a disconfirming result in advance makes the data harder to bend afterward, and pulling the evidence you were not looking for tests the belief instead of defending it. The report may still say the flow works. It will be a stronger report because the other side was checked."
+        },
+        {
+          "text": "Pause the rollout at once. Rising tickets show the flow has failed.",
+          "correct": false,
+          "feedback": "This swaps one unchecked conclusion for another. One mention from a support lead is a reason to look, not proof. The skill is to test a belief against evidence you did not choose, which may show the flow is fine, flawed, or good only for some users."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "By 1896 the General Staff had been shown that another officer's handwriting matched the bordereau and that the secret file contained nothing that applied to Dreyfus. They kept the verdict, treated the two cases as separate, and moved the officer who raised the matter out of Paris.",
+      "question": "Which force best explains why they kept the verdict?",
+      "options": [
+        {
+          "text": "They lacked information. Nobody had told them the evidence was weak.",
+          "correct": false,
+          "feedback": "Picquart told them directly, with letters and the secret file. The problem was not a gap in information. The information arrived and was refused, which points to something other than ignorance."
+        },
+        {
+          "text": "Reviewing the case would have taken more effort than the staff had time for.",
+          "correct": false,
+          "feedback": "Effort did not stop them. They put considerable effort into new material, including a forged letter, to protect the verdict. People who are simply busy do not manufacture evidence."
+        },
+        {
+          "text": "Identity. The verdict was tied to their institution's reputation and their own careers, so admitting the error cost more than ignoring the evidence.",
+          "correct": true,
+          "feedback": "Once a position is part of who we are, contrary evidence feels like an attack and the mind sorts facts by whether they protect it. The officers' careers and the army's standing were bound up with the first verdict, so every new fact was judged by that standard."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "If I am open-minded and intelligent, I will notice evidence against my belief on my own.",
+      "back": "Open-mindedness describes how we feel, and it does not change how we search. In a 1979 study, people on both sides of the death-penalty debate read the same mixed evidence and each side left more convinced. Thomas Gilovich describes the mechanism: for conclusions we like, we ask whether we can believe them and one supporting fact is enough, and for conclusions we dislike, we ask whether we must believe them and one doubt is enough. Intelligence does not remove the pattern, because a clever person can still choose which facts to look for. What works is a procedure: name in advance what would change your mind, and go looking for it."
+    },
+    {
+      "type": "before-after",
+      "context": "A team lead must decide whether to keep a vendor she has doubted since the first contract review.",
+      "scenarioA": {
+        "label": "Test the belief",
+        "text": "She writes down that three missed deadlines or a lost customer would confirm her doubt, and that two renewals because of the vendor would count against it. She asks a colleague with no stake to argue for the vendor, collects the best evidence for the vendor, and then compares both piles."
+      },
+      "scenarioB": {
+        "label": "Defend the belief",
+        "text": "She searches for reports of the vendor's problems, forwards the one email about a late delivery, and reads the vendor's one big success as luck. Each item she finds feels like another piece of proof, so by the review meeting she is sure."
+      },
+      "correctScenario": "A",
+      "explanation": "Both leads may reach the same conclusion, but only the first can tell whether the conclusion is earned. Setting the disconfirming result in advance and gathering the best opposing case removes the quiet advantage that a held belief gives to agreeing facts. In scenario B the confidence at the end is produced by the search, so it says nothing about the vendor."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order these steps of a belief-testing routine from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Search for the strongest case against the belief"
+        },
+        {
+          "id": "b",
+          "text": "Decide from the results whether to keep, change or drop the belief"
+        },
+        {
+          "id": "c",
+          "text": "Write down the belief and what result would change your mind"
+        },
+        {
+          "id": "d",
+          "text": "Ask someone with no stake to challenge how you read what you found"
+        }
+      ],
+      "correctOrder": ["c", "a", "d", "b"]
+    }
+  ],
+  "principle": {
+    "text": "A belief we have defended becomes part of who we are, and then the mind hunts for proof instead of tests.",
+    "subtext": "Decide what would change your mind before you start looking, and look there first."
+  },
+  "reflection": "Think of a belief you have held for years about a person, a tool or a plan. What would you have to see to change it, and when did you last go looking for that?"
+}

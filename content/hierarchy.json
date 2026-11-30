@@ -201,7 +201,16 @@
       "worldName": "The Maze",
       "landscape": "labyrinth",
       "accent": "#7F8C8D",
-      "regions": []
+      "regions": [
+        {
+          "id": "A",
+          "title": "How Systems Behave",
+          "description": "Why organizations grow bureaucracy, split into silos, resist change, and shelve ideas.",
+          "emoji": "🌀",
+          "terrain": "maze-walls",
+          "missions": ["88", "89", "90", "91", "92", "93"]
+        }
+      ]
     },
     {
       "id": 6,
@@ -210,7 +219,24 @@
       "worldName": "The Crossroads",
       "landscape": "forest",
       "accent": "#27AE60",
-      "regions": []
+      "regions": [
+        {
+          "id": "A",
+          "title": "Biases & Blind Spots",
+          "description": "How the mind misleads the person who is deciding.",
+          "emoji": "🕳",
+          "terrain": "blind-spots",
+          "missions": ["94", "95", "96", "97"]
+        },
+        {
+          "id": "B",
+          "title": "Thinking Tools",
+          "description": "Habits that improve a decision before you make it.",
+          "emoji": "🧰",
+          "terrain": "signposts",
+          "missions": ["98", "99", "100", "101", "102"]
+        }
+      ]
     },
     {
       "id": 7,
@@ -219,7 +245,16 @@
       "worldName": "The Bridge",
       "landscape": "cliffs",
       "accent": "#16A085",
-      "regions": []
+      "regions": [
+        {
+          "id": "A",
+          "title": "Speaking and Listening",
+          "description": "How to persuade, bargain and tell a story without losing the other person.",
+          "emoji": "🗣",
+          "terrain": "echo-valley",
+          "missions": ["103", "104", "105", "106", "107", "108"]
+        }
+      ]
     },
     {
       "id": 8,
@@ -228,7 +263,16 @@
       "worldName": "The Arena",
       "landscape": "colosseum",
       "accent": "#C0392B",
-      "regions": []
+      "regions": [
+        {
+          "id": "A",
+          "title": "Standing Your Ground",
+          "description": "Boundaries, power, forgiveness and revenge when someone pushes against you.",
+          "emoji": "🛡",
+          "terrain": "standing-stones",
+          "missions": ["109", "110", "111", "112", "113", "114"]
+        }
+      ]
     },
     {
       "id": 9,
@@ -237,7 +281,16 @@
       "worldName": "The Scale",
       "landscape": "balanced",
       "accent": "#8E44AD",
-      "regions": []
+      "regions": [
+        {
+          "id": "A",
+          "title": "When Two Rights Collide",
+          "description": "Duty, loyalty and fairness when good principles point in different directions.",
+          "emoji": "⚖",
+          "terrain": "balance-scale",
+          "missions": ["115", "116", "117", "118", "119", "120", "121"]
+        }
+      ]
     },
     {
       "id": 10,

@@ -1,0 +1,95 @@
+{
+  "chapterId": "90",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "Your company is replacing its twenty-year-old order system with a new platform. The senior order managers, who know the old system's quirks by heart, use the new platform only when audited and keep their old spreadsheets. A vice president proposes three ways forward.",
+      "options": [
+        {
+          "text": "Set a firm cutoff date, remove access to the old system and add use of the new one to performance reviews. The benefits are clear, so the remaining resistance is a matter of discipline.",
+          "correct": false,
+          "feedback": "Forcing the change on people whose expertise lives in the old system produces compliance where they are watched and workarounds elsewhere. This is what happened to Peter's decree: men shaved in public and kept their beards in a drawer or a coffin. Enforcement also costs time and goodwill, and it does not address what they feel they are losing."
+        },
+        {
+          "text": "Meet the senior managers first and ask which parts of the old system they would miss and why. Rebuild or keep those specific features, ask one respected manager to run a real order through the new platform while the group watches, and then set the cutoff date.",
+          "correct": true,
+          "feedback": "This treats the resistance as information about what carries identity and status. Rebuilding the valued features keeps part of the old self, an example from a peer shows it is safe to move, and a firm date still arrives, so the change is not optional. It follows the pattern in the Japanese haircut story: permission, a visible example, and time."
+        },
+        {
+          "text": "Send the benefits data again and run more training sessions, since people resist when they lack information.",
+          "correct": false,
+          "feedback": "The managers probably understand the benefits already. More information answers a question they are not asking. The question they are asking is what happens to their standing as the people who know how orders really work. Training alone does not answer it."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "A hospital replaces paper charts with an electronic system. The nurses with the longest service object most strongly. They do not dispute the safety benefits. They say the new screen does not let them see the patient's whole story at a glance, which they learned to do over twenty years.",
+      "question": "What force best explains the strength of their objection?",
+      "options": [
+        {
+          "text": "Fear of technology: older workers dislike computers.",
+          "correct": false,
+          "feedback": "This is a stereotype, and it does not fit the facts. They accept the safety case and name a specific skill. The objection is about what the change does to their expertise, not about computers."
+        },
+        {
+          "text": "Identity and fear: the paper chart was where their expertise showed, so the change threatens their standing as the people who read it best and their confidence in doing the work well.",
+          "correct": true,
+          "feedback": "Their skill at reading the chart is part of how they see themselves and how colleagues see them. The new system makes them beginners and takes away a visible sign of their experience. Resistance this strong signals that something valued is being lost, so the useful response is to find out what it is."
+        },
+        {
+          "text": "Incentives: they are paid by the chart and fear a drop in income.",
+          "correct": false,
+          "feedback": "Nothing in the situation points to pay. The nurses speak about reading the patient's whole story, which is a skill and a source of pride. Looking for a money motive here would miss what is actually at stake."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "People resist change because they do not understand the benefits. Explain the benefits clearly and the resistance will fade.",
+      "back": "The carpenter who kept his beard for his coffin did not lack information about the decree. The beard stood for who he was before God and his community, and he was losing it. Resistance often comes from what is lost: skills, standing, or a visible sign of belonging. More information about benefits answers a question few people are asking. More useful questions are what the change takes from them and what they can keep."
+    },
+    {
+      "type": "before-after",
+      "context": "A company is retiring its regional sales titles and territories. Representatives with fifteen years in the role are anxious.",
+      "scenarioA": {
+        "label": "Name the loss and protect what matters",
+        "text": "Leaders meet the long-serving representatives before the announcement and ask what they would miss. They keep ownership of the key client relationships, offer two start dates to choose from, and ask a respected senior representative to move first and describe what changed. In the first meeting they say plainly what is ending."
+      },
+      "scenarioB": {
+        "label": "Announce the benefits and enforce the date",
+        "text": "Leaders present a deck of benefits, set one start date, add a penalty to the quarterly bonus for anyone still using the old territories, and begin enforcing in the first month."
+      },
+      "correctScenario": "A",
+      "explanation": "Option A follows the pattern that worked in Meiji Japan: a permitted choice, a visible example from someone with standing, and room for time. Option B follows Peter's pattern of a high price and a fixed order, which produces public compliance, private resistance and a high cost of enforcement. People accept change more readily when they can carry something of themselves into it."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order these steps of a change that touches identity, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Keep the parts of the old way that carry identity and change the rest"
+        },
+        {
+          "id": "b",
+          "text": "A respected colleague goes first and describes what it was like"
+        },
+        {
+          "id": "c",
+          "text": "Set the date when the old way retires"
+        },
+        {
+          "id": "d",
+          "text": "Ask the affected people what they would miss"
+        }
+      ],
+      "correctOrder": ["d", "a", "b", "c"]
+    }
+  ],
+  "principle": {
+    "text": "People resist the loss of who they were more than they resist the change.",
+    "subtext": "Name what is ending, keep what carries identity, and let someone people respect go first."
+  },
+  "reflection": "Think of a change at work that you resisted. What did the old way say about you that the new way did not? Who could have gone first to make it feel safe?"
+}

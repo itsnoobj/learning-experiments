@@ -1,0 +1,95 @@
+{
+  "chapterId": "111",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "Your manager has decided to launch on Friday. You have seen test results that suggest a fault that could lose customer data. The manager has not asked for your opinion and is short-tempered under pressure.",
+      "options": [
+        {
+          "text": "Say nothing. The manager has seen the schedule and has surely thought of it.",
+          "correct": false,
+          "feedback": "Power makes people worse at seeing what others see. The manager may not have the test results at all. Silence leaves the decision to be made with less information, and it leaves you to resent the result."
+        },
+        {
+          "text": "Ask for ten minutes today, before the launch is confirmed. Show the test result, state the risk, propose one alternative, and say that if the decision stands you will help launch and put your concern in an email.",
+          "correct": true,
+          "feedback": "This follows Marshall's pattern. It goes to the person who decides, before the decision is final, with facts and a reason tied to the manager's goals. It also states in advance what you will do if the answer is no."
+        },
+        {
+          "text": "Post the test results to the whole team and copy the director, so the manager is forced to react.",
+          "correct": false,
+          "feedback": "Going around the manager and embarrassing them in public is exactly what the unwritten rules warn against, and it usually hardens the position you want to change. It also costs you the trust that you will need next time."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "After Truman decided to recognise Israel, Marshall told Lovett that he could not support the decision but would not oppose it. He stayed in office until January 1949.",
+      "question": "Which best describes what Marshall did?",
+      "options": [
+        {
+          "text": "He opposed the decision in public to protect his reputation.",
+          "correct": false,
+          "feedback": "He did not. His objection was put on the State Department record, and he did not campaign against the President's decision."
+        },
+        {
+          "text": "He resigned in protest the same week.",
+          "correct": false,
+          "feedback": "He did not resign over it. Clifford's account suggests resignation was a possibility, but Marshall stayed on."
+        },
+        {
+          "text": "He separated disagreement from sabotage: he kept his objection on record and did not work against the decision.",
+          "correct": true,
+          "feedback": "Marshall argued his case before the decision, then accepted that the decision was the President's. Saying \"I disagree and I will not oppose it\" keeps your honesty and your working relationship."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "When someone has more power than you, the safest course is to wait until you are asked.",
+      "back": "Silence is not as safe as it feels. In Galinsky's experiments, people with a sense of power were less likely to take others' knowledge into account, so a boss may really not see what you see. Detert and Edmondson found that many employees stay silent because of untested rules, such as never contradicting the boss. Marshall chose the time (before the decision), the person (the one who would decide) and the content (reasons, on the record)."
+    },
+    {
+      "type": "before-after",
+      "context": "Two analysts disagree with a director's choice of supplier.",
+      "scenarioA": {
+        "label": "Go around",
+        "text": "The first analyst complains to peers, then sends a critical note to the director's boss. The director hears about it from someone else."
+      },
+      "scenarioB": {
+        "label": "Say it directly, then commit",
+        "text": "The second analyst asks the director for ten minutes before the contract is signed, brings two facts the director did not have, and states a recommendation. When the director decides otherwise, she says she will support the supplier and will report any problem the data shows."
+      },
+      "correctScenario": "B",
+      "explanation": "The second analyst spoke early, to the person who decides, with facts. After the decision she kept her honesty and did not sabotage it. The first analyst's route damages trust, and the director learns of the objection in the worst way."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the steps for disagreeing with someone more powerful, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "After the decision, support it, accept it without opposing it, or leave"
+        },
+        {
+          "id": "b",
+          "text": "Say your objection once, early, to the person who decides"
+        },
+        {
+          "id": "c",
+          "text": "Write your objection in one sentence, with the one change you want"
+        },
+        {
+          "id": "d",
+          "text": "Decide your limit: what you will do if the answer is no"
+        }
+      ],
+      "correctOrder": ["c", "d", "b", "a"]
+    }
+  ],
+  "principle": {
+    "text": "With someone more powerful, say your objection once, plainly and early, to the person who decides.",
+    "subtext": "Then decide whether you will support, accept without opposing, or leave."
+  },
+  "reflection": "Is there a decision above you that you disagree with? Have you said so to the person who made it? Write the objection in two sentences, and decide what you will do if the answer is no."
+}

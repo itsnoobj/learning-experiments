@@ -8,7 +8,10 @@ vi.mock('../[id]/region/[regionId]/RegionClient', () => ({ RegionClient: () => n
 
 // Every real region page: ItemList = exactly the region's available missions, in order.
 describe('region page JSON-LD (real content)', () => {
-  const regions = worlds.flatMap((w) => w.regions.map((r) => ({ world: w, region: r })));
+  // A region with no available missions yet renders no ItemList, so there is nothing to assert.
+  const regions = worlds
+    .flatMap((w) => w.regions.map((r) => ({ world: w, region: r })))
+    .filter(({ region }) => region.missions.some((m) => availableChapterIds.has(m)));
 
   it.each(regions.map(({ world, region }) => [`${world.id}/${region.id}`, world, region] as const))(
     'region %s lists its available missions with absolute urls',

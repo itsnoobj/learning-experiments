@@ -1,0 +1,95 @@
+{
+  "chapterId": "99",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "At 4:50 pm on a Friday, your monitoring shows that a bug in your release is double-charging customers. Every ten minutes means about 200 more wrong charges, and each one can be refunded later. The cause is not yet clear, and your manager is on a flight. Rolling back the release takes three minutes and is fully reversible.",
+      "options": [
+        {
+          "text": "Roll back now, tell your manager by message, and investigate the cause afterward. Waiting is expensive and the rollback can be undone.",
+          "correct": true,
+          "feedback": "The cost of delay is high and continuing, and the action is reversible. That combination calls for speed. You do not need to understand the cause to stop the damage, and you can investigate with a calm mind after the bleeding stops. Dodge acted in seconds because waiting would have cost everything."
+        },
+        {
+          "text": "Spend the next hour finding the root cause so you fix the right thing, then deploy the fix with a full review.",
+          "correct": false,
+          "feedback": "Careful analysis is the right speed for decisions that are permanent and cheap to delay. Here each ten minutes adds harm and a safe, reversible option exists. Treating the situation as a puzzle to solve first confuses thoroughness with good judgement."
+        },
+        {
+          "text": "Wait until your manager lands so the decision has proper approval, and keep watching the numbers in the meantime.",
+          "correct": false,
+          "feedback": "Seeking approval feels safe, but it keeps the cost running to protect yourself. A three-minute reversible rollback is within the kind of call you are there to make. If you must delay for a real reason, delay for it with a date, not by default."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "A candidate has given you an offer that expires on Friday. The job would require relocating and cannot easily be reversed. You have had no real chance to visit the team, and the recruiter says other candidates are waiting.",
+      "question": "What is the most useful first question to ask?",
+      "options": [
+        {
+          "text": "How can I decide quickly and trust my gut, since the deadline is only a few days away?",
+          "correct": false,
+          "feedback": "Fast intuition is trustworthy where we have a lot of experience with the situation. A relocation with unvisited teammates is unfamiliar territory, and the stakes are high and permanent. A short deadline makes intuition feel better than it is."
+        },
+        {
+          "text": "Is the Friday deadline real, and could I get a few more days or a visit to the team before deciding?",
+          "correct": true,
+          "feedback": "The decision is permanent, so the first move is to test the deadline. Many deadlines are negotiating tactics and move when asked. If you get no extra time, you still decide, but with the facts that fit the stakes. Slow is right when waiting is cheap and the cost of error is high."
+        },
+        {
+          "text": "How can I collect enough information to remove all of the uncertainty before I answer?",
+          "correct": false,
+          "feedback": "Certainty will not arrive, and chasing it can turn into avoidance. A better target is enough information for the stakes, within a set date. Slow decisions still need a decision date and a short list of facts to find."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "Good decision-makers are either naturally decisive or naturally careful, and the skill is knowing which one you are.",
+      "back": "Speed should be set by the situation, not by personality. Ask what delay costs, what a wrong choice costs, and whether it can be undone. When delay is expensive and the action is reversible, decide fast. When the choice is permanent and waiting is cheap, decide slowly and set a date. People who always rush and people who always study each get half their decisions wrong, because each habit fits only some conditions. Wag Dodge scouted carefully for ninety minutes and then acted in seconds."
+    },
+    {
+      "type": "before-after",
+      "context": "Two managers each face the same two decisions in one week: a server outage costing money by the hour, and a choice of long-term vendor with a three-year contract.",
+      "scenarioA": {
+        "label": "One speed for everything",
+        "text": "The first manager treats every decision as urgent. She approves the vendor after one call because the sales rep says the price expires on Thursday, and she restarts the server without finding out why it failed."
+      },
+      "scenarioB": {
+        "label": "Speed set by cost and reversibility",
+        "text": "The second manager restarts the server within minutes because the action is reversible and delay is costly. She asks the vendor for a two-week extension, visits one of its customers, and signs only after the facts fit the three-year stakes."
+      },
+      "correctScenario": "B",
+      "explanation": "The second manager matched speed to what delay costs and what a wrong choice would cost. The first used one speed for both and got the vendor decision wrong, which is a permanent mistake made under invented urgency."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the steps of deciding how fast to decide, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Pick the speed that matches: fast if delay is costly and reversible, slow with a date if permanent"
+        },
+        {
+          "id": "b",
+          "text": "Test whether the deadline is real and who set it"
+        },
+        {
+          "id": "c",
+          "text": "Review later what you knew and whether your speed fit the stakes"
+        },
+        {
+          "id": "d",
+          "text": "Write down what waiting costs, what a wrong choice costs, and whether it can be undone"
+        }
+      ],
+      "correctOrder": ["d", "b", "a", "c"]
+    }
+  ],
+  "principle": {
+    "text": "The right speed for a decision is set by what delay costs and by what we already know, not by temperament.",
+    "subtext": "Decide fast when delay is costly and the move is reversible. Decide slowly when the choice is permanent and waiting is cheap, but set a date."
+  },
+  "reflection": "Which decision are you rushing and which are you over-studying right now? What does waiting actually cost in each case, and who set the deadline?"
+}

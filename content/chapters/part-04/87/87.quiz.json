@@ -1,0 +1,95 @@
+{
+  "chapterId": "87",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "Your team has been asked to 'improve onboarding' for a product, but nobody knows why new users drop off. In three meetings, two colleagues have pushed for an eight-week discovery study before anything is built, and a third wants to start on a guided tour right away. Your director says she cannot be more specific.",
+      "options": [
+        {
+          "text": "Commission the eight-week discovery study, so that the plan rests on solid data before anyone builds anything.",
+          "correct": false,
+          "feedback": "This is the freezing response described by the need for closure: wait for enough information that the ambiguity disappears. Eight weeks is a long time to wait when two or three cheap observations could already tell you something. A study may still be right later, but it should be chosen with what the first tests reveal."
+        },
+        {
+          "text": "List what you know, what you do not know, and what you can find out this week. Choose two cheap tests, such as watching five new users sign up and reviewing drop-off by step. Say what each result would mean, and name an owner and a date for the first one.",
+          "correct": true,
+          "feedback": "This turns a cloud into a crossing. The three lists divide the unknown into parts, the cheap tests are ravens that return signals within days, and fixing in advance what each result means keeps the team from reading whatever comes back as support for its first idea. One owner and one date create motion without committing to a whole plan."
+        },
+        {
+          "text": "Start building the guided tour now. The situation needs action, and the team can correct course later.",
+          "correct": false,
+          "feedback": "This is the seizing response: grabbing the first answer that arrives to end the discomfort of not knowing. Action matters, but a guided tour is a large commitment based on a guess about why users leave. A cheap test would give you the same sense of motion and tell you whether the tour is the right thing to build."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "At the shore, every monkey says how far he can jump and none reaches Lanka. Angada can make the crossing but doubts he can return. Hanuman, the one who can do it, sits silent. Jambavan does not give an order or a pep talk. He tells Hanuman about his birth and his past feats.",
+      "question": "What kept the one capable person silent, and why did Jambavan's approach work?",
+      "options": [
+        {
+          "text": "Hanuman lacked ambition, and Jambavan's praise flattered him into taking a risk he would otherwise have avoided.",
+          "correct": false,
+          "feedback": "Flattery would not have helped, because it gives no reason to believe the task is possible. Nothing in the account says Hanuman lacked ambition. He had gone quiet in the face of a task with no precedent, and what he needed was something specific to hold on to."
+        },
+        {
+          "text": "Uncertainty about a task with no precedent kept him silent. Jambavan recalled evidence of what he had already done, which turned 'I cannot know' into 'I have done something like this.'",
+          "correct": true,
+          "feedback": "When a task looks unprecedented, people often overlook the record that suggests they can do it. Bandura found that mastery experience, the memory of having done something similar, is the strongest source of belief in one's own ability. Jambavan supplied the evidence, not the order, and left the choice to Hanuman."
+        },
+        {
+          "text": "Hanuman was waiting for rank. He would not volunteer until a senior figure formally assigned the task to him.",
+          "correct": false,
+          "feedback": "Status may matter in other stories, but here no one tells Hanuman that he has been assigned. Jambavan says what he is capable of, and Hanuman decides. The account shows a capable person who had stopped seeing his own capacity, not one waiting for permission."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "Before you can act under ambiguity, you need enough information to be sure of the right plan.",
+      "back": "Ambiguity rarely disappears before action, and waiting for it to can be the most costly choice. The search party never learned what was in Lanka before the leap. Flóki did not know where Iceland lay until the third raven flew on. In each story the information arrived by moving: a small, committed step, or a cheap test, revealed more than waiting would have. Leading through ambiguity means dividing the unknown into parts, choosing one crossing, and learning as you go."
+    },
+    {
+      "type": "before-after",
+      "context": "A manager's team of eight has been asked to define a strategy for an unfamiliar market with very little data.",
+      "scenarioA": {
+        "label": "From a cloud to a crossing",
+        "text": "The manager shares three lists: what is known, what is unknown, and what can be found out this week. She asks each person what they could do and how sure they are, names one owner and one date for a first test, and sets a weekly update that includes what is still unknown."
+      },
+      "scenarioB": {
+        "label": "Waiting for clarity",
+        "text": "The manager asks for a full market study and tells the team to hold off on other work until it is finished. She promises a plan once the study is complete, twelve weeks away. In the meantime, every question is met with 'we need more clarity first.'"
+      },
+      "correctScenario": "A",
+      "explanation": "A breaks the unknown into parts, learns the team's real capacity, and starts moving with a small step that can be undone. The weekly update keeps unknowns visible so people stop inventing worse ones. B treats clarity as a precondition for action, though in this situation clarity can only come from action. It leaves the team busy and stuck for twelve weeks."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order these steps from first to last when a group is stuck in ambiguity:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Name one next crossing with one owner and one date"
+        },
+        {
+          "id": "b",
+          "text": "Ask each person what they could do and how sure they are"
+        },
+        {
+          "id": "c",
+          "text": "Run two or three cheap tests and report back each week, including what is still unknown"
+        },
+        {
+          "id": "d",
+          "text": "Sort the unknowns into what we know, what we do not know, and what we can find out this week"
+        }
+      ],
+      "correctOrder": ["d", "b", "a", "c"]
+    }
+  ],
+  "principle": {
+    "text": "When the path is unknown, the leader's job is not to produce a map. It is to turn the unknown into one committed step.",
+    "subtext": "Remind people what they have already done, name the one crossing that matters, and let the rest be discovered on the way."
+  },
+  "reflection": "Think of a project where the team kept saying it needed more clarity. What was the smallest step, and the cheapest test, that could have started to reduce the unknown? Who might be sitting silent on your team who has done something like it before?"
+}

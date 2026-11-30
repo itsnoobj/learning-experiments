@@ -1,0 +1,95 @@
+{
+  "chapterId": "85",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "You manage six people. Priya joined four months ago and is already your strongest analyst. Last week she found an error in a model you built, and the director thanked her by name in the review. Today she sends you a draft recommendation that disagrees with your own view. You feel a pull to ask for 'a few more changes' before it goes up.",
+      "options": [
+        {
+          "text": "Ask for another round of revisions to tighten the wording and bring it closer to your view. You are accountable for what goes upward, so it should read like your team's position.",
+          "correct": false,
+          "feedback": "Accountability is real, but check what the revisions would do. If they move the draft toward your view and not toward better evidence, you are reducing her performance to protect your standing, which is one of the three exits Tesser's model describes. A useful test: would you ask for the same changes from a weaker analyst who sent the same draft?"
+        },
+        {
+          "text": "Forward it without reading closely, so nobody can say you got in her way, and keep a little distance from her work in future.",
+          "correct": false,
+          "feedback": "This feels generous, but it withdraws the things a manager adds: context, priorities, and challenge. Keeping distance from a stronger report is another exit from the discomfort, since it reduces closeness. She loses the one reader who knows the organization, and the draft goes up unchallenged."
+        },
+        {
+          "text": "Read it as you would any strong draft. Ask what evidence would change her view and where yours differs. If her argument holds, send it up under her name with your support.",
+          "correct": true,
+          "feedback": "Here the manager stays involved and measures the work and not the rank. Asking what would change her mind tests the argument without rewriting it. Sending it up under her name, with support, turns her strength into the team's output, which is the job. Verrocchio let Leonardo's angel stand in his picture for the same reason."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "A senior engineer was promoted to lead a team because she was the best programmer in the company. Six months later her strongest report notices that his pull requests come back with many small rewrites, while the same kind of work from others is approved with a comment or two.",
+      "question": "What is the most likely force behind the extra rewrites?",
+      "options": [
+        {
+          "text": "Ego and status: her identity as the best at the craft is threatened, and rewriting his work protects it without her having to decide to.",
+          "correct": true,
+          "feedback": "The rewrites fall hardest on the person closest to her in skill, in the area that earned her the promotion. That pattern matches self-evaluation maintenance: when a close other outperforms us at something central to our self-image, we may reduce their performance, often unconsciously. Each rewrite looks like quality control from the inside."
+        },
+        {
+          "text": "Trust: she doubts the report's honesty, so she checks his work more closely than anyone else's.",
+          "correct": false,
+          "feedback": "Doubt about honesty would show up as checking facts and process, and it would apply to people with a record of problems. Here the extra scrutiny lands on the strongest performer. Close checking of the best person's work is a signal about the checker's position, not about the report's reliability."
+        },
+        {
+          "text": "Incentives: the team is measured on code quality, so more edits mean better scores for everyone.",
+          "correct": false,
+          "feedback": "If quality metrics drove the behavior, edits would be spread across the people whose work needed them most. Concentrating them on the strongest report and on small matters of style points to a personal reason, not a system one."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "A good manager should be able to do every part of the team's work better than anyone on it.",
+      "back": "Few managers can meet this standard, and it is the wrong one. A manager's value is the output of the team: clear priorities, the right people on the right work, access to decision makers, and feedback that makes work better. A team can contain people who are better than the manager at the craft itself, and that is a sign of good hiring and not of weak management. Verrocchio's workshop produced Leonardo and other well-known painters. In the traditional account, he stopped painting after seeing Leonardo's angel; what is documented is that he left it in his picture and kept running the workshop."
+    },
+    {
+      "type": "before-after",
+      "context": "Two managers are in a one-to-one with a report who has just solved a problem neither of them could. The report is clearly the stronger specialist.",
+      "scenarioA": {
+        "label": "Room for the stronger hand",
+        "text": "The manager says exactly what was impressive about the solution, asks how it was done, and then asks the report to walk the team through it. They agree that the report will take the hardest piece of next quarter's project, and the manager takes on clearing two approval delays that have been slowing the work."
+      },
+      "scenarioB": {
+        "label": "Guarding the standing",
+        "text": "The manager says it is a good result, then spends most of the conversation on small gaps in the write-up. They suggest that the solution be presented to leadership 'together', ask for the report's draft to be sent first, and keep the hardest piece of next quarter's project for themselves."
+      },
+      "correctScenario": "A",
+      "explanation": "Scenario A uses the manager's own strengths (priorities, access, removing blockers) to support the report's strength and makes the result visible to the team. Scenario B shows the three exits from the threat: more distance in the form of control over the draft, less credit in the form of a joint presentation, and a downplaying of what the report is good at. In B the team gets a less capable manager and loses its strongest performer's best work."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order these steps from first to last when you notice a report is better than you at something central to your role:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Check whether your edits or delays improve the work or only make it resemble yours"
+        },
+        {
+          "id": "b",
+          "text": "Ask them to show the team how they approach the work"
+        },
+        {
+          "id": "c",
+          "text": "Write down, specifically, what they do better than you"
+        },
+        {
+          "id": "d",
+          "text": "Give them the hardest part of the next project with an agreed standard"
+        }
+      ],
+      "correctOrder": ["c", "a", "d", "b"]
+    }
+  ],
+  "principle": {
+    "text": "Your job is not to be the best person on the team. It is to make the team's best work possible, even when that work is better than yours.",
+    "subtext": "Measure the work and not the rank, then arrange things so the stronger hand does the part where it is stronger."
+  },
+  "reflection": "Think of someone you work with who is better than you at something you care about. What did you feel when their work was praised, and did you do anything, even small, that reduced their credit or their room to work? What would you change this week?"
+}

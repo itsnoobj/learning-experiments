@@ -1,0 +1,95 @@
+{
+  "chapterId": "98",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "Your company wants to cut cloud storage costs. A colleague proposes automatically deleting any file older than 90 days across all shared buckets. The savings are easy to calculate and she wants it live on Monday. You know the finance, audit and data science teams all keep some old files in those buckets, but nobody has listed which ones.",
+      "options": [
+        {
+          "text": "Ship it on Monday. The savings are certain and measurable, and anyone who needs an old file can ask for it to be restored.",
+          "correct": false,
+          "feedback": "This answers only the first-order question: does it cut cost? Deleted data may not be restorable, and the people who bear the cost are different from the people who see the savings. Like the toads, the change is hard to undo once it spreads."
+        },
+        {
+          "text": "Run it on one team's bucket for a month. Ask the finance, audit and data science teams what they keep there, set a restore window, and define one warning sign that would stop the rollout.",
+          "correct": true,
+          "feedback": "This version asks 'and then what?' before acting. It identifies who is touched, makes the first step reversible, and sets a tripwire. It keeps the savings as the goal while it tests the part nobody has evidence about."
+        },
+        {
+          "text": "Reject the proposal. Any automated deletion can destroy something important, so the safest choice is to leave storage costs where they are.",
+          "correct": false,
+          "feedback": "Refusing to act is also a choice with consequences: costs keep growing and the problem stays. Mencius warned about the person who never weeds as well as the person who pulls. The aim is to act in a way that can be corrected."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "In 1935 Walter Froggatt warned that the cane toad had no natural enemies, ate almost anything and bred all year. The federal government banned further releases. In 1936 the ban was overruled after the sugar industry, state officials and newspapers pushed for it.",
+      "question": "Why did the release go ahead even though a scientist had predicted the problem?",
+      "options": [
+        {
+          "text": "Nobody in 1936 could have foreseen that an introduced animal might become a pest, because there was no earlier experience with invasive species in Australia.",
+          "correct": false,
+          "feedback": "Froggatt did foresee it, and he compared the toad to the rabbit and prickly pear, which were already well-known Australian invaders. The information existed. The problem was how it was weighed."
+        },
+        {
+          "text": "Froggatt gave no reasons for his warning, so decision-makers had nothing to evaluate.",
+          "correct": false,
+          "feedback": "He gave specific reasons: the toad had no natural enemies, ate a wide range of food and bred year-round. His case was reasoned. It was a prediction, and a prediction of future harm is easy to outweigh."
+        },
+        {
+          "text": "The benefit was concrete, near and backed by powerful sponsors, while the harm was a prediction that would fall on future people who were not part of the decision.",
+          "correct": true,
+          "feedback": "Uncertainty about side effects is easy to dismiss when the first-order benefit is vivid and the people who gain are present. The cost was delayed, spread out and unproven, so it lost the argument even though it was the larger one."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "If a solution works on the problem it was built for, it was a good decision.",
+      "back": "Working on the target is only the first-order test. A solution can hit its target and still do net harm through effects on everything else it touches. Many fixes succeed on their own measure and fail on the larger system. A good decision also survives the questions 'and then what?' and 'what do we do if we are wrong?' The cane toad was a poor answer to the beetle problem and a very effective invader."
+    },
+    {
+      "type": "before-after",
+      "context": "A product team has to reduce the number of support tickets and is choosing between two ways of working.",
+      "scenarioA": {
+        "label": "Ask what comes next",
+        "text": "The team removes the 'contact us' button to cut tickets, but first it asks what customers will do instead. It tests the change with 5% of users, watches cancellations and social media complaints for a month, and keeps the old button ready to restore."
+      },
+      "scenarioB": {
+        "label": "Judge by the first result",
+        "text": "The team removes the 'contact us' button for everyone and measures tickets after a week. Tickets fall by 40%, the team reports success, and nobody checks whether customers have started cancelling or complaining publicly instead."
+      },
+      "correctScenario": "A",
+      "explanation": "Both teams hit the target, since tickets fell. Only Team A looked for the effects outside the target and kept the change reversible. Team B's success metric was the thing it changed, so it could not see the harm."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the steps of a second-order check from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Run a small, reversible trial with one measurable warning sign"
+        },
+        {
+          "id": "b",
+          "text": "State the first-order goal in one sentence"
+        },
+        {
+          "id": "c",
+          "text": "List who else is touched and who pays if it goes wrong"
+        },
+        {
+          "id": "d",
+          "text": "Ask 'and then what?' several times and write down the answers"
+        }
+      ],
+      "correctOrder": ["b", "d", "c", "a"]
+    }
+  ],
+  "principle": {
+    "text": "A decision is not finished when it solves the problem in front of us. It is finished when we have asked what the solution touches next.",
+    "subtext": "Prefer changes you can reverse, and decide in advance what sign would tell you to stop."
+  },
+  "reflection": "Think of a fix of yours that worked and then created a new problem somewhere else. What question, asked before you acted, would have shown you that second problem?"
+}

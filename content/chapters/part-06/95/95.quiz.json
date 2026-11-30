@@ -1,0 +1,95 @@
+{
+  "chapterId": "95",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "Your team's old reporting tool costs $40,000 a year and about 15% of one engineer's time. A replacement costs $25,000 and needs no upkeep, but migrating takes six weeks. Everyone has built habits around the old tool, and you feel a pang when you think about losing its custom reports. You are asked to decide this week.",
+      "options": [
+        {
+          "text": "Keep the old tool for another year. The migration could go wrong, and the old tool is a known quantity.",
+          "correct": false,
+          "feedback": "The risk of migration is real, but this answer counts only what might be lost by moving and ignores what is already being lost by staying. A known cost feels safer than an unknown one, even when it is larger. The decision may still end up as 'keep', but it should follow a comparison, not a reflex."
+        },
+        {
+          "text": "Run both tools for a quarter and decide at the end.",
+          "correct": false,
+          "feedback": "This keeps the fist closed and pays for it twice. The delay feels like prudence, but its main effect is to postpone the loss. Unless there is a specific question the quarter will answer, running both is a way of not choosing."
+        },
+        {
+          "text": "Ask what you would pick if you had neither tool today. Check which custom reports were used in the last 90 days, put a price on the migration, and set a switch date with a fallback plan.",
+          "correct": true,
+          "feedback": "The 'if I had neither' question removes the bonus we give to things we already hold. Checking real usage replaces the felt value of the old reports with a measured one, and the date and fallback make the loss smaller and bounded. If the old tool still wins after this, you can keep it with a clear reason."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "In the fable, the monkey's fist is closed around the rice and cannot pass through the hole. The monkey sees the hunter coming, screams, and pulls harder. It does not open its hand.",
+      "question": "What best explains why the monkey does not let go?",
+      "options": [
+        {
+          "text": "Once the rice is in its hand, the rice counts as something it owns. Opening the hand feels like a loss, and that loss feels bigger than the freedom at stake.",
+          "correct": true,
+          "feedback": "The same rice that was a prize a minute earlier is now a possession, and we weigh giving up a possession more heavily than failing to gain one. The hunter's trap depends on that shift. The monkey's problem is not a lack of intelligence but the way an owned thing changes its value."
+        },
+        {
+          "text": "It does not understand the trap. If it knew the hunter was coming, it would let go.",
+          "correct": false,
+          "feedback": "In the story the monkey sees the hunter and still holds on, so ignorance does not fit. The behavior of people under pressure looks the same: they often understand the risk perfectly and still cannot loosen their grip."
+        },
+        {
+          "text": "It is greedy and wants more rice than one handful.",
+          "correct": false,
+          "feedback": "The monkey is not reaching for more. It is refusing to give back what it already has. Calling this greed hides the real mechanism. A modest person who has owned something for a while feels the same pull to keep it, for the same reason."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "We keep things because they are worth more to us than the alternatives.",
+      "back": "Often the worth appears after the owning starts. In a 1990 experiment, students who were handed a coffee mug asked a median of $7.12 to sell it, while students without one offered a median of $2.87 for the identical mug. Owning it for a few minutes was enough to raise its value. Combined with loss aversion, where a loss weighs roughly twice as much as an equal gain, we end up defending positions, projects and possessions at prices we would never pay to acquire them. A useful test is to ask what you would pay to get this today if you did not have it."
+    },
+    {
+      "type": "before-after",
+      "context": "A manager must decide whether to end a pilot program that has run for eighteen months with weak results.",
+      "scenarioA": {
+        "label": "The closed fist",
+        "text": "She asks how the pilot can be rescued, lists everything the team would lose if it ended, and extends the review by a quarter to be sure. Each argument she finds for keeping it feels strong, and nobody mentions what the team could do with the freed time."
+      },
+      "scenarioB": {
+        "label": "The open hand",
+        "text": "She asks what she would choose if she were starting today with no pilot, writes down what the freed team would work on instead, and sets a date and a measure: if the pilot misses the target by then, it ends. She tells the team the rule in advance."
+      },
+      "correctScenario": "B",
+      "explanation": "Both managers care about the pilot. The second one removes the extra weight that ownership adds by imagining a blank slate, gives the alternative a concrete shape, and fixes the exit rule before the feelings of the day can bend it. The first keeps looking for reasons to wait, and each extension makes the pilot feel more like something she would lose."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order these steps for releasing something you are gripping, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Ask what you would pay to get it if you did not already have it"
+        },
+        {
+          "id": "b",
+          "text": "Name in one line what you are gripping"
+        },
+        {
+          "id": "c",
+          "text": "Set a date and a rule for letting it go"
+        },
+        {
+          "id": "d",
+          "text": "Write the first step you would take after it is gone"
+        }
+      ],
+      "correctOrder": ["b", "a", "d", "c"]
+    }
+  ],
+  "principle": {
+    "text": "What we hold feels worth more than it is, and what we might lose weighs more than what we might gain.",
+    "subtext": "Ask what you would pay for it today if you did not have it, and open the hand on a date you set in advance."
+  },
+  "reflection": "What are you holding right now that you would not pick up if you had to start over today? What is the smallest piece of it you could release this week?"
+}

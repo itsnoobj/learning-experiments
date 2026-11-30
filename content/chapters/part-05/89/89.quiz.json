@@ -1,0 +1,95 @@
+{
+  "chapterId": "89",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "You lead product. The data team defines an active user as someone who logged in during the last 30 days. The sales team defines it as an account with any paid seat in use. Both teams hit their targets this quarter, yet the board deck shows two numbers that do not match, and each team says its own number is correct.",
+      "options": [
+        {
+          "text": "Bring one person from each team to trace a single customer through both definitions, then name one owner for the shared definition and for future changes to it.",
+          "correct": true,
+          "feedback": "The mismatch sits at the boundary between two teams, and nobody owns that boundary. Tracing one real case shows each side what the other means, and a named owner means the next mismatch has someone responsible for finding it. This addresses the gap itself and not only this one number."
+        },
+        {
+          "text": "Send a company-wide email stating that all teams must use the data team's definition from now on.",
+          "correct": false,
+          "feedback": "One definition may be the right result, but an order does not find the other places where the teams use words differently, and it gives sales a reason to treat the new number as someone else's. Without an owner for the interface, the same kind of mismatch will return under another name."
+        },
+        {
+          "text": "Hold a meeting about collaboration and ask both teams to communicate more.",
+          "correct": false,
+          "feedback": "Both teams already say they want to work together. The cause is that each is rewarded for its own number and no one is responsible for the space between them. Asking for more communication changes nothing in those incentives."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "A bank has a mortgage team paid on closed loans per month and a risk team judged on defaults avoided. They sit on different floors, and a rule change by one reaches the other as a memo that is rarely read. Each team leader says in interviews that the silo problem is a matter of culture.",
+      "question": "What best explains why the teams stay apart even though everyone says they should work together?",
+      "options": [
+        {
+          "text": "Personality: the people on these teams simply prefer to work alone.",
+          "correct": false,
+          "feedback": "Nothing suggests the people dislike working with others. The same people would probably cooperate if their rewards depended on it. Explaining a structural pattern by personality hides the fact that the structure produces the behavior."
+        },
+        {
+          "text": "Missing information: a better intranet would let the teams see each other's work and cooperate.",
+          "correct": false,
+          "feedback": "Information is only useful to someone who is rewarded for using it. A memo is already sent, and it is rarely read because reading it earns the reader nothing. Better tools would not change that."
+        },
+        {
+          "text": "Incentives: each team is rewarded for its own measure, so work that crosses the boundary earns credit for nobody, and time spent on the other team has no payoff for either.",
+          "correct": true,
+          "feedback": "Each team is behaving sensibly given what it is paid and judged on. The mortgage team gains from speed and the risk team gains from caution, so the two measures pull in opposite directions at the boundary. Calling it culture describes the result without naming the cause."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "The Mars Climate Orbiter was lost because one engineer made a careless unit error.",
+      "back": "The investigation board named the unit mismatch as the root cause, and it also listed eight contributing factors. They included inadequate checks of the interfaces between groups, an overloaded navigation team, informal communication and missing end-to-end verification of the navigation software. NASA's own statement said the failure was in the systems and checks that should have caught the error. A single mistake is normal in complex work. A silo is a structure in which nobody's job is to catch it."
+    },
+    {
+      "type": "before-after",
+      "context": "Two teams must hand off a weekly report that one team produces and the other uses.",
+      "scenarioA": {
+        "label": "Each team checks its own work",
+        "text": "The producing team confirms that the report matches its own specification and sends it. The receiving team reads it and uses what it needs. Both meet their deadlines, and questions are raised through a formal ticket when someone has time."
+      },
+      "scenarioB": {
+        "label": "Someone owns the seam",
+        "text": "A named person owns the handoff. Before the first live use, one producer and one receiver walk a real report through together, saying what each number means and which units it uses. Anyone can flag a mismatch in one sentence in a shared channel, and both teams share a measure of rework."
+      },
+      "correctScenario": "B",
+      "explanation": "In option A every check is correct from inside one team, which is how a unit mismatch passes unnoticed. Option B puts a person and a shared habit on the boundary. It also lowers the cost of raising a doubt, which matters because small concerns are the early sign of a boundary problem and are easy to drop when they must go through a form."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the chain of events from the Mars Climate Orbiter, from the earliest cause to the final result:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Navigation estimates of the closest approach drop in the days after the fourth course correction"
+        },
+        {
+          "id": "b",
+          "text": "Ground software supplies thruster data in pound-force seconds where the specification called for newton-seconds"
+        },
+        {
+          "id": "c",
+          "text": "The orbit-insertion burn begins and contact is lost earlier than expected"
+        },
+        {
+          "id": "d",
+          "text": "Thruster firings during the flight make the navigation model drift from the true path"
+        }
+      ],
+      "correctOrder": ["b", "d", "a", "c"]
+    }
+  ],
+  "principle": {
+    "text": "Everyone does their own part well, and the failure sits in the part that nobody owns.",
+    "subtext": "Silos persist because each team is rewarded for its own side of a boundary, and checking the boundary is no one's job."
+  },
+  "reflection": "Name one handoff where your work crosses into another team. What do you assume the other side means by your numbers or your words, and when did you last check?"
+}

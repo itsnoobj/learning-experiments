@@ -1,0 +1,81 @@
+{
+  "chapterId": "102",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "A product manager has presented the quarterly update to her team many times, and it has always gone well. Before this one, she rewrites the opening six times, then starts timing her pauses in rehearsal and listening to the sound of her own voice. The day before, she wonders whether to rewrite the opening again.",
+      "options": [
+        {
+          "text": "Rewrite it once more. The more she prepares, the safer she will be.",
+          "correct": false,
+          "feedback": "The sixth rewrite added nothing new, and a seventh will not either. When the same worry returns in the same words, more preparation is the loop itself. It feels like diligence because it lowers fear for a few minutes."
+        },
+        {
+          "text": "Stop rewriting. Practice it once in front of one colleague, and on the day keep her attention on the people in the room instead of her own voice.",
+          "correct": true,
+          "feedback": "This ends the loop with a limit, practices under conditions close to the real ones, and moves attention from her own performance to the audience. Studies of experienced performers suggest that attention on the steps of a practiced skill tends to hurt it."
+        },
+        {
+          "text": "Skip rehearsal completely, so that she has nothing left to overthink.",
+          "correct": false,
+          "feedback": "Thinking is useful before an act. The trouble is thinking that has stopped producing new facts. Dropping all preparation swaps one extreme for another, and it leaves her more exposed on the day."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "The more carefully you watch yourself perform a skill, the better you will perform it.",
+      "back": "For a skill you already have, the opposite is often true. In a 2002 study, experienced golfers putted worse when asked to attend to each step of the stroke than when a second task kept their attention elsewhere. Steve Blass could throw well to a catcher and could not with a batter standing in. Watching can help while we learn a skill. Once the skill is automatic, watching the steps tends to interrupt it."
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "In a Victorian verse, a centipede runs along happily until a toad asks her which leg moves after which. She ends up in a ditch, unable to run. Her legs, the road and the stakes have not changed.",
+      "question": "What best explains why she falls?",
+      "options": [
+        {
+          "text": "Her legs became weaker when the toad spoke to her.",
+          "correct": false,
+          "feedback": "Nothing about her legs changed. That is the point of the verse. The only new thing was a question."
+        },
+        {
+          "text": "The toad tricked her onto a worse route.",
+          "correct": false,
+          "feedback": "The route is not part of the poem. The toad does not change where she is going, only what she is paying attention to."
+        },
+        {
+          "text": "The question turned an automatic skill into a conscious task, and attention on the steps broke it.",
+          "correct": true,
+          "feedback": "A skill that runs on its own can be disrupted by attending to its parts. This is the monitoring effect that researchers describe in sports and in speaking, and it is often driven by the fear of getting it wrong."
+        }
+      ]
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the steps for breaking a loop of overthinking, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Write the worry on one page and stop when a 15-minute timer rings"
+        },
+        {
+          "id": "b",
+          "text": "After the event, review for ten minutes and note one thing to change"
+        },
+        {
+          "id": "c",
+          "text": "Test the thought: is this a skill I have, and is the same worry coming back?"
+        },
+        {
+          "id": "d",
+          "text": "Turn what is left into one decision and one next action"
+        }
+      ],
+      "correctOrder": ["c", "a", "d", "b"]
+    }
+  ],
+  "principle": {
+    "text": "Think before the act and after it. During a skill you already own, let it run.",
+    "subtext": "Overthinking is thinking that has stopped producing new facts."
+  },
+  "reflection": "Which skill of yours has started to feel like a machine you must operate step by step? What would you pay attention to if you looked at the outcome you want instead of your own steps?"
+}

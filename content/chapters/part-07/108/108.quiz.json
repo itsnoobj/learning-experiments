@@ -1,0 +1,95 @@
+{
+  "chapterId": "108",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "At 4 p.m. you learn that a software release corrupted some customers' data. You do not yet know how many customers are affected or why.",
+      "options": [
+        {
+          "text": "Tell affected customers today: what happened, what to do now, and when you will update them. Correct anything you get wrong, quickly.",
+          "correct": true,
+          "feedback": "This follows the Johnson & Johnson pattern: the fact first, what the listener can do, what is unknown, and a date for the next update. When the company's cyanide statement turned out wrong, it corrected it the next morning."
+        },
+        {
+          "text": "Wait until tomorrow, when the analysis is finished, so you can send a complete account.",
+          "correct": false,
+          "feedback": "Customers keep using the product in the meantime, and the damage grows. People who need to act cannot wait for a polished account. The wait mostly protects the sender from an imperfect message."
+        },
+        {
+          "text": "Send a note saying you are 'experiencing some challenges' and will share more when you can.",
+          "correct": false,
+          "feedback": "This hides the fact that someone needs in order to act. A frame that softens the point until nobody knows what to do is the opposite of the responsible frame."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "On the first day of the Tylenol crisis, Johnson & Johnson told the press there was no cyanide at its plant. Hours later it learned that cyanide was used in a testing lab next door, and the press office reported this the next morning.",
+      "question": "Why did publishing the correction help the company?",
+      "options": [
+        {
+          "text": "It shifted blame to the people in the testing lab.",
+          "correct": false,
+          "feedback": "It did not. The company was explaining a fact it had got wrong, not assigning fault. Shifting blame is the opposite of the openness that Fortune credited."
+        },
+        {
+          "text": "It made the problem look smaller.",
+          "correct": false,
+          "feedback": "It did the reverse, and briefly embarrassed the company. That cost was accepted deliberately."
+        },
+        {
+          "text": "Credibility was the one thing the company could not afford to lose, and a quick, open correction protected it.",
+          "correct": true,
+          "feedback": "Trust is what a listener needs in order to believe the next thing you say. Fortune concluded that Johnson & Johnson's openness made up for the damage of the reversal."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "How I word bad news doesn't matter, as long as the facts are the same.",
+      "back": "In Tversky and Kahneman's 1981 experiment, the same two programmes were described in lives saved and in lives lost. 72 percent chose the sure option in the first frame, and 78 percent chose the gamble in the second. Identical facts, opposite choices. Choose the frame by what helps the listener act, not by what spares you."
+    },
+    {
+      "type": "before-after",
+      "context": "A manager must tell a team that their project has been cancelled.",
+      "scenarioA": {
+        "label": "Fact first",
+        "text": "'The project is cancelled, effective today. Nobody is losing a job. Over the next week I'll meet each of you about your next role, and I'll update the whole team on Thursday.' Questions follow."
+      },
+      "scenarioB": {
+        "label": "Context first",
+        "text": "The manager spends five minutes on market conditions and strategy, then says that 'unfortunately some changes are needed'. The team is left to guess what is happening to them."
+      },
+      "correctScenario": "A",
+      "explanation": "The first version puts the fact and what it means for them in the opening sentences, then says when they will hear more. The second protects the speaker from the moment of saying it."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the parts of a bad-news message, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Say what you know, what you do not know, and when the next update comes"
+        },
+        {
+          "id": "b",
+          "text": "State the fact in the first sentence"
+        },
+        {
+          "id": "c",
+          "text": "Say what it means for the listener and what they can do"
+        },
+        {
+          "id": "d",
+          "text": "Mention what it does to your own plan or reputation"
+        }
+      ],
+      "correctOrder": ["b", "c", "a", "d"]
+    }
+  ],
+  "principle": {
+    "text": "Bad news cannot be made good, but it can be made usable. Say what happened, what it means for them and what they can do, before anything about ourselves.",
+    "subtext": "A good test: would someone who read only the first two sentences know what to do?"
+  },
+  "reflection": "What news are you holding back while you look for better words? Who is making decisions without it right now?"
+}
