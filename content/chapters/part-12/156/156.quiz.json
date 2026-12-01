@@ -1,0 +1,95 @@
+{
+  "chapterId": "156",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "Marcus gets a message in a group chat saying that a well-known company secretly poisoned a town's water, with a screenshot of a \"leaked memo.\" Three friends have already shared it. He is angry about it and is about to forward it.",
+      "options": [
+        {
+          "text": "Trace the memo to its first appearance, read it in full, test its details against its date and author, and call it unknown until then.",
+          "correct": true,
+          "feedback": "This is Valla's method. He went to the document itself, tested its language against its supposed time and author, and held back until the evidence fit. Calling a claim unknown is an honest label."
+        },
+        {
+          "text": "Forward it with a note saying he is just asking questions, since three friends he trusts have already shared it and a screenshot is hard to fake.",
+          "correct": false,
+          "feedback": "Three shares may be one source heard three times. Fazio and colleagues found that repeated statements feel more true even to people who know better. A screenshot is easy to fake, and forwarding with a question mark still spreads the claim."
+        },
+        {
+          "text": "Dismiss it right away because the company would never do such a thing, and tell the group chat that the screenshot is certainly fake.",
+          "correct": false,
+          "feedback": "Rejecting a claim without checking is the mirror image of accepting it. Marcus has no more evidence for \"certainly fake\" than the senders have for \"certainly real.\""
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "In 1938, newspapers across America reported mass panic after a radio drama of The War of the Worlds. A ratings survey that night found about 2 percent of 5,000 households tuned in, and newspapers were losing advertising to radio.",
+      "question": "Why did the panic story grow in the newspapers?",
+      "options": [
+        {
+          "text": "Listeners flooded the streets and the papers simply reported what their reporters saw, because they had no interest in the story either way.",
+          "correct": false,
+          "feedback": "A New York Daily News radio editor recalled empty streets that night, and no death has been conclusively linked to the broadcast. The papers did have an interest, since a story about reckless radio helped them argue for their own trustworthiness."
+        },
+        {
+          "text": "Papers had a motive to portray radio as reckless, and a story repeated by many outlets looked better established than it really was.",
+          "correct": true,
+          "feedback": "Trust and uncertainty meet here. Few people heard the broadcast, but the repeated headlines made the panic seem certain, and later textbooks repeated it. Pooley and Socolow argue that the newspapers' motive helped the myth grow."
+        },
+        {
+          "text": "Orson Welles planned the panic as a publicity stunt, and the papers were only following the story he had arranged for them to tell.",
+          "correct": false,
+          "feedback": "The sources used here do not show that Welles planned a panic. A group with a motive, here the newspaper industry, and ordinary repetition can produce a myth without a single planner."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "Five people told me the same thing, so it must be true.",
+      "back": "Fazio and colleagues (2015) found that repeated statements were rated as more true than new ones, even by people who knew better. Repetition feels like evidence. Ask where each retelling came from. If they all trace to one original, you have one source heard five times. Write the number of independent sources next to the claim."
+    },
+    {
+      "type": "before-after",
+      "context": "Two readers meet a dramatic claim that an old document proves a church's right to rule Rome.",
+      "scenarioA": {
+        "label": "Trusts the age",
+        "text": "The first repeats it because the document is old, churchmen have cited it for centuries and its solemn tone sounds authentic. He treats its age and authority as proof."
+      },
+      "scenarioB": {
+        "label": "Tests the language",
+        "text": "The second reads the clause where Constantine acts with \"all our satraps\" and asks whether Romans used that word. She holds her view until the language, the history and the coins fit."
+      },
+      "correctScenario": "B",
+      "explanation": "The second reader does what Valla did. She tests the document against what is known of its supposed time and author, and she lets the result decide. The first reader mistakes age and repetition for evidence."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Put the steps of Valla's argument about the word \"satraps\" in order, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "He finds no Roman source that uses the word that way"
+        },
+        {
+          "id": "b",
+          "text": "He concludes the text came from a later writer who did not know Roman usage"
+        },
+        {
+          "id": "c",
+          "text": "He notices that the Donation has Constantine act with his \"satraps\" in a Roman council"
+        },
+        {
+          "id": "d",
+          "text": "He asks whether a Roman emperor's court would have used that word"
+        }
+      ],
+      "correctOrder": ["c", "d", "a", "b"]
+    }
+  ],
+  "principle": {
+    "text": "A claim leaves marks of where it came from.",
+    "subtext": "Trace it, check it against a record the teller does not control, and count a repeated claim once per source."
+  },
+  "reflection": "What is one claim you repeated recently, and what is the earliest version of it that you could find?"
+}
