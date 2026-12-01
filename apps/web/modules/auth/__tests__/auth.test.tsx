@@ -5,7 +5,6 @@ type AuthCallback = (event: string, session: { user: { id: string } } | null) =>
 
 // Fake Supabase auth: tests push a session through `emit`, like a real auth event.
 let authCallback: AuthCallback | null = null;
-const signInWithOAuth = vi.fn().mockResolvedValue({ error: null });
 const signOutFn = vi.fn().mockResolvedValue({ error: null });
 const unsubscribe = vi.fn();
 let hasClient = true;
@@ -15,7 +14,6 @@ vi.mock('@/lib/supabase', () => ({
     hasClient
       ? {
           auth: {
-            signInWithOAuth,
             signOut: signOutFn,
             onAuthStateChange: (cb: AuthCallback) => {
               authCallback = cb;
@@ -25,6 +23,18 @@ vi.mock('@/lib/supabase', () => ({
         }
       : null,
 }));
+
+// Google's script is not loaded in tests: the button just records that it was rendered.
+const renderGoogleButton = vi.fn();
+vi.mock('@/lib/googleIdentity', async (importActual) => ({
+  ...(await importActual<typeof import('@/lib/googleIdentity')>()),
+  googleClientId: () => 'test-client',
+  initGoogleSignIn: async () => true,
+  renderGoogleButton: (...args: unknown[]) => renderGoogleButton(...args),
+}));
+
+let pathname: string | null = '/worlds/0/region/A/mission/1/result';
+vi.mock('next/navigation', () => ({ usePathname: () => pathname }));
 
 // Same pass-through as store/__tests__/progressStore.test.ts: no persisted storage needed.
 vi.mock('zustand/middleware', () => ({ persist: (fn: unknown) => fn }));
@@ -60,10 +70,12 @@ function stubLocalStorage() {
 }
 
 beforeEach(() => {
+  vi.unstubAllGlobals();
   stubLocalStorage();
   vi.clearAllMocks();
   authCallback = null;
   hasClient = true;
+  pathname = '/worlds/0/region/A/mission/1/result';
   useProgressStore.setState({ completedChapters: [], score: 0, currentChapter: undefined });
   syncProgress.mockImplementation(async (_id: string, local: string[]) => local);
 });
@@ -75,11 +87,19 @@ describe('AuthButton', () => {
     expect(container).toBeEmptyDOMElement();
   });
 
-  it('shows Sign in when signed out and starts Google OAuth on click', () => {
+  it('shows Sign in when signed out; Google loads only after it is pressed', async () => {
     render(<AuthButton />);
     emit(null);
+    expect(renderGoogleButton).not.toHaveBeenCalled();
     fireEvent.click(screen.getByRole('button', { name: 'Sign in' }));
-    expect(signInWithOAuth).toHaveBeenCalledWith(expect.objectContaining({ provider: 'google' }));
+    await waitFor(() => expect(renderGoogleButton).toHaveBeenCalledTimes(1));
+  });
+
+  it('is hidden signed out inside an in-app browser', () => {
+    vi.stubGlobal('navigator', { userAgent: 'Mozilla/5.0 Instagram 300.0' });
+    render(<AuthButton />);
+    emit(null);
+    expect(screen.queryByRole('button', { name: 'Sign in' })).not.toBeInTheDocument();
   });
 
   it('shows Sign out when signed in and signs out on click', () => {
@@ -135,11 +155,36 @@ describe('SignInPrompt', () => {
     expect(screen.queryByText(text)).not.toBeInTheDocument();
   });
 
-  it('"Sign in" starts Google OAuth', async () => {
+  it("renders Google's button", async () => {
     render(<SignInPrompt />);
     emit(null);
-    fireEvent.click(await screen.findByRole('button', { name: 'Sign in' }));
-    expect(signInWithOAuth).toHaveBeenCalledWith(expect.objectContaining({ provider: 'google' }));
+    await screen.findByText(text);
+    await waitFor(() => expect(renderGoogleButton).toHaveBeenCalledTimes(1));
+  });
+
+  it.each(['/', '/worlds/0/region/A/mission/1', '/worlds/0/region/A/mission/1/quiz', null])(
+    'is hidden while a story is still being read (%s)',
+    (path) => {
+      pathname = path;
+      render(<SignInPrompt />);
+      emit(null);
+      expect(screen.queryByText(text)).not.toBeInTheDocument();
+    },
+  );
+
+  it('shows on the legacy /result page too', async () => {
+    pathname = '/result';
+    render(<SignInPrompt />);
+    emit(null);
+    expect(await screen.findByText(text)).toBeInTheDocument();
+  });
+
+  it('in an in-app browser offers Copy link instead of the Google button', async () => {
+    vi.stubGlobal('navigator', { userAgent: 'Mozilla/5.0 Instagram 300.0' });
+    render(<SignInPrompt />);
+    emit(null);
+    expect(await screen.findByRole('button', { name: 'Copy link' })).toBeInTheDocument();
+    expect(renderGoogleButton).not.toHaveBeenCalled();
   });
 });
 

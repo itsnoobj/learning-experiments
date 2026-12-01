@@ -74,12 +74,13 @@ export function SiteMenu() {
       >
         ⋯
       </button>
-      {/* Any link or button click inside (navigate, sign in/out) closes the menu. */}
+      {/* Any link or button click inside (navigate, sign out) closes the menu, except buttons
+          marked data-keep-open (the Sign in toggle opens a panel that must stay visible). */}
       <div
         id="site-menu-items"
         className="site-menu-items"
         onClick={(e) => {
-          if ((e.target as HTMLElement).closest('a, button')) setOpen(false);
+          if ((e.target as HTMLElement).closest('a, button:not([data-keep-open])')) setOpen(false);
         }}
       >
         <Link

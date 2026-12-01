@@ -3,7 +3,14 @@ import { render, screen, fireEvent } from '@testing-library/react';
 
 // AuthButton renders nothing without Supabase; stub it so the item is present.
 vi.mock('@/modules/auth', () => ({
-  AuthButton: () => <button type="button">Sign in</button>,
+  AuthButton: () => (
+    <>
+      <button type="button">Sign in</button>
+      <button type="button" data-keep-open>
+        Sign in panel
+      </button>
+    </>
+  ),
 }));
 
 import { SiteMenu } from '../SiteMenu';
@@ -53,5 +60,13 @@ describe('SiteMenu', () => {
     fireEvent.click(toggle);
     fireEvent.click(screen.getByRole('button', { name: 'Sign in' }));
     expect(toggle).toHaveAttribute('aria-expanded', 'false');
+  });
+
+  it('stays open when a data-keep-open button is clicked (Sign in panel)', () => {
+    render(<SiteMenu />);
+    const toggle = screen.getByLabelText('Menu');
+    fireEvent.click(toggle);
+    fireEvent.click(screen.getByRole('button', { name: 'Sign in panel' }));
+    expect(toggle).toHaveAttribute('aria-expanded', 'true');
   });
 });

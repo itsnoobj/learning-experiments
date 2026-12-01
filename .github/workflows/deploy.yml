@@ -35,6 +35,8 @@ jobs:
           # Public by design (RLS protects the data). Set under repo Settings > Variables.
           NEXT_PUBLIC_SUPABASE_URL: ${{ vars.NEXT_PUBLIC_SUPABASE_URL }}
           NEXT_PUBLIC_SUPABASE_ANON_KEY: ${{ vars.NEXT_PUBLIC_SUPABASE_ANON_KEY }}
+          # Google OAuth web client id (public). Without it the sign-in button is hidden.
+          NEXT_PUBLIC_GOOGLE_CLIENT_ID: ${{ vars.NEXT_PUBLIC_GOOGLE_CLIENT_ID }}
       - run: npm run check-jsonld
       - uses: actions/upload-pages-artifact@v3
         with:
