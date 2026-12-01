@@ -24,23 +24,23 @@
     },
     {
       "type": "spot-the-force",
-      "situation": "At Plymouth, Medina Sidonia's officers urged him to attack the English fleet while the tide held it in harbour. He refused because Philip had forbidden him to engage. Philip, for his part, tried to read every dispatch and settle matters himself from Madrid.",
-      "question": "Which force best explains why Philip kept so many decisions in his own hands?",
+      "situation": "At Plymouth, Medina Sidonia's officers urged him to attack the English fleet while the tide held it in harbour. He refused because Philip had forbidden him to engage. Philip, for his part, trusted few people to decide for him and tried to read every dispatch from Madrid.",
+      "question": "Which force is at work in how Philip arranged command of the Armada?",
       "options": [
         {
-          "text": "Fear and thin trust: a ruler who dreads being surprised tries to remove every surprise by deciding in advance, even about things he cannot see.",
+          "text": "Thin trust: Philip trusted few people to decide for him, so the officer who could see the facts had no right to act on them.",
           "correct": true,
-          "feedback": "Control works as reassurance. Deciding everything feels like protection from bad news, and checking everything feels like proof that nothing is slipping. The cost is that the person closest to events cannot adapt, so the surprise Philip feared arrived anyway, in the form of orders that no longer fit."
+          "feedback": "The story says Philip trusted few people to decide for him and built a plan in which the person who could see the facts had no right to act on them. Medina Sidonia followed his orders exactly, and by then the orders no longer fit the sea he was sailing on."
         },
         {
           "text": "Scarcity: there were so few capable officers that Philip had no choice but to decide for them.",
           "correct": false,
-          "feedback": "Santa Cruz's death left a real gap, and the Duke was inexperienced, so scarcity played a part in that appointment. But Philip ran an entire empire this way, with many able officials. A shortage of people explains one appointment, not a style of command."
+          "feedback": "Santa Cruz's death left a real gap, and the Duke had never led a fleet, so scarcity played a part in that appointment. But Philip governed from 1556 to 1598 by reading dispatches and writing his answers in the margins, and the Duke was a capable soldier and administrator. A shortage of people explains one appointment, not a style of command."
         },
         {
           "text": "Status: he wanted to be known as the king who personally ran everything.",
           "correct": false,
-          "feedback": "Some rulers do work for the display. Historians describe Philip as dedicated and hard-working rather than showy, and his control cost him time he could have used elsewhere. Control as reassurance fits the pattern better than control as performance."
+          "feedback": "Some rulers do work for the display, but the story gives no sign that Philip did. It shows a man at a desk, reading dispatches and writing answers in the margins, and orders that went stale on the way to the fleet. Thin trust fits what the story shows better than a wish to be seen."
         }
       ]
     },

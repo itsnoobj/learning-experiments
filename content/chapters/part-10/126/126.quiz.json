@@ -1,0 +1,95 @@
+{
+  "chapterId": "126",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "Maya has wanted to leave her job and open a bakery for two years. She has saved four months of expenses and has worked weekends at a friend's bakery for a year. A landlord has offered her a lease. Her father says to wait until she is certain, and a friend says to quit tomorrow because there is never a perfect time.",
+      "options": [
+        {
+          "text": "Quit tomorrow, take the lease and use her savings to cover the first months. The friend is right that waiting is a way of never starting.",
+          "correct": false,
+          "feedback": "Preparation is not a reason to wait forever, and quitting on the spot skips the checks that make a leap survivable. Amundsen spent years on his skills and equipment, and he still told his crew at a port where each man could decline. A deadline with no worst-case plan is a gamble."
+        },
+        {
+          "text": "Name the worst realistic outcome and the one gap to close (more savings), set her trigger, run a small trial, tell her family first.",
+          "correct": true,
+          "feedback": "She treats the leap as a risk to shrink, as Amundsen did with dogs, skis and depots, and she names her own trigger the way he named the Cook and Peary claims. She also tells the people who matter before she commits."
+        },
+        {
+          "text": "Wait another year or two until the fear fades, as her father says, because fear means she is not ready.",
+          "correct": false,
+          "feedback": "Fear does not respond to preparation the way the real risk does. Amundsen's dogs and clothing made the journey safer, but the pole was still dangerous. Waiting for the feeling to go can run out the clock without changing the odds."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "After Cook and Peary claimed the North Pole in 1909, Amundsen's Arctic drift lost its main attraction. He kept the ship, the crew and the equipment that he had already prepared and pointed them at the South Pole.",
+      "question": "What does this suggest about timing a big risk?",
+      "options": [
+        {
+          "text": "He acted on a hunch and ignored the evidence in front of him, trusting his instinct about the South Pole.",
+          "correct": false,
+          "feedback": "He did the opposite. The news about the North Pole was new evidence, and he changed the plan because of it. His hunch, if any, was about the South Pole, which he had already thought about before 1909."
+        },
+        {
+          "text": "He took the risk only because he had nothing left to lose after the North Pole news.",
+          "correct": false,
+          "feedback": "He had a lot to lose: he had mortgaged his house, and he risked his backers' trust and Nansen's ship. The leap was large, and its downside was real."
+        },
+        {
+          "text": "He moved when new information changed the odds, using preparation that already existed.",
+          "correct": true,
+          "feedback": "Years of skills, dogs and equipment made the new plan possible within months. The right time came from a trigger plus readiness, and neither would have been enough alone."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "I should wait until I feel ready.",
+      "back": "Feeling ready is not the same as being ready. Fear does not shrink when preparation improves, so waiting for the feeling to pass can last for years. Gilovich and Medvec found in 1995 that people tend to regret inactions more over the long run, although their evidence comes from what people report. Set a trigger you can observe, such as six months of savings or a signed client, and a date to check it."
+    },
+    {
+      "type": "before-after",
+      "context": "Two people each think about moving abroad for work.",
+      "scenarioA": {
+        "label": "Prepared leap",
+        "text": "The first spends six months learning the language, runs a one-month trial in the city, tells her family and her employer in advance, and sets a date and a savings figure that will tell her whether to go."
+      },
+      "scenarioB": {
+        "label": "Unprepared leap",
+        "text": "The second quits after a bad week, tells nobody, books a ticket and has no plan for the first month or for what he will do if it fails."
+      },
+      "correctScenario": "A",
+      "explanation": "The first person shrinks the risk and keeps the people she depends on informed, as Amundsen did with his years of training and his question to the crew at Madeira. The second takes the same leap with no gap closed and no worst case written down."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the steps for timing a big risk, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Name the trigger and put a date in your calendar to check it"
+        },
+        {
+          "id": "b",
+          "text": "Write the worst realistic outcome and what you would do in the week after it"
+        },
+        {
+          "id": "c",
+          "text": "Run a small test version before you decide"
+        },
+        {
+          "id": "d",
+          "text": "List the gaps in skills, equipment and people and close the cheapest one"
+        }
+      ],
+      "correctOrder": ["b", "d", "a", "c"]
+    }
+  ],
+  "principle": {
+    "text": "A big risk is well timed when preparation has made the downside survivable and new information has changed the odds.",
+    "subtext": "Waiting for certainty does not remove the risk."
+  },
+  "reflection": "What would have to be true for your leap to be survivable if it went wrong, and which of those things can you build this month?"
+}
