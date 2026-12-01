@@ -1,7 +1,10 @@
 import { defineConfig } from '@playwright/test';
 
+const isCI = !!process.env.CI;
+
 /**
- * E2E config for the running dev server on http://localhost:3000.
+ * E2E config for a running server (default http://localhost:3000; override with
+ * E2E_BASE_URL). In CI it targets the static export served from `out/`.
  *
  * The bundled Playwright Chromium could not be downloaded in this environment,
  * so we drive the locally-installed Google Chrome via `channel: 'chrome'`.
@@ -12,15 +15,17 @@ export default defineConfig({
   timeout: 60_000,
   expect: { timeout: 15_000 },
   fullyParallel: false,
-  workers: 1,
-  reporter: 'list',
+  retries: isCI ? 1 : 0,
+  workers: isCI ? 2 : 1,
+  reporter: isCI ? [['github'], ['list'], ['html', { open: 'never' }]] : 'list',
   use: {
-    baseURL: 'http://localhost:3000',
+    baseURL: process.env.E2E_BASE_URL ?? 'http://localhost:3000',
+    trace: isCI ? 'retain-on-failure' : 'off',
     headless: true,
     channel: 'chrome',
     actionTimeout: 15_000,
     navigationTimeout: 30_000,
   },
-  // Server already running on :3000.
+  // Server already running (see E2E_BASE_URL).
   webServer: undefined,
 });

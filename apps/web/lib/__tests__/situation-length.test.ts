@@ -1,6 +1,9 @@
 import { describe, it, expect } from 'vitest';
 // Plain node module shared with scripts/check-missions.mjs.
-import { countSentences } from '../../../../scripts/lib/situation-length.mjs';
+import {
+  countSentences,
+  MAX_SITUATION_SENTENCES,
+} from '../../../../scripts/lib/situation-length.mjs';
 
 describe('countSentences', () => {
   it('counts plain sentences', () => {
@@ -22,5 +25,14 @@ describe('countSentences', () => {
     expect(countSentences('He said "stop." Then he left.')).toBe(2);
     expect(countSentences('"Why?" she asked. "Because."')).toBe(2);
     expect(countSentences('"Why?" she asked quietly.')).toBe(1);
+  });
+
+  it('warns only above the threshold (boundary)', () => {
+    const make = (n: number) => Array.from({ length: n }, (_, i) => `Sentence ${i + 1}.`).join(' ');
+    expect(MAX_SITUATION_SENTENCES).toBe(12);
+    expect(countSentences(make(MAX_SITUATION_SENTENCES)) > MAX_SITUATION_SENTENCES).toBe(false);
+    expect(countSentences(make(MAX_SITUATION_SENTENCES + 1)) > MAX_SITUATION_SENTENCES).toBe(true);
+    // The old 4-sentence limit no longer warns.
+    expect(countSentences(make(5)) > MAX_SITUATION_SENTENCES).toBe(false);
   });
 });

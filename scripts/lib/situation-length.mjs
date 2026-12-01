@@ -1,5 +1,5 @@
 /**
- * Sentence counting for the "situation" section rule (2-4 sentences).
+ * Sentence counting for the "situation" section length warning.
  * Pure, no file system access. Used by scripts/check-missions.mjs.
  *
  * Heuristic, not a parser: a sentence ends at . ! or ? (plus any closing
@@ -43,4 +43,8 @@ export function countSentences(text) {
   return count;
 }
 
-export const MAX_SITUATION_SENTENCES = 4;
+// Authoring target for new chapters is 2-4 sentences. The warning fires only
+// above this value so it flags outliers, not the whole catalogue. 12 sits just
+// above the p90 of the 141 chapters present when it was set (p50 6, p75 8,
+// p90 11, max 19) and flags 12 of them (8.5%).
+export const MAX_SITUATION_SENTENCES = 12;
