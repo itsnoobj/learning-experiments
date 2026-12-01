@@ -141,6 +141,11 @@ test.describe('1. Navigation & Locking', () => {
 });
 
 test.describe('2. Chapter Page', () => {
+  test('short link /1 opens mission 61 (reel link)', async ({ page }) => {
+    await page.goto('/1');
+    await page.waitForURL(/\/mission\/61$/);
+  });
+
   test('first chapter renders title, illustration, audio, sections and links', async ({ page }) => {
     await page.goto(`/chapter/${MISSION}`);
 

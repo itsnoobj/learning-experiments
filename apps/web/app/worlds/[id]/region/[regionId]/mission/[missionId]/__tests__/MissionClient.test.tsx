@@ -58,6 +58,11 @@ describe('MissionClient', () => {
     expect(screen.queryByRole('complementary', { name: 'Key takeaway' })).not.toBeInTheDocument();
   });
 
+  it('renders two Share buttons', () => {
+    render(<MissionClient {...baseProps} />);
+    expect(screen.getAllByRole('button', { name: /share/i })).toHaveLength(2);
+  });
+
   it('renders the quiz link', () => {
     render(<MissionClient {...baseProps} />);
     const quizLink = screen.getByRole('link', { name: /test your understanding/i });

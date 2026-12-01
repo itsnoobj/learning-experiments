@@ -4,3 +4,4 @@ export { StoryView } from './components/StoryView';
 export { StorySection } from './components/StorySection';
 export type { StorySectionProps, StorySectionType } from './components/StorySection';
 export { KeyTakeaway } from './components/KeyTakeaway';
+export { ShareStory } from './components/ShareStory';
