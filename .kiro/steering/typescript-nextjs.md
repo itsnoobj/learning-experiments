@@ -34,6 +34,7 @@ Run from the repo root:
 - `lib/content.ts` imports `server-only`. Call it only from server components. Vitest stubs it (`test/stubs/server-only.ts`).
 - Supabase is optional. `getSupabase()` returns `null` without env vars; treat that as signed out and keep the site playable. Never use the service_role key.
 - Quiz challenge types live in `packages/shared-types/src/quiz.ts`. Each type also needs an entry in `modules/quiz/registry.tsx` (`tsc` fails without one).
+- Fonts are self-hosted in `app/fonts/` and loaded with `next/font/local` (see its README). Do not use `next/font/google`: it fetches at build time. `next/font/local` names the family after the JS variable, so CSS uses `var(--font-ibm-plex-sans)`, not `'IBM Plex Sans'`.
 - Public env vars: `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY` (see `.env.example`).
 
 ## Testing gotchas

@@ -22,7 +22,7 @@ Map of the repo for AI agents. Detail lives in module READMEs and steering files
 - `content/` JSON content (`chapters/part-*/<id>/`, `hierarchy.json`, `available.json`, `missionTitles.json`, `schema/`).
 - `packages/shared-types/` TypeScript types shared with the app (`src/index.ts`).
 - `scripts/` `sync-assets.sh`, `check-missions.mjs`, and one-off migration scripts.
-- `apps/web/public/content/` per-mission `<id>.png` and `<id>.mp3`. `apps/web/public/og/` social images.
+- `apps/web/app/fonts/` self-hosted woff2 fonts with licenses (no Google Fonts fetch at build). `apps/web/public/content/` per-mission `<id>.png` and `<id>.mp3`. `apps/web/public/og/` social images.
 
 ## Routes
 
