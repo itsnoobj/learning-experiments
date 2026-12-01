@@ -117,7 +117,7 @@ for (const id of idsToCheck) {
         }
         const situationSentences = countSentences(chapter.sections.situation?.content);
         if (situationSentences > MAX_SITUATION_SENTENCES) {
-          warnings.push(`Situation has ${situationSentences} sentences (rule: 2-${MAX_SITUATION_SENTENCES})`);
+          warnings.push(`Situation has ${situationSentences} sentences (target 2-4, warning above ${MAX_SITUATION_SENTENCES})`);
         }
         const present = ALL_SECTIONS.filter(s => chapter.sections[s]?.content);
         checks.sections = `${present.length}/${ALL_SECTIONS.length} (${present.join(', ')})`;

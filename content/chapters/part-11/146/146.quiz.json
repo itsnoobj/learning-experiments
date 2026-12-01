@@ -1,0 +1,95 @@
+{
+  "chapterId": "146",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "Dani moved to a new city six months ago. Evenings are the hardest part. A friend from university has not heard from her in a year, and Dani keeps thinking, \"She is busy and would not want to hear from me.\" She asks what to do tonight.",
+      "options": [
+        {
+          "text": "Treat the thought as a prediction to test. Send a short message with a photo and a question that takes a minute to answer, and give the evening a routine.",
+          "correct": true,
+          "feedback": "She tests the forecast, as Epley and Schroeder's commuters did when they talked and found it more pleasant than they had expected. The routine echoes Selkirk's huts, reading and goat count in Rogers's account. A small message asks little of either friend."
+        },
+        {
+          "text": "Wait until a year of silence feels less awkward and build a new circle at work first, since an old friend has probably moved on and a late message might look needy.",
+          "correct": false,
+          "feedback": "This takes the gloomy forecast as fact. Masi and colleagues found that programmes aimed at unhelpful ways of reading social situations did best, and waiting leaves the reading untested. Building a new circle is worthwhile, and it does not need to replace the old friend."
+        },
+        {
+          "text": "Keep every evening busy with shows and scrolling so the quiet never arrives. If the feeling goes, the problem was only the empty room.",
+          "correct": false,
+          "feedback": "Noise can fill a room and leave the gap in contact where it was. Rogers describes Selkirk filling his days with huts, reading and goats, and Ryokan answered a stranger's gift with a game. Being alone and feeling lonely are different things."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "Selkirk spent his first eight months on the island in melancholy and fear. Then he built huts, read, sang psalms, counted the goats he killed and tamed cats. When Rogers found him he was vigorous, though he seemed to speak his words by halves.",
+      "question": "What does this suggest about solitude?",
+      "options": [
+        {
+          "text": "Solitude is harmless in itself, so his first eight months were a weakness of character that he later overcame by willpower.",
+          "correct": false,
+          "feedback": "Rogers reports the melancholy and terror without blaming Selkirk's character, and his account does not mention willpower. It describes what Selkirk did with his days."
+        },
+        {
+          "text": "The cats and kids filled the place of people, so a lonely person needs only animals to be content, and no other contact.",
+          "correct": false,
+          "feedback": "The animals helped, and Rogers says the cats also kept the rats off him. His speech after four years shows that isolation left marks, and he went back to sea with company. One account of one man does not show that animals can replace people."
+        },
+        {
+          "text": "Fear eased as he gave his days structure and tasks, though four years of isolation still left their mark on his speech.",
+          "correct": true,
+          "feedback": "Rogers reports melancholy for the first eight months, then a life of huts, reading, goats and tamed cats, and he notes the half-spoken words. His account does not prove that structure was the cause, and it is one case told mostly from Rogers's own report."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "Feeling lonely means I am alone too much.",
+      "back": "Being alone is a fact about a room, and loneliness is a feeling about the gap between the contact we want and the contact we have. Ryokan lived alone by choice and answered a stranger's handball with a game. Holt-Lunstad and colleagues (2015) found that isolation, loneliness and living alone were each linked to higher mortality, in observational studies. Note when the feeling arrives, and send one small message."
+    },
+    {
+      "type": "before-after",
+      "context": "Two people spend a quiet Sunday evening alone, and both feel a pang of loneliness.",
+      "scenarioA": {
+        "label": "Scroll and wait",
+        "text": "The first tells herself that nobody would want to hear from her. She opens her phone, scrolls for two hours, goes to bed late and messages no one."
+      },
+      "scenarioB": {
+        "label": "Test the thought",
+        "text": "The second writes \"they would be busy\" as a prediction, sends a friend a photo from her walk with a one-line question, and carries on with her usual evening routine."
+      },
+      "correctScenario": "B",
+      "explanation": "The second person treats the thought as a forecast and acts on it with a small, easy message, which fits the finding that commuters underestimated how willing others were to talk. Her routine does what Selkirk's did. The first person has the same pang and the same untested thought."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order what Rogers reports about Selkirk's four years, from first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Eight months of melancholy and fear of being left alone"
+        },
+        {
+          "id": "b",
+          "text": "Huts, reading, psalms and a count of goats give the days a shape"
+        },
+        {
+          "id": "c",
+          "text": "Rats gnaw at him, so he feeds the cats and sings and dances with the kids"
+        },
+        {
+          "id": "d",
+          "text": "A boat finds a man in goatskins whose speech comes by halves"
+        }
+      ],
+      "correctOrder": ["a", "b", "c", "d"]
+    }
+  ],
+  "principle": {
+    "text": "Being alone is a fact about a room. Loneliness is a feeling about the gap between the contact we want and the contact we have.",
+    "subtext": "A routine and one small, specific act of contact are two ways to narrow it."
+  },
+  "reflection": "What thought stops you from reaching out, and what would you say about it if a friend told it to you?"
+}

@@ -1,0 +1,95 @@
+{
+  "chapterId": "159",
+  "challenges": [
+    {
+      "type": "scenario-choice",
+      "situation": "Dana is an engineer who used to read about physics for fun. Now every hour goes to deliverables, and she cannot name anything she is curious about. Her manager says that anything not tied to goals is a distraction. A friend says she should take a month off to rediscover her passion.",
+      "options": [
+        {
+          "text": "Pick something that surprised her this week, give it 30 minutes with no deliverable, and work out the answer herself before looking it up.",
+          "correct": true,
+          "feedback": "This follows Feynman's pattern: a surprise, a decision to play, and working out the answer himself. It fits into a normal week and needs no permission."
+        },
+        {
+          "text": "Wait for a quiet quarter and then take a month away, because short slots are too brief for real curiosity to come back to life and a proper break matters more.",
+          "correct": false,
+          "feedback": "Waiting for a free month keeps curiosity on hold. Feynman's plate episode started within a week of his decision to play, and it began with a calculation, not a holiday."
+        },
+        {
+          "text": "Choose a question that could become a conference talk, so that the time counts toward her goals and her manager approves of it, since protected time needs a reason.",
+          "correct": false,
+          "feedback": "Tying the question to a payoff brings back the pressure that quieted it. Feynman told Bethe the plate had no importance whatsoever, and the freedom from importance was the point."
+        }
+      ]
+    },
+    {
+      "type": "spot-the-force",
+      "situation": "Feynman believed he was burned out. He decided to play with physics without caring about importance. Soon after, he watched a plate wobble in the cafeteria and started to calculate. Hans Bethe asked what the importance of it was, and Feynman answered that there was none.",
+      "question": "What does this suggest about staying curious?",
+      "options": [
+        {
+          "text": "Curiosity returns only after a long rest, so he had to wait until his exhaustion had passed completely.",
+          "correct": false,
+          "feedback": "He still thought he was burned out when he began. The change came within a week of his decision to play."
+        },
+        {
+          "text": "Curiosity needs a practical payoff, which Bethe's question supplied by pushing him to justify the work to others.",
+          "correct": false,
+          "feedback": "Feynman refused to justify the work, and he says Bethe's reaction did not discourage him."
+        },
+        {
+          "text": "Curiosity can restart when we drop the demand for importance and follow a surprise for its own sake.",
+          "correct": true,
+          "feedback": "Feynman set aside the question of value, followed a small surprise, and by his own account found the work easy again. The Nobel link is his claim."
+        }
+      ]
+    },
+    {
+      "type": "card-flip",
+      "front": "Curiosity is a luxury for people with free time.",
+      "back": "Feynman's plate began with a moment of noticing and a decision to play. Gruber and colleagues (2014) found in one lab study that curiosity improved memory for the answers people wanted and for unrelated faces seen while they waited. Feynman had a secure post, so a smaller start may suit others: thirty minutes a week on a question with no deliverable."
+    },
+    {
+      "type": "before-after",
+      "context": "Two analysts each notice that the same ID repeats every 17 rows in the data they are cleaning.",
+      "scenarioA": {
+        "label": "Follow it",
+        "text": "The first writes the question down, gives it 30 minutes on Friday, works out the cause herself, and checks it against the documentation afterwards."
+      },
+      "scenarioB": {
+        "label": "Dismiss it",
+        "text": "The second asks whether it could ever matter for the project, decides that it could not, and goes back to the cleaning task without making a note of the pattern."
+      },
+      "correctScenario": "A",
+      "explanation": "The first analyst treats a small surprise as a question and spends a set amount of time on it, as Feynman did with the plate. The second discards it for lack of a use. Curiosity gets no chance when every question must show a use first."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Put these steps for following a question in the order that makes sense, first to last:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Check your answer against a book or an expert"
+        },
+        {
+          "id": "b",
+          "text": "Write the surprise down as a question"
+        },
+        {
+          "id": "c",
+          "text": "Work out your own answer first, with a sketch and a guess"
+        },
+        {
+          "id": "d",
+          "text": "Note the next question that the work raised"
+        }
+      ],
+      "correctOrder": ["b", "c", "a", "d"]
+    }
+  ],
+  "principle": {
+    "text": "Curiosity comes back when you let yourself follow a question for no reason except that it interests you.",
+    "subtext": "Give a small, regular slot to questions with no deadline and no audience."
+  },
+  "reflection": "What small thing surprised you in the last week, and what would you find out about it if nobody ever asked you to explain why?"
+}
