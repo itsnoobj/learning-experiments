@@ -6,85 +6,89 @@
       "situation": "You tell a teammate that their slide deck has two outdated charts. Right away they answer: 'Those came from the client's own template. Everyone uses them. I do not see the problem.' Their voice is rising, and yours is starting to rise to match.",
       "options": [
         {
-          "text": "Bring the evidence: open both charts, show the dates and the source file, and make the point impossible to deny.",
+          "text": "Press the point: open both charts, show the dates and the source file, and keep going until the teammate agrees the charts are wrong.",
           "correct": false,
-          "feedback": "The evidence is probably right, and it is not what is missing. The reaction is about how the remark feels, not about the dates. Pressing the point raises the threat, and a raised threat raises the quills. You may win the chart and lose the conversation."
+          "feedback": "The evidence is probably right, and it is not what is missing. In the fable, pressing closer against the quills only means more pricking. The reply came from the guard, and more proof makes the guard go up higher. You may win the chart and lose the conversation."
         },
         {
-          "text": "Back down: 'You are right, it is fine.' Avoid the fight.",
-          "correct": false,
-          "feedback": "This ends the friction and loses the information. It also teaches both of you that quills work, so the next problem will be harder to raise. The aim is not to avoid the point but to find a distance from which it can be heard."
-        },
-        {
-          "text": "Step back: 'I am not saying the work is bad. I will leave these two with you, and if you want a second pair of eyes tomorrow, I am glad to help.'",
+          "text": "Step back: 'I am not saying the work is bad. I will leave these two charts with you, and I am glad to help tomorrow.'",
           "correct": true,
-          "feedback": "This separates the person from the work, states the point once and gives distance. It lowers the threat without withdrawing the message. People often reach the true part on their own when they are not being pressed, which is why the second conversation tends to go better than the first."
+          "feedback": "This is the porcupines' move. It says the point once, separates the person from the work, and increases the distance without withdrawing the message. People often reach the true part on their own when they are not being pressed."
+        },
+        {
+          "text": "Back down: 'You are right, it is fine.' Then drop the subject and let someone else fix the charts later.",
+          "correct": false,
+          "feedback": "This ends the friction and loses the information. It also teaches both of you that quills work, so the next problem will be harder to raise. The porcupines did not stay apart in the cold. They looked for a distance from which warmth was still possible, and here the point can still be heard."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "A small remark about a chart brings a large reaction. The teammate does not weigh the point first. The answer arrives within a second, and it is about the template, the client and everyone else, not about the chart.",
-      "question": "Why does a small remark produce such a large reaction?",
+      "situation": "A colleague answers a remark about a chart within a second: 'Those came from the client's own template. Everyone uses them.' The reply is about the template, the client and everyone else. The chart itself has not been discussed yet.",
+      "question": "In the porcupine fable, which part matches this instant reply?",
       "options": [
         {
-          "text": "Incentives: they gain by never admitting a mistake, so they argue every point.",
-          "correct": false,
-          "feedback": "Some people do calculate this way. But defensiveness usually arrives faster than any calculation, within a second or two, and often against the person's own interest. A reflex fits that speed better than a strategy."
-        },
-        {
-          "text": "Scarcity: they have no time, so any extra task feels like an attack.",
-          "correct": false,
-          "feedback": "Pressure can make anyone short. But time stress would show up as impatience, not as a rush of reasons about why the point is unfair. The reaction here is about the self, not the schedule."
-        },
-        {
-          "text": "Fear and ego: the remark is heard as a verdict on their competence, so the mind defends the self before it weighs the chart.",
+          "text": "The pricking: the guard is already up, and the quick 'yes, but' is where it touches the speaker.",
           "correct": true,
-          "feedback": "When worth is tied to the work, 'the chart is outdated' arrives as 'you are an error.' The fear underneath is being exposed as incompetent, and the reply is a defense of the self, not of the chart. This also explains why a calmer second conversation often goes better: the threat has had time to pass."
+          "feedback": "Fear and ego raise the guard before the content is weighed. The quills are the guard, and the pricking is what the other person feels when they come too close. This is why the reply is so fast: no porcupine decides to prick."
+        },
+        {
+          "text": "The cold: the colleague feels alone with the criticism and argues to win some warmth back from us.",
+          "correct": false,
+          "feedback": "In the fable the cold is what drives the porcupines together, the pull toward company. The reply here pushes the other person away, so it matches the pricking and not the cold."
+        },
+        {
+          "text": "The distance: the colleague has found a comfortable gap and is calmly telling us where it is.",
+          "correct": false,
+          "feedback": "The distance is what the porcupines find after many tries, once the pricking is bearable. An instant, reason-heavy reply is an early prick, not a settled distance."
         }
       ]
     },
     {
       "type": "card-flip",
-      "front": "The best way to get a defensive person to listen is to present stronger evidence.",
-      "back": "Evidence answers the argument, but defensiveness is about the self. Pushing harder reads as a bigger threat, so the person defends harder. What helps is lowering the threat first: ask permission, name something true you value, describe the work and not the person, make one point, and give some distance. Information tends to land after the guard has dropped, often in the second conversation, not the first."
+      "front": "Schopenhauer told the porcupine fable to explain defensiveness. The quills show that a defensive person is attacking us.",
+      "back": "Two parts of this are wrong. Schopenhauer wrote about company in general, and about the distance people settle on, which he called politeness and good manners. Applying the fable to criticism is our reading of it. In that reading the quills are an automatic guard, like the quills of a porcupine, and not an attack. The quick 'yes, but' is the pricking, and the step back is what the porcupines did."
     },
     {
       "type": "before-after",
-      "context": "Two ways to open feedback with someone who tends to bristle.",
+      "context": "A colleague has just answered your remark about a chart with a quick 'yes, but'. Two ways to continue.",
       "scenarioA": {
-        "label": "Opening A",
-        "text": "'You made a mistake in the numbers. You need to be more careful.'"
+        "label": "Reply A",
+        "text": "'I have said the one thing I wanted to say. Look at the source file when it suits you, and we can talk on Thursday if it helps.'"
       },
       "scenarioB": {
-        "label": "Opening B",
-        "text": "'Can I share something I noticed on the report? The structure is the clearest we have had. Page four has two figures that do not match the source. Take a day with it, and we can talk on Thursday.'"
+        "label": "Reply B",
+        "text": "'Let me show you the source file and the dates, one more time, so that you can see for yourself that these two charts are out of date.'"
       },
-      "correctScenario": "B",
-      "explanation": "Opening B asks permission, names something true, describes the work and gives distance. Opening A judges the person, which is the form of feedback most likely to trigger the quills. Both name the same error, and only one is likely to be heard."
+      "correctScenario": "A",
+      "explanation": "Reply A changes the distance, as the porcupines did when they pulled back and tried again. Reply B presses on through the pricking: it argues with the quills, and a guard that is pressed tends to rise. Both name the same fact, and only one is likely to be heard."
     },
     {
       "type": "drag-match",
-      "instruction": "Order the steps for raising a hard point with someone who bristles:",
+      "instruction": "Put the events of the porcupine fable in order:",
       "items": [
         {
           "id": "a",
-          "text": "Say one point about the work, then stop"
+          "text": "They drift back together, and the pricking begins again"
         },
         {
           "id": "b",
-          "text": "Ask permission to share something you noticed"
+          "text": "The quills begin to prick, and they pull apart"
         },
         {
           "id": "c",
-          "text": "Offer time before you talk again"
+          "text": "They find a distance with some warmth and no pricking"
         },
         {
           "id": "d",
-          "text": "Name something true and specific that you value"
+          "text": "On a cold day, they press together and are warm"
+        },
+        {
+          "id": "e",
+          "text": "Alone, they are cold again"
         }
       ],
-      "correctOrder": ["b", "d", "a", "c"]
+      "correctOrder": ["d", "b", "e", "a", "c"]
     }
   ],
   "principle": {
