@@ -42,7 +42,7 @@ export function MissionClient({
 
   return (
     <main className="max-w-[620px] mx-auto px-4 pb-12">
-      <nav className="sticky top-0 z-10 flex items-center gap-3 py-3 border-b border-[var(--color-border)] bg-[var(--color-bg)]">
+      <nav className="sticky top-0 z-10 flex items-center gap-3 py-3 whitespace-nowrap pr-36 min-[900px]:pr-56 min-[1380px]:pr-0 border-b border-[var(--color-border)] bg-[var(--color-bg)]">
         <Link href="/" className="text-sm text-[var(--color-text)] no-underline">
           🏠
         </Link>
