@@ -30,7 +30,7 @@ jobs:
       - run: sudo apt-get update && sudo apt-get install -y librsvg2-bin jq
       - run: npm ci
       - run: bash scripts/sync-assets.sh
-      - run: cd apps/web && (npx next build || npx next build || npx next build)  # retry transient Google Fonts fetch failures
+      - run: cd apps/web && npx next build
         env:
           # Public by design (RLS protects the data). Set under repo Settings > Variables.
           NEXT_PUBLIC_SUPABASE_URL: ${{ vars.NEXT_PUBLIC_SUPABASE_URL }}
