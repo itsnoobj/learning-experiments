@@ -46,7 +46,7 @@ function QuizClientInner({
       style={{ animation: 'quiz-page-in 0.3s ease-out' }}
     >
       {/* Nav bar */}
-      <nav className="sticky top-0 z-10 flex items-center gap-3 py-3 border-b border-[var(--color-border)] bg-[var(--color-bg)]">
+      <nav className="sticky top-0 z-10 flex items-center gap-3 py-3 whitespace-nowrap pr-36 min-[900px]:pr-56 min-[1380px]:pr-0 border-b border-[var(--color-border)] bg-[var(--color-bg)]">
         <Link href="/" className="text-sm no-underline" style={{ color: 'var(--color-text)' }}>
           🏠
         </Link>

@@ -44,6 +44,7 @@ export function AuthButton() {
       <button
         type="button"
         aria-expanded={open}
+        data-keep-open
         onClick={() => setOpen((o) => !o)}
         style={PILL_STYLE}
       >
