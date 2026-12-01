@@ -31,7 +31,7 @@ jobs:
         working-directory: apps/web
       - run: npm run check-missions
       # Build and structured-data check here so failures show on the PR, not after merge.
-      - run: npx next build
+      - run: npx next build || npx next build || npx next build  # next/font fetches Google Fonts; retry transient failures
         working-directory: apps/web
       - run: npm run check-jsonld
 
@@ -48,7 +48,7 @@ jobs:
           node-version: 20
           cache: npm
       - run: npm ci
-      - run: npx next build
+      - run: npx next build || npx next build || npx next build  # next/font fetches Google Fonts; retry transient failures
         working-directory: apps/web
       - name: Serve static export
         run: |
