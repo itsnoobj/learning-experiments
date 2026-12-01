@@ -10,7 +10,7 @@ export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://humandynami
 
 /** Site name used in OG tags and JSON-LD publisher fields. */
 /** Public contact address (footer, privacy page, Google consent screen). One place to change it. */
-export const CONTACT_EMAIL = 'hello@noobj.me';
+export const CONTACT_EMAIL = 'humandynamics-guide@googlegroups.com';
 
 export const SITE_NAME = 'A Field Guide to Being Human';
 
