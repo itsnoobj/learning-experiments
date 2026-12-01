@@ -1,7 +1,20 @@
 'use client';
 
-import { useState } from 'react';
-import { signInWithGoogle, useAuth } from './useAuth';
+import { useEffect, useState } from 'react';
+import { usePathname } from 'next/navigation';
+import { isInAppBrowser } from '@/lib/googleIdentity';
+import { GoogleSignInButton } from './GoogleSignInButton';
+import { useAuth } from './useAuth';
+
+const PILL_STYLE = {
+  padding: '0.45rem 0.9rem',
+  borderRadius: '9999px',
+  border: 'none',
+  background: 'var(--color-accent, #DAA520)',
+  color: '#000',
+  fontWeight: 600,
+  cursor: 'pointer',
+} as const;
 
 const DISMISS_KEY = 'field-guide-signin-dismissed';
 
@@ -14,13 +27,30 @@ function wasDismissed(): boolean {
   }
 }
 
-/** First-visit prompt. Never shown again once dismissed or signed in. */
+/** Only the mission result screen: the prompt must not cover a story someone is still reading. */
+const RESULT_PATH = /\/result\/?$/;
+
+/** Shown after a finished story. Never shown again once dismissed or signed in. */
 export function SignInPrompt() {
   const { user, loading, configured } = useAuth();
   // Covers this page view; the localStorage flag covers future visits.
   const [dismissed, setDismissed] = useState(false);
+  const [inApp, setInApp] = useState(false);
+  const [copied, setCopied] = useState(false);
+  const pathname = usePathname();
+  useEffect(() => setInApp(isInAppBrowser(navigator.userAgent)), []);
 
+  if (!pathname || !RESULT_PATH.test(pathname)) return null;
   if (!configured || loading || user || dismissed || wasDismissed()) return null;
+
+  const copyLink = async () => {
+    try {
+      await navigator.clipboard.writeText(window.location.href);
+      setCopied(true);
+    } catch {
+      // Clipboard blocked: the message above still tells them what to do.
+    }
+  };
 
   const dismiss = () => {
     try {
@@ -53,22 +83,20 @@ export function SignInPrompt() {
       <p style={{ margin: 0, fontSize: '0.9rem' }}>
         Sign in with Google to save your progress across devices.
       </p>
+      {inApp && (
+        <p style={{ margin: '0.5rem 0 0', fontSize: '0.8rem', color: 'var(--color-text-dim)' }}>
+          Google sign-in does not work inside this app. Copy the link and open it in Chrome or
+          Safari.
+        </p>
+      )}
       <div style={{ display: 'flex', gap: '0.5rem', marginTop: '0.75rem', flexWrap: 'wrap' }}>
-        <button
-          type="button"
-          onClick={signInWithGoogle}
-          style={{
-            padding: '0.45rem 0.9rem',
-            borderRadius: '9999px',
-            border: 'none',
-            background: 'var(--color-accent, #DAA520)',
-            color: '#000',
-            fontWeight: 600,
-            cursor: 'pointer',
-          }}
-        >
-          Sign in
-        </button>
+        {inApp ? (
+          <button type="button" onClick={copyLink} style={PILL_STYLE}>
+            {copied ? 'Link copied' : 'Copy link'}
+          </button>
+        ) : (
+          <GoogleSignInButton size="large" text="signin_with" />
+        )}
         <button
           type="button"
           onClick={dismiss}

@@ -4,6 +4,7 @@ import { IBM_Plex_Sans } from 'next/font/google';
 import { ThemeProvider } from './theme-provider';
 import { ThemeToggle } from '@/shared/components/ThemeToggle';
 import { ShareStoryButton } from '@/shared/components/ShareStoryButton';
+import { SiteFooter } from '@/shared/components/SiteFooter';
 import { ServiceWorkerRegister } from './ServiceWorkerRegister';
 import { AuthProvider, AuthButton } from '@/modules/auth';
 import { WaitlistLink } from '@/modules/community';
@@ -110,6 +111,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <ThemeToggle />
           <ShareStoryButton />
           <AuthProvider>{children}</AuthProvider>
+          <SiteFooter />
         </ThemeProvider>
       </body>
     </html>

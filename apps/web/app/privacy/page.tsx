@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { CONTACT_EMAIL } from '@/lib/seo';
 
 export const metadata = {
   title: 'Privacy — Human Dynamics',
@@ -6,7 +7,7 @@ export const metadata = {
     'What Human Dynamics collects (Google email, completed stories, waitlist phone number), why, and how to delete it.',
 };
 
-const UPDATED = '28 November 2026';
+const UPDATED = '1 December 2026';
 
 const SECTIONS: { title: string; body: string[] }[] = [
   {
@@ -20,6 +21,7 @@ const SECTIONS: { title: string; body: string[] }[] = [
     body: [
       'We receive your email address and the basic profile Google sends (name and photo). We use your account only to link your completed stories to you, so your count matches on every device.',
       'We store: your account id, your email, and the ids of the stories you completed. Nothing else about how you read.',
+      "Signing in loads Google's sign-in script (accounts.google.com) on the page. It loads only when you press a sign-in button, not on every page.",
     ],
   },
   {
@@ -40,7 +42,7 @@ const SECTIONS: { title: string; body: string[] }[] = [
     title: 'Delete your data',
     body: [
       'Phone number: remove it yourself with the "Remove my number" form on the community waitlist page.',
-      'Account and progress: open an issue at github.com/itsnoobj/learning-experiments asking us to delete your account, and we will.',
+      `Account and progress: email ${CONTACT_EMAIL} from the address on your Google account and we will delete it.`,
       'We never sell your data.',
     ],
   },
