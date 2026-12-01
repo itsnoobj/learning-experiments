@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from 'next';
 import Link from 'next/link';
-import { IBM_Plex_Sans } from 'next/font/google';
+import localFont from 'next/font/local';
 import { ThemeProvider } from './theme-provider';
 import { ThemeToggle } from '@/shared/components/ThemeToggle';
 import { ShareStoryButton } from '@/shared/components/ShareStoryButton';
@@ -10,9 +10,11 @@ import { WaitlistLink } from '@/modules/community';
 import { SITE_URL, SITE_NAME, SITE_DESCRIPTION } from '@/lib/seo';
 import './globals.css';
 
-const ibmPlexSans = IBM_Plex_Sans({
-  subsets: ['latin'],
-  weight: ['400', '500', '600', '700'],
+// Self-hosted so `next build` never fetches Google Fonts. See app/fonts/README.md.
+const ibmPlexSans = localFont({
+  src: './fonts/ibm-plex-sans-latin-wght.woff2',
+  weight: '400 700',
+  style: 'normal',
   variable: '--font-ibm-plex-sans',
   display: 'swap',
 });
