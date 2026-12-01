@@ -1,8 +1,9 @@
 import Link from 'next/link';
 
-import { ChapterVisual, AudioPlayer, StoryView } from '@/modules/story';
+import { ChapterVisual, AudioPlayer, ShareStory, StoryView } from '@/modules/story';
 import type { LoadedChapter } from '@/lib/content';
 import { getKeyTakeaway } from '@/lib/articleSeo';
+import { SITE_URL } from '@/lib/seo';
 
 import { GameAwareLink } from './GameAwareLink';
 
@@ -40,6 +41,12 @@ export function MissionClient({
   const mapHref = `/worlds/${worldId}/region/${regionId}`;
   const gameHref = '/game?resume=1';
 
+  const shareProps = {
+    title: chapter.title,
+    takeaway: getKeyTakeaway(chapter.sections) ?? '',
+    url: `${SITE_URL}${base}`,
+  };
+
   return (
     <main className="max-w-[620px] mx-auto px-4 pb-12">
       <nav className="sticky top-0 z-10 flex items-center gap-3 py-3 border-b border-[var(--color-border)] bg-[var(--color-bg)]">
@@ -67,6 +74,10 @@ export function MissionClient({
         <AudioPlayer src={`/content/${chapter.audio}`} />
       </section>
 
+      <section className="mt-4">
+        <ShareStory {...shareProps} />
+      </section>
+
       <section className="mt-6">
         <StoryView
           title={chapter.title}
@@ -76,6 +87,9 @@ export function MissionClient({
       </section>
 
       <nav className="mt-8 flex flex-col gap-3" aria-label="What to do next">
+        <div>
+          <ShareStory {...shareProps} />
+        </div>
         <GameAwareLink
           href={quizHref}
           gameHref={`${quizHref}?from=game`}
