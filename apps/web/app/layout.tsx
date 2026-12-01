@@ -1,12 +1,11 @@
 import type { Metadata, Viewport } from 'next';
-import Link from 'next/link';
 import { IBM_Plex_Sans } from 'next/font/google';
 import { ThemeProvider } from './theme-provider';
 import { ThemeToggle } from '@/shared/components/ThemeToggle';
 import { ShareStoryButton } from '@/shared/components/ShareStoryButton';
+import { SiteMenu } from '@/shared/components/SiteMenu';
 import { ServiceWorkerRegister } from './ServiceWorkerRegister';
-import { AuthProvider, AuthButton } from '@/modules/auth';
-import { WaitlistLink } from '@/modules/community';
+import { AuthProvider } from '@/modules/auth';
 import { SITE_URL, SITE_NAME, SITE_DESCRIPTION } from '@/lib/seo';
 import './globals.css';
 
@@ -78,35 +77,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         />
         <ServiceWorkerRegister />
         <ThemeProvider>
-          <nav
-            style={{
-              position: 'fixed',
-              top: '1rem',
-              right: '6.5rem',
-              zIndex: 50,
-              display: 'flex',
-              gap: '0.3rem',
-            }}
-          >
-            <Link
-              href="/why"
-              style={{
-                fontSize: '0.75rem',
-                fontWeight: 600,
-                color: 'var(--color-text-dim)',
-                textDecoration: 'none',
-                padding: '0.4rem 0.55rem',
-                border: '1px solid var(--color-border)',
-                borderRadius: '9999px',
-                background: 'var(--color-surface)',
-                whiteSpace: 'nowrap',
-              }}
-            >
-              Why this?
-            </Link>
-            <WaitlistLink />
-            <AuthButton />
-          </nav>
+          <SiteMenu />
           <ThemeToggle />
           <ShareStoryButton />
           <AuthProvider>{children}</AuthProvider>
