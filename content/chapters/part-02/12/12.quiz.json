@@ -3,121 +3,97 @@
   "challenges": [
     {
       "type": "scenario-choice",
-      "situation": "Your company is one of 15 firms bidding on a government infrastructure contract. You estimate the project will cost $8M to execute. You want to win. What does the winner's curse tell you about how to bid?",
+      "situation": "Your company is one of 12 bidders for a small business whose value nobody can check exactly. Your analysts estimate $10 million, and you believe rival estimates are scattered around the true value. You want to win.",
       "options": [
         {
-          "text": "Bid above $8M (include profit margin) but NOT aggressively below — because with 15 bidders, whoever estimates lowest probably underestimated costs, and winning means you're likely the one who got the math wrong",
+          "text": "Bid $10 million, because the estimate came from careful work and an honest estimate is the right price to pay for the business.",
+          "correct": false,
+          "feedback": "The estimate may be fair on its own, but the winner is likely to be the bidder whose estimate was highest. In the jar auctions the average student estimate was too low, and the average winning bid was still $10.01 for a jar valued at $8.00."
+        },
+        {
+          "text": "Bid below $10 million, by more if the business is hard to judge or many firms are bidding, and fix the discount beforehand.",
           "correct": true,
-          "feedback": "The winner's curse in procurement: with 15 bidders, the 'winner' (lowest bidder in a contract auction) is the one who underestimated costs the most. Bidding at break-even or below maximizes winning probability but guarantees losses when reality exceeds your estimate. You should bid ABOVE your estimate (option D is close but 'unknown risks' isn't the same as 'winner's curse adjustment'). The correct framing: discount your optimism about costs, don't amplify it."
+          "feedback": "This adjusts for selection. Winning tells you that your estimate was among the highest, so you shade it down. There is no standard percentage, so set the discount before the bidding and write it down."
         },
         {
-          "text": "Bid at exactly $8M (break-even) to maximize your chance of winning",
+          "text": "Bid above $10 million, so that you are sure of beating all 11 rivals, since the goal is to win the business.",
           "correct": false,
-          "feedback": "Not quite. The winner's curse in procurement: with 15 bidders, the 'winner' (lowest bidder in a contract auction) is the one who underestimated costs the most. Bidding at break-even or below maximizes winning probability but guarantees losses when reality exceeds your estimate."
-        },
-        {
-          "text": "Bid well below $8M to ensure you beat all 14 competitors",
-          "correct": false,
-          "feedback": "Not quite. The winner's curse in procurement: with 15 bidders, the 'winner' (lowest bidder in a contract auction) is the one who underestimated costs the most. Bidding at break-even or below maximizes winning probability but guarantees losses when reality exceeds your estimate."
-        },
-        {
-          "text": "Bid 20% above your estimate to account for unknown risks",
-          "correct": false,
-          "feedback": "Not quite. The winner's curse in procurement: with 15 bidders, the 'winner' (lowest bidder in a contract auction) is the one who underestimated costs the most. Bidding at break-even or below maximizes winning probability but guarantees losses when reality exceeds your estimate."
+          "feedback": "This buys the win and the curse together. In the 1983 study the overpayment grew as more people bid and as the item became harder to judge, so a larger field calls for a lower bid."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "At a charity auction, a person who planned to spend $100 ends up paying $500 for a bottle of wine worth $40. The room was electric with bidding energy.",
-      "question": "What force overrode their pre-set budget?",
+      "situation": "In the jar auctions the students' average estimate was $5.13 for a jar worth $8.00. Even so, the average winning bid was $10.01.",
+      "question": "What explains a winning bid above the value when most students guessed low?",
       "options": [
         {
-          "text": "Scarcity — competitive arousal triggered by visible rivals + incremental 'just $10 more' framing + social proof that others want it = emotional override of rational budget",
+          "text": "Selection: the winner is the highest of many scattered estimates, so the winner is likely the biggest overestimator.",
           "correct": true,
-          "feedback": "While status (B), charity motivation (C), and competitive identity (D) may contribute, the core mechanism is scarcity-driven competitive arousal: rivals bidding creates urgency (scarcity of the item + scarcity of 'winning opportunity'), each increment feels small ('just $10 more'), and others' bids validate value (social proof). The auction STRUCTURE exploits these biases — not the individual's character flaws."
+          "feedback": "The researchers calculated who would have won each possible group and found the winner was often well above the true value, even though the typical student guessed low."
         },
         {
-          "text": "Status — they wanted to appear generous in front of the crowd",
+          "text": "Excitement from seeing rivals raise their bids in the room, which pushed people past the budgets they had set beforehand.",
           "correct": false,
-          "feedback": "Not quite. While status (B), charity motivation (C), and competitive identity (D) may contribute, the core mechanism is scarcity-driven competitive arousal: rivals bidding creates urgency (scarcity of the item + scarcity of 'winning opportunity'), each increment feels small ('just $10 more'), and others' bids validate value (social proof). The auction STRUCTURE exploits these biases — not the individual's character flaws."
+          "feedback": "Bids were sealed and no one saw rivals' bids. The overpayment appeared without the excitement of a live auction."
         },
         {
-          "text": "Incentives — the charity cause made them feel the money was going somewhere good regardless of the wine value",
+          "text": "Students were rewarded for winning, so they bid beyond the jar's value on purpose to be sure of getting the prize.",
           "correct": false,
-          "feedback": "Not quite. While status (B), charity motivation (C), and competitive identity (D) may contribute, the core mechanism is scarcity-driven competitive arousal: rivals bidding creates urgency (scarcity of the item + scarcity of 'winning opportunity'), each increment feels small ('just $10 more'), and others' bids validate value (social proof). The auction STRUCTURE exploits these biases — not the individual's character flaws."
-        },
-        {
-          "text": "Identity — they see themselves as someone who wins and couldn't accept losing publicly",
-          "correct": false,
-          "feedback": "Not quite. While status (B), charity motivation (C), and competitive identity (D) may contribute, the core mechanism is scarcity-driven competitive arousal: rivals bidding creates urgency (scarcity of the item + scarcity of 'winning opportunity'), each increment feels small ('just $10 more'), and others' bids validate value (social proof). The auction STRUCTURE exploits these biases — not the individual's character flaws."
+          "feedback": "The winner paid the bid and received $8.00, so an overbid meant a loss. The students were not bidding to lose. They did not use the information that winning carries."
         }
       ]
     },
     {
       "type": "card-flip",
-      "front": "Winner's curse",
-      "back": "In competitive bidding for uncertain-value items, the winner is the person who overestimated the most. Winning IS evidence of overpaying."
-    },
-    {
-      "type": "card-flip",
-      "front": "Vickrey (second-price) auction",
-      "back": "Highest bidder wins but pays second-highest bid. Optimal strategy: always bid your true value. Produces honest revelation through mechanism design."
-    },
-    {
-      "type": "card-flip",
-      "front": "Competitive arousal",
-      "back": "Being outbid activates the same brain circuits as personal insult. The bid becomes about WINNING, not value. This is why auction houses serve champagne."
-    },
-    {
-      "type": "card-flip",
-      "front": "Mechanism design in auctions",
-      "back": "The same rational bidders produce wildly different outcomes under different rules. If you didn't design the auction, you're probably being played by it."
-    },
-    {
-      "type": "matching",
-      "instruction": "Match each concept to its description:",
-      "pairs": [
-        {
-          "left": "English (ascending) auction with visible bids",
-          "right": "Maximizes competitive escalation and winner's curse — great for sellers, bad for buyers"
-        },
-        {
-          "left": "Sealed second-price (Vickrey) auction",
-          "right": "Incentivizes honest bidding since you pay second price — reduces overpayment"
-        },
-        {
-          "left": "Ken Binmore's 3G spectrum design (5 licenses, 4 incumbents)",
-          "right": "Guaranteed new-entrant competition — prevented collusion among existing players"
-        },
-        {
-          "left": "'Just $50 more' thinking across 10 rounds of bidding",
-          "right": "Incremental framing that disguises total overpayment — anchor to total, not increment"
-        },
-        {
-          "left": "Setting your maximum before entering the auction room",
-          "right": "Pre-commitment device against in-the-moment competitive arousal override"
-        }
-      ]
+      "front": "People overpay at auctions because the heat of the moment overrides their judgment.",
+      "back": "Competitive arousal and fear of losing may add to overpayment in live auctions, as Delgado and colleagues' small 2008 study suggests. The jar auctions show a different cause. Bids were sealed and no rival's bid was visible, yet the average winning bid was $10.01 for a jar worth $8.00. Selection is enough: the winner tends to be the most optimistic bidder."
     },
     {
       "type": "before-after",
-      "context": "Which response shows better understanding of the underlying dynamics?",
+      "context": "A bidder is preparing for a sealed-bid sale of a company they can only roughly value. Two plans.",
       "scenarioA": {
-        "label": "Playing to win",
-        "text": "I know what this is worth and I'm going to win it. If others are bidding this high, it validates my estimate. Just one more bid and I'll have it."
+        "label": "Plan A",
+        "text": "\"My estimate is $40 million. The field is large and the books are hard to read, so I will bid $34 million and write down why before the sale opens.\""
       },
       "scenarioB": {
-        "label": "Playing to not lose",
-        "text": "I set my maximum before entering. If winning requires exceeding it, I stop — because winning an auction is statistical evidence I'm the biggest overestimator in the room. I ask who designed these rules, and in whose interest."
+        "label": "Plan B",
+        "text": "\"My estimate is $40 million and I trust my team's careful work. I will bid $40 million, and if I hear that rivals bid more I will raise my bid to stay in.\""
       },
-      "correctScenario": "B",
-      "explanation": "The stronger response sets a maximum in advance and walks away above it, recognizing that winning a contested auction is itself evidence of overpaying."
+      "correctScenario": "A",
+      "explanation": "Plan A shades the estimate for a hard-to-judge item and a large field, and commits in advance. Plan B ignores what winning implies, and raising the bid after hearing others adds competitive pressure on top. Neither plan guarantees a profit."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Put the steps that lead to the winner's curse in the jar auctions in order:",
+      "items": [
+        {
+          "id": "a",
+          "text": "Each student privately estimates the jar's value, and the estimates scatter around a middle"
+        },
+        {
+          "id": "b",
+          "text": "Each student submits a sealed bid based on their own estimate"
+        },
+        {
+          "id": "c",
+          "text": "The highest bid wins, and it usually comes from one of the highest estimates"
+        },
+        {
+          "id": "d",
+          "text": "The winner pays the bid and receives $8.00"
+        },
+        {
+          "id": "e",
+          "text": "On average the winner ends up $2.01 worse off"
+        }
+      ],
+      "correctOrder": ["a", "b", "c", "d", "e"]
     }
   ],
   "principle": {
-    "text": "The winner's curse: in any competitive bidding for an uncertain-value asset, the winner is systematically the person who overestimated the most. Winning is evidence of overpaying.",
-    "subtext": "Auction design determines behavior: the same rational bidders produce wildly different outcomes under different rules. English (ascending) auctions maximize competition and extraction. Sealed second-price (Vickrey) auctions produce honest bidding. The game's rules shape the game's outcome."
+    "text": "When an item's value is uncertain and the same for everyone, winning is evidence that your estimate was among the highest.",
+    "subtext": "Shade your bid below your estimate, by more when the item is hard to judge and when many people are bidding."
   },
-  "reflection": "Where are you in a competitive bidding situation right now? Is winning actually evidence that you overvalued what you're fighting for?"
+  "reflection": "Where are you about to compete for something whose value you can only estimate? What would winning tell you about your estimate?"
 }

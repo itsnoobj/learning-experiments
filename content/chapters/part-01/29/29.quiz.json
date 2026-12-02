@@ -3,93 +3,97 @@
   "challenges": [
     {
       "type": "scenario-choice",
-      "situation": "In a team retro, a colleague proposes a process change that you're 90% sure won't work. You have solid reasons. They seem emotionally invested in the idea. The room is watching.",
+      "situation": "In a design review, a colleague proposes a caching change that you are confident will fail under load. You have the benchmark data open, and six people are watching.",
       "options": [
         {
-          "text": "Lay out your reasoning clearly — they'll appreciate the honesty, and the team needs the right answer.",
-          "correct": false,
-          "feedback": "Being right and being heard are different skills. A public takedown — however logical — often triggers defense, not learning. The team gets a 'winner' and a person who stops contributing."
-        },
-        {
-          "text": "Ask what problem the change is trying to solve, then share your concern as a risk rather than a verdict.",
+          "text": "Say where the approach would work, then: \"In this load case I see a difference. Can we look at the benchmark together?\"",
           "correct": true,
-          "feedback": "This preserves their dignity and your point. Framing disagreement as 'here's a risk I see' instead of 'here's why you're wrong' keeps the conversation collaborative instead of competitive."
+          "feedback": "This follows Franklin's method. He began by noting where the other view would be right, then said how the present case seemed different. It keeps your point and gives the other person room to change their mind."
         },
         {
-          "text": "Say nothing — it's not worth the conflict, and they'll learn when it fails.",
+          "text": "Show the benchmark and walk through each line where the plan breaks, until the colleague concedes in front of the room.",
           "correct": false,
-          "feedback": "Silence avoids the fight but abandons the team. The issue isn't whether to disagree — it's how. Withholding a genuine concern isn't kindness; it's avoidance wearing a polite mask."
+          "feedback": "You may win the point and lose goodwill. Franklin's Quaker friend described a man who was not content with being in the right. Pressing until someone concedes in front of others is that pattern."
+        },
+        {
+          "text": "Say nothing in the meeting and tell the manager afterward, so that the colleague hears your concern later and privately.",
+          "correct": false,
+          "feedback": "This avoids the argument and pays a different cost. The colleague learns about your view secondhand. Franklin did not stop giving his opinions. He changed how he gave them."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "After a heated Slack thread where you methodically proved a coworker's proposal was flawed, they agree with you — but stop tagging you in future discussions and route questions to others instead.",
-      "question": "What's driving their withdrawal?",
+      "situation": "Franklin's Quaker friend told him he was generally thought proud, \"not content with being in the right when discussing any point,\" and gave several instances.",
+      "question": "What was the friend describing?",
       "options": [
         {
-          "text": "They feel diminished — the way you won communicated 'you're not my equal,' regardless of your intent.",
+          "text": "Franklin being wrong on the facts too often to be taken seriously by the people who argued with him.",
+          "correct": false,
+          "feedback": "The complaint was the opposite. Franklin could be right and still be \"overbearing and rather insolent.\" The cost lay in the manner of winning."
+        },
+        {
+          "text": "A cost of winning: people found his manner overbearing, and it cost goodwill even when he was right.",
           "correct": true,
-          "feedback": "Arguments have two layers: content and relationship. You won the content layer cleanly. But the relationship layer registered: 'engaging with this person costs me dignity.' So they route around you."
+          "feedback": "Ego and trust meet here. The friend described a reputation, and Franklin accepted it. He named no specific friendship lost, so the cost he reports is the loss of goodwill."
         },
         {
-          "text": "They're being petty — they can't handle being wrong.",
+          "text": "A lack of skill at arguing, which left him frustrated and loud whenever he tried to make a point in company.",
           "correct": false,
-          "feedback": "Some people are petty. But withdrawal after being publicly outmatched is usually self-protection, not spite. Ask: would you keep bringing ideas to someone who made you feel small?"
-        },
-        {
-          "text": "They're just busy and the routing change is coincidental.",
-          "correct": false,
-          "feedback": "Coincidences happen. But systematic avoidance following a public loss is rarely random — it's the relationship adjusting to a new power dynamic. The silence after 'winning' is data."
+          "feedback": "Franklin says he was fond of argument and often prevailed. The friend's complaint was about excess, and skill was not the issue."
         }
       ]
     },
     {
       "type": "card-flip",
-      "front": "If I'm right and I can prove it, the other person should be grateful — I'm saving them from a mistake.",
-      "back": "Being corrected in a way that feels like losing doesn't create gratitude. It creates avoidance. The scholar in the Sufi tale was factually correct about grammar and astronomy. He was also drowning at the end of the story. Being right without being kind is a form of self-destruction."
+      "front": "If I am right and can prove it, the other person should be grateful.",
+      "back": "Proof does not guarantee goodwill. Franklin was often right in argument, yet a friend told him that his manner made people think him overbearing. After he changed how he spoke, he reported readier acceptance. That account is one man's report, written late in life, and it fits research on teams in which relationship conflict hurts satisfaction and performance."
     },
     {
       "type": "drag-match",
-      "instruction": "Rank these disagreement approaches from most relationship-preserving to most relationship-damaging:",
+      "instruction": "Put the events in Franklin's account in order:",
       "items": [
         {
           "id": "a",
-          "text": "Ask what they're optimizing for before stating your view"
+          "text": "As a teenager he and John Collins enjoy trying to confute one another"
         },
         {
           "id": "b",
-          "text": "Share your concern as a risk, not a verdict"
+          "text": "A Quaker friend tells him he is thought proud and overbearing, and gives instances"
         },
         {
           "id": "c",
-          "text": "Present your logic and let the evidence speak for itself"
+          "text": "He resolves to change and forbids himself words like \"certainly\" and \"undoubtedly\""
         },
         {
           "id": "d",
-          "text": "Point out specifically where their reasoning breaks down"
+          "text": "He begins replies by noting where the other person's view would be right"
+        },
+        {
+          "id": "e",
+          "text": "He reports more pleasant conversations and a readier hearing for his opinions"
         }
       ],
-      "correctOrder": ["a", "b", "c", "d"]
+      "correctOrder": ["a", "b", "c", "d", "e"]
     },
     {
       "type": "before-after",
-      "context": "Two architects disagree about a system design in a meeting with six other engineers present.",
+      "context": "Two engineers disagree about a design in a meeting. One of them is sure the other is wrong.",
       "scenarioA": {
-        "label": "The scholar on the boat",
-        "text": "Systematically demonstrates why the other approach fails under load, cites past failures, asks pointed questions that reveal gaps in the other person's thinking. Wins the room."
+        "label": "Engineer A",
+        "text": "Immediately points out the flaw in the proposal, cites a past failure and asks pointed questions until the other engineer has no answer."
       },
       "scenarioB": {
-        "label": "Lincoln's bridge",
-        "text": "Acknowledges what the other approach gets right, then says 'Here's a scenario I can't solve with that model — help me think through it.' The room solves it together."
+        "label": "Engineer B",
+        "text": "Says where the proposal would work, then says, \"In this case I see a difference. Help me think through a load scenario I cannot solve.\""
       },
       "correctScenario": "B",
-      "explanation": "Scenario A produces a correct decision and a humiliated colleague. Scenario B produces a correct decision and a colleague who'll bring their next risky idea to you instead of routing around you. Same outcome on content. Opposite outcome on trust."
+      "explanation": "Engineer B uses Franklin's method of granting what is true before stating the difference. Engineer A may win the point and costs the colleague's goodwill. Both could be right on the facts. The difference is in what the colleague does next time."
     }
   ],
   "principle": {
-    "text": "Every argument has two layers: the content and the relationship.",
-    "subtext": "You can only win on both layers if the other person walks away with their dignity intact. The moment someone feels small, they stop listening — no matter how right you are."
+    "text": "Every argument has two layers: the point and the relationship.",
+    "subtext": "A win on the point can cost goodwill, and the cost shows up later in what people stop telling you."
   },
-  "reflection": "Think of the last argument you 'won' decisively. Did the other person come back with their next idea, or did they learn to route around you? What did winning actually cost?"
+  "reflection": "Think of the last argument you won. Did the other person bring you their next idea, or did they stop? What did winning cost?"
 }
