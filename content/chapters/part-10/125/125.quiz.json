@@ -6,19 +6,19 @@
       "situation": "Sam has missed three dinners this month for deadlines, and he promises that he will make it up when the project ships. A colleague says that \"when it is over\" is always a few weeks away. His partner has not complained, and she has stopped asking when he will be home.",
       "options": [
         {
-          "text": "Wait until the project ships, then take her out for a long weekend. The deadline is real, and the dinners can be made up afterwards.",
-          "correct": false,
-          "feedback": "Work arrives with deadlines and relationships do not, so the later date keeps moving. Her silence may mean she has stopped expecting him, which is a cost of its own."
-        },
-        {
-          "text": "Put a fixed block with her in the calendar for the next four weeks, ask how it is for her, and say when the stretch ends.",
-          "correct": true,
-          "feedback": "This protects the relationship before the work fills the calendar. Naming the end date and asking her question treats her as a partner in the stretch and not as someone waiting for it to finish."
-        },
-        {
-          "text": "Work harder for two weeks to finish early, then take a long holiday together as a proper repair.",
+          "text": "Work harder for two weeks to finish early, then take a long holiday together as a proper repair for the missed dinners.",
           "correct": false,
           "feedback": "Working harder is more tunneling, and a holiday later does not repair the weeks in between. The weekly blocks matter more than the single large one."
+        },
+        {
+          "text": "Wait until the project ships, then take her out for a long weekend, since the deadline is real and dinners can be made up later.",
+          "correct": false,
+          "feedback": "Work arrives with deadlines and relationships do not, so the later date keeps moving. Marx named the cost to his family only when the book was finished, and by then it had been paid. Her silence may mean she has stopped expecting him."
+        },
+        {
+          "text": "Put a fixed block with her in the calendar for four weeks, ask how it is for her, and say when the stretch ends.",
+          "correct": true,
+          "feedback": "This protects the relationship before the work fills the calendar. Naming the end date and asking her question treats her as a partner in the stretch, and not as someone who will be asked to forgive him afterwards."
         }
       ]
     },
@@ -28,26 +28,26 @@
       "question": "Which mechanism is at work?",
       "options": [
         {
-          "text": "Overconfidence: she believes she can handle the deadline and her friendships without any cost.",
-          "correct": false,
-          "feedback": "Her problem is that attention has narrowed, and nothing suggests she believes she can handle everything."
-        },
-        {
-          "text": "Envy: she compares her busy nights with her friend's easier life and feels left behind.",
-          "correct": false,
-          "feedback": "Nothing in the situation involves comparison with the friend."
-        },
-        {
-          "text": "Tunneling: scarce time narrows attention to the most pressing problem, so the call drops out.",
+          "text": "Tunneling: scarce time narrows attention to the most pressing problem, so the call drops out of view.",
           "correct": true,
-          "feedback": "Mullainathan and Shafir describe this in their book Scarcity. The call from a friend has no deadline, so it does not win. A fixed time in the calendar gives it one."
+          "feedback": "Mullainathan and Shafir describe this in their book Scarcity. The call from a friend has no deadline, so it does not win, just as Meyer's letters waited while Marx finished Capital. A fixed time in the calendar gives the call one."
+        },
+        {
+          "text": "Overconfidence: she believes she can handle the deadline and her friendships without any cost to either.",
+          "correct": false,
+          "feedback": "Her problem is that attention has narrowed, and nothing suggests she believes she can handle everything. She has simply stopped seeing the call."
+        },
+        {
+          "text": "Envy: she compares her busy nights with her friend's easier life and feels left behind, so she avoids the call.",
+          "correct": false,
+          "feedback": "Nothing in the situation involves comparison with the friend. The call was forgotten, not resented."
         }
       ]
     },
     {
       "type": "card-flip",
-      "front": "Böll's fisherman shows that anyone can live on four lobsters and a nap.",
-      "back": "Böll's story is fiction, and a parable leaves things out: a bad season, a debt, a sick child. Its question is what work is for. The Harvard Study of Adult Development, which is observational, reported that satisfaction in relationships at 50 predicted health at 80 better than cholesterol did. Neither says how much to work. Both ask what the \"then\" in the plan contains, and who is in it."
+      "front": "A good enough reason for the work makes the cost to relationships acceptable.",
+      "back": "Marx thought his book was worth the price, and in his 1867 letter to Sigfrid Meyer he says he sacrificed his health, happiness and family for it. The letter also shows that a worthy reason does not remove the cost: Meyer's warm letters went unanswered, the apology came after the work was done, and the letter cannot tell us how his family or Meyer saw it. The Harvard Study of Adult Development, which is observational, reported that satisfaction in relationships at 50 predicted health at 80 better than cholesterol did. Neither says how much to work. Both ask who pays, and when they are told."
     },
     {
       "type": "before-after",
@@ -61,30 +61,30 @@
         "text": "The second tells his family the dates, what ends the stretch and what he will give back afterwards. He keeps one fixed evening each week and asks them how it is for them."
       },
       "correctScenario": "B",
-      "explanation": "Work has deadlines, and people do not, so the second person gives the relationships a time and an end date. The first relies on a later that tends to keep moving."
+      "explanation": "Work has deadlines, and people do not, so the second person gives the relationships a time and an end date, before the cost is paid. The first relies on a later that tends to keep moving, and may end up asking to be absolved, as Marx did."
     },
     {
       "type": "drag-match",
-      "instruction": "Order these steps for protecting relationships from work, as they are listed in The Move:",
+      "instruction": "Order how the work won in Marx's 1867 letter, from first to last:",
       "items": [
         {
           "id": "a",
-          "text": "Compare hours given to work and to people on Sunday, and adjust by one block"
+          "text": "Marx asks Meyer whether he has absolved him"
         },
         {
           "id": "b",
-          "text": "Ask each person how it is for them when you work like this"
+          "text": "The book's deadline claims every moment Marx can work"
         },
         {
           "id": "c",
-          "text": "Name the three people who matter most"
+          "text": "The cost to his health, happiness and family is named once the manuscript is delivered"
         },
         {
           "id": "d",
-          "text": "Put one fixed block with each of them in the calendar for four weeks"
+          "text": "Meyer's warm letters go unanswered"
         }
       ],
-      "correctOrder": ["c", "d", "b", "a"]
+      "correctOrder": ["b", "d", "c", "a"]
     }
   ],
   "principle": {

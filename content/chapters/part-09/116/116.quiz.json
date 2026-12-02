@@ -6,19 +6,19 @@
       "situation": "Dana leads a sales team. Sam, six months into the job, used a competitor's pricing sheet that a vendor had sent by mistake, and put the figures into a proposal. Sam admitted it the same day and is distraught. Policy lists dismissal for misuse of confidential information, and HR says the decision is yours.",
       "options": [
         {
-          "text": "Dismiss Sam at once. Anything less tells the team that the rules are soft.",
-          "correct": false,
-          "feedback": "Strict enforcement is a legitimate option, but taking it automatically treats the rule as the whole of the question. Sam admitted the breach at once, and the purpose of the rule is protecting confidential data, which can still be served in other ways. This is Javert's answer, with no room for what happened after the act."
-        },
-        {
-          "text": "Quietly delete the figures and say nothing. Nobody was hurt.",
-          "correct": false,
-          "feedback": "Hiding it is neither justice nor mercy. The vendor and the competitor have a stake, and the rest of the team would be judged by a different standard than Sam. Mercy that is concealed cannot be defended later."
-        },
-        {
-          "text": "Withdraw the proposal, report the breach through the proper channel, and require a written account and training. Set a review date, and explain the reasoning to the team without naming Sam.",
+          "text": "Withdraw the proposal, report the breach through the proper channel, and require a written account, training and a dated review for Sam.",
           "correct": true,
-          "feedback": "This takes the act seriously, repairs the harm and sets a specific test with a date, as Taizong did. It gives Sam a chance without hiding the breach, and it makes the decision a principle that others can see and apply."
+          "feedback": "This takes the act seriously, repairs the harm and sets a condition and a date, as Taizong did when he told the prisoners when to return. It gives Sam a chance without hiding the breach, and it states a principle that others can see and apply."
+        },
+        {
+          "text": "Dismiss Sam at once, because anything less tells the team that the rules are soft and that admitting a breach earns no credit.",
+          "correct": false,
+          "feedback": "Strict enforcement is a legitimate option, but taking it automatically treats the rule as the whole of the question. Sam admitted the breach at once, and the purpose of the rule, protecting confidential data, can still be served. This is Javert's answer, with no room for what can happen after the act."
+        },
+        {
+          "text": "Quietly delete the figures from the proposal and say nothing, since nobody outside the team was hurt and Sam is already distraught.",
+          "correct": false,
+          "feedback": "Hiding it is neither justice nor mercy. The vendor and the competitor have a stake, and the rest of the team would be judged by a different standard than Sam. Mercy with no terms and no record cannot be defended later, and it is the unconditional kind that Ouyang Xiu warned would become a rule."
         }
       ]
     },
@@ -34,32 +34,32 @@
         "text": "The second manager tells the employee not to worry, sets no conditions, and mentions it to nobody. Colleagues who followed the rule at personal cost hear about it later from the employee."
       },
       "correctScenario": "A",
-      "explanation": "The first manager made mercy a decision with a cost and a test, so it can be defended as principle. The second's mercy is private and unconditional, which is why it will feel like favoritism and why Ouyang Xiu worried about it."
+      "explanation": "The first manager gave the second chance a condition and a date, as Taizong did, so it can be defended as principle and checked later. The second manager's mercy is private and unconditional, which is why it will feel like favoritism and why Ouyang Xiu worried about mercy that becomes a standing practice."
     },
     {
       "type": "card-flip",
       "front": "Justice and mercy are opposites. Every act of mercy is a small injustice.",
-      "back": "They conflict only if one of them is made to stand for all of morality. Justice answers what was done, and mercy answers what can still be done. Valjean's act did not deny that Javert was a lawman, it showed a limit of the law. Taizong's critic, Ouyang Xiu, accepted mercy as an occasional exception and objected to making it a standing rule. Together they point to a third path: mercy with a stated cost and a test."
+      "back": "They conflict only if one of them is made to stand for all of morality. Justice answers what was done, and mercy answers what can still be done. Taizong's release came with a date and a return. Ouyang Xiu accepted mercy as an occasional exception, and objected to making it a standing rule. In Hugo's novel, Valjean's unconditional mercy shows a limit of the law for Javert, who has made the law his whole identity. Together they point to a third path: mercy with a stated cost and a test."
     },
     {
       "type": "spot-the-force",
-      "situation": "After Valjean frees him, Javert cannot decide whether to arrest Valjean or let him go. Both options seem like betrayal to him. Eventually he decides he cannot live in a world where both are true.",
-      "question": "What best explains why Javert breaks down?",
+      "situation": "About four centuries after Taizong released more than 300 condemned prisoners, the statesman Ouyang Xiu wrote that the story did not prove what people said it proved. He accepted a pardon after a voluntary return as something that could be done once in a while.",
+      "question": "What best explains his doubt?",
       "options": [
         {
-          "text": "He is afraid Valjean will take revenge on him later.",
+          "text": "He thought mercy toward murderers was always wrong, and used the story as an excuse to say so.",
           "correct": false,
-          "feedback": "Valjean had already let him go, and Hugo's text shows Javert's distress is about himself and the code, not about any threat from Valjean."
+          "feedback": "He did not oppose mercy. He said a pardon after a voluntary return could be done occasionally. His objection was to treating one such case as proof, and to repeating it until it became the rule."
         },
         {
-          "text": "His identity rests on the law being the entire moral system, so mercy has no place in his picture of himself or the world.",
+          "text": "He suspected each side was guessing the other, the emperor expecting a return and the prisoners expecting a pardon.",
           "correct": true,
-          "feedback": "Javert is a case of identity built on a single rule. An exception was not a decision for him, it was proof that he had been wrong about everything he stood for. That is why the possibility of mercy was more than he could bear."
+          "feedback": "Ouyang argued that the return might be a bet on both sides. That makes it a weak test of who deserves mercy. He also held that a pardon repeated for everyone would end executions and could not be a standing law."
         },
         {
-          "text": "He regrets that he did not arrest Valjean at the barricade.",
+          "text": "He believed the prisoners were never in danger, because Taizong had already decided to pardon every single one of them in advance.",
           "correct": false,
-          "feedback": "Javert does not regret failing to arrest; his horror is that he had acted from something other than the law, and that it felt right. The pain comes from a conflict of values, not from a missed arrest."
+          "feedback": "Ouyang wrote that Taizong might have expected their return and a pardon, and that the prisoners might have expected it too. He did not claim the emperor had decided in advance, only that each side could have been guessing."
         }
       ]
     }
