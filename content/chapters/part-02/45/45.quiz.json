@@ -3,93 +3,93 @@
   "challenges": [
     {
       "type": "scenario-choice",
-      "situation": "A beloved engineering manager gets promoted to VP. Six months later, engineers on his old team notice he's changed: he uses strategy jargon, cancels 1-on-1s for exec meetings, and recently made a reorganization decision without consulting the people affected. When confronted, he's genuinely surprised — he thinks he's the same person.",
+      "situation": "Your friend Jun was promoted to team director a month ago. She has cancelled your one-to-one three times and now uses phrases like \"alignment\" that she never used before. A colleague says: \"Power just showed who she really is.\"",
       "options": [
         {
-          "text": "The promotion revealed who he really was all along — power just exposed the ambition and indifference that was always underneath.",
+          "text": "Agree with your colleague. The Stanford study showed that a position reveals true character, so she was always like this.",
           "correct": false,
-          "feedback": "This is the 'corruption reveals' narrative, and it's almost always wrong. The Stanford Prison Experiment showed that position creates behavior — personality tests before the experiment couldn't predict who would become authoritarian. Same person, different role, different behavior."
+          "feedback": "The study assigned roles at random, so it cannot show that a role reveals a hidden character. The chapter also notes serious critiques of how the study was run, which makes this conclusion weaker still."
         },
         {
-          "text": "The role has gradually reshaped his behavior through environmental pressure — social cues, incentive shifts, reduced feedback — all below his conscious awareness. He genuinely doesn't see the change.",
+          "text": "Conclude that the role has taken her over, since the guards in the Stanford study were changed by their roles and she is unlikely to change back.",
+          "correct": false,
+          "feedback": "This pushes the famous version too far. Le Texier found the guards knew what results were expected, and the BBC study found guards who did not take on the role. Neither supports the idea that a role takes over a person."
+        },
+        {
+          "text": "Ask what the new role seems to ask of her and how she reads those demands, before deciding what the change says about her as a person.",
           "correct": true,
-          "feedback": "Position restructures behavior through mechanisms the person can't see: social role pressure (act like other VPs), reduced perspective-taking (power dampens empathy), and filtered feedback (subordinates stop being honest). He's not lying about not seeing it. The role has rewritten his defaults without his conscious participation."
-        },
-        {
-          "text": "He's deliberately prioritizing executive relationships over his old team — it's a conscious career strategy that he should own rather than pretend hasn't happened.",
-          "correct": false,
-          "feedback": "Some prioritization is conscious, but research shows most role-based behavior change is invisible to the person changing. He's not strategically choosing distance — he's absorbing what 'VP' means from environmental cues. The jargon, the cancellations, the unilateral decisions feel normal from inside because everyone at his level does the same."
+          "feedback": "This matches the chapter's narrower reading: the effect of a role depends on what the person believes the role requires and whether she adopts it. It also keeps you from judging her character from a few weeks of change."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "In Zimbardo's Stanford Prison Experiment, psychologically normal students randomly assigned as guards began showing sadistic behavior within 36 hours. Personality tests taken before the experiment had zero predictive power.",
-      "question": "What does this reveal about the relationship between role and character?",
+      "situation": "In the BBC Prison Study, reported by Reicher and Haslam in 2006, the guards did not identify with their role, were reluctant to impose their authority and were eventually overcome by the prisoners. In the Stanford study, the guards knew what results were expected of them.",
+      "question": "What does the difference between the two studies suggest about promotions?",
       "options": [
         {
-          "text": "That everyone has a dark side that authority activates — the guards simply had permission to express cruelty that's latent in all humans.",
-          "correct": false,
-          "feedback": "The 'latent cruelty' explanation is too simple. Not all guards became sadistic — about one-third did, one-third were 'by the book,' and one-third actively tried to be kind. What determined which category? Not personality (pre-tests showed nothing). Situational factors in the moment — who was around, what other guards modeled, what got rewarded."
-        },
-        {
-          "text": "Position doesn't reveal character — it creates it. The role generates its own behavioral logic through social pressure, incentive structures, and identity absorption, independent of the person's pre-existing personality.",
+          "text": "A promotion pulls through what the role is believed to require, and the pull depends on whether the person adopts the role.",
           "correct": true,
-          "feedback": "This is the core insight: the role creates behavior, not reveals it. The guards didn't discover hidden cruelty — the position manufactured behaviors that didn't exist before assignment. Same mechanism operates in every promotion: the role restructures behavior below conscious awareness through social reinforcement and identity pressure."
+          "feedback": "This is the chapter's reading. It fits both studies: where guards knew what was wanted, the role pulled hard, and where they did not identify with it, the role pulled weakly."
         },
         {
-          "text": "The experiment was flawed — Zimbardo influenced the guards, and the results don't apply to real-world hierarchies where people have genuine accountability.",
+          "text": "Roles have no effect on behavior at all, because the BBC study found guards who did not act like guards in a prison.",
           "correct": false,
-          "feedback": "While the experiment had methodological critiques, the core finding has been replicated across dozens of studies on power and hierarchy. Real-world evidence (Abu Ghraib, corporate misconduct patterns, promotion behavior change) consistently shows: position restructures behavior independent of pre-existing character."
+          "feedback": "One study with guards who did not take on the role does not show that roles have no effect. The chapter says the effect depends on what people believe the role requires, which is different from no effect."
+        },
+        {
+          "text": "The Stanford study should be trusted over the BBC study, since it came first, is much better known and was run by a well-known psychologist.",
+          "correct": false,
+          "feedback": "Being first and famous does not make a study more reliable. Le Texier's 2019 review of the archive found that the guards knew what was expected, which is the kind of problem that weakens the Stanford result."
         }
       ]
     },
     {
       "type": "card-flip",
-      "front": "Power corrupts — it reveals the true character that was hidden beneath the surface all along.",
-      "back": "More accurately: position creates character. The Stanford Prison Experiment, Abu Ghraib, and decades of power research show that role-based behavior change isn't revelation — it's construction. Personality tests can't predict who will change because it's not about personality. It's about situational forces: social pressure, incentive shifts, reduced feedback, and identity absorption. The question isn't 'will the role change me?' — it's 'what will I anchor before it does?'"
+      "front": "The Stanford Prison Experiment proved that the role of guard turns ordinary people cruel, so a promotion will change you.",
+      "back": "The study is often told that way, but it has serious critiques. Le Texier (2019) reported that the guards knew what results were expected and that participants were almost never fully immersed. The BBC Prison Study found guards who did not identify with their role. The chapter uses it as a famous story about roles, not as proof about promotions."
     },
     {
       "type": "before-after",
-      "context": "Two engineers are promoted to management on the same day at the same company.",
+      "context": "A manager has just been promoted to director and wants to avoid becoming distant from her team. Two plans.",
       "scenarioA": {
-        "label": "Role absorption (no anchors)",
-        "text": "Absorbs 'manager' identity from context cues: starts speaking like other managers, cancelling code review time, and spending all energy on exec visibility. Within six months, his old team barely recognizes him. He can't see the change because everyone at his level acts the same way. The role became him."
+        "label": "Plan A",
+        "text": "\"My character is solid. Power only shows who a person already is, so I do not need to do anything special.\""
       },
       "scenarioB": {
-        "label": "Anchored identity (Cincinnatus pattern)",
-        "text": "Before starting, writes down: 'I stay technical. I keep one weekly pairing session. I never cancel 1-on-1s for anything except emergencies.' Sets up anonymous team feedback every quarter. Tells his best friend to flag when he starts using jargon without substance. The role pressures him — but the anchors hold."
+        "label": "Plan B",
+        "text": "\"Before I start, I will write down two habits I will keep, such as a one-to-one I never cancel, and in a month I will ask two former peers what I do differently.\""
       },
       "correctScenario": "B",
-      "explanation": "Both face identical role pressure — the difference is pre-set anchors. Manager A let the role's gravitational pull operate unopposed. Manager B identified which behaviors to protect before the pressure started. Cincinnatus survived absolute power because 'farmer' was anchored as identity. The role will pull. Only deliberate resistance preserves who you were before it started."
+      "explanation": "Plan B follows the Move. It chooses habits on purpose and asks for outside feedback, which fits a reading in which a role pulls through expectations and the pull is partly noticed from outside. Plan A rests on the idea that roles only reveal character, which the random assignment in the story does not support."
     },
     {
       "type": "drag-match",
-      "instruction": "Order the mechanisms by which a new role changes behavior — from fastest-acting to slowest:",
+      "instruction": "Put these events in the order they happened:",
       "items": [
         {
           "id": "a",
-          "text": "Social mimicry — copying how others at your level act"
+          "text": "The BBC Prison Study finds guards who do not identify with their role"
         },
         {
           "id": "b",
-          "text": "Incentive shift — rewarded for different things than before"
+          "text": "Volunteers are assigned guard and prisoner roles at random at Stanford"
         },
         {
           "id": "c",
-          "text": "Feedback degradation — subordinates filter honest input"
+          "text": "Le Texier reports that the Stanford guards knew what results were expected"
         },
         {
           "id": "d",
-          "text": "Identity absorption — you forget who you were before the title"
+          "text": "The Stanford study, planned for two weeks, ends after six days"
         }
       ],
-      "correctOrder": ["a", "b", "c", "d"]
+      "correctOrder": ["b", "d", "a", "c"]
     }
   ],
   "principle": {
-    "text": "Position doesn't reveal character — it creates it.",
-    "subtext": "The role reshapes behavior below conscious awareness. The question isn't 'will power change me?' — it's 'what will I anchor before it starts pulling?'"
+    "text": "A role pulls on behavior through expectations, rewards and the people around it.",
+    "subtext": "The famous prison study is a story about roles with serious critiques. After a promotion, choose the habits you will keep on purpose."
   },
-  "reflection": "If you've been promoted (or ever are), what three behaviors from your current self do you want to anchor — practices you commit to keeping regardless of what the new role pressures you toward?"
+  "reflection": "If you were promoted tomorrow, which two habits would you keep on purpose, and who would you ask to tell you when they slip?"
 }

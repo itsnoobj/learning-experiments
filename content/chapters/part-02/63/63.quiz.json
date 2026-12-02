@@ -3,93 +3,93 @@
   "challenges": [
     {
       "type": "scenario-choice",
-      "situation": "In a planning meeting a teammate says, 'Sure, I can take the API work.' Three days later nothing has started. When you ask, they say, 'Oh, I thought someone else was handling that,' with a small smile. This is the third time.",
+      "situation": "Your teammate agreed to review your draft by Tuesday and sent it back on Thursday with one line: \"Per my last message, I am sure it is fine.\" In the meeting she was visibly quiet when the draft came up.",
       "options": [
         {
-          "text": "Quietly take on the API work yourself. It is faster than another awkward conversation.",
+          "text": "Tell her directly that she is being passive-aggressive and that you will not accept being punished by email, and ask her to stop right now.",
           "correct": false,
-          "feedback": "This keeps the peace for a day and rewards the pattern for a year. The teammate learns that a 'yes' costs nothing, and you collect the resentment. Like the snake that stopped hissing, you are absorbing the harm to avoid a visible warning."
+          "feedback": "This names a motive, and the chapter advises describing the behavior and its effect instead. A motive charge is easy to deny, and it removes the safe front door that Menninger's soldiers and the snake both lacked."
         },
         {
-          "text": "Post in the team channel: 'Some of us are still waiting on a few people to follow through.'",
+          "text": "Send nothing and wait it out, since the snake in the parable also stayed silent and was eventually left alone by the boys.",
           "correct": false,
-          "feedback": "This is a hint aimed at one person in front of everyone. It answers a sideways move with a sideways move, and it hands the teammate a grievance and plausible deniability ('I'm sure that wasn't about me'). The conflict now has an audience."
+          "feedback": "The snake was not left alone. It was beaten almost to death because the boys heard no warning. Waiting gives the anger no outlet, and the chapter says that anger without a safe front door leaves through the side."
         },
         {
-          "text": "Ask privately and plainly: 'You agreed to take the API work and it has not started. Is something getting in the way, or did the plan not feel right to you?'",
+          "text": "Say what you saw and ask: \"The review came Thursday and I needed it Wednesday. Do you have concerns about the draft or the timing?\"",
           "correct": true,
-          "feedback": "This names the behavior without guessing at motive, and it offers a safe place for the hidden disagreement. The second question matters most. People who agree in public and drag their feet in private often have an objection they did not feel able to state. A clear, kind hiss invites theirs."
+          "feedback": "This describes the behavior and its effect without charging a motive, and it invites the hiss. A stated concern can be solved, and a silent grudge cannot."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "The snake stopped biting because it was told to harm no one. It also stopped giving any warning, and the boys began to hurt it. In many workplaces, people who are punished for disagreeing out loud stop disagreeing out loud, and their disagreement finds another route.",
-      "question": "Which force turns disagreement into passive aggression?",
+      "situation": "In the Ramakrishna parable, the snake obeyed the holy man and stopped biting. The boys then threw stones, and one swung it against the ground. The holy man later said: \"I told you not to bite. I never told you not to hiss.\"",
+      "question": "What does the snake show about passive aggression, in the chapter's reading?",
       "options": [
         {
-          "text": "Status: people use sideways remarks to look superior to the person they are criticizing.",
+          "text": "The snake shows the behavior itself: it hid its anger, then struck back at the boys later, when they could not blame it.",
           "correct": false,
-          "feedback": "Some sideways remarks do carry a sense of superiority. But the pattern shows up just as often in people who feel junior and unsafe, which suggests status is not the root. The common factor is a sense that saying it plainly would cost too much."
+          "feedback": "The snake never strikes back. It excuses the boys. The chapter says the snake shows the condition, a lost warning, and that Menninger's soldiers are the case of sideways behavior."
         },
         {
-          "text": "Fear: open disagreement feels unsafe, so the anger takes a route that can be denied.",
+          "text": "The snake shows that giving up open protest loses the warning, and where protest has a price, anger goes sideways.",
           "correct": true,
-          "feedback": "Fear of rejection, retaliation or being labeled difficult closes the front door. The feeling does not vanish. It leaves through lateness, sarcasm or silence, where the sender keeps plausible deniability. The remedy is not to catch the person out. It is to make the plain version safer than the sideways one."
+          "feedback": "This is the chapter's reading. The snake shows what is lost without the hiss, and the soldiers show what anger does when it cannot hiss. Together they show the missing piece: a plain, early statement."
         },
         {
-          "text": "Scarcity: there is simply not enough time to have direct conversations.",
+          "text": "The snake shows that people who stay patient and gentle with others eventually win their respect in return.",
           "correct": false,
-          "feedback": "Time pressure can make anyone curt, but a direct sentence takes less time than a week of friction. People rarely avoid the plain version because it is slow. They avoid it because of what they think it will cause."
+          "feedback": "The snake's patience won it nothing from the boys. It was injured and then lived on leaves for a year. The holy man called its silence a mistake, so the parable does not praise it."
         }
       ]
     },
     {
       "type": "card-flip",
-      "front": "People who are passive aggressive are manipulative, and they know exactly what they are doing.",
-      "back": "Sometimes, but often not. Many people who express anger sideways believe they are being nice, or have never seen anyone disagree openly and stay safe. The sideways route protects their self-image: 'I never raised my voice.' Treating the behavior as a verdict on character tends to produce more denial. Treating it as a signal, that something could not be said plainly, gives you a question to ask: what would they have said if it were safe?"
+      "front": "The snake in the parable is passive-aggressive: it holds back its venom and takes revenge later.",
+      "back": "The snake takes no revenge. It excuses the boys. The chapter uses the parable for the condition under which anger goes sideways, which is a lost hiss. The behavior itself comes from Menninger's 1945 description of soldiers who could not refuse orders openly and showed resentment through pouting, stubbornness, procrastination, inefficiency and passive obstructionism. Putting the two together is our reading."
     },
     {
       "type": "before-after",
-      "context": "Two ways of responding when a colleague says 'Fine, do it your way' in a flat voice.",
+      "context": "A manager sees that a team member is quiet and slow after her plan was rejected. Two ways to respond.",
       "scenarioA": {
         "label": "Response A",
-        "text": "Take 'fine' at face value. Say 'Great, thanks,' move on, and assume the matter is settled."
+        "text": "\"I noticed you went quiet after the decision. I would rather hear your objection now than find out later. What would you have done differently?\""
       },
       "scenarioB": {
         "label": "Response B",
-        "text": "Say: 'That did not sound like fine to me. If part of this does not work for you, I would rather hear it now.' Then wait, and thank them for whatever they say."
+        "text": "\"Your work has been late since the meeting, and I think you are getting back at me. Let us stop the games.\""
       },
-      "correctScenario": "B",
-      "explanation": "A flat 'fine' is often a hiss in a quiet voice. Response A accepts the words and ignores the signal, so the objection returns later in a form nobody can answer. Response B invites the plain version and makes it safe by asking calmly and thanking whoever speaks. The pause afterward is part of the move."
+      "correctScenario": "A",
+      "explanation": "Response A invites the hiss and makes it safe: it states an observation without a motive and asks for the objection. Response B charges a motive, which is easy to deny and teaches the person that open speech is punished, the condition that the chapter links to sideways anger."
     },
     {
       "type": "drag-match",
-      "instruction": "Order these responses to an irritating moment from most indirect to most direct:",
+      "instruction": "Put this chain from the parable in order of cause and effect:",
       "items": [
         {
           "id": "a",
-          "text": "Ask what you noticed: 'That sounded like you disagree. Do you?'"
+          "text": "The boys, hearing no warning, throw stones, and one slams the snake against the ground"
         },
         {
           "id": "b",
-          "text": "Say nothing and stew"
+          "text": "The snake stops biting, and does nothing when the boys begin to throw stones"
         },
         {
           "id": "c",
-          "text": "State the issue and the request: 'I need the file by Wednesday.'"
+          "text": "The holy man tells the snake to harm no one"
         },
         {
           "id": "d",
-          "text": "Send a pointed email the next day that starts with 'Per my last message'"
+          "text": "The snake, injured, lives on leaves for a year and tells the holy man it obeyed"
         }
       ],
-      "correctOrder": ["b", "d", "a", "c"]
+      "correctOrder": ["c", "b", "a", "d"]
     }
   ],
   "principle": {
     "text": "A hiss is a warning, not an attack. Anger that cannot be said plainly will be said sideways.",
     "subtext": "Say the true thing early, in plain words, and make it safe for others to do the same."
   },
-  "reflection": "When did you last say 'fine' and mean something else? What did it cost, and what would the plain sentence have been?"
+  "reflection": "When did you last say \"fine\" and mean something else? What did it cost, and what would the plain sentence have been?"
 }

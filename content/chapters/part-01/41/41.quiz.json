@@ -3,93 +3,97 @@
   "challenges": [
     {
       "type": "scenario-choice",
-      "situation": "A manager turned down a talented engineer's transfer request two years ago because the timing wasn't right for the team. That engineer left the company entirely and is now thriving at a competitor. The manager replays the conversation weekly, thinking 'I should have let her go.'",
+      "situation": "Two weeks ago you told a colleague that her proposal was weak, in front of the team. The meeting is over and nothing you do will change it. Tonight you are replaying one sentence for the fourth time and feel worse each round.",
       "options": [
         {
-          "text": "He should reach out to the engineer, apologize, and try to recruit her back — action is the antidote to regret.",
+          "text": "Replay it once more in full detail, word by word, so that you can work out exactly what you should have said and finally settle the matter.",
           "correct": false,
-          "feedback": "While closing open loops is valid, this specific loop is closed — she's thriving elsewhere. The reaching out would be for his benefit, not hers. The real work is internal: accepting he made the best call he could with the information he had at the time."
+          "feedback": "This is what Ekido did on the road. The act took a minute and the replay ran for hours, and nothing in the replay changed what happened. More detail only keeps the load in your hands."
         },
         {
-          "text": "He should recognize he's not carrying the decision — he's carrying the identity gap between 'who I was' and 'the manager I think I should have been.' Then convert it to future policy.",
+          "text": "Ask what the replay is about: the sentence itself, or what having said it suggests about the colleague you are.",
           "correct": true,
-          "feedback": "The event is over. What persists is the identity threat: 'A good manager would have let her go.' The productive path is self-compassion (he made a reasonable call) plus policy update (next time, prioritize individual growth even when timing is hard). Regret converted to policy has done its job."
+          "feedback": "In our reading of the tale, Ekido carried his picture of himself, not the woman. Naming the \"should have been\" is step one of the Move, and it separates the finished event from the question that is still open."
         },
         {
-          "text": "He should accept that some decisions have bad outcomes and simply stop thinking about it — dwelling changes nothing.",
+          "text": "Keep busy with other work until the thought stops arriving, because the event cannot be changed anyway.",
           "correct": false,
-          "feedback": "'Just stop thinking about it' doesn't work — it's suppression, not processing. The brain's counterfactual engine can't be shut off by willpower. What works is compassion for the past self plus conversion of regret into updated behavior."
+          "feedback": "Tanzan did not push the event out of mind. He treated it as complete and put it down. Staying busy leaves the open question about who you are untouched, so the replay is likely to return."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "Ekido walked for hours in silence, churning over Tanzan carrying the woman across the river. When he finally exploded, Tanzan said: 'I set her down at the river. You are still carrying her.'",
-      "question": "What was Ekido actually carrying for those hours?",
+      "situation": "At the muddy crossing Tanzan lifts the woman over the mud and walks on. Ekido says nothing for the rest of the day, and at the temple that night he asks why Tanzan did it.",
+      "question": "Which part of the tale matches the way regret works?",
       "options": [
         {
-          "text": "Moral outrage — a genuine ethical concern about Tanzan breaking monastic vows.",
+          "text": "Tanzan walks in silence all evening, replaying the crossing and doubting what he did.",
           "correct": false,
-          "feedback": "If it were purely ethical concern, he would have spoken immediately. The hours of silent churning reveal something deeper — he was carrying a threat to his identity framework. What does it mean to be a good monk if the rules can be broken compassionately?"
+          "feedback": "In the tale it is Ekido who is silent and replaying. Tanzan puts the event down at the road. The chapter asks us to imagine Tanzan replaying his own act, and that imagined version would be regret, but it is not what the tale tells."
         },
         {
-          "text": "An identity crisis — Tanzan's action challenged Ekido's entire framework of what a monk should be, and the weight was that unresolved threat to self-concept.",
+          "text": "Tanzan admits at the temple that he broke the rule against touching women, says he is sorry, and promises to do better.",
+          "correct": false,
+          "feedback": "Tanzan says nothing of the kind. His reply is that he left the woman at the road. He is the monk who has put the event down, which makes him the contrast to regret."
+        },
+        {
+          "text": "The event ends at the crossing, but a mind that keeps going over it carries it for hours afterwards.",
           "correct": true,
-          "feedback": "Regret and rumination always work this way. The event is the trigger, but the weight is the identity gap — the distance between what happened and who you think you should be. Ekido wasn't carrying the woman. He was carrying the question of what kind of monk he was."
-        },
-        {
-          "text": "Jealousy — he wished he had the courage to act compassionately himself and resented Tanzan for showing him up.",
-          "correct": false,
-          "feedback": "Jealousy might be a thread, but the primary weight is simpler: his framework for 'good monk' just broke. The rumination is the mind trying to reconcile the contradiction, not resolve an envy."
+          "feedback": "Right. The tale separates the event, which took a minute, from the carrying, which lasted until night. Ekido shows the mechanism from the outside, and the chapter reads Tanzan as the person who would regret if he replayed his own act."
         }
       ]
     },
     {
       "type": "card-flip",
-      "front": "I can't stop replaying this because the decision was so important and I need to understand what went wrong.",
-      "back": "You're not replaying the decision — you're replaying the identity gap. Your brain's counterfactual engine is simulating an alternative timeline where you were the better version of yourself. The 'understanding' you're seeking isn't about the event (which is over) — it's about resolving the threat to your self-concept. Self-compassion resolves it faster than analysis."
+      "front": "The Tanzan and Ekido tale is about a monk who regrets what he did on the road.",
+      "back": "Not quite. Tanzan acted and put it down, and Ekido, who did not act, carried the event for hours. Nobody in the tale regrets anything. We use it as a picture of regret by imagining Tanzan replaying his own act. The tale is also traditional: nobody knows whether it happened, although Hara Tanzan (1819 to 1892) was a real monk."
     },
     {
       "type": "before-after",
-      "context": "Two people both declined a life-changing opportunity five years ago that they now wish they'd taken.",
+      "context": "Three years after turning down a job offer, a woman thinks about the decision again. Two ways she can go on.",
       "scenarioA": {
-        "label": "The Prosecutor",
-        "text": "Replays the moment weekly. 'I was so stupid. I was afraid. I should have known.' Five years of carrying it has produced no change in behavior — just accumulated self-punishment. The regret has become part of his identity: 'I'm the person who missed his chance.'"
+        "label": "Reply A",
+        "text": "'I should have said yes. Why was I so cautious? If I had taken it, my life would be completely different, and I keep making the same mistake.'"
       },
       "scenarioB": {
-        "label": "The Witness",
-        "text": "Acknowledges the loss. Speaks to her past self with compassion: 'You were 26, overwhelmed, and made the safe choice with what you knew.' Converts the regret to policy: 'Now, when I feel fear about an opportunity, that's my signal TO act, not to retreat.' The regret did its job and was released."
+        "label": "Reply B",
+        "text": "'I was afraid of the move, and I made the best choice I could with what I knew. From now on I will list my fears in writing before a big decision, and I will call the recruiter if I still want that kind of job.'"
       },
       "correctScenario": "B",
-      "explanation": "Regret that converts to policy has done its job — it updated future behavior and can be set down. Regret that only prosecutes the past self is pain without purpose. The event is identical. The relationship to it determines whether it weighs five years or five months."
+      "explanation": "Reply B follows the Move. It treats the past self as a friend, turns the regret into a rule for next time, and closes an open loop where one exists. Reply A repeats the prosecution, which is the carrying Tanzan asked Ekido about."
     },
     {
       "type": "drag-match",
-      "instruction": "Order these from least to most productive relationship with regret:",
+      "instruction": "Put the events of the tale in order:",
       "items": [
         {
           "id": "a",
-          "text": "Suppress it — 'just don't think about it'"
+          "text": "That night, at the temple, Ekido asks why Tanzan did it"
         },
         {
           "id": "b",
-          "text": "Prosecute yourself — replay the identity gap endlessly"
+          "text": "Tanzan lifts her and carries her over the mud"
         },
         {
           "id": "c",
-          "text": "Witness with compassion — 'I did my best with what I knew'"
+          "text": "Tanzan answers: \"I left the girl there. Are you still carrying her?\""
         },
         {
           "id": "d",
-          "text": "Convert to policy — update future behavior, then release"
+          "text": "The two monks meet a young woman who cannot cross at an intersection"
+        },
+        {
+          "id": "e",
+          "text": "Ekido says nothing and walks on"
         }
       ],
-      "correctOrder": ["a", "b", "c", "d"]
+      "correctOrder": ["d", "b", "e", "a", "c"]
     }
   ],
   "principle": {
     "text": "The event ended. The carrying is optional.",
-    "subtext": "Regret isn't about the past — it's about an identity crisis in the present. Set it down by converting it to policy, not punishment."
+    "subtext": "Regret is the mind carrying a finished event, and what it carries is often a question about who we are. Name that question, then turn it into a rule for next time."
   },
-  "reflection": "What regret are you still carrying that the event itself has long since ended? What identity gap is it really about? And what policy could you extract from it that would let you set it down?"
+  "reflection": "What regret are you still carrying although the event itself ended long ago? What does it say you should have been, and what rule could you take from it?"
 }

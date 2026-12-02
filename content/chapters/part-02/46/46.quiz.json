@@ -3,93 +3,93 @@
   "challenges": [
     {
       "type": "scenario-choice",
-      "situation": "A senior data engineer has built a critical pipeline that only she fully understands. She's been asked multiple times to document it, but the documentation stays perpetually 'in progress.' Meanwhile, she's the only person who can debug production issues, making her indispensable to the on-call rotation.",
+      "situation": "A new project lead keeps the roadmap vague. When you ask for details she gives you only the task in front of you, and you realize that she is the only person who sees how the pieces fit.",
       "options": [
         {
-          "text": "She's being irresponsible — documentation is part of her job. Her manager should mandate it with a deadline and consequences.",
+          "text": "Treat it as the Oak Ridge rule: limited knowledge is fine for running a dial and reporting a fault, so wait until your task needs more.",
           "correct": false,
-          "feedback": "Mandating documentation without changing the incentive structure won't work. If being the bottleneck is what makes her safe (irreplaceable), documentation threatens her security. The behavior is rational given the environment. Change the incentive, not just the expectation."
+          "feedback": "Limited knowledge fit the operators at Oak Ridge because their task was to run a dial and report. Your project is more like the Los Alamos work, where something has to be worked out, and there the scientists needed free exchange."
         },
         {
-          "text": "The environment likely rewards indispensability over documentation. Make sharing powerful: credit her publicly when others succeed using her knowledge, and make replaceability safe rather than threatening.",
+          "text": "Ask what her position rewards, and propose naming her in the credits when the pieces you contribute help the team finish.",
           "correct": true,
-          "feedback": "Hoarding is usually a fear response dressed as a power move. If the org punishes replaceability (replaces people who document themselves out of a job), hoarding is rational self-preservation. Make sharing credit-generating and replaceability safe, and the hoarding will stop on its own."
+          "feedback": "This follows the Move: look at the incentive before blaming the person, and make sharing lead to credit. It also keeps in mind that her motive may be wanting to stay needed, which is different from Groves's security motive."
         },
         {
-          "text": "Pair her with a junior engineer who can learn the system through osmosis — this sidesteps the documentation problem entirely.",
+          "text": "Assume she is acting from the same motive as General Groves, so her secrecy has a legitimate security reason.",
           "correct": false,
-          "feedback": "This helps transfer knowledge but doesn't address the underlying incentive. If she sees the junior as a potential replacement rather than a complement, she'll share selectively (just enough to seem helpful, not enough to make herself dispensable). The incentive structure still needs to change."
+          "feedback": "Groves limited knowledge to prevent leaks in wartime. An office roadmap has no such reason, so the chapter treats the two cases as having a similar structure but different motives."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "General Groves compartmentalized the Manhattan Project so that 75,000 workers at Oak Ridge didn't know they were building an atomic bomb. Calutron operators watched dials without understanding what they were separating.",
-      "question": "What was the fundamental trade-off Groves made — and that every information hoarder makes?",
+      "situation": "At Oak Ridge, administrators told about 10,000 young women running the calutrons nothing about what the work was for. The National Park Service notes that they ran the dials more efficiently than scientists, because they reported problems to supervisors.",
+      "question": "What does this part of the story show?",
       "options": [
         {
-          "text": "Security vs. efficiency — compartmentalization slowed the project but kept it safe from spies.",
-          "correct": false,
-          "feedback": "Closer, but the trade-off is deeper than speed. Compartmentalization didn't just slow things — it made the system dumber. Brilliant physicists couldn't optimize across boundaries. Errors propagated without correction. The trade-off isn't security vs. speed. It's control vs. collective intelligence."
-        },
-        {
-          "text": "Control vs. collective intelligence — hoarding increases individual power (Groves controlled everything) while making the system more fragile and less capable of self-correction.",
+          "text": "Limited knowledge can help for a narrow task, so withholding is not always a cost to the work.",
           "correct": true,
-          "feedback": "This is the universal trade-off of information hoarding. The hoarder becomes more important (Groves was indispensable). The system becomes more fragile (no one could catch cross-boundary errors). Same mechanism in every org: the person who hoards gains leverage while the team loses intelligence."
+          "feedback": "The chapter does not claim that withholding always fails. At Oak Ridge it fit a narrow task, and the women worked well. The cost shows where the work needs people to work something out, as at Los Alamos."
         },
         {
-          "text": "Trust vs. distrust — Groves didn't trust the workers, so he kept them ignorant. The lesson is that hoarding always reflects a trust deficit.",
+          "text": "Hoarding information always makes a system worse, because the women could not improve the process.",
           "correct": false,
-          "feedback": "Trust is a factor, but the primary driver is structural. Even in high-trust environments, information hoarding persists when the incentive structure rewards knowing more than sharing. Groves's compartmentalization would have been rational even if he trusted every worker — because any one leak could compromise the whole project."
+          "feedback": "The park service reports that they ran the dials more efficiently than scientists did. The chapter claims that the cost depends on the task, not that it is always present."
+        },
+        {
+          "text": "The women were hoarding information to make themselves indispensable to the project.",
+          "correct": false,
+          "feedback": "The women were given no information. They were not holders of knowledge who chose to keep it. The administrators decided who knew what, which is the structure the chapter compares to an office."
         }
       ]
     },
     {
       "type": "card-flip",
-      "front": "People hoard information because they're selfish or insecure — the fix is to build a culture of transparency and openness.",
-      "back": "Culture appeals don't work because hoarding is usually a rational response to incentive structures, not a character flaw. If knowing more than others = job security, power, and indispensability, then sharing = vulnerability. The fix isn't 'be more open' — it's redesigning the system so that sharing creates more power than hoarding. Make credit flow to the source. Make replaceability safe. Make the connector more valued than the bottleneck."
+      "front": "General Groves limited what Manhattan Project workers knew because he wanted leverage over them, like an office hoarder.",
+      "back": "The chapter says otherwise. Groves limited knowledge to prevent leaks in wartime, which is a different motive from an office hoarder who wants to stay needed. What the two share is the structure: one party decides who knows what, and others work with pieces. The psychology section covers why individuals hoard, and it notes that the indispensability idea is a hypothesis we could not cite."
     },
     {
       "type": "before-after",
-      "context": "Two teams both have a knowledge-hoarding problem — critical information lives in one person's head.",
+      "context": "A team lead notices that two analysts keep their methods in their own heads. She wants the team to share more. Two approaches.",
       "scenarioA": {
-        "label": "Moral appeal approach",
-        "text": "Manager gives a speech about transparency and teamwork. Sets up a wiki. Asks people to document their knowledge. Three months later, the wiki has 4 half-finished pages and the same people still hoard. Nothing changed because the incentives didn't change — being the bottleneck is still the safest position."
+        "label": "Approach A",
+        "text": "\"I will name the analysts whose methods helped other teams in my next presentation, and I will ask each of them what would make documenting feel safe.\""
       },
       "scenarioB": {
-        "label": "Incentive redesign approach",
-        "text": "Manager starts crediting knowledge sources publicly: 'Using Maya's pipeline documentation, three teams shipped 2 weeks early.' Promotes someone specifically for 'enabling others through knowledge sharing.' Within a quarter, documentation triples — because sharing now builds career capital instead of eroding job security."
+        "label": "Approach B",
+        "text": "\"Starting today, everyone must document everything they know in the wiki. I will check on Friday who has not done it.\""
       },
-      "correctScenario": "B",
-      "explanation": "Information hoarding responds to incentives, not appeals. When sharing becomes the path to recognition, promotion, and power, rational actors will share. When hoarding remains the path to indispensability, no amount of transparency culture will change behavior. Redesign the game, not the players."
+      "correctScenario": "A",
+      "explanation": "Approach A follows the Move: it gives credit to sources and asks what makes sharing feel risky. The knowledge-hiding research cited in the chapter names distrust and a poor sharing climate as predictors, and Approach B does nothing about either. It may produce documents that do not say much."
     },
     {
       "type": "drag-match",
-      "instruction": "Order these from most likely to produce lasting knowledge-sharing behavior to least likely:",
+      "instruction": "Put this chain of cause and effect from Oak Ridge in order:",
       "items": [
         {
           "id": "a",
-          "text": "Promote someone for enabling others through shared knowledge"
+          "text": "The women report problems to supervisors instead of adjusting the process themselves"
         },
         {
           "id": "b",
-          "text": "Credit knowledge sources publicly in outcomes they enable"
+          "text": "Groves wants to prevent leaks in wartime"
         },
         {
           "id": "c",
-          "text": "Ask people nicely to document their work"
+          "text": "The park service notes that the women ran the dials more efficiently than scientists"
         },
         {
           "id": "d",
-          "text": "Mandate documentation with deadlines"
+          "text": "Administrators give the operators no information about what the work is for"
         }
       ],
-      "correctOrder": ["a", "b", "c", "d"]
+      "correctOrder": ["b", "d", "a", "c"]
     }
   ],
   "principle": {
-    "text": "Information hoarding is a rational response to incentive structures, not a character flaw.",
-    "subtext": "People don't hoard because they're selfish — they hoard because the environment rewards it. Change the incentives so sharing creates more power than knowing."
+    "text": "Withholding knowledge gives the holder control over people who need it.",
+    "subtext": "In a wartime weapons program that control was the aim. In most offices it mostly costs the team. Reward sharing and make it safe to be replaceable."
   },
-  "reflection": "Where are you hoarding information right now — and what would you need to feel safe enough to share it? What incentive is the hoarding protecting?"
+  "reflection": "What knowledge do you hold that others need? What would make it feel safe enough to share, and what in your workplace currently rewards keeping it?"
 }
