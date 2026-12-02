@@ -6,85 +6,85 @@
       "situation": "In a roadmap meeting, the VP pushes back on your proposal to delay launch by two weeks for security testing. You've explained your reasoning twice. You notice you're making the same point with sharper wording, your jaw is tight, and two colleagues have started checking their phones.",
       "options": [
         {
-          "text": "Make the point a third time, more forcefully, and cite the risk numbers again. If the argument is right, backing down now would set a bad precedent.",
+          "text": "Make the point a third time, more forcefully, and cite the risk numbers again. If the argument is right, backing down now would set a bad precedent for every later review.",
           "correct": false,
-          "feedback": "This is the third shout. Repeating the same information louder adds heat, not evidence, and the listeners have already shown they heard it. When the volume rises but the content doesn't, the argument has usually shifted from 'is this right?' to 'I can't lose this.' Precedent matters, but it's a reason to be clear, not to be loud."
+          "feedback": "This is the third shout. Repeating the same information louder adds heat, not evidence, and the listeners have already shown they heard it. When the volume rises but the content does not, the argument has usually shifted from 'is this right?' to 'I can't lose this.'"
         },
         {
-          "text": "Drop it. The VP outranks you, the fight is costing goodwill, and the launch date isn't your call anyway.",
+          "text": "Drop it. The VP outranks you, the fight is costing goodwill with two colleagues who are already distracted, and the launch date isn't your call anyway.",
           "correct": false,
-          "feedback": "Letting go because the moment is uncomfortable is the mirror image of the same mistake. The security risk exists whether or not the room is friendly. The empty-boat test asks whether the idea still deserves a fight on its merits, not whether the fight is pleasant. Abandoning a sound idea to escape tension is also driven by ego, just the self-protective kind."
+          "feedback": "Letting go because the moment is uncomfortable is the mirror image of the same mistake. The security risk exists whether or not the room is friendly. The test is whether we hold evidence others lack and being wrong would cost other people. Abandoning a sound idea to escape tension is also ego, in its self-protective form."
         },
         {
-          "text": "Pause and ask: \"What would you need to see to be comfortable with the risk?\" Then offer a smaller version: two days of testing on the payment flow only, keeping the requirement that nothing ships without it.",
+          "text": "Ask: \"What would you need to see to be comfortable with the risk?\" Then offer two days of testing on the payment flow only, with nothing shipping without it.",
           "correct": true,
-          "feedback": "A question turns the collision back into a shared problem and gets new information on the table. Offering a smaller version lets us bend the stalk (scope, timing) while keeping the root (nothing ships untested where the risk is highest). We stay in the fight for what matters, and let go of the part that was only about winning."
+          "feedback": "A question turns the collision back into a shared problem and puts new information on the table. The smaller version bends the stalk (scope, timing) and keeps the root (nothing ships untested where the risk is highest). It also passes the test from the story: we hold evidence others lack, and being wrong would cost other people. We stay in the fight for what matters and let go of the part that was only about winning."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "In the Zhuangzi parable, a man is hit by an empty boat drifting on the river and pushes it away without anger. In the second telling, the same collision happens with a person sitting in the other boat. This time he shouts, shouts again, and finally curses.",
+      "situation": "In the parable, a man is hit by an empty boat drifting on the river and pushes it away without anger. In the second telling, the same collision happens with a boatman sitting in the other boat. This time the man shouts, shouts again, and finally curses.",
       "question": "What changed between the two collisions?",
       "options": [
         {
+          "text": "The second collision was harder, so the damage was greater and his anger was simply proportionate to how much worse the hit felt.",
+          "correct": false,
+          "feedback": "The parable keeps the collision the same: same river, same knock, same dented hull. If the damage differed, the story would only teach that bigger problems cause bigger anger, which nobody needs a parable for."
+        },
+        {
           "text": "Nothing about the collision itself. A person in the boat gave him someone to blame, so the event became personal and ego entered the scene.",
           "correct": true,
-          "feedback": "The damage, the river and the bump are identical. The only variable is an imagined opponent. Once there is someone to beat, we start defending our standing instead of dealing with the problem. This is why heated arguments often feel about the idea but are really about who is in the other boat."
+          "feedback": "The damage, the river and the bump are identical. The only variable is an imagined opponent. Once there is someone to beat, we start defending our standing instead of dealing with the problem. In a review, the objection is the boat and the colleague is the boatman."
         },
         {
-          "text": "The second collision was harder, so the damage was greater and his anger was proportionate to it.",
+          "text": "The boatman in the second boat was careless, and the man's anger grew in proportion to the other person's share of the fault.",
           "correct": false,
-          "feedback": "The parable deliberately keeps the collision the same. If the force or the damage differed, the story would only teach that bigger problems cause bigger anger, which nobody needs a parable for. The point is that identical events can produce wildly different reactions depending on whether we see a person behind them."
-        },
-        {
-          "text": "The boatman in the second boat was careless, and anger scales with the other person's fault.",
-          "correct": false,
-          "feedback": "The parable never says the boatman was at fault, and notably doesn't care. 'Is he at fault?' and 'Am I angry?' are separate questions, but the second quietly starts answering the first. Treating our anger as proof of the other person's fault is exactly the trap."
+          "feedback": "The parable never says the boatman was at fault. 'Is he at fault?' and 'Am I angry?' are separate questions, but the second quietly starts answering the first. Treating our anger as proof of the other person's fault is exactly the trap."
         }
       ]
     },
     {
       "type": "card-flip",
       "front": "If I truly believe in my idea, I should keep fighting for it until others see it my way. Letting go means I didn't believe in it enough.",
-      "back": "Conviction and persistence are not the same thing. Fighting harder is only useful if it adds information or changes the other person's view of the facts. Beyond that, it mostly raises the cost of changing our own mind. The oak in Aesop's fable believed in its strength and was uprooted. The reed bent its stalk and kept its root. The useful question isn't how strongly we believe the idea, but whether we'd push this hard if someone else had proposed it, and what evidence would change our mind."
+      "back": "Conviction and persistence are not the same thing. In the parable the damage was the same with or without a boatman, and only the heat changed. Fighting harder is useful only if it adds information. The test in the story is to continue when we hold evidence others lack and being wrong would cost other people, and to let go when the argument is about who wins or the decision is cheap to reverse. The oak in Aesop's fable believed in its strength and was uprooted. The reed bent its stalk and kept its root."
     },
     {
       "type": "before-after",
       "context": "A reviewer says your onboarding flow has too many steps. Here are two ways the next five minutes could go.",
       "scenarioA": {
-        "label": "Version one: ask, concede, keep the root",
-        "text": "Asks what the reviewer saw that made it feel long. Agrees to cut two optional steps. Keeps the identity-check step and says why: \"I'm dropping the optional steps. I'm keeping the check, because it's what lets us roll back within a day.\""
-      },
-      "scenarioB": {
-        "label": "Version two: repeat and escalate",
+        "label": "Version one: repeat and escalate",
         "text": "Repeats that every step is needed. Points out that last quarter's flow was longer and nobody complained. Treats any cut as setting a precedent and says the reviewer hasn't seen the full requirements."
       },
-      "correctScenario": "A",
-      "explanation": "Version one separates the idea (a safe, reversible flow) from the posture (every step stays). It concedes what the evidence doesn't defend and says out loud what it keeps. Version two defends the posture and ends up fighting the reviewer instead of the problem. The first version is more likely to protect what matters most."
+      "scenarioB": {
+        "label": "Version two: ask, concede, keep the root",
+        "text": "Asks what the reviewer saw that made it feel long. Agrees to cut two optional steps. Keeps the identity-check step and says why: \"I'm dropping the optional steps. I'm keeping the check, because it's what lets us roll back within a day.\""
+      },
+      "correctScenario": "B",
+      "explanation": "Version two separates the idea (a safe, reversible flow) from the posture (every step stays). It concedes what the evidence doesn't defend and says out loud what it keeps. Version one defends the posture and ends up fighting the reviewer instead of the problem, which is the third shout from the parable."
     },
     {
       "type": "drag-match",
-      "instruction": "Order the steps of the empty-boat check, from first to last:",
+      "instruction": "Put the events of the parable in order:",
       "items": [
         {
           "id": "a",
-          "text": "Notice the body signal: warm face, louder voice, the same point in new words"
+          "text": "The third shout comes with a curse"
         },
         {
           "id": "b",
-          "text": "Ask: am I answering the idea, or the person?"
+          "text": "A boatman is now in the other boat, and the man shouts for him to steer clear"
         },
         {
           "id": "c",
-          "text": "Swap the author: would I push this hard if a stranger had proposed it?"
+          "text": "An empty boat strikes his boat, and he pushes it away without anger"
         },
         {
           "id": "d",
-          "text": "Decide: keep fighting on the evidence, or concede and name what we keep"
+          "text": "He gets no answer and shouts again"
         }
       ],
-      "correctOrder": ["a", "b", "c", "d"]
+      "correctOrder": ["c", "b", "d", "a"]
     }
   ],
   "principle": {

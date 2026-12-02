@@ -3,51 +3,51 @@
   "challenges": [
     {
       "type": "scenario-choice",
-      "situation": "Your best engineer closes twice as many tickets as anyone else and is rated top of the team. Lately the team's total output has been flat. Reviews of the engineer's work take longer, the juniors have stopped asking questions in the channel, and two people have started routing their work around them. At the next review, the engineer's numbers will look excellent again.",
+      "situation": "Your most senior engineer has the best record on the team. Before a risky release, a junior engineer asks quietly, 'Are we sure the rollback works?' The senior says, 'Yes, it's fine,' and the junior says nothing more. You were in the room.",
       "options": [
         {
-          "text": "Give the engineer a bigger share of the hard problems. Their output is the best on the team, so concentrating work with them is the quickest way to raise the total.",
-          "correct": false,
-          "feedback": "This is the 100-point game applied to the team. More work flows to the star, and the rest of the team gets fewer chances to grow. Flat team output next to a rising individual number is a sign that the star's work is replacing others' work, not adding to it."
-        },
-        {
-          "text": "Reduce the star's ratings so the numbers match the flat team result, as a signal that individual output is not what you value.",
-          "correct": false,
-          "feedback": "This punishes the number without changing what produces it. The star will likely read the signal as unfair, and the structure that rewards individual output remains. The 1967 76ers show a better fix: Chamberlain was asked to do something different with his talent, not to have less of it."
-        },
-        {
-          "text": "Add 'how others' work improved' to the engineer's role and review, and give two other people the next visible problem with the engineer as a resource.",
+          "text": "Reopen the question before anyone leaves: ask the senior engineer to show that the rollback works, and thank the junior for raising it.",
           "correct": true,
-          "feedback": "This changes what the number includes, which is the lever that matters. The star's contribution is measured by what happens to everyone else's work, and the visible problems are shared. Expect the first attempt to be slower. The comparison to make is the second and third."
+          "feedback": "This restores the check that went quiet. The junior's question gets a real answer, and the team sees that doubts about a star's decision are welcome. In the cockpit, the engineer asked twice and then stopped. A visible thank-you makes a second and third question easier."
+        },
+        {
+          "text": "Tell the junior to push harder next time. A clear objection would have been heard, and the senior's record is not the junior's concern.",
+          "correct": false,
+          "feedback": "This puts the whole burden on the person with the least standing. The flight engineer asked twice and was still brushed aside. When asking costs more for juniors than for anyone else, the structure has to change, and the junior's volume is not the lever."
+        },
+        {
+          "text": "Trust the record. The best performer is the person least likely to be wrong, so asking again would only waste the team's time before the release.",
+          "correct": false,
+          "feedback": "A strong record lowers the odds of error but does not remove them, and it makes errors harder to catch because fewer people will question the person. The cost of a missed check is highest exactly when the person is trusted most."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "In 2014, researchers studying professional basketball and soccer found that adding talent improved team results up to a point, and beyond that point results got worse. In basketball, the decline was explained by weaker coordination. In baseball, where players act more independently, the effect did not appear.",
-      "question": "What is the force behind the decline when teams add more and more high performers?",
+      "situation": "In the KLM cockpit, the flight engineer asks whether the Pan Am aircraft is clear of the runway. The captain, the airline's chief of flight training, answers 'Oh, yes,' emphatically. The engineer had asked twice, and neither he nor the first officer questions the captain again.",
+      "question": "Which mechanism from this chapter best describes what happened to the crew's checking?",
       "options": [
         {
-          "text": "Top performers become complacent once they are surrounded by other strong players.",
+          "text": "Status competition: the crew members were competing with the captain for rank and credit on the flight.",
           "correct": false,
-          "feedback": "Complacency is an individual explanation, and the finding does not depend on it. The effect shows up where players depend on each other and not in baseball, which suggests the cause lies in how the team coordinates, not in how hard each player tries."
+          "feedback": "Nothing in the recording shows the crew competing for rank. They asked tentative questions and then stopped. Status competition describes several high-status people fighting over position, which is a different pattern from one person being hard to question."
         },
         {
-          "text": "Status. When many high-status people must depend on one another, rank competition crowds out coordination.",
+          "text": "Halo and deference: the captain's record and seniority made his answer hard to question, so the checks stopped.",
           "correct": true,
-          "feedback": "The effect appeared only in interdependent sports, and coordination mediated it in basketball. When people who are used to being the best must hand the ball to someone else, rank and credit become live questions. In baseball, where players mostly act alone, rank does not interfere with the work."
+          "feedback": "A strong record makes people reluctant to challenge the star's decisions. The PBS NOVA annotation says only that this was perhaps the reason, and Weick's analysis names several other causes, so this is one contributing factor and not the whole explanation."
         },
         {
-          "text": "Salaries. More talented players are paid more, and the payroll limits the rest of the roster.",
+          "text": "Metric capture: the captain was optimizing a visible number, such as an on-time departure, at the crew's expense.",
           "correct": false,
-          "feedback": "Payroll is a real constraint in sports, but the study looked at talent, not cost, and found a drop in performance tied to coordination. The pattern also does not explain why baseball stayed unaffected. The mechanism that fits the pattern is status among interdependent players."
+          "feedback": "Metric capture is about a star maximizing what is measured. The story does not say what the captain was optimizing. What it shows is the crew's questions ending after his answer, which is deference, not a scoreboard."
         }
       ]
     },
     {
       "type": "card-flip",
-      "front": "A team with the best individual performer will outperform a team without one.",
-      "back": "Not necessarily. In 1962, Wilt Chamberlain averaged 50.4 points a game and scored 100 in a single night. His Warriors lost the Eastern finals in seven games to Boston, who were built around Bill Russell, a defender and rebounder with a much smaller scoring line. Boston won 11 titles in 13 seasons between 1956 and 1969. The point is not that stars are bad. Chamberlain himself led the 1967 76ers past Boston after scoring less and passing more. A team's results come from how its strengths fit together, and the best individual number can come at the team's expense when the structure rewards it."
+      "front": "If a team's best performer does excellent work, the team cannot be worse for having them.",
+      "back": "The star's own work can be excellent while the team's checks weaken. In the Tenerife cockpit, two crew members asked tentatively about a possible problem and stopped when the captain, a senior and well-regarded pilot, answered 'Oh, yes.' That does not mean the captain was the only cause: Karl Weick analyzed the disaster as a system in which several ordinary problems combined. It shows one route by which a star can lower a team's results. The research on this is mixed. Swaab and colleagues reported a too-much-talent effect in 2014, and a 2021 re-analysis of the basketball data did not find one."
     },
     {
       "type": "before-after",
@@ -61,30 +61,34 @@
         "text": "The review puts the team's results next to individual numbers and adds one question: who got better because of this person? The star's role now includes mentoring and review quality. Two others lead the next visible projects, with the star as a resource. The star's own count drops for a quarter."
       },
       "correctScenario": "B",
-      "explanation": "In the scoreboard review, what is visible is what gets maximized, so the star keeps optimizing a number that the team pays for. The second review changes what counts. A star's own count may dip while the team's total rises, which is what the 1967 76ers looked like: fewer points for Chamberlain and a title for the team."
+      "explanation": "In the scoreboard review, what is visible is what gets maximized, so the star keeps optimizing a number that the team pays for, and juniors learn to defer. The second review changes what counts. The star's own count may dip while the team's total rises, and the people around the star are asked to contribute and not only to watch."
     },
     {
       "type": "drag-match",
-      "instruction": "Order the sequence of how a team organizes itself around one star's number, from first to last:",
+      "instruction": "Put the events in the KLM cockpit in order:",
       "items": [
         {
           "id": "a",
-          "text": "Individual output is the most visible measure, so it is the one rewarded"
+          "text": "The captain answers 'Oh, yes' emphatically, and neither crew member questions him again"
         },
         {
           "id": "b",
-          "text": "The star optimizes the visible number and the team routes the ball to them"
+          "text": "The flight engineer asks, 'Is he not clear, then?'"
         },
         {
           "id": "c",
-          "text": "Credit concentrates on the star, and others have less reason to stretch for shared goals"
+          "text": "The first officer says they have no ATC clearance, and the captain says to go ahead and ask"
         },
         {
           "id": "d",
-          "text": "The star's stats rise while the team's results stay flat"
+          "text": "The KLM aircraft strikes the Pan Am aircraft about 13 seconds later"
+        },
+        {
+          "id": "e",
+          "text": "The engineer asks again: 'Is he not clear, that Pan American?'"
         }
       ],
-      "correctOrder": ["a", "b", "c", "d"]
+      "correctOrder": ["c", "b", "e", "a", "d"]
     }
   ],
   "principle": {

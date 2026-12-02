@@ -6,85 +6,85 @@
       "situation": "Your team just finished a one-hour kickoff. Everyone said they were aligned on 'making checkout faster.' You suspect the phrase means three different things to three people: page load time to engineering, fewer steps to design, and quicker payouts to merchants to finance. The meeting is over and people are already leaving.",
       "options": [
         {
-          "text": "Let it go. Nobody objected, and reopening a topic everyone just agreed on will burn the goodwill from a smooth meeting.",
+          "text": "Let it go. Nobody objected, and reopening a topic everyone just agreed on would spend the goodwill that a smooth one-hour meeting built up.",
           "correct": false,
-          "feedback": "The smoothness is the warning sign. In the elephant story, every group agreed with the sentence 'this is an elephant,' and the disagreement only appeared when someone asked what an elephant was like. Silence after a vague phrase often means nobody has been asked a question yet, not that everyone sees the same thing."
+          "feedback": "The smoothness is the warning sign. In the parable, every group accepted the sentence 'This is an elephant,' and the disagreement appeared only when the king asked what an elephant is like. Silence after a vague phrase often means nobody has been asked a question yet."
         },
         {
-          "text": "Send a detailed recap that spells out the goal as you understand it, and ask people to reply only if they disagree.",
-          "correct": false,
-          "feedback": "A recap transmits your picture, and replies only come from people who already know their picture differs from yours. The person holding the trunk and the person holding the tail will both read 'elephant' as confirming what they touched. Checking requires each person to produce their own version, not react to yours."
-        },
-        {
-          "text": "Ask everyone to write one sentence on what 'faster checkout' will look like when it ships, then read them aloud before anyone leaves.",
+          "text": "Ask each person to write one sentence on what 'faster checkout' will look like at launch, then read them aloud before anyone leaves.",
           "correct": true,
-          "feedback": "This is the king's question: what is it actually like? It surfaces three pictures in two minutes while the cost of correcting them is still near zero. Writing before talking matters too, because it stops the first confident answer from becoming everyone else's answer."
+          "feedback": "This is the king's question: what is it like? It surfaces three pictures in minutes, while correcting them is still cheap. Writing before talking matters too, because it stops the first confident answer from becoming everyone else's answer."
+        },
+        {
+          "text": "Send a detailed recap that spells out the goal as you understand it, and ask people to reply only if they see something that is wrong.",
+          "correct": false,
+          "feedback": "A recap sends your picture. Only people who already know their picture differs will reply, and the person holding the trunk and the person holding the tail will both read 'elephant' as confirming what they touched. Checking requires each person to produce their own version."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "Three groups all signed up for 'customer first.' Engineering delayed a launch to fix bugs, design held it for another round of polish, and sales promised the original date to a major customer. Each group believes it honored the agreement, and each is irritated with the others.",
-      "question": "What best explains why three groups acting in good faith produced three conflicting results?",
+      "situation": "At a kickoff, engineering, design and sales all agree to 'customer first.' Nobody asks what it means. Three weeks later engineering has delayed a launch to fix bugs, design has held it for another polish round, and sales has promised the original date to a major customer. Each group believes it kept the agreement.",
+      "question": "In the elephant parable, what does the phrase 'customer first' correspond to?",
       "options": [
         {
-          "text": "Two of the groups were quietly protecting their own budgets and used the slogan as cover.",
+          "text": "The king's question, 'What is an elephant like?', which each group answers from its own experience.",
           "correct": false,
-          "feedback": "Bad faith is the tempting explanation because it gives us someone to blame. But the pattern appears even when everyone is sincere. Nobody in the elephant story was lying either, and each report was accurate about the part they touched."
+          "feedback": "The king's question is what exposes the different pictures. The kickoff never asked it, which is why the difference stayed hidden for three weeks."
         },
         {
-          "text": "Each group read the shared phrase through its own incentives and measure of success, so 'customer first' became a different job for each of them.",
+          "text": "The part each group touches: engineering's daily work shows it bugs, design's shows it polish, and sales' shows it promises.",
+          "correct": false,
+          "feedback": "That matches each group's own role and measures, which is where the different readings come from. The phrase itself corresponds to something all three groups share."
+        },
+        {
+          "text": "The servant's sentence, 'This is an elephant,' which every group accepted without objection while holding a different part.",
           "correct": true,
-          "feedback": "A slogan has no meaning until someone applies it, and people apply it using what they are paid on and what they already do. Quality, polish, and a kept promise are all honest readings of 'customer first.' Different incentives turn one sentence into three different pictures."
-        },
-        {
-          "text": "The goal was too broad. With a narrower goal, the groups would have read it the same way.",
-          "correct": false,
-          "feedback": "Narrowing helps a little, but it does not solve the problem. 'Faster checkout' is narrow and still splits three ways. What closes the gap is making each person's picture visible and checking it against the others, not shrinking the sentence."
+          "feedback": "Everyone hears the same words and nods, as the blind groups did. The words are shared. The picture behind them is not, and each group's daily work keeps shaping its own picture."
         }
       ]
     },
     {
       "type": "card-flip",
-      "front": "If everyone in the room agrees, the team is aligned.",
-      "back": "Agreement on a phrase is not alignment on its meaning. In Elizabeth Newton's 1990 tapping study, people tapped out well-known songs and predicted listeners would name about 50 percent of them. Listeners named 3 of 120, or 2.5 percent. The tapper hears the whole song, so they cannot imagine hearing only knocking. A goal statement works the same way: the person who wrote it hears the full picture, and everyone else hears words. Alignment shows up only when each person describes the picture in their own words, and the descriptions match."
+      "front": "Once a team has agreed on its goal, it stays aligned until someone changes the plan.",
+      "back": "Alignment fades even when nobody changes the plan. In the parable, every group accepted the same sentence, and the differences appeared only when the king asked what an elephant is like. After a kickoff, each person goes back to the part they touch every day, and that work keeps pulling their picture away from the others. Elizabeth Newton's 1990 tapping study shows how invisible the gap is: tappers predicted that listeners would name about half of the songs, and listeners named 3 of 120, or 2.5 percent. The check has to be repeated, not done once."
     },
     {
       "type": "before-after",
-      "context": "Two ways to end a project kickoff. The goal is the same in both. The difference is what happens in the last five minutes.",
+      "context": "Two ways to end a project kickoff. The goal is the same in both. The difference is what happens in the last five minutes and again at the one-third point of the project.",
       "scenarioA": {
-        "label": "Check the pictures",
-        "text": "The lead asks everyone to write one sentence on what will be true when the project is done. The sentences are read aloud. Engineering wrote 'page loads in under two seconds,' design wrote 'checkout takes three steps,' and finance wrote 'merchants are paid next day.' The team spends ten minutes deciding which one comes first and what each team will give up. They repeat the exercise at the one-third point."
+        "label": "Confirm the agreement",
+        "text": "The lead summarizes the goal, asks 'Are we all aligned?' and gets nods. The meeting ends early and everyone feels good. Three weeks later design delivers a three-step flow that loads slowly, engineering delivers a fast flow with seven steps, and finance learns that payouts were never scoped."
       },
       "scenarioB": {
-        "label": "Confirm the agreement",
-        "text": "The lead summarizes the goal, asks 'Are we all aligned?' and gets nods. The meeting ends early and everyone feels good. Three weeks later, design delivers a three-step flow that loads slowly, engineering delivers a fast flow with seven steps, and finance learns that payouts were never scoped."
+        "label": "Check the pictures",
+        "text": "The lead asks everyone to write one sentence on what will be true when the project is done. Engineering writes 'page loads in under two seconds,' design writes 'checkout takes three steps,' and finance writes 'merchants are paid next day.' The team spends ten minutes deciding which comes first and what each group will give up, and repeats the exercise at the one-third point."
       },
-      "correctScenario": "A",
-      "explanation": "The second version feels better in the room and costs far more later. The first version spends ten uncomfortable minutes up front to find the mismatch while it is still just words on paper. Alignment is not a state the team reaches in the meeting. It is a check repeated as the work moves."
+      "correctScenario": "B",
+      "explanation": "The first version feels better in the room and costs more later. The second spends ten uncomfortable minutes finding the mismatch while it is still words on paper, and repeats the check because pictures drift as people return to their own work. Alignment is a check repeated as the work moves, not a state reached in the meeting."
     },
     {
       "type": "drag-match",
-      "instruction": "Order how a false alignment plays out, from first to last:",
+      "instruction": "Put the events of the elephant parable in order:",
       "items": [
         {
           "id": "a",
-          "text": "Everyone agrees to a shared phrase in the meeting"
+          "text": "The king asks each group what an elephant is like"
         },
         {
           "id": "b",
-          "text": "Each person reads the phrase through their own role and metrics"
+          "text": "Each group accepts the sentence without objection, holding a different part"
         },
         {
           "id": "c",
-          "text": "Teams work in parallel and each team's output looks like progress"
+          "text": "The groups answer with a jar, a basket, a plow pole and a broom, and begin to hit one another"
         },
         {
           "id": "d",
-          "text": "The pieces meet at integration, and the mismatch appears"
+          "text": "The man tells every group the same sentence: 'This is an elephant'"
         }
       ],
-      "correctOrder": ["a", "b", "c", "d"]
+      "correctOrder": ["d", "b", "a", "c"]
     }
   ],
   "principle": {
