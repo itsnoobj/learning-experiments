@@ -6,14 +6,14 @@
       "situation": "Three siblings inherit their father's small repair shop. One has worked in it for fifteen years, one lent money to keep it going, and one lives abroad and needs cash. Each says \"it is not about the money\" and proposes a different split. They are weeks from not speaking.",
       "options": [
         {
-          "text": "Ask each to write what fair means to them, agree who decides and by when, check hours and loans against documents, and write the terms down.",
+          "text": "Ask each to write what fair means to them, agree who decides and by when, check hours and loans against documents, and put the terms in writing.",
           "correct": true,
-          "feedback": "They would be doing what the record does not show the Dasslers doing: stating what each person believes is owed, fixing the process before the outcome, and settling the facts by looking. Colquitt and colleagues found that process, respect and explanation each add to how fair people judge a situation, in workplace studies."
+          "feedback": "They would be doing what the elder son in the parable never got the chance to do before the feast: stating what each person believes is owed, fixing the process before the outcome, and settling the facts by looking. Colquitt and colleagues found that process, respect and explanation each add to how fair people judge a situation, in workplace studies."
         },
         {
-          "text": "Divide everything equally at once, since equal shares are the one split nobody can call unfair, and leave the past out of it to save the peace.",
+          "text": "Divide everything equally at once, since equal shares are the one split nobody can call unfair, and leave the past out of it to save the peace for now.",
           "correct": false,
-          "feedback": "Equal shares are one meaning of fair, and the person who worked there for fifteen years may hold another. Leaving the question unsaid is how a grievance stays alive. The Dasslers divided the firm, and the record shows no talk about what each was owed. They never reconciled."
+          "feedback": "Equal shares are one meaning of fair, and the person who worked there for fifteen years may hold another. Leaving the question unsaid is how a grievance stays alive. The elder son's count of years and one goat came out only when the feast was already under way."
         },
         {
           "text": "Let the sibling who runs the shop decide, because he knows its value best and the others will accept the result once they see the shop do well.",
@@ -24,30 +24,30 @@
     },
     {
       "type": "spot-the-force",
-      "situation": "Barbara Smit says nobody really knows why the Dasslers split. Guesses include the wives who shared a villa, Rudolf's belief that Adi had given his name to the Americans, and a remark in an air-raid shelter. The brothers never talked it through, and they never reconciled.",
-      "question": "What does the missing explanation suggest?",
+      "situation": "The elder son in the parable was working in the field when his brother came home. When he hears the feast he tells his father, \"these many years I have served you ... but you never gave me a goat.\" He does not call the returning man his brother.",
+      "question": "Which force explains why the elder son's complaint comes out only at the feast?",
       "options": [
         {
-          "text": "Money was clearly the cause, since the firm was divided and both brothers went on to build large companies.",
+          "text": "Scarcity: the estate was running out, so every calf the father killed took something from the elder son.",
           "correct": false,
-          "feedback": "The record does not say that money was the cause. The firm was divided, and both companies grew, but nothing shows what each brother thought he was owed."
+          "feedback": "The father says that all he has is the elder son's, so the estate is not what is short. The complaint is about recognition, not about a dwindling stock of property."
         },
         {
-          "text": "When nobody says what each person thinks is owed, guesses fill the gap and trust wears away untested.",
+          "text": "Trust: he kept a private account of service and reward and never said it aloud, so the feast tested it.",
           "correct": true,
-          "feedback": "Smit suggests Rudolf was convinced that Adi had given his name, and nothing in the record shows the brothers testing that belief in a conversation. When a question stays silent, people tend to answer it with the worst guess."
+          "feedback": "The count of years against one goat had been building silently. The feast made the imbalance visible, and until then nobody had been asked what he felt was owed. This chapter's principle is that such a question is easier to settle early."
         },
         {
-          "text": "A clean split is always better than a talk, since the two firms grew faster apart than they could have together.",
+          "text": "Fear: he worried that his brother would be punished for wasting the property, so he stayed outside the house.",
           "correct": false,
-          "feedback": "Both firms did grow, and Rudolf's grandson Frank Dassler said the rivalry made both companies innovate. That tells us about the companies and little about the family: the brothers never reconciled, their employees avoided each other and the town divided."
+          "feedback": "Nothing in the text says he feared for his brother. His words are about his own years of service and the goat he never received, and about the calf killed for the other son."
         }
       ]
     },
     {
       "type": "card-flip",
       "front": "If everyone says it is not about the money, it is not about the money.",
-      "back": "Money carries meaning: who was needed, who was loyal, who was trusted. People care about fairness even at a cost (Henrich and colleagues, 2001), and the process matters as well as the outcome (Colquitt and colleagues, 2001, in workplaces). Ask each person to write what fair means to them, agree the process first, then settle the numbers in writing."
+      "back": "Money carries meaning: who was needed, who was loyal, who was trusted. In the parable the elder son's complaint is one goat, and the count behind it is years of work. People care about fairness even at a cost (Henrich and colleagues, 2001), and the process matters as well as the outcome (Colquitt and colleagues, 2001, in workplaces). Ask each person to write what fair means to them, agree the process first, then settle the numbers in writing."
     },
     {
       "type": "before-after",
@@ -61,30 +61,34 @@
         "text": "The second splits the money equally on the day of the funeral and says \"let us never discuss it again\", though one child quietly believes he did most of the caring."
       },
       "correctScenario": "A",
-      "explanation": "The first family sets the process before the outcome and states the terms, as Vincent did in his letter to Theo. The second leaves the unspoken tally in place, and the Dasslers show where an unspoken tally can lead."
+      "explanation": "The first family sets the process before the outcome and states the terms, as Vincent did in his letter to Theo. The second leaves the unspoken tally in place, as the elder son's count in the parable stayed unspoken until the feast."
     },
     {
       "type": "drag-match",
-      "instruction": "Order the chain in the Dassler story, from first to last:",
+      "instruction": "Put the events of the parable in order, from first to last:",
       "items": [
         {
           "id": "a",
-          "text": "Rudolf is held by the Americans and comes to believe, as Smit tells it, that Adi gave his name"
+          "text": "The elder son hears music, grows angry and refuses to go in"
         },
         {
           "id": "b",
-          "text": "The partnership ends in 1948 and the firm is divided without a shared account of why"
+          "text": "The younger son asks for his share and the father divides his livelihood"
         },
         {
           "id": "c",
-          "text": "Employees, bars and bakeries in Herzogenaurach sort themselves into two camps"
+          "text": "The father tells the elder son that all he has is his, and gives his reason for the feast"
         },
         {
           "id": "d",
-          "text": "In 2009 employees of Adidas and Puma play a friendly football match"
+          "text": "The father runs to the returning younger son and orders a feast"
+        },
+        {
+          "id": "e",
+          "text": "The elder son tells his father about his years of service and the goat he never received"
         }
       ],
-      "correctOrder": ["a", "b", "c", "d"]
+      "correctOrder": ["b", "d", "a", "e", "c"]
     }
   ],
   "principle": {

@@ -16,7 +16,7 @@
           "feedback": "This treats rest as an exception that needs a justification. The stronger violinists napped about 24 minutes a day on average and slept more than the comparison group, with no illness involved. Rest was part of their routine."
         },
         {
-          "text": "Plan rest into the week: a 90-minute focus block, an afternoon lie-down, a goal-free Saturday. Then check output.",
+          "text": "Plan rest into the week: a 90-minute focus block, an afternoon lie-down, a goal-free Saturday. Then check output after a week.",
           "correct": true,
           "feedback": "She schedules rest the way the stronger Berlin students did, and she checks the guilt against evidence instead of arguing with it. The Saturday block also follows Heschel's point that some rest is not for the sake of productivity."
         }
@@ -24,30 +24,30 @@
     },
     {
       "type": "spot-the-force",
-      "situation": "A manager notices that she says \"I'm slammed\" in almost every conversation, even on quiet weeks. When a colleague mentions a free weekend, she feels a flicker of embarrassment on his behalf.",
-      "question": "Which force best explains the embarrassment?",
+      "situation": "Bertrand Russell wrote in 1932 that his opinions on work had undergone a revolution. He now thought that far too much work was done. Yet his conscience, formed by the saying about idle hands, still kept him working hard.",
+      "question": "What does Russell's confession show about guilt over rest?",
       "options": [
         {
-          "text": "Status: busyness has come to signal competence, so leisure feels like low standing.",
+          "text": "Guilt follows our reasoning, so once we decide that rest is fine the feeling should end at once and for good.",
+          "correct": false,
+          "feedback": "Russell's own sentence says otherwise. His opinions changed, and his conscience kept controlling his actions. A decision about rest changes the argument faster than it changes the feeling."
+        },
+        {
+          "text": "A rule taken in as a child can keep steering behaviour after the person has stopped believing it.",
           "correct": true,
-          "feedback": "Bellezza, Paharia and Keinan found that in the United States, busy people were judged to have higher status. The pattern was reversed among Italian participants, which suggests that part of the feeling is cultural."
+          "feedback": "Russell was raised on \"Satan finds some mischief still for idle hands to do,\" and the conscience it built outlasted his change of mind. That is why this chapter treats the feeling as a habit to be replaced by a plan, and not as proof that rest is wrong."
         },
         {
-          "text": "Scarcity: there are not enough hours in the week to rest, and the launch has used them all.",
+          "text": "Guilt signals that the person has not yet earned rest, so more work should come first.",
           "correct": false,
-          "feedback": "The embarrassment appears even on quiet weeks, when hours are not short. The feeling is about what busyness says about a person, and not about the calendar."
-        },
-        {
-          "text": "Incentives: she is paid by the hour, so rest costs her money and being busy raises her pay.",
-          "correct": false,
-          "feedback": "Nothing in the situation says that pay depends on hours. The reaction is about how the colleague is seen, not about the cost of his time."
+          "feedback": "Russell argued the reverse in his essay: that harm comes from the belief that work is virtuous. The guilt he described was a leftover of that belief, and he did not treat it as evidence about what he had earned."
         }
       ]
     },
     {
       "type": "card-flip",
       "front": "If I am not working hard, I am wasting time.",
-      "back": "In the Berlin diaries, the stronger violinists practised in sessions of about 80 minutes, slept 8.6 hours a night against 7.8 for the future teachers, and napped more. They rated sleep as the only everyday activity that clearly helped their playing. The belief comes partly from the effort heuristic, which equates value with effort, and partly from busyness as a status signal. The Berlin study was small and self-reported, so it does not prove that rest improves results. It shows that high performers built rest into the day."
+      "back": "Russell was raised on \"Satan finds some mischief still for idle hands to do\" and wrote in 1932 that the conscience it gave him kept him working even after he changed his mind. In the Berlin diaries, the stronger violinists practised in sessions of about 80 minutes, slept 8.6 hours a night against 7.8 for the future teachers, and napped more. They rated sleep as the only everyday activity that clearly helped their playing. The belief comes partly from the effort heuristic, which equates value with effort, and partly from busyness as a status signal. The Berlin study was small and self-reported, and a 2019 replication did not reproduce its core finding on practice, so it shows what high performers chose and does not prove that rest improves results."
     },
     {
       "type": "before-after",
@@ -65,23 +65,23 @@
     },
     {
       "type": "drag-match",
-      "instruction": "Order the steps for resting without guilt, from first to last:",
+      "instruction": "Put these events from the chapter in order, from first to last:",
       "items": [
         {
           "id": "a",
-          "text": "Put one block with no goal or tracking in the calendar"
+          "text": "Harper's Magazine publishes Russell's \"In Praise of Idleness\" in October 1932"
         },
         {
           "id": "b",
-          "text": "Cap focus blocks at 60 to 90 minutes and take real breaks"
+          "text": "Russell's opinions change, but his conscience still controls his actions"
         },
         {
           "id": "c",
-          "text": "Compare this week's output with last week's"
+          "text": "The Berlin violin diary study is published in 1993"
         },
         {
           "id": "d",
-          "text": "Count your hard-focus hours for three days"
+          "text": "Russell is brought up on the saying about idle hands and acquires a conscience"
         }
       ],
       "correctOrder": ["d", "b", "a", "c"]

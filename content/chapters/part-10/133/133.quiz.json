@@ -24,30 +24,30 @@
     },
     {
       "type": "spot-the-force",
-      "situation": "In Granovetter's study, of the 54 job changers who found their job through a contact, 16.7 percent saw the contact often, 55.6 percent occasionally and 27.8 percent rarely.",
-      "question": "What does this result suggest?",
+      "situation": "A promising young mathematician wanted to go to Harvard and lacked the money. Erdős lent him $1,000 and said he could repay it when he was able. Years later the man offered to pay it back and asked Ron Graham what to do. Erdős answered through Graham: \"Tell him to do with the $1,000 what I did.\"",
+      "question": "What does this episode show about how Erdős treated the people in his network?",
       "options": [
         {
-          "text": "Close friends never help with jobs, because they know the same people we do and hear the same news.",
+          "text": "He kept a ledger, because he lent the money and still expected the young man to repay him in full and on time.",
           "correct": false,
-          "feedback": "Some people did get jobs through contacts they saw often, 16.7 percent of this group. The result is about where most of the information came from, and it does not say that close friends are useless."
+          "feedback": "The account says the opposite. Erdős set no date for repayment and, when the man offered the money back, he sent it onward. A lender who keeps a ledger would have taken the repayment."
         },
         {
-          "text": "Strangers are more helpful than acquaintances, because they have no history with us to complicate things.",
-          "correct": false,
-          "feedback": "The study looked at people who had a contact, and the contacts were mostly acquaintances such as old colleagues or college friends. It did not compare strangers."
-        },
-        {
-          "text": "Most leads came from acquaintances, who belong to other circles and know things our close friends do not.",
+          "text": "He treated help as something to pass on to others, not as a debt owed to himself, so he kept no ledger.",
           "correct": true,
-          "feedback": "More than 83 percent of the leads came from contacts seen occasionally or rarely. Granovetter's argument is that weak ties connect different groups, so they carry information that stays hidden within a close circle."
+          "feedback": "Erdős told the young man to do with the money what he himself had done, which was to lend it to someone who needed it. The gift moved along a chain of people and was not tallied against anyone. That is the difference between a favour and a transaction."
+        },
+        {
+          "text": "He used the loan to buy loyalty, so that the young man would owe him help whenever he asked.",
+          "correct": false,
+          "feedback": "Nothing in Krauthammer's account says Erdős asked for anything in return. He gave the money away elsewhere too, including lecture fees given to Ramanujan's widow in India, so the story does not support a motive of buying loyalty."
         }
       ]
     },
     {
       "type": "card-flip",
       "front": "If I ask someone for help, I am using them.",
-      "back": "Clark and Mills found that in friendly relationships, people react badly to being repaid for a favor or asked for repayment. Casciaro, Gino and Kouchaki found that people who think of networking as a way to get ahead feel morally unclean. A plain request, made once and balanced with attention and credit, is a normal part of a good relationship. Keeping a ledger of favors is what makes it transactional."
+      "back": "Erdős knocked on doors and asked for a room, and he arrived saying \"My brain is open\", ready to work on the host's problem. He also lent and gave money without keeping a tally. Clark and Mills found that in friendly relationships people react badly to being repaid for a favor or asked for repayment, and Casciaro, Gino and Kouchaki found that people who think of networking as a way to get ahead feel morally unclean. A plain request, balanced with attention and credit, is a normal part of a good relationship. Keeping a ledger of favors is what makes it transactional."
     },
     {
       "type": "before-after",
@@ -65,23 +65,23 @@
     },
     {
       "type": "drag-match",
-      "instruction": "Order the steps for rebuilding a network without keeping score, from first to last:",
+      "instruction": "Put the $1,000 episode in order, from first to last:",
       "items": [
         {
           "id": "a",
-          "text": "Credit people publicly, and review monthly whom you have not thought of"
+          "text": "Erdős tells Graham to have the man do with the $1,000 what he did"
         },
         {
           "id": "b",
-          "text": "Send one a message that asks nothing and includes one real question"
+          "text": "Erdős lends him $1,000 and says he can repay it when he is able"
         },
         {
           "id": "c",
-          "text": "Answer any request for help fully and quickly"
+          "text": "The man, now teaching at Michigan, calls Graham to say he can pay the money back"
         },
         {
           "id": "d",
-          "text": "List ten people you liked working with and have lost touch with"
+          "text": "A promising young mathematician wants to go to Harvard and lacks the money"
         }
       ],
       "correctOrder": ["d", "b", "c", "a"]
