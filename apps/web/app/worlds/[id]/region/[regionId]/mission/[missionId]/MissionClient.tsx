@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { ChapterVisual, AudioPlayer, ShareStory, StoryView } from '@/modules/story';
 import type { LoadedChapter } from '@/lib/content';
 import { getKeyTakeaway } from '@/lib/articleSeo';
-import { SITE_URL } from '@/lib/seo';
+import { shareUrl } from '@/lib/shareUrl';
 
 import { GameAwareLink } from './GameAwareLink';
 
@@ -44,7 +44,7 @@ export function MissionClient({
   const shareProps = {
     title: chapter.title,
     takeaway: getKeyTakeaway(chapter.sections) ?? '',
-    url: `${SITE_URL}${base}`,
+    url: shareUrl(missionId),
   };
 
   return (
