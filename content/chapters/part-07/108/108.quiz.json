@@ -6,85 +6,85 @@
       "situation": "At 4 p.m. you learn that a software release corrupted some customers' data. You do not yet know how many customers are affected or why.",
       "options": [
         {
-          "text": "Tell affected customers today: what happened, what to do now, and when you will update them. Correct anything you get wrong, quickly.",
+          "text": "Wait until tomorrow, when the analysis is finished, so you can send everyone a complete and carefully worded account.",
+          "correct": false,
+          "feedback": "Customers keep using the product in the meantime, and the damage grows. In 1982 the recall of lot MC2880 and the Mailgrams went out within hours, before anyone knew who had poisoned the capsules. The wait mostly protects the sender from an imperfect message."
+        },
+        {
+          "text": "Send a short note saying you are 'experiencing some challenges' and will share more when you can, without naming the data problem.",
+          "correct": false,
+          "feedback": "This hides the fact that someone needs in order to act. It resembles the 'quality control is very rigid' sentence: it manages how the sender looks and gives the reader nothing to do."
+        },
+        {
+          "text": "Tell affected customers today what happened, what to do and when you will update them, and correct anything you get wrong.",
           "correct": true,
-          "feedback": "This follows the Johnson & Johnson pattern: the fact first, what the listener can do, what is unknown, and a date for the next update. When the company's cyanide statement turned out wrong, it corrected it the next morning."
-        },
-        {
-          "text": "Wait until tomorrow, when the analysis is finished, so you can send a complete account.",
-          "correct": false,
-          "feedback": "Customers keep using the product in the meantime, and the damage grows. People who need to act cannot wait for a polished account. The wait mostly protects the sender from an imperfect message."
-        },
-        {
-          "text": "Send a note saying you are 'experiencing some challenges' and will share more when you can.",
-          "correct": false,
-          "feedback": "This hides the fact that someone needs in order to act. A frame that softens the point until nobody knows what to do is the opposite of the responsible frame."
+          "feedback": "This follows the first-day pattern in the Tylenol story: the fact, who must act, what they should do and a point at which the instruction is revisited, as in the Food and Drug Administration's 'until the series of deaths can be clarified'."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "On the first day of the Tylenol crisis, Johnson & Johnson told the press there was no cyanide at its plant. Hours later it learned that cyanide was used in a testing lab next door, and the press office reported this the next morning.",
-      "question": "Why did publishing the correction help the company?",
+      "situation": "While capsules were being recalled, a Johnson & Johnson spokesman said, 'Our quality control is very rigid.' McNeil officials insisted the poison had not entered at their plants, although labs at those plants keep cyanide supplies. Newsweek later reported that McNeil officials backed away from their first assertions that no cyanide was used at the firm.",
+      "question": "Why did this wording work against the company?",
       "options": [
         {
-          "text": "It shifted blame to the people in the testing lab.",
+          "text": "It said what the customer should do, which alarmed people more than silence would have, and it named the wrong lot.",
           "correct": false,
-          "feedback": "It did not. The company was explaining a fact it had got wrong, not assigning fault. Shifting blame is the opposite of the openness that Fortune credited."
+          "feedback": "The sentence gave no instruction. The instructions came from the recalls, the Mailgrams and the Food and Drug Administration. This option describes the opposite of what the sentence did."
         },
         {
-          "text": "It made the problem look smaller.",
-          "correct": false,
-          "feedback": "It did the reverse, and briefly embarrassed the company. That cost was accepted deliberately."
-        },
-        {
-          "text": "Credibility was the one thing the company could not afford to lose, and a quick, open correction protected it.",
+          "text": "It answered a question about the company's reputation when people were asking what to do, and a claim in it had to be withdrawn.",
           "correct": true,
-          "feedback": "Trust is what a listener needs in order to believe the next thing you say. Fortune concluded that Johnson & Johnson's openness made up for the damage of the reversal."
+          "feedback": "Customers needed to know whether to take a capsule. Reassurance about the company's own processes came before the facts were known, and when the claim about cyanide was walked back, it cost credibility the company needed for its next message."
+        },
+        {
+          "text": "It named the plants, which sent investigators to the wrong place, and it delayed the recall of capsules from the Chicago stores by several days.",
+          "correct": false,
+          "feedback": "Investigators concluded that the tampering happened after shipment, and nothing in the record says the sentence misdirected them. The problem was the purpose of the sentence, which was self-defence before the facts were in."
         }
       ]
     },
     {
       "type": "card-flip",
       "front": "How I word bad news doesn't matter, as long as the facts are the same.",
-      "back": "In Tversky and Kahneman's 1981 experiment, the same two programmes were described in lives saved and in lives lost. 72 percent chose the sure option in the first frame, and 78 percent chose the gamble in the second. Identical facts, opposite choices. Choose the frame by what helps the listener act, not by what spares you."
+      "back": "In Tversky and Kahneman's 1981 experiment, the same two programmes were described in lives saved and in lives lost. 72 percent chose the sure option in the first frame, and 78 percent chose the gamble in the second. Their abstract reports predictable shifts of preference when the same problem is framed differently. In the Tylenol story, two sentences from the same days carried different frames: the Food and Drug Administration's told people what to do and until when, and the company's told them its quality control was rigid. Choose the frame by what helps the listener act, not by what spares you."
     },
     {
       "type": "before-after",
-      "context": "A manager must tell a team that their project has been cancelled.",
+      "context": "A company has learned that its product may have harmed customers and must say something today.",
       "scenarioA": {
-        "label": "Fact first",
-        "text": "'The project is cancelled, effective today. Nobody is losing a job. Over the next week I'll meet each of you about your next role, and I'll update the whole team on Thursday.' Questions follow."
+        "label": "Reassurance first",
+        "text": "'Our testing is rigorous and we see no problem in our plants.' The statement says nothing about what customers should do, and some of it rests on facts the company has not yet checked."
       },
       "scenarioB": {
-        "label": "Context first",
-        "text": "The manager spends five minutes on market conditions and strategy, then says that 'unfortunately some changes are needed'. The team is left to guess what is happening to them."
+        "label": "Action first",
+        "text": "'Do not use product from lots X and Y until we tell you it is clear. Return it for a refund. We will update you on Friday, even if nothing has changed.'"
       },
-      "correctScenario": "A",
-      "explanation": "The first version puts the fact and what it means for them in the opening sentences, then says when they will hear more. The second protects the speaker from the moment of saying it."
+      "correctScenario": "B",
+      "explanation": "The second statement does what the early Tylenol recalls and the Food and Drug Administration's warning did: it says who must act, what to do and when the instruction will be revisited. The first resembles the quality-control sentence, which defended the company and gave the listener nothing to do."
     },
     {
       "type": "drag-match",
-      "instruction": "Order the parts of a bad-news message, from first to last:",
+      "instruction": "Order the first days of the Tylenol response, from first to last:",
       "items": [
         {
           "id": "a",
-          "text": "Say what you know, what you do not know, and when the next update comes"
+          "text": "The company recalls lot MC2880 and sends Mailgrams to physicians, hospitals and wholesalers"
         },
         {
           "id": "b",
-          "text": "State the fact in the first sentence"
+          "text": "The company recalls all Tylenol capsules nationwide and offers a tablet exchange"
         },
         {
           "id": "c",
-          "text": "Say what it means for the listener and what they can do"
+          "text": "Chicago authorities alert McNeil and Johnson & Johnson early on Thursday"
         },
         {
           "id": "d",
-          "text": "Mention what it does to your own plan or reputation"
+          "text": "The recall widens to lot 1910MD and the Food and Drug Administration warns consumers nationwide"
         }
       ],
-      "correctOrder": ["b", "c", "a", "d"]
+      "correctOrder": ["c", "a", "d", "b"]
     }
   ],
   "principle": {

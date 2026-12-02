@@ -6,19 +6,19 @@
       "situation": "Marcus is retiring after thirty years. A donor offers to name a lecture hall after him. He also worries that his methods will disappear. A younger colleague asks whether he could spend an hour a week teaching them before he goes.",
       "options": [
         {
-          "text": "State what should continue, choose people to carry it, teach his methods, and treat the hall as minor.",
+          "text": "Accept the hall, since a visible monument is the most reliable way to be remembered, and put his methods in a binder on a shelf.",
+          "correct": false,
+          "feedback": "Ramesses is the warning. A monument depends on attention, which fades. The seated statue in his temple lies broken, and what remains is a poem about the ruin. A binder of methods that no one has been taught to use fades in the same way."
+        },
+        {
+          "text": "State what should continue, choose people to carry it, teach his methods every week, and treat the naming of the hall as minor.",
           "correct": true,
-          "feedback": "A monument announces a person, and a contribution continues without them. In Diodorus's account the king's works were meant to be looked at, and the temple's great statue lies broken today. What other people can use outlasts what they can only look at."
+          "feedback": "A monument announces a person, and a contribution continues without them. What other people can use outlasts what they can only look at, and the hour a week is how the methods are handed on."
         },
         {
-          "text": "Accept the hall, since a visible monument is the most reliable way to be remembered, and put his methods in a binder.",
+          "text": "Decline both the hall and the teaching hour, and tell himself that thinking about legacy is only vanity and should be ignored.",
           "correct": false,
-          "feedback": "Ozymandias is the warning. A monument depends on attention, which fades, and Shelley's poem is about what happens to even the largest one. A binder of methods that no one has been taught to use fades in the same way."
-        },
-        {
-          "text": "Decline the hall and the teaching hour, and tell himself that thinking about legacy is only vanity.",
-          "correct": false,
-          "feedback": "The wish to leave something behind is common, and Erikson called concern for the next generation a task of midlife. Pretending it is absent does not stop it, and it leaves the wish without a direction."
+          "feedback": "The wish to leave something behind is common, and Erikson called concern for the next generation a task of midlife. Pretending the wish is absent does not stop it, and it leaves the wish without a direction."
         }
       ]
     },
@@ -28,26 +28,26 @@
       "question": "Which force is most visible?",
       "options": [
         {
-          "text": "Scarcity: the team is short of time and money, so he keeps checking that the reports go out.",
+          "text": "Scarcity: the team is short of time and money, so he keeps checking that the reports go out on schedule.",
           "correct": false,
           "feedback": "Nothing in the situation points to a shortage of resources. The concern is where the name appears."
         },
         {
-          "text": "Ego: the wish to be seen and credited has taken over from the work itself.",
-          "correct": true,
-          "feedback": "Checking the name instead of the work suggests a monument-building impulse. Terror management research links reminders of mortality to a stronger need to protect our self-image."
-        },
-        {
-          "text": "Incentives: he hopes to be paid or hired again if his name stays on the reports.",
+          "text": "Incentives: he hopes to be paid or hired again if his name stays on the reports he once signed, so he keeps checking them.",
           "correct": false,
           "feedback": "He is retired, and his concern is credit, not payment."
+        },
+        {
+          "text": "Ego: the wish to be seen and credited has taken over from the work, like a king who builds to be looked at.",
+          "correct": true,
+          "feedback": "Checking the name instead of the work suggests a monument-building impulse, like the inscription that asks visitors to compare. Terror management research links reminders of mortality to a stronger need to protect our self-image, although the multi-lab Many Labs 4 replication, with 17 labs, failed to reproduce a classic finding of the theory."
         }
       ]
     },
     {
       "type": "card-flip",
       "front": "Alfred Nobel read his own obituary, was horrified, and created the Nobel Prizes.",
-      "back": "This is a story often told, and no copy of the newspaper page seems to be cited, so some writers call it possibly apocryphal. What is documented is that Nobel signed his last will in Paris on 27 November 1895, leaving most of his fortune for prizes, and died on 10 December 1896. The lesson does not depend on the obituary: you can decide where to direct what you leave."
+      "back": "This is a story often told, and no copy of the newspaper page seems to be cited, so some writers call it possibly apocryphal. What is documented is that Nobel signed his last will in Paris on 27 November 1895, leaving most of his fortune for prizes, and died on 10 December 1896. The lesson does not depend on the obituary: you can decide where to direct what you leave. Ramesses directed his toward stone."
     },
     {
       "type": "before-after",
@@ -61,30 +61,30 @@
         "text": "The second puts her name on the building and a portrait in the lobby. Her methods stay in her head, and nobody is trained to run what she built."
       },
       "correctScenario": "A",
-      "explanation": "The first leader makes the work usable without her. The second is building a monument, which needs attention to stay meaningful. Shelley's sonnet shows how that ends."
+      "explanation": "The first leader makes the work usable without her. The second is building a monument, which needs attention to stay meaningful. Ramesses's inscription invites comparison, and Shelley's sonnet shows how that ends."
     },
     {
       "type": "drag-match",
-      "instruction": "Order these steps for thinking about legacy, as they are listed in The Move:",
+      "instruction": "Order these events in the story of the Ozymandias legacy, from earliest to latest:",
       "items": [
         {
           "id": "a",
-          "text": "Check the sentence again in a year"
+          "text": "The Greek historian Diodorus reports the inscription on the statue"
         },
         {
           "id": "b",
-          "text": "Finish the sentence: \"After I leave, I want this to still be going\""
+          "text": "The granite head and torso that Belzoni took from the temple reach London"
         },
         {
           "id": "c",
-          "text": "Pass on one skill to someone who could use it"
+          "text": "Ramesses II rules Egypt for 66 years and builds to be remembered"
         },
         {
           "id": "d",
-          "text": "Name three people who could carry it on"
+          "text": "Shelley's sonnet appears in The Examiner under the name Glirastes"
         }
       ],
-      "correctOrder": ["b", "d", "c", "a"]
+      "correctOrder": ["c", "a", "d", "b"]
     }
   ],
   "principle": {

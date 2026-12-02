@@ -6,17 +6,17 @@
       "situation": "A designer is offered a well-paid job now, or a lower-paid place at a small studio where she would learn a rare skill. The studio's owner promises a raise after a year. The studio has missed payroll twice in the past.",
       "options": [
         {
-          "text": "Ask for the raise and the payroll terms in writing, set a three-month checkpoint, keep savings that cover her basic costs, and decide in advance to leave if payroll is missed again.",
+          "text": "Take the studio job, because a larger later reward is the better choice whenever the person can afford to wait, however the studio has behaved.",
+          "correct": false,
+          "feedback": "Waiting is only worth it when the later reward is likely to arrive. In Kidd's 2013 experiment, children who had seen a promise broken waited about three minutes on average, compared with about twelve after a promise kept. The studio has missed payroll twice, and that matters."
+        },
+        {
+          "text": "Ask for the raise and payroll terms in writing, set a three-month checkpoint, keep basic savings, and leave if payroll is missed again.",
           "correct": true,
           "feedback": "She tests how reliable the promise is, divides the wait into stages, protects a floor, and sets a stop rule. The sacrifice may well be worth it, and she has made it one she can check and afford."
         },
         {
-          "text": "Take the studio job, because a larger later reward is always the better choice.",
-          "correct": false,
-          "feedback": "Waiting is only worth it when the later reward is likely to arrive. In Kidd's 2013 experiment, children who had seen a promise broken waited about three minutes, compared with about twelve after a promise kept. The studio has missed payroll twice, and that matters."
-        },
-        {
-          "text": "Take the well-paid job, because anything uncertain should be avoided.",
+          "text": "Take the well-paid job, because a risk that cannot be measured is better avoided than studied, and the studio has already failed twice before.",
           "correct": false,
           "feedback": "Refusing every uncertain gain is also a way of letting the present decide. The studio's history is a reason to ask for evidence and set limits, and it does not prove that the offer is worthless."
         }
@@ -24,21 +24,21 @@
     },
     {
       "type": "spot-the-force",
-      "situation": "In a 2013 experiment, children aged about four and a half first took part in an activity with an experimenter who either kept or broke a small promise. They then did the marshmallow task. After the broken promise they waited about three minutes on average. After the kept promise they waited about twelve.",
+      "situation": "In the 2013 experiment, a researcher asked children to wait for better art supplies and stickers. In one group the better supplies never came. In the other group they did. The marshmallow task followed. After the broken promise, children waited about three minutes on average. After the kept promise, they waited about twelve.",
       "question": "What best explains the difference?",
       "options": [
         {
-          "text": "The first group of children had less willpower than the second.",
-          "correct": false,
-          "feedback": "The children were assigned to the groups, so the groups did not differ in willpower to begin with. What differed was their recent experience of whether this adult did what he said."
-        },
-        {
-          "text": "Waiting depends partly on whether the promised reward is believed, and the children's behavior was a reasonable response to what they had seen.",
+          "text": "Waiting depends partly on whether the promised reward is believed, so the children were responding sensibly to what they had seen.",
           "correct": true,
           "feedback": "A child who has just seen a promise broken has good grounds to expect the second marshmallow not to come. Waiting is a judgment about reliability as well as self-control."
         },
         {
-          "text": "The second group did not understand the offer.",
+          "text": "The first group of children had less willpower than the second group, so they gave up sooner on the marshmallow.",
+          "correct": false,
+          "feedback": "The children were assigned to the groups at random, so the groups should not have differed in willpower to begin with. What differed was their recent experience of whether this adult did what he said."
+        },
+        {
+          "text": "The second group did not understand the offer, and waited out of confusion rather than out of belief in the reward.",
           "correct": false,
           "feedback": "Both groups received the same offer. The difference came from what each group had seen before it, and waiting longer is not a sign of misunderstanding."
         }
@@ -47,7 +47,7 @@
     {
       "type": "card-flip",
       "front": "The marshmallow test proved that children who wait grow up to be more successful.",
-      "back": "The original studies found that preschoolers who waited longer had higher SAT scores as teenagers, based on small samples from the Stanford community. A 2018 replication with 918 children found a link that was about half as strong, and about two thirds of it disappeared after accounting for family background, early cognitive ability and the home environment. The test shows that waiting is related to later outcomes, and it does not show that waiting causes them."
+      "back": "The original follow-up found that preschoolers who waited longer had higher achievement as teenagers. A 2018 replication found a link about half as strong, and about two thirds of it disappeared after accounting for family background, early cognitive ability and the home environment. A 2019 preprint argued that the replication cannot refute the original, because wait times were capped. The test shows that waiting is related to later outcomes, and the evidence does not settle whether waiting causes them."
     },
     {
       "type": "before-after",
@@ -61,7 +61,7 @@
         "text": "The second person leaves the money in her everyday account and resolves not to touch it. She has no checkpoints and no emergency fund, and she plans to reach the goal in one stretch."
       },
       "correctScenario": "A",
-      "explanation": "The first person made waiting easier by moving the treat out of sight, as the children who looked away did, and she divided the wait into stages. She also protected a floor. The second relies on a fixed amount of willpower for three years."
+      "explanation": "The first person made waiting easier by putting the treat out of reach, and she divided the wait into stages that she can check. She also protected a floor. The second relies on a fixed amount of willpower for three years and has no signal for when the promise has failed."
     }
   ],
   "principle": {
