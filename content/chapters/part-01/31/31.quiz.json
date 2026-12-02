@@ -3,93 +3,97 @@
   "challenges": [
     {
       "type": "scenario-choice",
-      "situation": "You have a major presentation due tomorrow. You've opened the file six times today and closed it each time. It's 8 PM and you still haven't started. Your instinct is to tell yourself to just push through.",
+      "situation": "Your report is due at 9 a.m. It is 10 p.m. You have known about it for three weeks and have opened the document twice. You feel no wish to start, and the dread is growing.",
       "options": [
         {
-          "text": "Set a timer for 2 hours and force yourself to sit until it's done.",
+          "text": "Wait until the urge to write returns, since forcing it without the mood produces poor work and may waste the night.",
           "correct": false,
-          "feedback": "Willpower against a threat response is a losing battle. The brain treats 'make a great presentation' as too large and uncertain — forcing a marathon session adds pressure without reducing the overwhelm."
+          "feedback": "Waiting for the feeling is the trap. Lamott's brother had months and the feeling did not arrive, and by the night before it was due he was close to tears. Research on procrastination finds task delay and aversiveness are strong predictors, and waiting leaves both in place."
         },
         {
-          "text": "Ask: 'What's one sentence I could write for the opening slide right now?' and do only that.",
+          "text": "Pick one small piece, such as the opening two sentences, write it, and decide after that whether to go on.",
           "correct": true,
-          "feedback": "This is the Apollo 13 principle — shrink the question until action is possible. Once you write one sentence, the paralysis often breaks because you've proven movement is possible. The rest follows."
+          "feedback": "This is the father's \"bird by bird\" applied to your report. It makes the first step fit what you can see at once. We do not claim the research proves it works for everyone."
         },
         {
-          "text": "Accept that you work best under pressure and wait until the adrenaline kicks in at midnight.",
+          "text": "Plan the whole night in detail first, with every section and a time slot for each, before writing anything at all.",
           "correct": false,
-          "feedback": "Sometimes this works — but it's not 'working best under pressure.' It's using panic to override the freeze response. The cost is chronic stress and work quality that's reactive instead of considered."
+          "feedback": "This keeps the job as one large object. The brother was immobilized by the hugeness of the whole report. Planning every section at once makes the whole report the thing you are facing."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "A team lead has been procrastinating on a difficult performance review for three weeks. She's done everything else on her list — even low-priority tasks — but can't seem to start this one.",
-      "question": "What's most likely driving the avoidance?",
+      "situation": "Lamott's ten-year-old brother sat at the kitchen table the night before the report was due, \"surrounded by binder paper and pencils and unopened books on birds, immobilized by the hugeness of the task ahead.\"",
+      "question": "According to Lamott's own wording, what stood in the way of starting?",
       "options": [
         {
-          "text": "Task paralysis — the conversation has high uncertainty and no clear 'right' first step, so her brain blocks initiation.",
+          "text": "A lack of materials, since he did not have the books and paper that he needed to begin.",
+          "correct": false,
+          "feedback": "The books were on the table and unopened. Her account places the problem in the task as it looked to him, and not in what he lacked."
+        },
+        {
+          "text": "Indifference to the grade, since a boy who did not care would not start until the last night.",
+          "correct": false,
+          "feedback": "Nothing in her account says he did not care. He was close to tears. Calling it indifference is a guess that her words do not support."
+        },
+        {
+          "text": "The size of the task as it looked to him, which left him immobilized and close to tears.",
           "correct": true,
-          "feedback": "High-stakes + high-ambiguity = amygdala flagging it as threat. The brain then diverts to tasks that feel completable (low-priority items) to generate substitute dopamine. It's not laziness — it's a mismatch between threat level and clarity of first action."
-        },
-        {
-          "text": "She's lazy and needs better time management.",
-          "correct": false,
-          "feedback": "She did everything else. That's the opposite of lazy. Selective avoidance of one specific high-stakes task while completing others is the signature of task paralysis, not poor discipline."
-        },
-        {
-          "text": "She doesn't care enough about the review to prioritize it.",
-          "correct": false,
-          "feedback": "If she didn't care, she wouldn't feel the weight of it for three weeks. The avoidance is proportional to how much she cares — not inversely related."
+          "feedback": "That is her phrase: the hugeness of the task. The force is uncertainty and fear before something large. Linking this to the missing wish to start is our reading."
         }
       ]
     },
     {
       "type": "card-flip",
-      "front": "If I just had more willpower, I wouldn't freeze up before important tasks.",
-      "back": "Willpower doesn't override a threat response — it fights one. And it loses. The Apollo 13 crew didn't muster more willpower. They asked a smaller question. Paralysis breaks from below (shrink the step) not from above (force harder). The issue was never insufficient will. It was an oversized first move."
+      "front": "I will start once I feel motivated, and the feeling will come when it matters most.",
+      "back": "The feeling is not a reliable trigger. Steel's 2007 meta-analysis found task aversiveness, task delay and low self-efficacy among the strongest predictors of procrastination. Sirois and Pychyl (2013) describe putting off as short-term mood repair. Lamott's brother had three months, and the feeling had not arrived on the last night. Starting small may change the feeling, but we did not find a study we could open that tests this for deadlines."
     },
     {
       "type": "drag-match",
-      "instruction": "Order these from most likely to break task paralysis to least likely:",
+      "instruction": "Put the events of Lamott's account in order:",
       "items": [
         {
           "id": "a",
-          "text": "Define a first step that takes under 2 minutes"
+          "text": "The brother has three months to write a report on birds and writes nothing"
         },
         {
           "id": "b",
-          "text": "Name out loud: 'I'm frozen because this feels too big'"
+          "text": "The night before it is due, he sits at the table with unopened books, close to tears"
         },
         {
           "id": "c",
-          "text": "Set a timer for just 7 minutes of work"
+          "text": "Their father sits beside him and puts an arm around his shoulders"
         },
         {
           "id": "d",
-          "text": "Tell yourself 'just push through — you've done harder things'"
+          "text": "The father says, \"Bird by bird, buddy. Just take it bird by bird\""
+        },
+        {
+          "id": "e",
+          "text": "Lamott later turns the line into advice to work in small pieces, like a one-inch picture frame"
         }
       ],
-      "correctOrder": ["a", "b", "c", "d"]
+      "correctOrder": ["a", "b", "c", "d", "e"]
     },
     {
       "type": "before-after",
-      "context": "An engineer needs to write a design doc for a complex new system. The scope is large and the architecture is unclear.",
+      "context": "Two people face the same deadline tomorrow and feel no wish to start.",
       "scenarioA": {
-        "label": "Fighting the freeze",
-        "text": "Blocks 4 hours on the calendar for 'Write design doc.' Opens a blank page. Stares. Checks Slack. Opens the page again. Writes a sentence. Deletes it. Two hours later, gives up."
+        "label": "Person A",
+        "text": "\"I am not in the mood, so I will give it until midnight to see whether the urge arrives, then begin once I feel ready to give it my full attention.\""
       },
       "scenarioB": {
-        "label": "Apollo 13 approach",
-        "text": "Asks: 'What's one thing I know for certain about this system?' Writes that down. Then asks: 'What's the next question I'd need to answer?' Writes that. Thirty minutes later, has a rough outline without ever trying to 'write the doc.'"
+        "label": "Person B",
+        "text": "\"I will write the first paragraph about one section in ten minutes, whether or not I feel like it, then decide whether to go on.\""
       },
       "correctScenario": "B",
-      "explanation": "Scenario A treats the whole doc as one action. The brain can't find a starting point in 'write a complex document' so it produces blank-page paralysis. Scenario B decomposes into answerable questions — each one small enough that the threat response doesn't fire. The doc assembles itself from answers."
+      "explanation": "Person B follows the father's advice by shrinking the job to one bird and setting a short limit. Person A waits for a feeling that the research on procrastination suggests may not come, and leaves the whole task standing. Neither is guaranteed to succeed."
     }
   ],
   "principle": {
-    "text": "Motivation disappears because your brain can't find a first move in a problem that feels too large.",
-    "subtext": "The fix is never 'try harder.' It's always 'make the next step smaller until your nervous system stops blocking it.'"
+    "text": "The wish to start is a feeling, and feelings do not arrive on schedule.",
+    "subtext": "When the task looks like one large object, shrink the first step to something you can see all at once, and begin without waiting for the feeling."
   },
-  "reflection": "What's the task you've been avoiding longest right now? What would a two-minute version of starting it look like — something so small your brain can't justify blocking it?"
+  "reflection": "Which task are you avoiding right now? What is its first bird?"
 }

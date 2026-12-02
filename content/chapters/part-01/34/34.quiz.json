@@ -3,89 +3,93 @@
   "challenges": [
     {
       "type": "scenario-choice",
-      "situation": "A high-performing colleague tells you she's 'fine, just tired.' She's been delivering as usual, but you notice she's stopped volunteering for new projects, makes more cynical comments in meetings, and seems to go through motions rather than engage.",
+      "situation": "A hospice volunteer, fourteen months in, now works longer hours than anyone and finishes less. She answers every suggestion with \"we tried that\" and has stopped seeing her friends. The coordinator wants to help.",
       "options": [
         {
-          "text": "She's probably just going through a busy patch — she'll bounce back once things slow down.",
+          "text": "Give her more responsibility so that she feels valued, needed and busy, since she is clearly committed to the work.",
           "correct": false,
-          "feedback": "Burnout isn't caused by a busy patch — it's caused by sustained effort without meaning or progress. If the workload normalizes but the cynicism and disengagement remain, she won't 'bounce back.' Burnout doesn't respond to reduced volume. It responds to restored meaning."
+          "feedback": "Freudenberger warned that the dedicated are the people most prone to burn-out, and that pressure to give more adds to the load. More responsibility feeds the pattern of long hours and little result."
         },
         {
-          "text": "Check in privately and ask: 'Does the work still feel like it matters to you? Not whether you can do it — whether it feels worth doing.'",
+          "text": "Tell her that cynicism is unprofessional and ask her to keep it out of meetings and out of the volunteers' room.",
+          "correct": false,
+          "feedback": "This treats a sign as a character problem. In Freudenberger's account the \"house cynic\" is a symptom, along with exhaustion and withdrawal, so correcting it as an attitude leaves the cause in place."
+        },
+        {
+          "text": "Suggest a long rest away with support, and make clear that leaving for a while is not a failure and she can return.",
           "correct": true,
-          "feedback": "This targets the core: burnout isn't about capability, it's about the connection between effort and meaning. Asking whether it 'feels worth doing' opens the conversation burnout makes invisible. Most burned-out people can still perform — they just can't tell you why."
-        },
-        {
-          "text": "Suggest she takes a vacation — she needs to recharge.",
-          "correct": false,
-          "feedback": "Rest helps fatigue. It doesn't help burnout. If the problem is meaning, not energy, she'll return from vacation to the same empty feeling. The difference between fatigue and burnout: fatigue is solved by rest. Burnout is solved by restoring the reason."
+          "feedback": "This follows Freudenberger's first step: a long rest away, with a supportive group that treats the leave as a positive. It is his suggestion from experience, so treat it as reasoned and not proven."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "An engineer has been maintaining a legacy system for two years. He keeps it running perfectly. No one complains. His performance reviews are positive. But he's applied to three other teams in the last month.",
-      "question": "What's the most likely driver?",
+      "situation": "Freudenberger observed that the burning-out volunteer spends \"a greater and greater number of physical hours\" at the clinic while \"less and less is being accomplished,\" and has often lost most of his friends.",
+      "question": "Which reading of this pattern fits his account best?",
       "options": [
         {
-          "text": "Reduced efficacy — his work is invisible maintenance. He can't point to anything he's built, only to problems that didn't happen. Effort without visible progress.",
+          "text": "Identity: the clinic has become the person's world, so hours rise as results fall (our reading of his account).",
           "correct": true,
-          "feedback": "This is the Shackleton insight: the worst days aren't the storms, they're the still ones. Maintenance work is the organizational equivalent of camping on drifting ice — effort expended to maintain position, with no visible advance. The brain needs evidence that its energy is buying something."
+          "feedback": "He describes someone with nowhere else to go who has lost friends outside the clinic. The pull of the cause keeps the hours up, while the results fall. We label this our interpretation of his description."
         },
         {
-          "text": "He wants more money or a better title.",
+          "text": "Laziness: output has fallen, so the person is simply not trying as hard as the other volunteers who finish more.",
           "correct": false,
-          "feedback": "He's applying to lateral moves on other teams — not asking for promotion. The move is about changing what he does, not what he's paid. This is meaning-seeking, not status-seeking."
+          "feedback": "Freudenberger says the opposite. The people most prone to burn-out are the dedicated and committed, and they work too much, too long and too intensely. Falling output is a sign, and effort is not what is missing."
         },
         {
-          "text": "The legacy system is boring and he wants newer technology.",
+          "text": "A shortage of money, since long hours for little pay is the only cause that Freudenberger names in the essay.",
           "correct": false,
-          "feedback": "Technology boredom is real but secondary. The deeper issue is that his effort produces nothing he can show — no new feature, no shipped product, no measurable impact. The invisible nature of his contribution, not the age of the stack, is what's draining him."
+          "feedback": "He mentions long hours for minimal pay as part of what makes dedicated people prone to it, but he names several factors, including pressure to give, boredom and a fading ideal. Pay alone is not the account."
         }
       ]
     },
     {
       "type": "card-flip",
-      "front": "Burnout means I'm not tough enough to handle the workload.",
-      "back": "Shackleton's crew were among the toughest humans alive — and they nearly broke during the waiting, not during the storms. Burnout isn't a weakness signal. It's a meaning signal. Your capacity is fine. It's the connection between effort and purpose that's severed. Toughness doesn't fix a broken reward loop."
+      "front": "Burnout is just being very tired, and a holiday fixes it.",
+      "back": "Rest is part of Freudenberger's advice, but fatigue is only one feature. His essay also describes cynicism, rigidity and withdrawal. The WHO definition lists three dimensions: exhaustion, mental distance or cynicism, and reduced professional efficacy. A holiday may ease the first and leave the others. The WHO classes burn-out as an occupational phenomenon and not a medical condition."
     },
     {
       "type": "before-after",
-      "context": "A project manager feels burned out — exhausted, cynical, and questioning whether any of it matters.",
+      "context": "A volunteer coordinator notices that her own hours have grown and her patience has shortened. Two responses.",
       "scenarioA": {
-        "label": "Treating it like fatigue",
-        "text": "Takes a two-week vacation. Sleeps twelve hours a day. Returns to the same role, same tasks, same lack of visible impact. Within a week, feels exactly the same as before the break."
+        "label": "Response A",
+        "text": "She decides that the slump is laziness, adds an early shift each day to catch up, and keeps quiet about how tired she has become."
       },
       "scenarioB": {
-        "label": "Treating it like burnout",
-        "text": "Identifies the broken link (no visible progress — all work disappears into status reports nobody reads). Negotiates one small deliverable with a real user. Sees someone actually use what she built. The energy starts returning before the workload changes."
+        "label": "Response B",
+        "text": "She tracks hours against finished work for two weeks, sees that hours are up and results are down, and talks to a colleague about the load."
       },
       "correctScenario": "B",
-      "explanation": "Vacation doesn't fix burnout for the same reason sleep doesn't fix hunger. The depleted resource isn't energy — it's meaning. Restoring one visible connection between effort and impact restarts the motivational engine without requiring any change in workload."
+      "explanation": "Response B turns Freudenberger's sign, more hours and less accomplished, into a check, and shares the load. Response A adds to the hours that he described as part of the pattern. The check is a reasoned self-test and not a diagnosis."
     },
     {
       "type": "drag-match",
-      "instruction": "Order the three dimensions of burnout from earliest warning sign to final stage:",
+      "instruction": "Put Freudenberger's suggested response in order:",
       "items": [
         {
           "id": "a",
-          "text": "Reduced efficacy — 'Does anything I do even matter?'"
+          "text": "A staff member shows signs: quick anger, cynicism, and falling results"
         },
         {
           "id": "b",
-          "text": "Emotional exhaustion — 'I'm tired in a way sleep doesn't fix'"
+          "text": "People who care ask the person to take a long rest away from the clinic"
         },
         {
           "id": "c",
-          "text": "Cynicism — 'Why should I care? Nothing changes anyway'"
+          "text": "A support group helps the person see that leaving is a positive and not a failure"
+        },
+        {
+          "id": "d",
+          "text": "The person returns to the clinic at some future time, when rested"
         }
       ],
-      "correctOrder": ["b", "c", "a"]
+      "correctOrder": ["a", "b", "c", "d"]
     }
   ],
   "principle": {
-    "text": "Burnout isn't caused by too much work. It's caused by too much effort without enough meaning, progress, or control.",
-    "subtext": "The opposite of burnout isn't rest. It's engagement — the feeling that what you're spending energy on actually matters and actually moves."
+    "text": "Burnout is a pattern and not a bad week: exhaustion that rest does not fix, a growing distance from the work, and a sense that effort no longer produces anything.",
+    "subtext": "In Freudenberger's observation it strikes the dedicated, and the signs appear in behaviour before the person names them."
   },
-  "reflection": "Rate yourself right now on the three dimensions: Am I exhausted? Am I cynical? Do I feel like my effort produces visible results? If the answer is yes/yes/no — what's the one connection between effort and meaning that broke?"
+  "reflection": "Of the three features, exhaustion, distance and a sense that your effort does not matter, which is strongest for you right now?"
 }

@@ -24,30 +24,30 @@
     },
     {
       "type": "spot-the-force",
-      "situation": "In 1963 the Roseto researchers wrote that interviews with Rosetans aged 25 to 35 and with teenagers showed they were ready to give up old community ways for the habits of neighbouring towns. They predicted that the town's low heart attack death rate would not last.",
-      "question": "What does this suggest about how a place keeps its sense of belonging?",
+      "situation": "In Roseto, according to a 1908 magazine report, the priest Pasquale De Nisco gave away seeds and bulbs and offered prizes of five, three and two dollars for the best flowers. Gardening became a fashion among men who drilled slate all day.",
+      "question": "What does this episode suggest about how belonging forms in a new place?",
       "options": [
         {
-          "text": "Belonging is a property of the town itself, so the protection should have lasted whoever lived there and whatever they did.",
+          "text": "Belonging comes from shared ancestry alone, so the settlers needed no activities to bring them together.",
           "correct": false,
-          "feedback": "The researchers expected the opposite. They tied the town's advantage to what its people did, such as three-generation households and local shops, and they predicted it would fade when those habits did."
+          "feedback": "The settlers did share a home town, and they still built feasts, clubs, gardens and a wine rivalry. Shared ancestry gave them a start, and the routines gave them reasons to meet again."
         },
         {
-          "text": "Belonging depends on income, so the younger generation left the old ways because it wanted better pay and more freedom.",
-          "correct": false,
-          "feedback": "The researchers pointed to loosening family and community ties, not to pay. The 1992 follow-up linked the rise in heart attack deaths to the erosion of those ties."
-        },
-        {
-          "text": "Belonging is kept up by shared habits, so when a new generation changed what it did, the shared structure slowly thinned.",
+          "text": "Belonging grows from repeated shared activities that give people reasons to meet again.",
           "correct": true,
-          "feedback": "That is the claim the 1992 review tested. Roseto's lower heart attack death rate lasted about thirty years and then rose to the neighbouring town's level as the town moved away from its old routines. The causal link is still debated."
+          "feedback": "A prize, a garden and a rival made people look at each other's work, talk and return. In this chapter's reading, such routines turn a stranger into someone who is expected, and the contest does that without any programme of belonging."
+        },
+        {
+          "text": "Belonging comes from prizes, because people join a community only when they are paid to take part.",
+          "correct": false,
+          "feedback": "The prizes were small, five dollars at most, and gardening became a fashion among men who already worked a full day. The draw was meeting again and again over something shared."
         }
       ]
     },
     {
       "type": "card-flip",
       "front": "I need to feel like I belong before I join anything.",
-      "back": "Belonging may follow contact. At Westgate West in 1950, next-door neighbours chose each other far more often than people living 88 feet apart. Walton and Cohen (2011) found that telling first-year students that worries about belonging are common and fade helped the students they studied, though the sample was small. Contact first, with one recurring place, gives the feeling something to build on."
+      "back": "Belonging may follow contact. Roseto's newcomers started with a shed and the rear pews of Bangor's churches, and they went on to build a feast, clubs and gardens. At Westgate West in 1950, next-door neighbours chose each other far more often than people living 88 feet apart. Walton and Cohen (2011) found that telling first-year students that worries about belonging are common and fade helped the students they studied, though the sample was small. Contact first, with one recurring place, gives the feeling something to build on."
     },
     {
       "type": "before-after",
@@ -65,23 +65,23 @@
     },
     {
       "type": "drag-match",
-      "instruction": "Order the steps by which the Roseto claim was built and tested, from first to last:",
+      "instruction": "Put these events from Roseto's early history in order, from first to last:",
       "items": [
         {
           "id": "a",
-          "text": "After this first study, the researchers predict the advantage will fade as young Rosetans drop old ways"
+          "text": "The town gets its first resident priest, Pasquale De Nisco"
         },
         {
           "id": "b",
-          "text": "A local doctor remarks that heart disease seems rarer in Roseto than in nearby Bangor"
+          "text": "The first families from Roseto Valfortore arrive to work in the slate quarries"
         },
         {
           "id": "c",
-          "text": "A review of death certificates finds Roseto's rate rose to Bangor's level between 1965 and 1974"
+          "text": "The Marconi Club is formed"
         },
         {
           "id": "d",
-          "text": "Researchers find that Roseto's heart attack death rate in 1955-61 was under half that of four nearby towns"
+          "text": "The settlers hold their first celebration of Our Lady of Mount Carmel"
         }
       ],
       "correctOrder": ["b", "d", "a", "c"]

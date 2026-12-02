@@ -6,85 +6,85 @@
       "situation": "You handed the quarterly customer report to a newer colleague. Two days in, you see their outline. It is organized differently from how you would do it, and you suspect your version would land better with the executives. The deadline is two weeks away. You are tempted to open the file and restructure it tonight.",
       "options": [
         {
-          "text": "Restructure it yourself tonight so it is right, and tell them you just 'tightened it up.'",
+          "text": "Open the file tonight and restructure the outline the way you would have done it, then tell your colleague you only 'tightened it up' so they do not feel overruled.",
           "correct": false,
-          "feedback": "This is the bow grab. It fixes the outline and teaches your colleague that delegated work gets rewritten, so they will stop taking initiative and wait for your edits. It also starts the loop where the more you hold the work, the less capable they become of doing it without you."
+          "feedback": "This is the bow grab. It fixes the outline and teaches your colleague that delegated work gets rewritten, so they will start waiting for your edits. The more you hold the work, the less able they become to do it without you."
+        },
+        {
+          "text": "Say nothing and wait for the final draft. You delegated it, so any interference would show a lack of trust, and a rough first version is how they learn.",
+          "correct": false,
+          "feedback": "This swings to the other failure. Without the reins, your colleague has no view of what the executives look for first, and you have no view of the field. Krishna did not disappear after Arjuna dropped the bow. He kept driving and talking. Silence is not the same as trust."
         },
         {
           "text": "Ask what they are weighing in the structure, tell them the one thing you would worry about (what the executives look for first), and leave the outline decision with them.",
           "correct": true,
-          "feedback": "This is reins without the bow. You offer context they may not have, which is the part only you can supply, and you hand the decision back. If their structure fails the reader, they will see why with your context. If it works, you learn there was another good way."
-        },
-        {
-          "text": "Say nothing and wait for the final draft. You delegated it, so interfering would show a lack of trust.",
-          "correct": false,
-          "feedback": "This swings to the other failure. Without the reins, you have no view of the field, and your colleague has no way to learn what you know about the audience. Krishna did not disappear after Arjuna dropped the bow. He kept steering and talking. Silence is not the same as trust."
+          "feedback": "This keeps the reins and returns the bow. You supply context only you have, and the decision stays with them. If their structure fails the reader, they will see why with your context. If it works, you learn there was another good way."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "When Arjuna drops his bow in the chariot, Krishna does not take over the fight, and he does not leave Arjuna alone. He keeps driving, talks through what is at stake, and then says: reflect on this fully, then do as you choose.",
+      "situation": "On the first day of the war, Arjuna lets his bow slip and sits down in his chariot. Krishna does not take over the fight, and he does not leave Arjuna alone. He keeps driving, talks through what is at stake, and then says: reflect on this fully, then do as you choose.",
       "question": "Why does Krishna's approach work where both hovering and abandoning would fail?",
       "options": [
         {
-          "text": "He separates the job: he keeps direction and context (the reins), and gives back the decision and the doing (the bow).",
+          "text": "He splits the job: he keeps direction and context (the reins) and hands back the decision and the doing (the bow).",
           "correct": true,
-          "feedback": "Hovering holds both the reins and the bow, so the other person never acts. Abandoning drops both, so the other person acts blind. Krishna's split keeps what only he can supply, the view of the whole field, and leaves Arjuna with what only Arjuna can do. Control is kept where it matters, and handed over where it does not."
+          "feedback": "Hovering holds both the reins and the bow, so the other person never acts. Abandoning drops both, so the other person acts blind. Krishna keeps what only he can supply, the view of the whole field, and leaves Arjuna what only Arjuna can do."
         },
         {
-          "text": "He gives Arjuna a precise script for each move and checks that it is followed.",
+          "text": "He gives Arjuna a precise script for each move and checks that it is followed, so that nothing is left to chance.",
           "correct": false,
-          "feedback": "A script would be hovering in a quieter form. Krishna asks Arjuna to think it through fully and choose. The text is clear that the decision is left with Arjuna. A script would also leave Arjuna unprepared for the moments the script did not cover."
+          "feedback": "A script would be hovering in a quieter form. Krishna asks Arjuna to think it through fully and then choose, and the decision is left with Arjuna. A script would also leave Arjuna unprepared for the moments it did not cover."
         },
         {
-          "text": "He trusts Arjuna's skill and steps back, because Arjuna is among the best archers alive and does not need guidance.",
+          "text": "He trusts Arjuna's skill and steps back, because one of the finest archers alive does not need any guidance.",
           "correct": false,
-          "feedback": "Arjuna's skill was never the problem. His distress was. Skill without a view of the larger picture left him unable to act. Delegating to a capable person does not mean withholding context. Even the best archer needs someone who can see what the archer cannot."
+          "feedback": "Arjuna's skill was never the problem. His distress was. Skill without a view of the larger picture left him unable to act. Delegating to a capable person does not mean withholding context."
         }
       ]
     },
     {
       "type": "card-flip",
       "front": "Delegating well means letting go completely and trusting people to figure it out.",
-      "back": "Letting go completely is abdication, not delegation. You lose your view of the field and the other person loses the context only you have. Krishna dropped the bow and kept the reins: direction, context, a view of the whole, and a conversation at the moment it was needed. The part that must be handed over is the decision and the doing. Research on self-determination by Deci and Ryan finds people do better and care more when they own their choices. Heavy check-ins read as distrust and make people wait for permission. The aim is not less involvement but a different kind: context and checkpoints in place of edits."
+      "back": "Letting go completely is abdication, not delegation. You lose your view of the field and the other person loses the context only you have. In the epic's picture, Arjuna held the bow and Krishna kept the reins: direction, context, a view of the whole, and a conversation at the moment it was needed. The part handed over is the decision and the doing. Research on self-determination by Deci and Ryan finds that people do better and care more when they own their choices, and heavy check-ins can read as distrust. The aim is not less involvement but a different kind: context and checkpoints in place of edits."
     },
     {
       "type": "before-after",
       "context": "Two managers hand off the same project to a capable team member. The goal and deadline are identical.",
       "scenarioA": {
+        "label": "Everything and nothing",
+        "text": "The manager hands over the project with a short message and checks in daily to 'see how it's going.' By midweek she is rewriting slides. By Friday her colleague has stopped making decisions and sends every question to her. The result is polished, late, and credited to the manager."
+      },
+      "scenarioB": {
         "label": "Reins and bow",
         "text": "The manager writes down the goal, limits, and what 'good' looks like. She explains why it matters and who is affected, asks her colleague to describe the plan back, and schedules one review at the midpoint. In between, when she feels the urge to step in, she asks, 'What are you weighing?' The colleague presents the result to the executives himself."
       },
-      "scenarioB": {
-        "label": "Everything and nothing",
-        "text": "The manager hands over the project with a short message and checks in daily to 'see how it's going.' By midweek she is rewriting slides. By Friday, her colleague has stopped making decisions and sends every question to her. The result is polished, late, and credited to the manager."
-      },
-      "correctScenario": "A",
-      "explanation": "The first manager keeps the reins and returns the bow. She gives context early, checks once where mistakes are cheap, and lets the other person decide and present. The second manager holds both and teaches her colleague to wait. Control that lives in context and checkpoints lasts longer than control that lives in edits."
+      "correctScenario": "B",
+      "explanation": "The second manager keeps the reins and returns the bow. She gives context early, checks once where mistakes are cheap, and lets the other person decide and present. The first manager holds both and teaches her colleague to wait. Control that lives in context and checkpoints lasts longer than control that lives in edits."
     },
     {
       "type": "drag-match",
-      "instruction": "Order Krishna's delegation pattern from first to last:",
+      "instruction": "Put the events of the story in order:",
       "items": [
         {
           "id": "a",
-          "text": "Krishna agrees to take only the reins and not to fight"
+          "text": "Krishna hands the decision back, and Arjuna picks up the bow"
         },
         {
           "id": "b",
-          "text": "Arjuna, overwhelmed, drops his bow in the middle of the field"
+          "text": "Arjuna chooses Krishna, unarmed, over Krishna's army"
         },
         {
           "id": "c",
-          "text": "Krishna talks through the larger picture instead of taking over"
+          "text": "On the first day of the war, Arjuna lets his bow slip and sits down"
         },
         {
           "id": "d",
-          "text": "Krishna hands the decision back, and Arjuna picks up the bow"
+          "text": "Krishna keeps the reins and talks through the larger picture"
         }
       ],
-      "correctOrder": ["a", "b", "c", "d"]
+      "correctOrder": ["b", "c", "d", "a"]
     }
   ],
   "principle": {

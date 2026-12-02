@@ -3,22 +3,22 @@
   "challenges": [
     {
       "type": "scenario-choice",
-      "situation": "Your team's old reporting tool costs $40,000 a year and about 15% of one engineer's time. A replacement costs $25,000 and needs no upkeep, but migrating takes six weeks. Everyone has built habits around the old tool, and you feel a pang when you think about losing its custom reports. You are asked to decide this week.",
+      "situation": "You bought a flat for $400,000 three years ago. Similar flats nearby now sell for about $360,000. You listed yours at $395,000, and after four months there are no offers while the mortgage and fees keep coming. Your agent asks you to decide this week what to do.",
       "options": [
         {
-          "text": "Keep the old tool for another year. The migration could go wrong, and the old tool is a known quantity.",
-          "correct": false,
-          "feedback": "The risk of migration is real, but this answer counts only what might be lost by moving and ignores what is already being lost by staying. A known cost feels safer than an unknown one, even when it is larger. The decision may still end up as 'keep', but it should follow a comparison, not a reflex."
-        },
-        {
-          "text": "Run both tools for a quarter and decide at the end.",
-          "correct": false,
-          "feedback": "This keeps the fist closed and pays for it twice. The delay feels like prudence, but its main effect is to postpone the loss. Unless there is a specific question the quarter will answer, running both is a way of not choosing."
-        },
-        {
-          "text": "Ask what you would pick if you had neither tool today. Check which custom reports were used in the last 90 days, put a price on the migration, and set a switch date with a fallback plan.",
+          "text": "Ask what you would pay for this flat today if you did not own it, price it near recent nearby sales, and set a date for the next price cut.",
           "correct": true,
-          "feedback": "The 'if I had neither' question removes the bonus we give to things we already hold. Checking real usage replaces the felt value of the old reports with a measured one, and the date and fallback make the loss smaller and bounded. If the old tool still wins after this, you can keep it with a clear reason."
+          "feedback": "The 'if I did not own it' question removes the bonus we give to things we already hold, and the nearby sales replace the price you paid with a price buyers actually pay. The date stops each month of waiting from feeling free. You may still keep the flat, but with a reason."
+        },
+        {
+          "text": "Keep the price at $395,000 for another six months. Selling below what you paid would turn a paper loss into a real one that you could not undo.",
+          "correct": false,
+          "feedback": "This is the monkey's grip. In the Boston data, owners facing a loss asked for more and sold less often. The loss on paper is already there, and every extra month adds costs. The price paid is the rice, and it has no say in what a buyer will pay."
+        },
+        {
+          "text": "Cut the price by $2,000 each month, so that no single cut feels like admitting a loss, and wait patiently for a buyer who accepts the price to appear.",
+          "correct": false,
+          "feedback": "Small cuts feel safer, but they keep the fist closed. The anchor stays on the $400,000 you paid, the months of waiting add up, and the cuts may never reach a price buyers will accept. The decision still has not been made against a comparison."
         }
       ]
     },
@@ -28,63 +28,63 @@
       "question": "What best explains why the monkey does not let go?",
       "options": [
         {
-          "text": "Once the rice is in its hand, the rice counts as something it owns. Opening the hand feels like a loss, and that loss feels bigger than the freedom at stake.",
+          "text": "It does not understand the trap. If it saw that the hunter was coming and that the hole was too small for its fist, it would let go at once.",
+          "correct": false,
+          "feedback": "In the story the monkey sees the hunter and still holds on, so ignorance does not fit. People under pressure behave the same way: they often understand the risk perfectly and still cannot loosen their grip."
+        },
+        {
+          "text": "It is greedy and wants more rice than one handful, so it keeps reaching for the rest of what is inside the coconut.",
+          "correct": false,
+          "feedback": "The monkey is not reaching for more. It is refusing to give back what it already has. Calling this greed hides the mechanism. A modest person who has owned something for a while feels the same pull to keep it."
+        },
+        {
+          "text": "Once the rice is in its hand, it counts as owned. Opening the hand feels like a loss, and that loss feels bigger than the freedom at stake.",
           "correct": true,
-          "feedback": "The same rice that was a prize a minute earlier is now a possession, and we weigh giving up a possession more heavily than failing to gain one. The hunter's trap depends on that shift. The monkey's problem is not a lack of intelligence but the way an owned thing changes its value."
-        },
-        {
-          "text": "It does not understand the trap. If it knew the hunter was coming, it would let go.",
-          "correct": false,
-          "feedback": "In the story the monkey sees the hunter and still holds on, so ignorance does not fit. The behavior of people under pressure looks the same: they often understand the risk perfectly and still cannot loosen their grip."
-        },
-        {
-          "text": "It is greedy and wants more rice than one handful.",
-          "correct": false,
-          "feedback": "The monkey is not reaching for more. It is refusing to give back what it already has. Calling this greed hides the real mechanism. A modest person who has owned something for a while feels the same pull to keep it, for the same reason."
+          "feedback": "The same rice that was a prize a minute earlier is now a possession, and we weigh giving up a possession more heavily than failing to gain one. The hunter's trap depends on that shift, not on the monkey lacking intelligence."
         }
       ]
     },
     {
       "type": "card-flip",
-      "front": "We keep things because they are worth more to us than the alternatives.",
-      "back": "Often the worth appears after the owning starts. In a 1990 experiment, students who were handed a coffee mug asked a median of $7.12 to sell it, while students without one offered a median of $2.87 for the identical mug. Owning it for a few minutes was enough to raise its value. Combined with loss aversion, where a loss weighs roughly twice as much as an equal gain, we end up defending positions, projects and possessions at prices we would never pay to acquire them. A useful test is to ask what you would pay to get this today if you did not have it."
+      "front": "Owners who must sell below what they paid will sell quickly, because waiting only adds to the loss.",
+      "back": "Genesove and Mayer's data from downtown Boston condominiums in the 1990s show the opposite pattern. Owners facing a loss asked for more, by 25 to 35 percent of the gap between the expected price and their purchase price. They got somewhat more, and they were much less likely to sell in any given period. This is one market, and some owners wait because they have a mortgage to repay, so not every holdout is a mistake. The pattern matches the monkey: the price already paid is the rice in the hand, and letting go of it feels like losing it."
     },
     {
       "type": "before-after",
       "context": "A manager must decide whether to end a pilot program that has run for eighteen months with weak results.",
       "scenarioA": {
-        "label": "The closed fist",
-        "text": "She asks how the pilot can be rescued, lists everything the team would lose if it ended, and extends the review by a quarter to be sure. Each argument she finds for keeping it feels strong, and nobody mentions what the team could do with the freed time."
-      },
-      "scenarioB": {
         "label": "The open hand",
         "text": "She asks what she would choose if she were starting today with no pilot, writes down what the freed team would work on instead, and sets a date and a measure: if the pilot misses the target by then, it ends. She tells the team the rule in advance."
       },
-      "correctScenario": "B",
-      "explanation": "Both managers care about the pilot. The second one removes the extra weight that ownership adds by imagining a blank slate, gives the alternative a concrete shape, and fixes the exit rule before the feelings of the day can bend it. The first keeps looking for reasons to wait, and each extension makes the pilot feel more like something she would lose."
+      "scenarioB": {
+        "label": "The closed fist",
+        "text": "She asks how the pilot can be rescued, lists everything the team would lose if it ended, and extends the review by a quarter to be sure. Each argument she finds for keeping it feels strong, and nobody mentions what the team could do with the freed time."
+      },
+      "correctScenario": "A",
+      "explanation": "Both managers care about the pilot. The first removes the extra weight that ownership adds by imagining a blank slate, gives the alternative a concrete shape, and fixes the exit rule before the feelings of the day can bend it. The second keeps looking for reasons to wait, and each extension makes the pilot feel more like something she would lose, as the rice does to the monkey."
     },
     {
       "type": "drag-match",
-      "instruction": "Order these steps for releasing something you are gripping, from first to last:",
+      "instruction": "Put the events of the monkey tale in order:",
       "items": [
         {
           "id": "a",
-          "text": "Ask what you would pay to get it if you did not already have it"
+          "text": "The hunter walks up, and the monkey screams and heaves, still gripping the rice"
         },
         {
           "id": "b",
-          "text": "Name in one line what you are gripping"
+          "text": "The monkey pulls against the stake, and the stake does not move"
         },
         {
           "id": "c",
-          "text": "Set a date and a rule for letting it go"
+          "text": "The monkey slides its open hand through the hole and closes its fingers around the rice"
         },
         {
           "id": "d",
-          "text": "Write the first step you would take after it is gone"
+          "text": "The hand is now a fist, and the fist is larger than the hole"
         }
       ],
-      "correctOrder": ["b", "a", "d", "c"]
+      "correctOrder": ["c", "d", "b", "a"]
     }
   ],
   "principle": {

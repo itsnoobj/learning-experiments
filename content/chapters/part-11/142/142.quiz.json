@@ -24,30 +24,30 @@
     },
     {
       "type": "spot-the-force",
-      "situation": "After La Boétie died, Montaigne gathered his papers, wrote a dedication for each piece and had them printed in Paris. In a note to readers he said that he was holding back two manuscripts, among them the Discourse on Voluntary Servitude, until a less unpleasant season.",
-      "question": "What does this suggest about a friendship after one friend can no longer answer?",
+      "situation": "In December 1839 Carlyle began a letter to Emerson: \"What a time since we have written to one another!\" He said that he feared it was he who had gone silent and that he \"absolutely could not write.\" Emerson's letter, written four days later, said that it gave him \"great joy to write to my friend once more.\"",
+      "question": "What helped the friendship survive this gap?",
       "options": [
         {
-          "text": "Montaigne mainly wanted attention for himself, and his friend's papers were a convenient way to put his own name in front of readers.",
+          "text": "The friendship was strong enough that no effort was needed, so the gap closed by itself with time.",
           "correct": false,
-          "feedback": "Montaigne's essay describes grief and a sense of being half of himself, and the volume he printed was La Boétie's work. We cannot read his motives with certainty, but this reading fits the evidence less well."
+          "feedback": "The letters show effort on both sides. Each wrote, named the silence and gave a reason, and the earlier years had been held together by letters, books and money. Silence that is named can be repaired. Silence that is waited out tends to grow."
         },
         {
-          "text": "Montaigne kept acting for his friend by editing, dedicating and choosing what to publish, so the friendship stayed active.",
+          "text": "Both friends agreed to write on fixed dates from then on, so the silence could not happen again.",
+          "correct": false,
+          "feedback": "Nothing in the record shows a schedule. The gap had happened before, in 1835 and 1836, and Emerson had written anxiously then too. What the letters show is a willingness to start again without blame."
+        },
+        {
+          "text": "Each friend named the silence, gave a reason and went on to ordinary news, with no blame.",
           "correct": true,
-          "feedback": "Printing a friend's work, dedicating it and deciding what to hold back are acts done on the friend's behalf. They kept the relationship active when talk was impossible. For living friends, a shared task or a message does the same job."
-        },
-        {
-          "text": "The years of editing show that the friendship had already ended, since friendships need regular contact to survive.",
-          "correct": false,
-          "feedback": "Roberts and Dunbar's finding about contact concerns friends who are both alive. Montaigne's editing was effort made for his friend, and he wrote that he still felt the loss as being half of himself. It shows continued attachment, not an ending."
+          "feedback": "Carlyle took the blame, and Emerson explained that he had expected a visit and then been busy with lectures. Neither accused the other. The letters then returned to books, sales and friends, which is how the friendship had been kept up before."
         }
       ]
     },
     {
       "type": "card-flip",
       "front": "If a friendship is real, it will survive years of silence without any effort.",
-      "back": "Friendships depend on upkeep more than family ties do. In Roberts and Dunbar's 18-month study of 25 students, friendships lost emotional closeness when contact and shared activities fell. Liu and colleagues found that people underestimate how much a short, unexpected note is appreciated. Start with one short message that asks for nothing, then add a recurring call or a shared task."
+      "back": "Friendships depend on upkeep more than family ties do. Carlyle and Emerson met in person only a few times, and the letters, books and money they sent carried the friendship for decades. In Roberts and Dunbar's 18-month study of 25 students, friendships lost emotional closeness when contact and shared activities fell. Liu and colleagues found that people underestimate how much a short, unexpected note is appreciated. Start with one short message that asks for nothing, then add a recurring call or a shared task."
     },
     {
       "type": "before-after",
@@ -65,26 +65,26 @@
     },
     {
       "type": "drag-match",
-      "instruction": "Put these events from Montaigne's story in the order they happened, to see how long he kept working for his friend after the death:",
+      "instruction": "Put these events from the Carlyle and Emerson letters in order, from first to last:",
       "items": [
         {
           "id": "a",
-          "text": "Montaigne's Essays appear at Bordeaux with 29 of La Boétie's sonnets"
+          "text": "Emerson sends Carlyle a bill of exchange for fifty pounds from the Boston booksellers"
         },
         {
           "id": "b",
-          "text": "Montaigne and La Boétie meet at a large city gathering"
+          "text": "Emerson visits Carlyle at Craigenputtock and writes to him nine months later"
         },
         {
           "id": "c",
-          "text": "A Paris printer publishes La Boétie's translations and verse with Montaigne's dedications"
+          "text": "Carlyle and Emerson write to each other after a gap, and the two letters cross"
         },
         {
           "id": "d",
-          "text": "La Boétie dies at Germignan, near Bordeaux"
+          "text": "Emerson writes that he is anxious about Carlyle's silence and sends news of a Boston edition of Sartor"
         }
       ],
-      "correctOrder": ["b", "d", "c", "a"]
+      "correctOrder": ["b", "d", "a", "c"]
     }
   ],
   "principle": {

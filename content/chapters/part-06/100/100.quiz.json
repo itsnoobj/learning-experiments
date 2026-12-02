@@ -3,88 +3,92 @@
   "challenges": [
     {
       "type": "scenario-choice",
-      "situation": "You run a small online shop. To improve the checkout page, you study the 500 customers who completed purchases last month and find that most of them used the 'save for later' button before buying. Your designer suggests making that button larger and moving it to the top of every page.",
+      "situation": "Your team is planning a product launch. The whiteboard fills with things to add: more features, a bigger campaign, a celebrity endorsement. You ask what would make the launch fail, and a colleague says you are being negative. Nobody has yet named the basics, such as checkout speed or approvals.",
       "options": [
         {
-          "text": "Make the button larger. The data shows it is used by almost everyone who buys, so it is clearly helping people to complete purchases.",
+          "text": "Agree and keep brainstorming additions. Strong launches come from strong ideas, and dwelling on failure only drains the room's energy.",
           "correct": false,
-          "feedback": "This looks only at the survivors, the customers who did complete a purchase. Shoppers who abandoned their carts are not in the data, and the button might be part of why they left. Wald's lesson is to ask what the missing cases would show."
+          "feedback": "This keeps the plan a long list of additions. People tend to default to adding, and a plan made of additions can look complete while the basics, such as checkout speed, are never checked. Asking how to fail is a method, not pessimism."
         },
         {
-          "text": "Remove the button, since it is probably slowing people down and a simpler page will convert better.",
+          "text": "Ask everyone to list every risk they can imagine, however unlikely, and rank all of them by size before any planning begins.",
           "correct": false,
-          "feedback": "This replaces one guess with another. Without data on the people who left, you do not know whether the button helps or hurts. The right move is to find out what is missing before changing anything in either direction."
+          "feedback": "A list of every imaginable risk is long and vague, and it can bury the few things that would sink the launch. Munger's lists were short and concrete. The inverted question is narrower: what would guarantee failure?"
         },
         {
-          "text": "Look at the customers who started checkout and left. See how many of them used the button, where they stopped, and then decide.",
+          "text": "Ask what would guarantee a failed launch, list the answers, and turn each into a rule, such as no launch without a payment test.",
           "correct": true,
-          "feedback": "This is inversion applied to evidence. The completed purchases are the planes that returned. The abandoned carts are the ones that did not, and the pattern among them tells you where the page fails. Without that comparison, the data can only confirm what already survived."
+          "feedback": "This is inversion as Munger used it: turn the question backward, list what guarantees the bad outcome, and remove it first. The rules are short and checkable. Framing it as a rehearsal of a failure that has already happened, a premortem, makes it feel less like doubt."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "A startup founder reads fifty articles about successful companies and notices that nearly all of them took large risks early, hired fast and ignored their critics. He concludes that this is the formula and plans to do the same.",
-      "question": "What is the main flaw in his reasoning?",
+      "situation": "In his 1986 speech, Charlie Munger did not describe how to live well. He listed ways to guarantee a miserable life: be unreliable, learn only from your own experience, and go down and stay down after setbacks.",
+      "question": "What method is Munger using, and why does it work?",
       "options": [
         {
-          "text": "Companies that took the same risks and failed are missing from his evidence, so he cannot tell whether those habits helped or only appear in the survivors.",
+          "text": "Inversion: he studies how to create the opposite outcome, because a list of ways to fail is short, concrete and easy to check.",
           "correct": true,
-          "feedback": "This is survivorship bias. Success stories are the returning planes: they show what was survived, not what was fatal. Many failed companies also took large risks and ignored critics. To judge the habits, he needs the failures in his sample."
+          "feedback": "Munger said Carson's approach was to study how to create non-X in order to understand X, and he credited the same habit to Jacobi. We can seldom prove that a good plan will work, but we can often see what would make a bad one fail."
         },
         {
-          "text": "He has read too few articles, so the sample is too small to show any pattern.",
+          "text": "Irony: he exaggerates bad habits for a laugh, and the graduates are left to work out the opposite advice for themselves.",
           "correct": false,
-          "feedback": "A larger sample of the same kind would repeat the flaw. A thousand articles about successful companies would still tell him nothing about the companies that took the same risks and failed. The problem is who is in the sample."
+          "feedback": "The speech is humorous, but Munger names the method outright. He says Carson turned the question backward and that Jacobi did the same. The list of ways to fail is the advice, because each item becomes a rule to avoid."
         },
         {
-          "text": "Ignoring critics is always bad advice, because outside feedback is essential to any business.",
+          "text": "Survivorship analysis: he studies the people who succeeded and copies what they have in common.",
           "correct": false,
-          "feedback": "That claim might be true, but it is not the flaw in his reasoning. His mistake is in the method: he draws a rule from a sample that contains only winners. Even correct advice would be unproven by that evidence."
+          "feedback": "That is the reverse of his method. Studying only successes shows what survived, not what was fatal. Munger starts from failure, and the Wald example in this chapter shows why evidence from survivors alone can mislead."
         }
       ]
     },
     {
       "type": "card-flip",
-      "front": "The best way to improve a plan is to find more good ideas to add to it.",
-      "back": "Adding feels like progress, but people systematically overlook subtraction. A 2021 study in Nature found that people default to adding even when removing a part is simpler and works better. Inversion changes the question: ask what would guarantee failure, and remove those things first. Wald improved bomber survival by asking what the missing planes would have shown. Often the fastest improvement is to subtract what is most likely to ruin the result."
+      "front": "Good planning means collecting more good ideas to add. Asking how we might fail is just negativity.",
+      "back": "Adding feels like progress, but people systematically overlook subtraction. A 2021 study in Nature found that people default to adding even when removing a part is simpler and works better. Inversion changes the question. Carson and Munger started from how to guarantee misery, and the rustic in Munger's story wished to know where he would die so he could avoid it. A list of ways to fail is short and checkable, and a premortem makes it safe to say. Inversion removes the worst options. It does not tell you which good one to choose."
     },
     {
       "type": "before-after",
       "context": "Two teams are planning a new internal software rollout for 400 employees.",
       "scenarioA": {
-        "label": "Plan by listing what would guarantee failure",
-        "text": "The team first writes 'How would we make sure nobody uses this?' The answers include slow logins, no data migration, and managers who ignore it. It fixes those three first and cuts the launch event, and adoption is high in the first month."
-      },
-      "scenarioB": {
         "label": "Plan by listing what to add",
         "text": "The team lists new features, training sessions, a launch event and a rewards program. Each item is useful, and the plan grows to forty items. Nobody asks what would make employees stop using the tool, and the rollout fails because the login process times out."
       },
-      "correctScenario": "A",
-      "explanation": "Team A's list of ways to fail was short, specific and checkable. Team B's list of ways to succeed was long and left out the single failure that mattered. Starting from failure puts the limited attention on the few things that can sink the whole effort."
+      "scenarioB": {
+        "label": "Plan by listing what would guarantee failure",
+        "text": "The team first writes 'How would we make sure nobody uses this?' The answers include slow logins, no data migration, and managers who ignore it. It fixes those three first and cuts the launch event, and adoption is high in the first month."
+      },
+      "correctScenario": "B",
+      "explanation": "The list of ways to fail was short, specific and checkable. The list of ways to succeed was long and left out the single failure that mattered. Starting from failure puts limited attention on the few things that can sink the whole effort."
     },
     {
       "type": "drag-match",
-      "instruction": "Order the steps of Wald's reasoning about the bombers, from first to last:",
+      "instruction": "Put the parts of Munger's 1986 speech in order:",
       "items": [
         {
           "id": "a",
-          "text": "Realise the hits on returning planes mark places where a plane could be hit and still survive"
+          "text": "He ends with a backward toast about rising high by aiming low"
         },
         {
           "id": "b",
-          "text": "Notice that the data comes only from planes that returned"
+          "text": "He names the method: Carson turned the question backward, as Jacobi did with 'Invert, always invert'"
         },
         {
           "id": "c",
-          "text": "Conclude that areas with few holes on returning planes may be where hits are fatal"
+          "text": "He adds four prescriptions of his own, starting with 'be unreliable'"
         },
         {
           "id": "d",
-          "text": "Assume that hits in combat are spread fairly evenly across a plane"
+          "text": "He says he will repeat Carson's speech on how to guarantee misery"
+        },
+        {
+          "id": "e",
+          "text": "He gives Carson's three prescriptions: chemicals, envy and resentment"
         }
       ],
-      "correctOrder": ["b", "d", "a", "c"]
+      "correctOrder": ["d", "e", "c", "b", "a"]
     }
   ],
   "principle": {
