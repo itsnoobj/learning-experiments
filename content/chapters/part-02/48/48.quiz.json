@@ -3,56 +3,97 @@
   "challenges": [
     {
       "type": "scenario-choice",
-      "situation": "Your team won't adopt the new process. You've shown them the data three times. Nothing moves.",
+      "situation": "A new filing system will clearly save time. Two months in, most of the team still uses the old one. When you ask why, someone says: \"Last time we changed systems, a month of records got lost.\" Nobody else on the team was here then.",
       "options": [
         {
-          "text": "Show even more data — a side-by-side comparison with numbers",
+          "text": "Show them more data on the time savings, since the new system is clearly better and the objection has no basis.",
           "correct": false,
-          "feedback": "You're arguing with emotion using reason — like explaining the chemistry of fire to someone whose house is burning. The resistance isn't logical."
+          "feedback": "The objection is about an old loss, not about the new system's benefits. The chapter says that treating this as a logic problem misses the loss behind it. Charts do not address a fear of losing records."
         },
         {
-          "text": "Say: 'I know this means re-learning something you're already good at. That's real.'",
+          "text": "Treat it like the monkeys: the team is pulling down anyone who tries, so replace the people who remember the old problem.",
+          "correct": false,
+          "feedback": "The fable shows a rule that outlived its cause, and the chapter's first step is to find the cause and check whether it still applies. Replacing the people who hold the memory skips that step and confirms their fear."
+        },
+        {
+          "text": "Ask what happened last time and whether it could happen again, then name the loss and offer a trial on a single task.",
           "correct": true,
-          "feedback": "Naming the loss opens the door. People need to feel that their discomfort is seen, not dismissed."
-        },
-        {
-          "text": "Escalate — get leadership to mandate the switch",
-          "correct": false,
-          "feedback": "Forced change confirms their fear and hardens resistance into identity: 'I'm someone who doesn't go along with management's whims.'"
+          "feedback": "This follows the Move: ask where the rule came from, name the loss, and make the first step tiny. If the old reason no longer applies, say so. If it still applies, deal with it first."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "In the 1990s, Kodak engineers built one of the first digital cameras. Leadership buried it. The company filed for bankruptcy in 2012.",
-      "question": "Which force primarily drove the resistance?",
+      "situation": "In the monkey fable, the water is turned off. Every monkey that was sprayed is replaced, and the monkeys now in the cage have never been sprayed. They still pull down any newcomer who climbs.",
+      "question": "What does this part of the fable show?",
       "options": [
         {
-          "text": "Incentives",
+          "text": "The monkeys are afraid of losing the banana, which is the kind of loss that the chapter says people resist.",
           "correct": false,
-          "feedback": "The incentives actually pointed toward digital — that's where the market was going. But identity overrode rational incentives."
+          "feedback": "The monkeys lose nothing by climbing except being pulled down. The chapter says the fable shows resistance that outlives its cause. The loss people fear is covered in the principle and psychology sections."
         },
         {
-          "text": "Identity",
+          "text": "Resistance can outlive its cause, because monkeys who never saw the reason keep enforcing the rule.",
           "correct": true,
-          "feedback": "Exactly. Digital wasn't just a product — it was a threat to who they were. Their expertise, routines, and sense of self were all built on film."
+          "feedback": "This is the chapter's reading of the fable. It also matches the imagined team, where nobody present was there when the earlier rollout went badly, and the rule persists."
         },
         {
-          "text": "Fear",
+          "text": "Experimenters have shown in a laboratory that monkeys behave this way, so people must do the same.",
           "correct": false,
-          "feedback": "Fear played a role, but the deeper issue was that everyone — executives to factory workers — had built their identity around film."
+          "feedback": "The chapter says the ladder experiment as told never happened. What is documented is Stephenson's smaller 1967 study of monkeys avoiding an object after air blasts, and a fable is not evidence about people."
         }
       ]
     },
     {
       "type": "card-flip",
-      "front": "Five monkeys won't climb the ladder for the banana — and not one of them has ever been sprayed with water. Why won't they climb?",
-      "back": "Because the rule outlived its reason. 'That's how it's always been done here' is loss aversion and identity calcified into culture. People don't resist change — they resist giving up the known."
+      "front": "The five-monkeys ladder experiment is a famous study showing that people resist change out of habit.",
+      "back": "The ladder experiment as told never happened. What is documented is Stephenson's 1967 study, where monkeys trained to avoid an object by air blasts passed the avoidance to untrained partners, according to secondary accounts. The chapter tells the ladder story as a fable and maps it to a team: resistance can outlive its cause and be enforced by people who never experienced it."
+    },
+    {
+      "type": "before-after",
+      "context": "A manager must introduce a new scheduling tool to a team that has used the old one for years. Two openings for the first meeting.",
+      "scenarioA": {
+        "label": "Opening A",
+        "text": "\"I know this means re-learning something you are already good at, and that is a real cost. Does anyone remember why we kept the old way, and who would like to try it on one task this week?\""
+      },
+      "scenarioB": {
+        "label": "Opening B",
+        "text": "\"The new tool is faster and it is mandatory from Monday. Here are the numbers that prove it.\""
+      },
+      "correctScenario": "A",
+      "explanation": "Opening A names the loss, asks where the old rule came from, and makes the first step tiny. Opening B treats the problem as one of logic and forces the change, which the chapter says confirms the fear and hardens resistance into identity."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Put the steps of the monkey fable in order:",
+      "items": [
+        {
+          "id": "a",
+          "text": "One monkey is replaced by a newcomer, who is pulled down when it climbs"
+        },
+        {
+          "id": "b",
+          "text": "The water is turned off"
+        },
+        {
+          "id": "c",
+          "text": "Whenever a monkey climbs, all five are sprayed"
+        },
+        {
+          "id": "d",
+          "text": "No monkey in the cage has ever been sprayed, and none climbs"
+        },
+        {
+          "id": "e",
+          "text": "The monkeys learn to pull down any monkey that tries"
+        }
+      ],
+      "correctOrder": ["c", "e", "b", "a", "d"]
     }
   ],
   "principle": {
-    "text": "People don't resist change. They resist loss.",
-    "subtext": "Every change asks someone to give up familiarity, competence, or status. The brain weighs losses roughly twice as heavily as equivalent gains."
+    "text": "People do not resist change as such. They resist what they would lose.",
+    "subtext": "A rule can outlive its reason when people who never learned the reason enforce it. Find where the rule came from, then name the loss."
   },
-  "reflection": "What change am I currently resisting — and what's the loss I'm actually afraid of?"
+  "reflection": "What change are you resisting, and what would you lose? Is there an old rule behind your resistance that nobody has checked recently?"
 }
