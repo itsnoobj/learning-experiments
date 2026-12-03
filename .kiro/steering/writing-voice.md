@@ -1,0 +1,92 @@
+---
+inclusion: fileMatch
+fileMatchPattern: 'content/chapters/**'
+---
+
+# Writing voice
+
+Readers come here to understand themselves without working hard for it. Every sentence should be easy on the first read. If a reader has to reread a line to get it, rewrite the line.
+
+These rules sit on top of the per-batch writer rules (lengths, fact-checking, citations). When a batch rule and this file disagree on voice, this file wins. Fact-checking rules still win on facts.
+
+## Answer the question
+
+Every mission title is a question ("Why does nobody own the problem?"). The whole chapter exists to answer it, and the story is the main tool for that.
+
+- Before writing, state the answer in one plain sentence. Every section serves that answer. Cut anything that doesn't.
+- The story's key moment must show the answer happening, not just a dramatic event. Mark it ("Here is the key moment.").
+- The story's last paragraph links the story back to the title question in plain words. A reader who reads only the title and that paragraph should know the answer.
+- The principle's first sentence answers the title question directly.
+- If the story only half fits the question, say so in your report. A better-fitting story beats better wording.
+- Give the reader only the context they need: who, where, and why it matters, in two or three sentences. Skip background that doesn't serve the answer.
+
+## Words
+
+- Use everyday words. "Helped" beats "showed mercy". "Was attacked" beats "fell among the robbers".
+- Paraphrase old, scriptural or translated wording. Quote it word for word only when the exact words are the point, and then explain them in the next sentence.
+- No metaphor the reader has to decode. If you use an image ("a blank check"), say plainly what it means right after.
+- Name the thing. "The person who acts first" beats "who started it".
+- No vague sourcing ("later accounts", "some say", "it is reported"). If a fact is well documented, state it plainly. If it needs a source, name the source ("the official Spanish accident report says…"). If you cannot do either, cut the claim.
+- Do not tell the reader about your sources' problems unless it changes what they should believe. "Translations vary" or "accounts differ" only belongs in the text if the versions disagree on something that matters. If you are paraphrasing, just paraphrase.
+- Introduce unfamiliar people, places and groups in a few words the first time ("a Levite, a temple worker").
+
+## Sentences
+
+- One idea per sentence. Aim for 20 words or fewer. Split anything over 30.
+- No inverted or literary order ("Which of the three, he asked, proved to be…"). Put the speaker first: "Jesus asked: …"
+- Use dialogue tags plainly: "he said", "she asked".
+- Prefer active voice and concrete subjects.
+
+## Making the point
+
+- Say the lesson directly. Do not end a passage on a riddle the reader has to unpack ("The story answers by showing who started it"). Say what it shows.
+- Signposting is allowed and useful: "Here is the key moment." "This is the trap."
+- One contrast line per section is allowed when it makes the point sharper: "Caring is not the same as owning." Do not stack them.
+- A short rhetorical question is fine if the very next sentence answers it. Use at most one per section.
+- Keep the energy. Stakes, specifics and short punchy lines are good. Plain does not mean flat.
+
+## Still banned
+
+- Puffery and filler ("profound", "a testament to", "in today's world").
+- Preachy "you should". Use "we" or show the action.
+- Em-dash chains, stacked hedges, comma-clipped tails ("…, quietly.").
+- Staged reveals that hold back the point for effect.
+
+## Check before you commit
+
+Run `node scripts/readability.mjs <id>` and fix what it flags:
+
+- Each prose section should score grade 8 or below (Flesch-Kincaid).
+- No sentence over 30 words.
+
+The score only catches long sentences and long words. It does not catch the real problem: indirect, literary phrasing built from short words. Mission 67 scored grade 5 before its rewrite and was still hard to read. Passing the script is the minimum, not proof the text is easy.
+
+Then read the story section out loud. Anything you stumble on, rewrite.
+
+## Example
+
+Before:
+
+> Jesus turned back to the lawyer. Which of the three, he asked, proved to be a neighbor to the man who fell among the robbers? "The one who showed him mercy," the lawyer said. "You go, and do likewise."
+>
+> The lawyer had asked where responsibility stops. The story answers by showing who started it.
+
+After:
+
+> Then Jesus asked the lawyer a simple question: "Which of these three men acted like a neighbor to the man who was attacked?" The lawyer said, "The one who helped him." Jesus said, "Go and do the same."
+>
+> The lawyer wanted to know where his duty ends. Jesus turned the question around. Nobody gave the Samaritan the job. He owned the problem because he acted first.
+
+## Devil's advocate review
+
+Every rewritten or new chapter gets one hostile read before it ships. The reviewer plays a busy, smart reader who has never heard of the story, and checks:
+
+1. **The answer.** After reading, can I answer the title question in one sentence? Write that sentence. If it is vague or wrong, the chapter fails.
+2. **The key moment.** Is there one clear moment where the answer shows up in the story? Does the story build to it, or wander?
+3. **Rereads.** Quote every sentence I had to read twice, every unexplained term, metaphor or name, and every vague source ("later accounts", "translations vary").
+4. **Logic gaps.** Anything that doesn't follow, or that a skeptic would push back on ("why didn't he just…?").
+5. **Fit.** Does the story actually fit the question, or does it illustrate something nearby? Does the contrast add a new angle or just repeat?
+6. **Preachiness and filler.** Lines that lecture, hedge, or say nothing.
+7. **Facts.** Anything that changed from the source material or the previous version, and anything the quiz relies on that is now missing.
+
+The writer fixes every point or explains in the report why it should stand.
