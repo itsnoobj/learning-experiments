@@ -3,93 +3,101 @@
   "challenges": [
     {
       "type": "scenario-choice",
-      "situation": "A colleague tells you, visibly upset, that a shared teammate 'humiliated' them in a meeting and that 'everyone saw it.' They ask you to raise it with the manager on their behalf, today. You were not in the meeting, and this is the third time they have brought you a story like this.",
+      "situation": "A colleague tells you, for the third time this month, that they are the only one on the team who does any real work and that nobody ever helps them. They want you to tell the manager the team is failing them. You know Priya stayed late last week to fix their report.",
       "options": [
         {
-          "text": "Say you are sorry it was painful, ask them to walk you through what happened, and tell them you would want to hear the other side before acting. Offer to help them raise it themselves.",
+          "text": "Tell them they are being dramatic and that the whole team works just as hard as they do.",
+          "correct": false,
+          "feedback": "This skips the feeling. The angel never told Elijah he was being dramatic. He brought food and said the journey was too great. Waving the hurt away makes the fact you give next much harder to hear."
+        },
+        {
+          "text": "Agree that it sounds unfair and go to the manager this afternoon, because three complaints in a month means something is clearly wrong with the team.",
+          "correct": false,
+          "feedback": "This acts on the one-sided story. God did not agree that Elijah was alone, and he did not do what Elijah asked. Repeating a claim three times does not make it true. Elijah said it three times and was still wrong."
+        },
+        {
+          "text": "Say it sounds exhausting, mention that Priya helped last week, and ask what one thing they could do this week.",
           "correct": true,
-          "feedback": "This takes the hurt seriously and still asks for the sequence. It also separates the feeling, which you can honor right away, from the request, which you should not accept on one account. Offering to help them speak for themselves points them back to what is in their hands."
-        },
-        {
-          "text": "Go to the manager now. They are clearly hurt, and acting quickly shows support.",
-          "correct": false,
-          "feedback": "This is the rescuer's reflex. Ravana acted on one account, delivered by someone who was visibly wounded, and the cost was a war. Speed feels loyal, but it makes you the instrument of a story you have not tested, and it puts the absent teammate on trial without a hearing."
-        },
-        {
-          "text": "Tell them it is probably a misunderstanding and that they are overreacting.",
-          "correct": false,
-          "feedback": "This dismisses a real feeling, and sometimes a real injury. A person who is waved away tends to tell the story louder or to a different audience. The aim is neither to believe every claim nor to deny every claim, but to ask questions that let the facts show."
+          "feedback": "This follows how Elijah was handled. Care for the feeling first, hand back a next step that is theirs to take, and correct the story with one fact (the seven thousand)."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "Shurpanakha attacked Sita, was mutilated by Lakshmana, and then went to her brother Ravana as the wounded one. She faulted his rule, praised Sita's beauty, and left with his anger aimed at Rama.",
-      "question": "What was she using to move a powerful listener?",
+      "situation": "Elijah told a crowd, and then God twice, that he alone was left as a faithful prophet. Earlier, a palace official named Obadiah had told him to his face that he hid a hundred of the LORD's prophets in caves.",
+      "question": "What kept Elijah repeating a claim he had reason to know was false?",
       "options": [
         {
-          "text": "Incentives: she offered Ravana a clear reward for going to war.",
+          "text": "Incentives: saying he was alone would persuade God to make him king of Israel in place of the kings who had failed.",
           "correct": false,
-          "feedback": "There was a prize in her story, Sita, but the engine was not a bargain. A king can ignore an offer. It is much harder to ignore a sister's ruined face in front of his court. The injury did the work that a deal could not."
+          "feedback": "Elijah asked for nothing like that. He asked to die. The story shows no bargain or reward on offer, and God later sends him to anoint other people as kings."
         },
         {
-          "text": "Status: she wanted a higher place in Ravana's court.",
+          "text": "Status: he wanted the crowd and God to rank him above Obadiah and the hundred hidden prophets as the leading prophet.",
           "correct": false,
-          "feedback": "Nothing in the account suggests she was bidding for rank. She had come as an injured relative, not as a courtier. Her power came from being the one who had been hurt."
+          "feedback": "Elijah never compares himself with Obadiah or argues about rank. He erases the others from the story rather than competing with them. That points to how he saw himself, not to a contest."
         },
         {
-          "text": "Identity: being the wounded one gave her moral standing that moved others to act and made the earlier sequence feel beside the point.",
+          "text": "Identity: being the last faithful one gave him a story about himself that felt true and gave him moral standing.",
           "correct": true,
-          "feedback": "The injured party holds a powerful position. People hurry to defend the hurt and are slower to ask what came before. Her wound was real, which is exactly why it worked. The same structure appears in modern disputes, where a true injury is used as a standing claim on others."
+          "feedback": "Being the injured one protects how we see ourselves. If I was wronged, I cannot also have been at fault. That is why the claim survived Obadiah's news, and why God answered with a fact rather than an argument."
         }
       ]
     },
     {
       "type": "card-flip",
-      "front": "If someone is playing the victim, they are lying about being hurt.",
-      "back": "Often the hurt is real. The problem is not the pain but how it is used: as a standing claim that others must act on, with no questions allowed. Shurpanakha's injury was genuine, and so was the war that followed. A better working stance is to treat the feeling as true and the story as a claim to be examined. That keeps you kind to the person and honest about the facts, and it protects both the people who are really hurt and the people who are named."
+      "front": "If someone is playing victim, the danger they describe is probably made up.",
+      "back": "Often the danger is real. Jezebel really did swear to have Elijah killed. What was false was \"I, even I only, am left.\" So the story treats the threat and the feeling as real, and still corrects the one-sided part with a fact: seven thousand people had stayed faithful."
     },
     {
       "type": "before-after",
-      "context": "A teammate tells you, 'Dana is always sabotaging me.' Two ways of responding.",
+      "context": "A friend says for the second time this week: 'Nobody cares about me. I do everything alone.' Two ways of responding.",
       "scenarioA": {
         "label": "Response A",
-        "text": "'That sounds hard. Tell me what happened, and what you would like from me. I would want to hear Dana's side too before I do anything.'"
+        "text": "'You said this on Monday, and I told you then it isn't true. I'm tired of hearing it.'"
       },
       "scenarioB": {
         "label": "Response B",
-        "text": "'That sounds awful. I will talk to Dana and tell her to stop.'"
+        "text": "'That sounds heavy. Sam drove you to the airport on Saturday, though. What's one thing you want to get done this week?'"
       },
-      "correctScenario": "A",
-      "explanation": "Response A holds the feeling and the request apart. It acknowledges the pain, asks for the sequence, names the missing perspective and does not promise action on one account. Response B feels supportive but makes you the instrument of an untested story, and it casts Dana as the persecutor before she has said a word."
+      "correctScenario": "B",
+      "explanation": "Response B does what God did at Horeb when Elijah repeated his speech. It stays calm, gives one fact that corrects the story, and hands back a next step. Response A gets sharper with the repeat. God asked the same question twice and got the same speech twice, and he neither gave in nor got angry."
     },
     {
       "type": "drag-match",
-      "instruction": "Order the pattern from its start to the point where it works:",
+      "instruction": "Put the steps in the order they happen in the story, from the broom tree to Elisha:",
       "items": [
         {
           "id": "a",
-          "text": "The listener acts before anyone asks what came earlier"
+          "text": "God tells Elijah that seven thousand in Israel never worshipped Baal"
         },
         {
           "id": "b",
-          "text": "A real injury happens"
+          "text": "An angel wakes Elijah and tells him to eat"
         },
         {
           "id": "c",
-          "text": "The listener's anger is aimed at someone who is not in the room"
+          "text": "Elijah finds Elisha plowing a field"
         },
         {
           "id": "d",
-          "text": "The injury is told first, and told loudly, to someone with power or sympathy"
+          "text": "God asks, \"What are you doing here, Elijah?\" for the second time"
+        },
+        {
+          "id": "e",
+          "text": "Elijah sits under a broom tree and asks to die"
+        },
+        {
+          "id": "f",
+          "text": "God tells Elijah, \"Go, return on your way,\" and gives him three jobs"
         }
       ],
-      "correctOrder": ["b", "d", "c", "a"]
+      "correctOrder": ["e", "b", "d", "f", "a", "c"]
     }
   ],
   "principle": {
-    "text": "A wound is a fact. A victim story is a claim on other people's anger.",
-    "subtext": "Give the hurt your care and the story your questions: what came before, and what is being asked of me?"
+    "text": "Care for the feeling, but don't act on the one-sided story.",
+    "subtext": "Hand back one next step, give one fact that corrects it, and don't get sharper each time the story returns."
   },
-  "reflection": "Think of a time you told your own hard story in a version that began after your first move. What would the version look like that started earlier?"
+  "reflection": "Think of the last time you said, or thought, \"I'm the only one who...\" Who did that story leave out? What is one next step that was yours to take?"
 }
