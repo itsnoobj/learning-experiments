@@ -6,39 +6,39 @@
       "situation": "Your team has been asked to 'improve onboarding' for a product, but nobody knows why new users drop off. In three meetings, two colleagues have pushed for an eight-week discovery study before anything is built, and a third wants to start on a guided tour right away. Your director says she cannot be more specific.",
       "options": [
         {
-          "text": "Commission the eight-week discovery study, so that the plan rests on solid data before anyone builds anything.",
+          "text": "Commission the eight-week discovery study and hold off on building anything until it is done, so the plan rests on solid data and nobody has to guess why users leave.",
           "correct": false,
-          "feedback": "This is the freezing response described by the need for closure: wait for enough information that the ambiguity disappears. Eight weeks is a long time to wait when two or three cheap observations could already tell you something. A study may still be right later, but it should be chosen with what the first tests reveal."
+          "feedback": "This is the pull to avoid committing too early: keep waiting for information until the ambiguity goes away. Eight weeks is a long time to wait when two or three cheap observations could already tell you something. A study may still be right later, but choose it based on what the first tests show."
         },
         {
-          "text": "List what you know, what you do not know, and what you can find out this week. Choose two cheap tests, such as watching five new users sign up and reviewing drop-off by step. Say what each result would mean, and name an owner and a date for the first one.",
+          "text": "List what you know, what you don't, and what you can learn this week. Pick two cheap tests, say what each result would mean, and give the first an owner and a date.",
           "correct": true,
           "feedback": "This turns a cloud into a crossing. The three lists divide the unknown into parts, the cheap tests are ravens that return signals within days, and fixing in advance what each result means keeps the team from reading whatever comes back as support for its first idea. One owner and one date create motion without committing to a whole plan."
         },
         {
-          "text": "Start building the guided tour now. The situation needs action, and the team can correct course later.",
+          "text": "Start building the guided tour right away. The situation clearly needs action, and if the tour turns out not to help, the team can always correct course later on.",
           "correct": false,
-          "feedback": "This is the seizing response: grabbing the first answer that arrives to end the discomfort of not knowing. Action matters, but a guided tour is a large commitment based on a guess about why users leave. A cheap test would give you the same sense of motion and tell you whether the tour is the right thing to build."
+          "feedback": "This is the other trap: grabbing the first answer that arrives to end the discomfort of not knowing. Action matters, but a guided tour is a large commitment based on a guess about why users leave. A cheap test would give you the same sense of motion and tell you whether the tour is the right thing to build."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "At the shore, every monkey says how far he can jump and none reaches Lanka. Angada can make the crossing but doubts he can return. Hanuman, the one who can do it, sits silent. Jambavan does not give an order or a pep talk. He tells Hanuman about his birth and his past feats.",
+      "situation": "The search party now knows Sita is in Lanka, a hundred yojanas across the sea, but not how to get there. Each monkey says how far he can jump, and none reaches a hundred. Angada could make the jump but doubts he can return. Hanuman, the one who can do it, sits silent. Jambavan gives no order and no pep talk. He tells Hanuman about his birth and what he did as a child.",
       "question": "What kept the one capable person silent, and why did Jambavan's approach work?",
       "options": [
         {
-          "text": "Hanuman lacked ambition, and Jambavan's praise flattered him into taking a risk he would otherwise have avoided.",
+          "text": "Hanuman lacked ambition, and Jambavan's praise flattered him into taking a risk he would otherwise have avoided out of caution.",
           "correct": false,
           "feedback": "Flattery would not have helped, because it gives no reason to believe the task is possible. Nothing in the account says Hanuman lacked ambition. He had gone quiet in the face of a task with no precedent, and what he needed was something specific to hold on to."
         },
         {
-          "text": "Uncertainty about a task with no precedent kept him silent. Jambavan recalled evidence of what he had already done, which turned 'I cannot know' into 'I have done something like this.'",
+          "text": "Doubt about a task with no precedent kept him quiet. Jambavan reminded him of what he had done, so the leap felt possible.",
           "correct": true,
           "feedback": "When a task looks unprecedented, people often overlook the record that suggests they can do it. Bandura found that mastery experience, the memory of having done something similar, is the strongest source of belief in one's own ability. Jambavan supplied the evidence, not the order, and left the choice to Hanuman."
         },
         {
-          "text": "Hanuman was waiting for rank. He would not volunteer until a senior figure formally assigned the task to him.",
+          "text": "Hanuman was waiting for rank. He would not volunteer until a senior figure in the party formally assigned the task to him.",
           "correct": false,
           "feedback": "Status may matter in other stories, but here no one tells Hanuman that he has been assigned. Jambavan says what he is capable of, and Hanuman decides. The account shows a capable person who had stopped seeing his own capacity, not one waiting for permission."
         }
@@ -88,7 +88,7 @@
     }
   ],
   "principle": {
-    "text": "When the path is unknown, the leader's job is not to produce a map. It is to turn the unknown into one committed step.",
+    "text": "We lead through ambiguity by turning the unknown into one committed step. The leader's job is not to produce a map.",
     "subtext": "Remind people what they have already done, name the one crossing that matters, and let the rest be discovered on the way."
   },
   "reflection": "Think of a project where the team kept saying it needed more clarity. What was the smallest step, and the cheapest test, that could have started to reduce the unknown? Who might be sitting silent on your team who has done something like it before?"

@@ -3,93 +3,93 @@
   "challenges": [
     {
       "type": "scenario-choice",
-      "situation": "Sam, a team lead, forwarded a colleague's unfinished proposal to a client before she had approved it, and the client noticed the gaps. She has been polite but cool since. He wants to apologize in a way that repairs the damage, and he has two days before they next work together.",
+      "situation": "Sam, a team lead, forwarded a colleague's unfinished proposal to a client before she had approved it, and the client noticed the gaps. She has been polite but cool since. He wants to apologize in a way that repairs something, and they work together again in two days.",
       "options": [
         {
-          "text": "Open with the reasons: the client was pressing, the deadline was close, and he thought the draft was nearly done. Then ask whether she can forgive him.",
+          "text": "Write her a long, careful email that night explaining the deadline pressure and the client's demands, and ask whether she can find a way to forgive him.",
           "correct": false,
-          "feedback": "This leads with an explanation and ends with a request for forgiveness. In Lewicki, Polin and Lount's experiments, the request for forgiveness rated lowest, and an explanation rated below acknowledging responsibility and offering repair. Opening with reasons sounds like a defense."
+          "feedback": "This leads with the reasons and ends with a plea. In Lewicki, Polin and Lount's experiments, the request for forgiveness rated lowest, and an explanation rated below acknowledging responsibility. Joyce did the reverse: he led with the admission and gave his one line of reason after it."
         },
         {
-          "text": "Say that he sent it without her approval and that it cost her credibility with the client, then offer to call the client himself on Monday and fix it.",
+          "text": "Wait until the project is over so the apology does not seem like a bid for favor, then mention it casually over coffee.",
+          "correct": false,
+          "feedback": "Waiting gives up the speed that made Joyce's apology land, and a casual mention does not name the act. Joyce apologized the same night, face to face, and did not wait for a better moment."
+        },
+        {
+          "text": "Go to her today, say he sent it without her approval and it hurt her standing, and offer to call the client himself on Monday.",
           "correct": true,
-          "feedback": "He names the act, names the cost to her, and attaches a repair with a date. Acknowledging responsibility and an offer of repair were both among the three most effective parts in the experiments. Like the Crown's apology to Waikato, he is specific about what happened."
-        },
-        {
-          "text": "Send a warm message that says he hopes they can put it behind them, and book a team lunch so that the mood improves without a hard conversation.",
-          "correct": false,
-          "feedback": "This skips the acknowledgment and the repair, so the colleague is left with a gesture and no admission. A group lunch changes the atmosphere and leaves what happened unspoken. Brandt, by contrast, went to the place where the harm was done and asked for nothing."
+          "feedback": "He names the act, names the cost to her, does it soon and in person, and attaches a repair with a date. In the experiments, acknowledging responsibility rated as the most effective part, and an offer of repair came second."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "Brandt spent the Nazi years in exile and was not personally responsible for the crimes committed in the Warsaw Ghetto. At the Ghetto Heroes monument he knelt on behalf of his country, in silence, in front of the press. In a Der Spiegel poll days later, 48 percent of the West Germans asked called the gesture exaggerated.",
-      "question": "What does this suggest about apology?",
+      "situation": "After the game, Joyce watched the replay and told reporters, \"I just cost that kid a perfect game.\" That night he asked for Galarraga and apologized in person, in tears. The commissioner did not overturn the call. The next day Joyce turned down a day off, worked home plate, and took the lineup card from Galarraga while most of the crowd cheered.",
+      "question": "What did the apology repair, if the perfect game never came back?",
       "options": [
         {
-          "text": "An apology only works when the person is personally guilty, so Brandt's kneeling was political theater and nothing more than show.",
-          "correct": false,
-          "feedback": "People can answer for what their role or group did. Brandt held office in a state that had committed the crimes, and Bahr and Scheel both said the gesture was unplanned. The treaty gave it a political setting, and that does not make it empty."
-        },
-        {
-          "text": "An apology can carry weight when the giver pays a visible cost, in public and at the very place where the harm happened.",
+          "text": "The trust between the two men, which Galarraga showed with a hug that night and a handshake at the plate the next day.",
           "correct": true,
-          "feedback": "Brandt asked for the monument stop in the program, knelt on the stone and said nothing, and the poll shows that many West Germans disliked it. Whether it repaired anything was up to others, and the response took years to settle."
+          "feedback": "The harm itself could not be undone, since the record still shows a one-hitter. What changed was the relationship, and the person who was wronged is the one who showed it."
         },
         {
-          "text": "A silent gesture replaces words, so the person apologizing never has to say what was done or what it cost anyone.",
+          "text": "Nothing real, because an apology only counts when it gets the original result reversed, and here the commissioner refused.",
           "correct": false,
-          "feedback": "Brandt's gesture was specific in place, since he knelt at the ghetto monument, and Polish state media still gave it little attention. The Crown's apology to Waikato names each act in writing. Silence carried meaning for Brandt because the setting spoke, and it is a hard model to copy."
+          "feedback": "This treats repair as undoing the harm. Galarraga said \"Nobody's perfect. Everybody's human. I understand,\" and later wrote a book with Joyce. Something was repaired even though the call stood."
+        },
+        {
+          "text": "Joyce's reputation, since admitting the mistake to reporters made the crowd forgive him, whatever Galarraga felt about it.",
+          "correct": false,
+          "feedback": "The crowd's cheers came the next day, at the lineup card exchange, after the private apology to Galarraga. The chapter's point is that the person who was hurt decides what an apology is worth."
         }
       ]
     },
     {
       "type": "card-flip",
-      "front": "A good apology starts by explaining how it happened.",
-      "back": "In Lewicki, Polin and Lount's 2016 experiments, acknowledging responsibility and an offer of repair were among the three most effective parts, an explanation rated lower and the request for forgiveness rated lowest. Start by naming what you did and what it cost the other person, then offer a repair with a date. If you add an explanation, keep it to one sentence after the acknowledgment."
+      "front": "If you cannot undo the harm, an apology has nothing left to repair.",
+      "back": "Joyce could not give Galarraga his perfect game back, and the commissioner did not overturn the call. But Joyce named his mistake in public, apologized face to face that night, and worked the next day's game. Galarraga hugged him that night and later wrote a book with him. The harm stayed. The trust between them came back."
     },
     {
       "type": "before-after",
       "context": "Two people apologize to a colleague for missing a deadline that cost her a client meeting.",
       "scenarioA": {
-        "label": "Specific and committed",
-        "text": "The first says exactly what he missed and what it cost her, offers to write to the client that afternoon, and sets a date to check how it went."
+        "label": "Excuse first, from a distance",
+        "text": "The first sends a text a week later about how busy the month was, says he hopes she can forgive him, and suggests they move on."
       },
       "scenarioB": {
-        "label": "Vague and self-focused",
-        "text": "The second describes how busy the month was, says he hopes she can forgive him, and suggests that they move on from it."
+        "label": "Admission first, in person",
+        "text": "The second goes to her desk that day, says he missed it and it cost her the meeting, and offers to write to the client that afternoon."
       },
-      "correctScenario": "A",
-      "explanation": "The first acknowledges responsibility, names the cost and offers a repair, which were among the top-rated parts in the study. The second leads with an explanation and asks for forgiveness, which rated lowest, and leaves the colleague with nothing done."
+      "correctScenario": "B",
+      "explanation": "The second follows Joyce's pattern: he names the act first, says it soon and face to face, and offers a repair. The first leads with an explanation and asks for forgiveness, the lowest-rated part in the study, and leaves her with nothing done."
     },
     {
       "type": "drag-match",
-      "instruction": "Put these events in the order they happened, to see how long the response to Brandt's gesture took to settle:",
+      "instruction": "Put these events in order, to see how Joyce's apology moved from words to repair:",
       "items": [
         {
           "id": "a",
-          "text": "The Bundestag ratifies the Warsaw treaty"
+          "text": "Joyce apologizes to Galarraga face to face, in tears"
         },
         {
           "id": "b",
-          "text": "Der Spiegel publishes a poll: 41 percent appropriate, 48 percent exaggerated"
+          "text": "Joyce calls Jason Donald safe at first base"
         },
         {
           "id": "c",
-          "text": "Brandt kneels at the Ghetto Heroes monument"
+          "text": "Galarraga hands Joyce the lineup card at home plate"
         },
         {
           "id": "d",
-          "text": "A monument to the gesture is unveiled in a Warsaw square named for Brandt"
+          "text": "Joyce watches the replay and tells reporters he cost the kid a perfect game"
         }
       ],
-      "correctOrder": ["c", "b", "a", "d"]
+      "correctOrder": ["b", "d", "a", "c"]
     }
   ],
   "principle": {
-    "text": "An apology repairs when it names the act, costs the giver something, and comes with something done.",
-    "subtext": "The other person decides what it is worth, and the answer can take years."
+    "text": "An apology repairs something when you admit the mistake plainly, say sorry soon and face to face, and then show up to do what you can.",
+    "subtext": "You cannot undo the harm. The other person decides when trust comes back."
   },
-  "reflection": "Whom do you owe an apology to, and what could you do this week that would show you understand what it cost them?"
+  "reflection": "Whom do you owe an apology to, and where could you show up again this week to do what you can?"
 }

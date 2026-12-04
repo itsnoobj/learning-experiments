@@ -3,93 +3,98 @@
   "challenges": [
     {
       "type": "scenario-choice",
-      "situation": "Your manager has decided to launch on Friday. You have seen test results that suggest a fault that could lose customer data. The manager has not asked for your opinion and is short-tempered under pressure.",
+      "situation": "You want to move your team's daily status meeting to a written update. You asked your manager, and she said no: \"My director likes to hear that we meet every day.\"",
       "options": [
         {
-          "text": "Say nothing. The manager has seen the schedule and has surely thought of it.",
+          "text": "Explain again, with a spreadsheet of hours lost, why daily meetings waste the team's time and money.",
           "correct": false,
-          "feedback": "Power makes people worse at seeing what others see. The manager may not have the test results at all. Silence leaves the decision to be made with less information, and it leaves you to resent the result."
+          "feedback": "Her no was not about the data. It was about how things look to her director. A stronger argument does not touch that fear, so it usually gets the same answer."
         },
         {
-          "text": "Ask for ten minutes today, before the launch is confirmed. Show the test result, state the risk, propose one alternative, and say that if the decision stands you will help launch and put your concern in an email.",
+          "text": "Write to her director, make the case for written updates, and copy your manager.",
+          "correct": false,
+          "feedback": "This goes over her head and makes the risk she fears come true: her director hears there is a problem. Daniel went to the guard the official had put in charge, with an offer that kept the official safe. This does the opposite, and it costs the trust you need for the next request."
+        },
+        {
+          "text": "Offer a two-week trial of written updates she can forward to the director and end any time.",
           "correct": true,
-          "feedback": "This follows Marshall's pattern. It goes to the person who decides, before the decision is final, with facts and a reason tied to the manager's goals. It also states in advance what you will do if the answer is no."
+          "feedback": "This answers her fear. The director still sees proof the team is in step, the trial is short, and she keeps control. Daniel offered the guard the same kind of deal."
         },
         {
-          "text": "Post the test results to the whole team and copy the director, so the manager is forced to react.",
+          "text": "Drop it for now. She has more power than you, and pushing again could hurt your next review.",
           "correct": false,
-          "feedback": "Going around the manager and embarrassing them in public is exactly what the unwritten rules warn against, and it usually hardens the position you want to change. It also costs you the trust that you will need next time."
+          "feedback": "Giving up treats her no as final when it was really about a risk to her. Daniel heard a no too, and he found a way to make yes safe."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "After Truman decided to recognise Israel, Marshall told Lovett that he could not support the decision but would not oppose it. He stayed in office until January 1949.",
-      "question": "Which best describes what Marshall did?",
+      "situation": "The chief official liked Daniel. He still refused his request. He said he was afraid of the king, who had chosen the young men's food. If they looked worse than the others, the king would blame him.",
+      "question": "What was really behind the official's no?",
       "options": [
         {
-          "text": "He opposed the decision in public to protect his reputation.",
-          "correct": false,
-          "feedback": "He did not. His objection was put on the State Department record, and he did not campaign against the President's decision."
-        },
-        {
-          "text": "He resigned in protest the same week.",
-          "correct": false,
-          "feedback": "He did not resign over it. Clifford's account suggests resignation was a possibility, but Marshall stayed on."
-        },
-        {
-          "text": "He separated disagreement from sabotage: he kept his objection on record and did not work against the decision.",
+          "text": "Fear of what the king would see, and what it would cost him",
           "correct": true,
-          "feedback": "Marshall argued his case before the decision, then accepted that the decision was the President's. Saying \"I disagree and I will not oppose it\" keeps your honesty and your working relationship."
+          "feedback": "The official was kind toward Daniel but afraid for himself. Daniel saw that the no was about the risk to the official, so he offered a test that answered it."
+        },
+        {
+          "text": "Dislike of Daniel and his religion",
+          "correct": false,
+          "feedback": "The book says the official was kind toward Daniel. His reason was the king's reaction, not his own view of Daniel."
+        },
+        {
+          "text": "A court rule that captives could never refuse the king's orders",
+          "correct": false,
+          "feedback": "He gave no rule. His reason was what the king would see and who would be blamed."
         }
       ]
     },
     {
       "type": "card-flip",
-      "front": "When someone has more power than you, the safest course is to wait until you are asked.",
-      "back": "Silence is not as safe as it feels. In Galinsky's experiments, people with a sense of power were less likely to take others' knowledge into account, so a boss may really not see what you see. Detert and Edmondson found that many employees stay silent because of untested rules, such as never contradicting the boss. Marshall chose the time (before the decision), the person (the one who would decide) and the content (reasons, on the record)."
+      "front": "When someone with more power says no, the best move is a stronger argument.",
+      "back": "Often their no is about a risk to themselves, not about our case. The chief official was afraid the king would blame him. Daniel did not argue. He offered a ten-day test that the guard could judge and end. In one hospital study, managers who won over top managers tied the issue to the organization's goals and kept it small."
     },
     {
       "type": "before-after",
-      "context": "Two analysts disagree with a director's choice of supplier.",
+      "context": "Two nurses want to change how their ward hands over patients between shifts. The ward manager has said no once, because a mistake would be blamed on her.",
       "scenarioA": {
-        "label": "Go around",
-        "text": "The first analyst complains to peers, then sends a critical note to the director's boss. The director hears about it from someone else."
+        "label": "Push the case",
+        "text": "The first nurse collects articles that show the new method is better and argues for it at every team meeting."
       },
       "scenarioB": {
-        "label": "Say it directly, then commit",
-        "text": "The second analyst asks the director for ten minutes before the contract is signed, brings two facts the director did not have, and states a recommendation. When the director decides otherwise, she says she will support the supplier and will report any problem the data shows."
+        "label": "Offer a small test",
+        "text": "The second nurse asks to try the new handover on one shift for two weeks. The manager picks what to check, and the old method comes back if anything slips."
       },
       "correctScenario": "B",
-      "explanation": "The second analyst spoke early, to the person who decides, with facts. After the decision she kept her honesty and did not sabotage it. The first analyst's route damages trust, and the director learns of the objection in the worst way."
+      "explanation": "The manager's no was about blame for a mistake. More articles do not change that. A short trial that she judges and can end makes saying yes safe for her, the way Daniel's ten-day test did for the guard."
     },
     {
       "type": "drag-match",
-      "instruction": "Order the steps for disagreeing with someone more powerful, from first to last:",
+      "instruction": "Put the reasoning behind Daniel's success in order, from cause to result:",
       "items": [
         {
           "id": "a",
-          "text": "After the decision, support it, accept it without opposing it, or leave"
+          "text": "The guard can say yes without risking anything he cannot undo"
         },
         {
           "id": "b",
-          "text": "Say your objection once, early, to the person who decides"
+          "text": "The official fears the king will see weaker young men and blame him"
         },
         {
           "id": "c",
-          "text": "Write your objection in one sentence, with the one change you want"
+          "text": "The four look healthier, so the guard keeps them on vegetables"
         },
         {
           "id": "d",
-          "text": "Decide your limit: what you will do if the answer is no"
+          "text": "Daniel offers a ten-day test that the guard judges with his own eyes"
         }
       ],
-      "correctOrder": ["c", "d", "b", "a"]
+      "correctOrder": ["b", "d", "a", "c"]
     }
   ],
   "principle": {
-    "text": "With someone more powerful, say your objection once, plainly and early, to the person who decides.",
-    "subtext": "Then decide whether you will support, accept without opposing, or leave."
+    "text": "With someone more powerful, find out what they fear and offer a small test they control.",
+    "subtext": "When saying yes is safe for them, you can keep what matters to you without a fight."
   },
-  "reflection": "Is there a decision above you that you disagree with? Have you said so to the person who made it? Write the objection in two sentences, and decide what you will do if the answer is no."
+  "reflection": "Think of a no you got from someone with more power. What were they really afraid of? Write a small, short test that would answer that fear and leave them in control."
 }

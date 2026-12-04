@@ -3,93 +3,93 @@
   "challenges": [
     {
       "type": "scenario-choice",
-      "situation": "Dani moved to a new city six months ago. Evenings are the hardest part. A friend from university has not heard from her in a year, and Dani keeps thinking, \"She is busy and would not want to hear from me.\" She asks what to do tonight.",
+      "situation": "Dani has a partner, a good job and a busy group chat, but she feels lonely most evenings. Two university friends text her now and then, and every exchange ends with \"we should catch up soon\". It never happens. She asks what to do.",
       "options": [
         {
-          "text": "Treat the thought as a prediction to test. Send a short message with a photo and a question that takes a minute to answer, and give the evening a routine.",
+          "text": "Make a new circle through a weekly class, since old friendships that keep stalling have probably run their course.",
+          "correct": false,
+          "feedback": "Classes can help, but Murthy did not replace his old friends. He had drifted from them too, and the fix was to commit to the people he already had. A stalled friendship is often missing a plan, not interest."
+        },
+        {
+          "text": "Propose a fixed monthly call with both friends, with a set length and an honest agenda.",
           "correct": true,
-          "feedback": "She tests the forecast, as Epley and Schroeder's commuters did when they talked and found it more pleasant than they had expected. The routine echoes Selkirk's huts, reading and goat count in Rogers's account. A small message asks little of either friend."
+          "feedback": "\"We should catch up\" is the line Murthy said \"immediately felt wrong\" at the lake. He and his friends replaced it with a monthly two-hour video call, phones away, and honest talk about health, relationships and money."
         },
         {
-          "text": "Wait until a year of silence feels less awkward and build a new circle at work first, since an old friend has probably moved on and a late message might look needy.",
+          "text": "Wait for a quieter month at work so that she has the energy to be good company when they finally do meet up.",
           "correct": false,
-          "feedback": "This takes the gloomy forecast as fact. Masi and colleagues found that programmes aimed at unhelpful ways of reading social situations did best, and waiting leaves the reading untested. Building a new circle is worthwhile, and it does not need to replace the old friend."
-        },
-        {
-          "text": "Keep every evening busy with shows and scrolling so the quiet never arrives. If the feeling goes, the problem was only the empty room.",
-          "correct": false,
-          "feedback": "Noise can fill a room and leave the gap in contact where it was. Rogers describes Selkirk filling his days with huts, reading and goats, and Ryokan answered a stranger's gift with a game. Being alone and feeling lonely are different things."
+          "feedback": "This is the trap Murthy described: \"A less busy day never quite came.\" Waiting for the right time is how his own friendships drifted while he was Surgeon General."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "Selkirk spent his first eight months on the island in melancholy and fear. Then he built huts, read, sang psalms, counted the goats he killed and tamed cats. When Rogers found him he was vigorous, though he seemed to speak his words by halves.",
-      "question": "What does this suggest about solitude?",
+      "situation": "After his job ended suddenly in 2017, Murthy was married and had a family at home. Even so, he told Kate Bowler it was one of his \"deepest bouts of loneliness\". A friend in Boston told him his problem was not a lack of friends.",
+      "question": "What does this show about loneliness?",
       "options": [
         {
-          "text": "Solitude is harmless in itself, so his first eight months were a weakness of character that he later overcame by willpower.",
+          "text": "It mainly hits people who live alone, so his feeling was really grief for the job he had lost.",
           "correct": false,
-          "feedback": "Rogers reports the melancholy and terror without blaming Selkirk's character, and his account does not mention willpower. It describes what Selkirk did with his days."
+          "feedback": "He was not living alone, and he named loneliness, not just the lost job. His wife said he needed to rebuild a community. Holt-Lunstad and colleagues found that feeling cut off carried about as much risk as being cut off."
         },
         {
-          "text": "The cats and kids filled the place of people, so a lonely person needs only animals to be content, and no other contact.",
+          "text": "He had too few friends, so the cure was to meet new people as quickly as he could.",
           "correct": false,
-          "feedback": "The animals helped, and Rogers says the cats also kept the rats off him. His speech after four years shows that isolation left marks, and he went back to sea with company. One account of one man does not show that animals can replace people."
+          "feedback": "His Boston friend said the opposite: \"Your problem is not that you don't have friends. It's that you're not experiencing friendship.\" His moai was built from two old friends."
         },
         {
-          "text": "Fear eased as he gave his days structure and tasks, though four years of isolation still left their mark on his speech.",
+          "text": "It is a gap between the contact we want and the contact we have, even in a full house.",
           "correct": true,
-          "feedback": "Rogers reports melancholy for the first eight months, then a life of huts, reading, goats and tamed cats, and he notes the half-spoken words. His account does not prove that structure was the cause, and it is one case told mostly from Rogers's own report."
+          "feedback": "Murthy had people around him but little close contact with friends. That gap, not an empty room, is what loneliness measures."
         }
       ]
     },
     {
       "type": "card-flip",
-      "front": "Feeling lonely means I am alone too much.",
-      "back": "Being alone is a fact about a room, and loneliness is a feeling about the gap between the contact we want and the contact we have. Ryokan lived alone by choice and answered a stranger's handball with a game. Holt-Lunstad and colleagues (2015) found that isolation, loneliness and living alone were each linked to higher mortality, in observational studies. Note when the feeling arrives, and send one small message."
+      "front": "If my friends wanted to hear from me, they would call.",
+      "back": "Murthy felt embarrassed to call friends he had neglected. At the lake he found that both of them felt \"a little bit lost and a little bit lonely\" too. Epley and Schroeder (2014) found that people underestimate how willing others are to talk. Treat the thought as a forecast, and test it with one message that names a date."
     },
     {
       "type": "before-after",
-      "context": "Two people spend a quiet Sunday evening alone, and both feel a pang of loneliness.",
+      "context": "Two people meet an old friend at a wedding. Both admit they have felt lonely this year and miss each other.",
       "scenarioA": {
-        "label": "Scroll and wait",
-        "text": "The first tells herself that nobody would want to hear from her. She opens her phone, scrolls for two hours, goes to bed late and messages no one."
+        "label": "A real date",
+        "text": "The first says, \"Let's do this properly. First Sunday of each month, video, one hour, phones away.\" They both put the next three dates in their calendars before leaving."
       },
       "scenarioB": {
-        "label": "Test the thought",
-        "text": "The second writes \"they would be busy\" as a prediction, sends a friend a photo from her walk with a one-line question, and carries on with her usual evening routine."
+        "label": "We should catch up",
+        "text": "The second hugs his friend and says, \"We should catch up more often, let's not leave it so long.\" They promise to sort out a time soon."
       },
-      "correctScenario": "B",
-      "explanation": "The second person treats the thought as a forecast and acts on it with a small, easy message, which fits the finding that commuters underestimated how willing others were to talk. Her routine does what Selkirk's did. The first person has the same pang and the same untested thought."
+      "correctScenario": "A",
+      "explanation": "The first turns a warm moment into a commitment with a date, a length and a rule, as Murthy, Kishore and Chokshi did after their walk. The second says the line Murthy said had \"immediately felt wrong\", because he and his friends had said it many times and never followed through."
     },
     {
       "type": "drag-match",
-      "instruction": "Order what Rogers reports about Selkirk's four years, from first to last:",
+      "instruction": "Put Murthy's path out of loneliness in order, from cause to fix:",
       "items": [
         {
           "id": "a",
-          "text": "Eight months of melancholy and fear of being left alone"
+          "text": "He puts friends off, waiting for a less busy day that never comes"
         },
         {
           "id": "b",
-          "text": "Huts, reading, psalms and a count of goats give the days a shape"
+          "text": "His job ends suddenly and he finds he no longer has a community"
         },
         {
           "id": "c",
-          "text": "Rats gnaw at him, so he feeds the cats and sings and dances with the kids"
+          "text": "At a lake, three friends admit they feel lost and lonely"
         },
         {
           "id": "d",
-          "text": "A boat finds a man in goatskins whose speech comes by halves"
+          "text": "\"We should get together more often\" becomes a monthly call with rules"
         }
       ],
       "correctOrder": ["a", "b", "c", "d"]
     }
   ],
   "principle": {
-    "text": "Being alone is a fact about a room. Loneliness is a feeling about the gap between the contact we want and the contact we have.",
-    "subtext": "A routine and one small, specific act of contact are two ways to narrow it."
+    "text": "We deal with loneliness by making a fixed, honest date with a few people we already know, not by waiting for a less busy day.",
+    "subtext": "A set date and plain talk close the gap where good wishes do not."
   },
-  "reflection": "What thought stops you from reaching out, and what would you say about it if a friend told it to you?"
+  "reflection": "Who is the friend you keep meaning to catch up with, and what date could you put on it this week?"
 }

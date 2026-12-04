@@ -3,93 +3,97 @@
   "challenges": [
     {
       "type": "scenario-choice",
-      "situation": "You lead product. The data team defines an active user as someone who logged in during the last 30 days. The sales team defines it as an account with any paid seat in use. Both teams hit their targets this quarter, yet the board deck shows two numbers that do not match, and each team says its own number is correct.",
+      "situation": "You run engineering. The CEO wants engineers to spend six months in the customer success team so they see real customer problems. Everyone agrees it is a great idea. A year later, only two people have gone, and both were new hires with no projects of their own. Promotions are still decided by engineering managers, based on features shipped.",
       "options": [
         {
-          "text": "Bring one person from each team to trace a single customer through both definitions, then name one owner for the shared definition and for future changes to it.",
+          "text": "Ask the CEO to give a talk at the next all-hands about why the rotation matters and how it helps customers.",
+          "correct": false,
+          "feedback": "Everyone already agrees the rotation is a good idea. In the story, Eisenhower said the same kind of thing in 1958, and the services stayed apart for 28 more years. A speech does not change who decides the next promotion or what counts toward it."
+        },
+        {
+          "text": "Make a rotation required for promotion to senior engineer, and check that people who rotate get promoted as often.",
           "correct": true,
-          "feedback": "The mismatch sits at the boundary between two teams, and nobody owns that boundary. Tracing one real case shows each side what the other means, and a named owner means the next mismatch has someone responsible for finding it. This addresses the gap itself and not only this one number."
+          "feedback": "This copies the move that worked in 1986. Goldwater-Nichols made a joint tour the rule for becoming a general, and it required officers in joint jobs to be promoted at least as often as comparable officers who stayed home. The rotation stops being a detour and becomes the road up, so strong people start to want it."
         },
         {
-          "text": "Send a company-wide email stating that all teams must use the data team's definition from now on.",
+          "text": "Give the customer success team its own budget to hire engineers, so it no longer has to wait on engineering managers to lend people.",
           "correct": false,
-          "feedback": "One definition may be the right result, but an order does not find the other places where the teams use words differently, and it gives sales a reason to treat the new number as someone else's. Without an owner for the interface, the same kind of mismatch will return under another name."
-        },
-        {
-          "text": "Hold a meeting about collaboration and ask both teams to communicate more.",
-          "correct": false,
-          "feedback": "Both teams already say they want to work together. The cause is that each is rewarded for its own number and no one is responsible for the space between them. Asking for more communication changes nothing in those incentives."
+          "feedback": "This is the Japanese Army's choice in the contrast. It avoids depending on the other group by building a second copy of the same skill. The gap between the two groups stays, and the company now pays twice for engineers."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "A bank has a mortgage team paid on closed loans per month and a risk team judged on defaults avoided. They sit on different floors, and a rule change by one reaches the other as a memo that is rarely read. Each team leader says in interviews that the silo problem is a matter of culture.",
-      "question": "What best explains why the teams stay apart even though everyone says they should work together?",
+      "situation": "Before 1986, a talented US Army major is offered a joint staff job, working alongside the Navy and Air Force. He believes joint work matters and says so. He turns the job down and takes a post inside the Army instead.",
+      "question": "What best explains his choice?",
       "options": [
         {
-          "text": "Personality: the people on these teams simply prefer to work alone.",
-          "correct": false,
-          "feedback": "Nothing suggests the people dislike working with others. The same people would probably cooperate if their rewards depended on it. Explaining a structural pattern by personality hides the fact that the structure produces the behavior."
-        },
-        {
-          "text": "Missing information: a better intranet would let the teams see each other's work and cooperate.",
-          "correct": false,
-          "feedback": "Information is only useful to someone who is rewarded for using it. A memo is already sent, and it is rarely read because reading it earns the reader nothing. Better tools would not change that."
-        },
-        {
-          "text": "Incentives: each team is rewarded for its own measure, so work that crosses the boundary earns credit for nobody, and time spent on the other team has no payoff for either.",
+          "text": "His promotions were decided inside the Army, and joint tours were seen as career-ending, so the Army post was the sensible move.",
           "correct": true,
-          "feedback": "Each team is behaving sensibly given what it is paid and judged on. The mortgage team gains from speed and the risk team gains from caution, so the two measures pull in opposite directions at the boundary. Calling it culture describes the result without naming the cause."
+          "feedback": "The Congressional Research Service report in the story says officers were rewarded and promoted for work inside their own service. He was reading his promotion system correctly. The choice says more about the system than about him."
+        },
+        {
+          "text": "Loyalty to his own service made him distrust the Navy and Air Force, so he did not want to work beside them every day.",
+          "correct": false,
+          "feedback": "In-group preference is real, but he believes joint work matters and says so. If distrust were the cause, changing the promotion rule would not have changed much. After 1986 it did, which points to the reward system."
+        },
+        {
+          "text": "The Grenada failures had shown that joint staffs were badly run, so a smart officer kept away from them to protect his own record.",
+          "correct": false,
+          "feedback": "Joint jobs were shunned because of how promotions worked, not because of Grenada. The chapter says promotions ran through each service, and the best officers stayed home, which is part of why joint work went badly."
         }
       ]
     },
     {
       "type": "card-flip",
-      "front": "The Mars Climate Orbiter was lost because one engineer made a careless unit error.",
-      "back": "The investigation board named the unit mismatch as the root cause, and it also listed eight contributing factors. They included inadequate checks of the interfaces between groups, an overloaded navigation team, informal communication and missing end-to-end verification of the navigation software. NASA's own statement said the failure was in the systems and checks that should have caught the error. A single mistake is normal in complex work. A silo is a structure in which nobody's job is to catch it."
+      "front": "The US armed services stayed separate for decades because nobody saw the problem.",
+      "back": "Everyone saw it. Eisenhower told Congress in 1958 that separate ground, sea and air warfare was \"gone forever.\" General David Jones, chairman of the Joint Chiefs, called for change in 1982. Grenada showed the cost in 1983. The silos lasted because each officer's promotions ran up through his own service, and joint jobs were seen as career-ending. They began to fade when the 1986 law made a joint tour the rule for becoming a general or admiral."
     },
     {
       "type": "before-after",
-      "context": "Two teams must hand off a weekly report that one team produces and the other uses.",
+      "context": "A company wants its product and support teams to stop working in silos. Here are two ways leadership could act.",
       "scenarioA": {
-        "label": "Each team checks its own work",
-        "text": "The producing team confirms that the report matches its own specification and sends it. The receiving team reads it and uses what it needs. Both meet their deadlines, and questions are raised through a formal ticket when someone has time."
+        "label": "Change who gets promoted",
+        "text": "Leaders write a rule: nobody becomes a director without a year spent in the other team. They check each quarter that people who move are promoted as often as those who stay."
       },
       "scenarioB": {
-        "label": "Someone owns the seam",
-        "text": "A named person owns the handoff. Before the first live use, one producer and one receiver walk a real report through together, saying what each number means and which units it uses. Anyone can flag a mismatch in one sentence in a shared channel, and both teams share a measure of rework."
+        "label": "Change the org chart",
+        "text": "Leaders merge both teams under one vice president, launch a shared chat channel and a monthly joint meeting, and announce that collaboration is now a company value. Each manager still promotes their own people based on their own team's numbers."
       },
-      "correctScenario": "B",
-      "explanation": "In option A every check is correct from inside one team, which is how a unit mismatch passes unnoticed. Option B puts a person and a shared habit on the boundary. It also lowers the cost of raising a doubt, which matters because small concerns are the early sign of a boundary problem and are easy to drop when they must go through a form."
+      "correctScenario": "A",
+      "explanation": "In option B the lines and the messages change, but each person's next promotion still depends only on their own team's numbers. That is the pre-1986 armed services with nicer meetings. Option A copies the Goldwater-Nichols fix: cross-team work becomes a requirement for the top jobs, and the promotion check keeps the move from being a quiet career risk."
     },
     {
       "type": "drag-match",
-      "instruction": "Order the chain of events from the Mars Climate Orbiter, from the earliest cause to the final result:",
+      "instruction": "Put the story's chain of cause and effect in order, from the root cause to the result:",
       "items": [
         {
           "id": "a",
-          "text": "Navigation estimates of the closest approach drop in the days after the fourth course correction"
+          "text": "Congress makes a joint tour the rule for becoming a general or admiral"
         },
         {
           "id": "b",
-          "text": "Ground software supplies thruster data in pound-force seconds where the specification called for newton-seconds"
+          "text": "Each officer's promotions are decided inside his own service"
         },
         {
           "id": "c",
-          "text": "The orbit-insertion burn begins and contact is lost earlier than expected"
+          "text": "More new generals and admirals have joint experience, and senior officers think jointly"
         },
         {
           "id": "d",
-          "text": "Thruster firings during the flight make the navigation model drift from the true path"
+          "text": "In Grenada, units that never trained together use different radios and maps"
+        },
+        {
+          "id": "e",
+          "text": "Joint jobs are shunned, and the services keep their best officers at home"
         }
       ],
-      "correctOrder": ["b", "d", "a", "c"]
+      "correctOrder": ["b", "e", "d", "a", "c"]
     }
   ],
   "principle": {
-    "text": "Everyone does their own part well, and the failure sits in the part that nobody owns.",
-    "subtext": "Silos persist because each team is rewarded for its own side of a boundary, and checking the boundary is no one's job."
+    "text": "Change what gets people promoted, and the behavior follows.",
+    "subtext": "Silos exist because careers and rewards run up through each group, so work across the line costs the person doing it and pays someone else."
   },
-  "reflection": "Name one handoff where your work crosses into another team. What do you assume the other side means by your numbers or your words, and when did you last check?"
+  "reflection": "Think of one piece of work that crosses into another group. Who decides your next promotion, and would helping that other group count for anything in their eyes?"
 }

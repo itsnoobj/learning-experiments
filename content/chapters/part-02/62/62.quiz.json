@@ -3,93 +3,93 @@
   "challenges": [
     {
       "type": "scenario-choice",
-      "situation": "Your manager's rule is that every email to a vendor goes to them for approval first. It is Tuesday morning, a vendor needs a yes or no on a delivery date by 2 p.m., and your manager is in meetings until 4.",
+      "situation": "Your manager's rule is that every email to a vendor goes to them for approval first. It is Tuesday morning. A vendor needs a yes or no by 2 p.m. on delivering Thursday, the date your manager already agreed to last week. Your manager is in meetings until 4.",
       "options": [
         {
-          "text": "Wait until 4 and send the reply after approval. The rule is the rule, and nobody can blame you for following it.",
+          "text": "Wait until 4 and send the reply after approval. You followed the rule, so nobody can blame you if the vendor's deadline slips.",
           "correct": false,
-          "feedback": "This is safe for you and costly for everyone else. It is the Armada's problem in miniature: a decision the person on the spot could make waits for a signature from someone who cannot see the facts. The vendor's deadline passes, and the delay becomes your manager's next reason to check more."
+          "feedback": "This is Zhao Ang's advice: obey and stay safe. The deadline passes, and the delay becomes one more reason for your manager to check. Zhao rejected that path because the person nearest the facts owes the boss a plan, not just silence."
         },
         {
-          "text": "Message your manager now: 'The vendor needs an answer by 2. I plan to confirm Thursday delivery at the price you approved last week, and I will send it at 1:30 unless you tell me otherwise.'",
+          "text": "Send the reply yourself now, then explain at 4 that it was urgent and there was no time to wait for them.",
+          "correct": false,
+          "feedback": "This is quiet defiance. For an anxious manager, a surprise is exactly what the checking is meant to prevent, so it confirms the fear. Zhao never acted behind the emperor's back. He wrote first and let the court see his reasons."
+        },
+        {
+          "text": "Message now: 'Vendor needs a yes by 2 on Thursday, the date you approved last week. Reply \"yes\" and I'll confirm it.'",
           "correct": true,
-          "feedback": "This gives your manager the one thing they need, a chance to stop it, without making the work wait. It also ties your choice to their earlier approval, so it stays inside their stated intent. Each time this works, you build a record that shortens the next review."
-        },
-        {
-          "text": "Send the reply yourself and tell your manager at 4 that it was urgent.",
-          "correct": false,
-          "feedback": "This may solve the day and damage the month. For an anxious manager, surprise is exactly what the checking is meant to prevent, so a surprise confirms the fear. The next rule will probably be tighter."
+          "feedback": "This is Zhao's way in miniature. You state the facts early, tie the plan to a date they already approved, and make saying yes take one word. You don't act without them. Zhao also wrote first and waited for the emperor's approval."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "At Plymouth, Medina Sidonia's officers urged him to attack the English fleet while the tide held it in harbour. He refused because Philip had forbidden him to engage. Philip, for his part, trusted few people to decide for him and tried to read every dispatch from Madrid.",
-      "question": "Which force is at work in how Philip arranged command of the Armada?",
+      "situation": "Zhao Chongguo sent report after report with grain costs, troop numbers and twelve advantages of a farming garrison. Each report went to the court ministers for debate. Support rose from three in ten to five in ten, then eight in ten. Chancellor Wei Xiang said the general's plans were usually right.",
+      "question": "Which force grew with each report until the emperor handed Zhao the decision?",
       "options": [
         {
-          "text": "Thin trust: Philip trusted few people to decide for him, so the officer who could see the facts had no right to act on them.",
+          "text": "Rank: Zhao was the senior general, so the court had to defer to him.",
+          "correct": false,
+          "feedback": "Rank alone did not decide it. At first only three in ten ministers backed him, and the emperor had already sent him an order to attack. Support grew only as his reports piled up."
+        },
+        {
+          "text": "Trust: checkable reports and a strong record let the court rely on his judgment.",
           "correct": true,
-          "feedback": "The story says Philip trusted few people to decide for him and built a plan in which the person who could see the facts had no right to act on them. Medina Sidonia followed his orders exactly, and by then the orders no longer fit the sea he was sailing on."
+          "feedback": "Each report gave the court numbers it could check and debate. Support climbed in steps, and Wei Xiang vouched for Zhao because his plans were usually right. That is trust being earned, one report at a time."
         },
         {
-          "text": "Scarcity: there were so few capable officers that Philip had no choice but to decide for them.",
+          "text": "Fear of the Qiang: the court agreed because the war was going badly and it had no other option.",
           "correct": false,
-          "feedback": "Santa Cruz's death left a real gap, and the Duke had never led a fleet, so scarcity played a part in that appointment. But Philip governed from 1556 to 1598 by reading dispatches and writing his answers in the margins, and the Duke was a capable soldier and administrator. A shortage of people explains one appointment, not a style of command."
-        },
-        {
-          "text": "Status: he wanted to be known as the king who personally ran everything.",
-          "correct": false,
-          "feedback": "Some rulers do work for the display, but the story gives no sign that Philip did. It shows a man at a desk, reading dispatches and writing answers in the margins, and orders that went stale on the way to the fleet. Thin trust fits what the story shows better than a wish to be seen."
+          "feedback": "The story gives no sign of panic at court. The emperor even let other generals attack at the same time, so he had other options. What changed was how much the court believed Zhao's plan."
         }
       ]
     },
     {
       "type": "card-flip",
-      "front": "A micromanager is just someone who cares more about quality than everyone else.",
-      "back": "Care and control are different. Care asks, 'Is it right?' Control asks, 'Will I see it?' Micromanagement usually grows from anxiety about being surprised and being held accountable, not from higher standards. It tends to lower quality over time: people stop thinking for themselves, push small decisions upward, and work from orders that were written before the facts changed. A useful test is whether the checking makes the team more capable or more dependent."
+      "front": "With a micromanager there are only two choices: do exactly what they say, or quietly do it your own way.",
+      "back": "Zhao Chongguo had a third choice. When a distant order did not fit the facts, he refused to stay silent and refused to act in secret. He wrote to the emperor with the costs, the troop numbers and a different plan, and he kept writing. Obeying a stale order wastes the facts you can see. Working around the boss feeds the fear behind the checking. Open, checkable disagreement is how the boss comes to trust you with the decision."
     },
     {
       "type": "before-after",
-      "context": "Two ways of handing over the same task: replying to a vendor about a delivery date.",
+      "context": "Your manager tells you to launch the email campaign on Monday. You can see the landing page will not be ready until Thursday. Two possible replies.",
       "scenarioA": {
-        "label": "Version one",
-        "text": "Goal: keep delivery on Thursday so the client launch holds. Limits: do not change the price or the contract terms. Anything else is your call. Tell me afterward what you decided and why."
+        "label": "Reply one",
+        "text": "Understood, Monday it is. I'll make it work somehow."
       },
       "scenarioB": {
-        "label": "Version two",
-        "text": "Draft the reply and send it to me for approval. Copy me on everything the vendor writes back, and do not agree to anything I have not seen."
+        "label": "Reply two",
+        "text": "The landing page needs three more days, so a Monday launch sends people to a broken link. I propose Thursday. I'll send a short status note each evening. If you still want Monday, I'll launch and flag the risk to the client."
       },
-      "correctScenario": "A",
-      "explanation": "Version one states the goal, the reason and the limits, then lets the person nearest the facts choose the method. Version two keeps every decision at a distance from the facts, which is how orders go stale. The first still keeps the manager in control of what matters, and it makes the checking unnecessary."
+      "correctScenario": "B",
+      "explanation": "Reply two does what Zhao did with the winter attack order. It names the fact the manager cannot see, proposes a plan, promises regular reports, and says what will happen if the answer is still no. Reply one is the son's advice to just obey. It hides the problem until it blows up, which gives the manager a reason to check even more next time."
     },
     {
       "type": "drag-match",
-      "instruction": "Order the micromanagement loop from its start to the point where it feeds itself:",
+      "instruction": "Put these in the order that turned the emperor's distant order into Zhao's own decision. Each step makes the next one possible.",
       "items": [
         {
           "id": "a",
-          "text": "The team stops deciding and waits for approval"
+          "text": "Ministers' support climbs from three in ten to eight in ten"
         },
         {
           "id": "b",
-          "text": "The manager feels uncertain about an outcome they are accountable for"
+          "text": "Zhao rides to the frontier to see the ground before giving a plan"
         },
         {
           "id": "c",
-          "text": "The manager sees a passive team and checks even more"
+          "text": "The emperor sends the other armies home and keeps Zhao's garrison"
         },
         {
           "id": "d",
-          "text": "The manager steps in to check and correct the details"
+          "text": "Zhao answers the winter attack order with costs and a farming plan"
         }
       ],
       "correctOrder": ["b", "d", "a", "c"]
     }
   ],
   "principle": {
-    "text": "Micromanagement is fear acting as management. Orders written far from the facts go stale.",
-    "subtext": "Give the goal and the reason, and let the person nearest the facts choose the method."
+    "text": "With a micromanager, don't just obey or quietly defy. Answer their orders with facts and a plan they can check, and keep reporting.",
+    "subtext": "Trust grows in steps, until the decision is yours."
   },
-  "reflection": "Think of a task you check more closely than it needs. What are you afraid will happen if you do not? What would you need to see in advance in order to let it go?"
+  "reflection": "Think of the last order from your manager that did not fit the facts. Did you obey, work around it, or tell them what you saw? What numbers could you have sent them?"
 }

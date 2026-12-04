@@ -3,93 +3,97 @@
   "challenges": [
     {
       "type": "scenario-choice",
-      "situation": "Your teammate agreed to review your draft by Tuesday and sent it back on Thursday with one line: \"Per my last message, I am sure it is fine.\" In the meeting she was visibly quiet when the draft came up.",
+      "situation": "A teammate agreed to review your draft by Tuesday and sent it back on Thursday with one line: \"Looks fine, I guess.\" You hear from another colleague that she is annoyed her name was left off the last report. You ask her for a quick private chat, and she says, \"Honestly, everything's fine.\"",
       "options": [
         {
-          "text": "Tell her directly that she is being passive-aggressive and that you will not accept being punished by email, and ask her to stop right now.",
+          "text": "Accept her answer and move on. She said it is fine, and pushing further would only make her feel cornered.",
           "correct": false,
-          "feedback": "This names a motive, and the chapter advises describing the behavior and its effect instead. A motive charge is easy to deny, and it removes the safe front door that Menninger's soldiers and the snake both lacked."
+          "feedback": "This is the polite dodge, and accepting it sends the grudge back underground. The Ansar also gave a safe reply at first. Muhammad did not take it as the end of the talk."
         },
         {
-          "text": "Send nothing and wait it out, since the snake in the parable also stayed silent and was eventually left alone by the boys.",
-          "correct": false,
-          "feedback": "The snake was not left alone. It was beaten almost to death because the boys heard no warning. Waiting gives the anger no outlet, and the chapter says that anger without a safe front door leaves through the side."
-        },
-        {
-          "text": "Say what you saw and ask: \"The review came Thursday and I needed it Wednesday. Do you have concerns about the draft or the timing?\"",
+          "text": "Say it for her: \"If I were you, I might feel I did the work and got no credit on that report. Is that close?\"",
           "correct": true,
-          "feedback": "This describes the behavior and its effect without charging a motive, and it invites the hiss. A stated concern can be solved, and a silent grudge cannot."
+          "feedback": "This is what Muhammad did when the Ansar would not answer. He said their complaint for them, at its strongest, which removed the risk of saying it first. Now it can be answered."
+        },
+        {
+          "text": "Tell her that the colleague already told you she is upset about the report, and that you would rather she came to you directly next time.",
+          "correct": false,
+          "feedback": "Tempting, because it is honest. But it turns the talk to her fault and to the go-between, not to her complaint. Muhammad did not scold the Ansar for grumbling. He named what they felt and answered it."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "In the Ramakrishna parable, the snake obeyed the holy man and stopped biting. The boys then threw stones, and one swung it against the ground. The holy man later said: \"I told you not to bite. I never told you not to hiss.\"",
-      "question": "What does the snake show about passive aggression, in the chapter's reading?",
+      "situation": "In the meeting after Hunayn, Muhammad asked the Ansar about the talk he had heard. Each time they replied politely that God and his messenger had done them more good than they could repay. Then he told them what they could have said: you came to us rejected and we believed you, driven out and we took you in.",
+      "question": "Why did Muhammad say the Ansar's complaint for them?",
       "options": [
         {
-          "text": "The snake shows the behavior itself: it hid its anger, then struck back at the boys later, when they could not blame it.",
+          "text": "To show them he already knew exactly what they had been saying behind his back, so they would feel ashamed.",
           "correct": false,
-          "feedback": "The snake never strikes back. It excuses the boys. The chapter says the snake shows the condition, a lost warning, and that Menninger's soldiers are the case of sideways behavior."
+          "feedback": "He did not use it to shame them. He told them that what they could say would be true. Shame would have pushed the grudge further underground."
         },
         {
-          "text": "The snake shows that giving up open protest loses the warning, and where protest has a price, anger goes sideways.",
+          "text": "To state their case in a weak form first, so that his own reply would sound stronger.",
+          "correct": false,
+          "feedback": "He did the opposite. He stated their complaint at its strongest and called it true. Only then did he answer it."
+        },
+        {
+          "text": "Their polite reply was a dodge, and saying it fairly for them made it safe to admit.",
           "correct": true,
-          "feedback": "This is the chapter's reading. The snake shows what is lost without the hiss, and the soldiers show what anger does when it cannot hiss. Together they show the missing piece: a plain, early statement."
-        },
-        {
-          "text": "The snake shows that people who stay patient and gentle with others eventually win their respect in return.",
-          "correct": false,
-          "feedback": "The snake's patience won it nothing from the boys. It was injured and then lived on leaves for a year. The holy man called its silence a mistake, so the parable does not praise it."
+          "feedback": "Right. The Ansar owed him loyalty, so saying the complaint first felt risky. Once he said it, fairly, it was out in the open and he could answer it."
         }
       ]
     },
     {
       "type": "card-flip",
-      "front": "The snake in the parable is passive-aggressive: it holds back its venom and takes revenge later.",
-      "back": "The snake takes no revenge. It excuses the boys. The chapter uses the parable for the condition under which anger goes sideways, which is a lost hiss. The behavior itself comes from Menninger's 1945 description of soldiers who could not refuse orders openly and showed resentment through pouting, stubbornness, procrastination, inefficiency and passive obstructionism. Putting the two together is our reading."
+      "front": "Muhammad ended the Ansar's grudge by giving them a share of the camels and sheep after all.",
+      "back": "In these accounts he gave them no camels. He met them in private, refused their polite non-answer, said their complaint for them and called it true. Then he explained his reason: he gave a small piece of this world to win over people new to the faith, and he trusted the Ansar's faith. He asked if they were not content to go home with him while others went home with sheep and camels. They wept and said they were content."
     },
     {
       "type": "before-after",
-      "context": "A manager sees that a team member is quiet and slow after her plan was rejected. Two ways to respond.",
+      "context": "A manager hears that a team member has been grumbling and working slowly since her plan was rejected. Two ways to respond.",
       "scenarioA": {
         "label": "Response A",
-        "text": "\"I noticed you went quiet after the decision. I would rather hear your objection now than find out later. What would you have done differently?\""
+        "text": "In the team meeting: \"Your work has been late since the decision, and I think you are getting back at me. Let us stop the games.\""
       },
       "scenarioB": {
         "label": "Response B",
-        "text": "\"Your work has been late since the meeting, and I think you are getting back at me. Let us stop the games.\""
+        "text": "In private: \"I hear you were unhappy with the decision. If I were you, I might feel my work was ignored. Is that close? I would like to hear it from you.\""
       },
-      "correctScenario": "A",
-      "explanation": "Response A invites the hiss and makes it safe: it states an observation without a motive and asks for the objection. Response B charges a motive, which is easy to deny and teaches the person that open speech is punished, the condition that the chapter links to sideways anger."
+      "correctScenario": "B",
+      "explanation": "Response B does what Muhammad did with the Ansar: a private meeting, the complaint said for her at its strongest, and room to answer. Response A charges a motive in front of others. A motive charge is easy to deny, and a public scolding teaches people that open complaints are punished."
     },
     {
       "type": "drag-match",
-      "instruction": "Put this chain from the parable in order of cause and effect:",
+      "instruction": "Put the Hunayn story in order, from the cause of the grudge to the moment it ended:",
       "items": [
         {
           "id": "a",
-          "text": "The boys, hearing no warning, throw stones, and one slams the snake against the ground"
+          "text": "Muhammad asks Sa'd where he himself stands, and Sa'd says he is one of his people and feels it too"
         },
         {
           "id": "b",
-          "text": "The snake stops biting, and does nothing when the boys begin to throw stones"
+          "text": "Muhammad gives large shares to new Quraysh allies and nothing to the Ansar"
         },
         {
           "id": "c",
-          "text": "The holy man tells the snake to harm no one"
+          "text": "The Ansar weep and say they are content with him as their share"
         },
         {
           "id": "d",
-          "text": "The snake, injured, lives on leaves for a year and tells the holy man it obeyed"
+          "text": "Younger Ansar grumble to each other instead of going to Muhammad"
+        },
+        {
+          "id": "e",
+          "text": "After a polite non-answer, Muhammad says their complaint for them and answers it"
         }
       ],
-      "correctOrder": ["c", "b", "a", "d"]
+      "correctOrder": ["b", "d", "a", "e", "c"]
     }
   ],
   "principle": {
-    "text": "A hiss is a warning, not an attack. Anger that cannot be said plainly will be said sideways.",
-    "subtext": "Say the true thing early, in plain words, and make it safe for others to do the same."
+    "text": "Bring the hidden complaint into the open, then answer it.",
+    "subtext": "Meet in private, refuse the polite dodge, and say the grudge out loud fairly so it has no reason to leak out sideways."
   },
-  "reflection": "When did you last say \"fine\" and mean something else? What did it cost, and what would the plain sentence have been?"
+  "reflection": "Who around you has been saying \"fine\" lately while acting otherwise? If you said their complaint for them at its strongest, what would that sentence be?"
 }

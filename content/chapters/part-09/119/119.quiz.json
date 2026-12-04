@@ -6,17 +6,17 @@
       "situation": "An analyst notices that a sales figure in the monthly report includes orders that have not shipped. Her manager says the number is fine and that questioning it will make the team look sloppy during a funding round. She has no proof of intent, only the pattern.",
       "options": [
         {
-          "text": "Stay quiet. The team's reputation matters more than one number, and she might be wrong.",
+          "text": "Stay quiet. The team's reputation matters more than one number, and she might be wrong anyway.",
           "correct": false,
-          "feedback": "She might be wrong, and that is a reason to check, not a reason to stop. Silence protects her and the team in the short term, and the cost grows if the number is false. Cooper's team did not stay quiet because they could not be sure at the start."
+          "feedback": "She might be wrong, and that is a reason to check, not a reason to stop. Silence protects her and the team in the short term, and the cost grows if the number is false. Cooper's team could not be sure at the start either, so they checked instead of staying quiet."
         },
         {
-          "text": "Write down the specific entries, ask a trusted colleague to read the same evidence, and then take the question to the finance lead or the audit committee with the documents.",
+          "text": "Note the specific entries, have a colleague check them, then take the documents to the audit committee.",
           "correct": true,
           "feedback": "This mirrors what Cooper's team did. They traced specific entries, checked their reading, and took it to the person whose role is to receive it. She keeps the claim to what she can show and uses a channel that is independent of her manager."
         },
         {
-          "text": "Post the concern in the company chat so that everyone sees it and the manager cannot ignore it.",
+          "text": "Post the concern in the company chat so that everyone sees it at once and the manager cannot simply ignore it.",
           "correct": false,
           "feedback": "Going wide first treats an unverified pattern as an accusation and removes the chance for anyone to explain. Cooper went to the one person whose role was to receive the concern, and she did not go to the press."
         }
@@ -24,7 +24,7 @@
     },
     {
       "type": "spot-the-force",
-      "situation": "When Cooper's team asked about the entries, finance staff called them \"prepaid capacity\", a term that auditors did not recognize and that people in the company could not explain. The accountants who booked some of the entries later said that they had not understood their purpose.",
+      "situation": "When Cooper's team asked about the entries, finance staff called them \"prepaid capacity\", a term nobody could explain. Some of the accountants who booked the entries did not understand what they were for.",
       "question": "Which force does the technical label best illustrate?",
       "options": [
         {
@@ -38,7 +38,7 @@
           "feedback": "Overconfidence may have played a part, but the evidence in this story is about vocabulary. The label hid what was being done. Naming the mechanism that fits the evidence is more useful than naming a motive that cannot be shown."
         },
         {
-          "text": "Ethical fading, where a technical or business frame hides the moral side of an act.",
+          "text": "Ethical fading, where a business label hides the moral side of an act.",
           "correct": true,
           "feedback": "A neutral phrase makes a falsehood feel like a classification question. Tenbrunsel and Messick described this pattern: the moral side of a decision fades when it is framed in other terms."
         }
@@ -47,7 +47,7 @@
     {
       "type": "card-flip",
       "front": "If I raise a problem, I am being disloyal to my team.",
-      "back": "Loyalty to a team includes loyalty to what the team relies on, and a team relies on accurate numbers. Raising a problem with the right person, with evidence, and with a chance to explain is different from attacking people. Silence also carries a cost. At WorldCom it hid the truth from the board, and the harm grew until it reached thousands of employees and the investors."
+      "back": "Loyalty to a team includes loyalty to what the team relies on, and a team relies on accurate numbers. Raising a problem with the right person, with evidence, and with a chance to explain is different from attacking people. Silence also carries a cost. At WorldCom it hid the truth from the board, and the harm grew until it reached thousands of employees and investors."
     },
     {
       "type": "before-after",
@@ -61,7 +61,7 @@
         "text": "The second employee lists the specific entries and asks a colleague to confirm her reading. She then brings the documents to the head of the audit committee and keeps dated notes."
       },
       "correctScenario": "B",
-      "explanation": "The second employee did what Cooper did. She kept the claim to what she could show and used the channel whose job is to act on it. The first gave up the chance for the people inside to correct a mistake, and for herself to be checked."
+      "explanation": "The second employee did what Cooper did. She kept the claim to what she could show and used the channel whose job is to act on it. The first gave the people inside no chance to correct a mistake, and gave no one a chance to check her reading."
     },
     {
       "type": "drag-match",
@@ -81,7 +81,7 @@
         },
         {
           "id": "d",
-          "text": "Learn what the next route is if the first one fails"
+          "text": "If that channel fails, take it to the next route you checked earlier"
         }
       ],
       "correctOrder": ["b", "c", "a", "d"]

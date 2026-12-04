@@ -11,36 +11,36 @@
           "feedback": "You may be right, but you have answered the first concern and not the whole one. In the Beckman and Frankel study, doctors who did this learned about one problem and missed what the patient had been about to say. A quick fix to a partial problem can look like progress."
         },
         {
-          "text": "Let them finish, then ask 'What else is going on with it?' until they say that's all. Then respond.",
+          "text": "Let them finish, ask 'What else?' until they're done, then respond.",
           "correct": true,
           "feedback": "This costs little. In Langewitz's study most patients finished in under two minutes, and Marvel's team found fewer late surprises when doctors asked for the full list. You may still end up at the template, with more confidence and with the other things you would have missed."
         },
         {
           "text": "Nod, say nothing, and use the time to polish your answer.",
           "correct": false,
-          "feedback": "Silence alone is not listening. If your attention is on your reply, you are still hearing a version of the problem you expected. Nan-in's professor was quiet only when the tea ran over."
+          "feedback": "Silence alone is not listening. If your attention is on your reply, you are still hearing a version of the problem you expected. Nan-in's professor sat quiet while the tea poured, but his cup was still full of his own opinions."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "In Beckman and Frankel's 1984 study, doctors took control of the visit after a mean of 18 seconds, usually after the patient had named one concern. Most did so with a polite question about that concern.",
+      "situation": "In Beckman and Frankel's 1984 study, doctors took control of the visit after 18 seconds on average, usually after the patient had named one concern. They then steered the patient toward that one concern with specific questions.",
       "question": "What best explains why they cut in so early?",
       "options": [
         {
-          "text": "They did not care what the patients had to say.",
+          "text": "They did not really care about what their patients had come in to tell them.",
           "correct": false,
-          "feedback": "The study does not show this, and it is an easy answer that excuses us. Many of the doctors were careful and well meaning. The pattern is a habit, and the same habit shows up in all of us."
+          "feedback": "The study does not show this, and it is an easy answer that lets us off the hook. A first concern is a reasonable place to start, and a busy doctor has a theory to test. The pattern is a habit, and the same habit shows up in all of us."
         },
         {
-          "text": "Patients usually talk for so long that doctors have no choice.",
+          "text": "Patients usually talk for so long that doctors have no other choice but to cut in.",
           "correct": false,
           "feedback": "Langewitz timed 335 patients who were allowed to talk freely. They averaged 92 seconds, and 78 percent were done within two minutes. Waiting turns out to be cheaper than it feels."
         },
         {
-          "text": "A working theory felt like progress, and the first concern was easy to act on, so specific questions came naturally.",
+          "text": "A working theory felt like progress, and the first concern was easy to act on.",
           "correct": true,
-          "feedback": "Having an answer feels like competence, which is the ego at work. Premature closure and anchoring on the first thing said both follow. The first concern is often not the only one, or the most important."
+          "feedback": "Having the answer feels like being good at the job, which is the ego at work. Doctors call this premature closure: settling on a theory early and then collecting only the facts that fit it. The first concern is often not the most important thing the patient has to say."
         }
       ]
     },
@@ -89,7 +89,7 @@
   ],
   "principle": {
     "text": "The reply we prepare while someone is still talking answers what we expected, not what they said. Wait for their last sentence.",
-    "subtext": "Left alone, most people finish in about a minute and a half."
+    "subtext": "Allowed to finish, patients in one study talked for about a minute and a half on average."
   },
   "reflection": "Think of a recent conversation where you answered before the other person had finished. What might they have said in the next minute?"
 }

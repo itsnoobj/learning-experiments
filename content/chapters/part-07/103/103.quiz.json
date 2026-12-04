@@ -3,70 +3,70 @@
   "challenges": [
     {
       "type": "scenario-choice",
-      "situation": "A designer needs a senior engineer's support for a redesign. The engineer has criticized her plan twice in public. She knows the engineer ran a similar system years ago and wrote an internal document on what went wrong.",
+      "situation": "A product lead needs her director to approve a new project. It needs two engineers for six months. She also knows a key supplier may raise its prices next year.",
       "options": [
         {
-          "text": "Ask to read the internal document, say what she hopes to learn from it, and afterward thank the engineer for something specific she took from it.",
+          "text": "Ask for one engineer for three months first, and bring up the second engineer and the longer timeline once the project has momentum and is harder to stop.",
+          "correct": false,
+          "feedback": "This hides most of the ask until the director is committed. Perkins did the opposite: she laid out her whole program before Roosevelt agreed, even though she thought he might find it too ambitious."
+        },
+        {
+          "text": "Show the full plan with both engineers and six months, raise the supplier risk herself, and tell the director that no is a fine answer.",
           "correct": true,
-          "feedback": "This follows Franklin's method. The request is real, the engineer is free to refuse, and the thanks is specific. It treats the engineer as someone with knowledge worth asking for, and nothing in it depends on the engineer not knowing what she is doing."
+          "feedback": "This is what Perkins did. She put the whole program on the table and raised the biggest problem herself before she accepted. The director's yes, if it comes, covers everything. If the supplier raises prices, he has already agreed to face it."
         },
         {
-          "text": "Praise the engineer's work in front of the team before the next meeting, so that the engineer feels flattered and supports the plan.",
+          "text": "Show the full plan with both engineers and the six months, but leave out the supplier risk, since prices may not rise and mentioning it could sink a good project.",
           "correct": false,
-          "feedback": "Franklin said he did not want to win the man over by \"paying any servile respect.\" Flattery given to get something is manipulation by design, and people often notice it. It also gives the engineer nothing real to respond to."
-        },
-        {
-          "text": "Take the plan to the engineer's director and ask the director to settle it.",
-          "correct": false,
-          "feedback": "Going around a critic can win the decision and lose the person. The engineer will hear about it, and the opposition gets stronger. It also skips finding out whether the engineer's objection is right."
+          "feedback": "This is tempting because the risk is uncertain. But Perkins's constitutional problem was uncertain too, and she raised it anyway. When it came true in 1935, Roosevelt had already accepted that risk, so he came back to her plan."
         }
       ]
     },
     {
       "type": "before-after",
-      "context": "Two managers each need the support of a skeptical peer for a new process.",
+      "context": "Two team leads each need their manager to approve a new software tool.",
       "scenarioA": {
-        "label": "Invented favor",
-        "text": "The first manager asks the peer for \"advice\" on a question she has already decided, hoping it will make the peer like her. She asks for the vote the same afternoon."
+        "label": "Cost revealed later",
+        "text": "The first lead shows the license price and gets a quick yes. After the contract is signed, he mentions that moving the team over will take six weeks."
       },
       "scenarioB": {
-        "label": "Real request, then an open case",
-        "text": "The second manager asks the peer, \"You rolled this out last year. What would you check first?\" She uses the answer, thanks the peer for two specific points, and a week later makes her case openly, with the peer free to disagree."
+        "label": "Whole picture first",
+        "text": "The second lead shows the license price, the six-week move and the training time before asking. She adds, \"If that is too much right now, I would rather know.\""
       },
       "correctScenario": "B",
-      "explanation": "The second manager's request was real, she could say what she was doing, and the peer stayed free to say no. The first used the same effect as a trick: the request was invented and the aim was hidden. That is the difference between persuasion and manipulation."
+      "explanation": "The second lead's manager knew the real costs and was free to refuse, so the yes was informed. The first lead won the yes by holding back the hard part until it was harder to say no. That is the line between persuasion and manipulation, and it is the line Perkins stayed on when she raised the constitutional problem before accepting."
     },
     {
       "type": "spot-the-force",
-      "situation": "In Han Fei's account, Mi Zixia took the duke's carriage and gave him a half-eaten peach. While the duke favored him, both acts were praised. After the duke's feelings cooled, the same acts were punished.",
-      "question": "What does the story suggest about persuasion?",
+      "situation": "Roosevelt had already endorsed Perkins's program and told her to carry it out. Before accepting, she asked whether he had considered that the laws might be found unconstitutional.",
+      "question": "Why did raising the problem at that point matter?",
       "options": [
         {
-          "text": "A sound argument works whenever it is logically correct.",
-          "correct": false,
-          "feedback": "Mi Zixia's acts did not change, yet they were heard in opposite ways. Logic is only part of what a listener takes in."
-        },
-        {
-          "text": "Rulers are fickle, so advisers should stay silent.",
-          "correct": false,
-          "feedback": "Han Fei's warning is about reading the listener, not about silence. The lesson reaches beyond rulers: anyone hears us through how they already feel about us."
-        },
-        {
-          "text": "How a message lands depends on what the listener already feels about the speaker.",
+          "text": "It meant his yes covered the hardest part too, while he could still change his mind before she took the job.",
           "correct": true,
-          "feedback": "The same act was praised and then punished. The listener's feeling decided how it was read. That is why persuasion often begins with the relationship, and why Franklin worked on the man's view of him before he made his case."
+          "feedback": "Roosevelt heard the worst cost while he could still change his mind. He admitted it was a problem and kept his backing. When the Court struck down the NRA in 1935, he came back to her plan instead of dropping it. The minimum wage became law in 1938."
+        },
+        {
+          "text": "It was a bargaining move, to win a bigger budget or more staff for the Labor Department before she said yes.",
+          "correct": false,
+          "feedback": "Nothing in the story mentions budget or staff. She was not asking for more. She was making sure his yes covered the worst cost of what he was agreeing to."
+        },
+        {
+          "text": "It lowered his expectations, so that she could not be blamed later if the courts struck the laws down and the program failed.",
+          "correct": false,
+          "feedback": "Covering herself would be about her own record. The point of raising the problem was his choice: she wanted his yes to be informed, not to protect herself from blame."
         }
       ]
     },
     {
       "type": "card-flip",
-      "front": "To win over someone who dislikes you, do them favors until they feel they owe you.",
-      "back": "Franklin's story points the other way. He asked a favor of the man, and the man became his friend. In the 1969 study by Jecker and Landy, people who were personally asked for a favor liked the asker more. Doing a favor changes how we feel about the person we helped. The effect only stays honest when the need is real, the request is easy to refuse, and you would be willing to explain what you were doing."
+      "front": "The surest way to win a yes is to ask for something small first and add the rest once they are committed.",
+      "back": "Perkins did the opposite. She laid out her whole program and then raised the biggest problem herself, before she accepted. When the Court struck down the NRA in 1935, Roosevelt came back to her plan instead of dropping it. Friestad and Wright found that once people spot a hidden tactic, they read the whole message differently. A yes won by hiding the hard part lasts only until the hard part shows up."
     }
   ],
   "principle": {
-    "text": "People hear an argument through what they already feel about the person making it.",
-    "subtext": "Honest persuasion deals straight and leaves the other person free to say no."
+    "text": "We persuade without manipulating by showing our whole aim and its real costs, and leaving the other person free to say no.",
+    "subtext": "A yes given with full knowledge holds when the hard part arrives."
   },
-  "reflection": "Think of someone whose support you need and who disagrees with you. What do they have that you would genuinely value, and could you ask for it plainly, with no hidden aim?"
+  "reflection": "Think of a yes you need from someone soon. What is the part you were hoping to mention later, and how could you put it on the table before they decide?"
 }
