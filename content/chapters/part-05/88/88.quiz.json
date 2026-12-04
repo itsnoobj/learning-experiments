@@ -3,55 +3,55 @@
   "challenges": [
     {
       "type": "scenario-choice",
-      "situation": "Your 45-person company has an operations lead who is buried under approval requests for discounts, vendor purchases and hiring. She asks you, as CEO, for two coordinators so she can keep up. Delivery dates are slipping, and customers have started to complain about slow replies.",
+      "situation": "Your 45-person company has an operations lead who is buried under approval requests for discounts, vendor purchases and hiring. She asks you, as CEO, for two coordinators so she can keep up. Delivery dates are slipping, and customers complain about slow replies. You want the work to move faster without building a layer that makes more work. What do you do first?",
       "options": [
         {
-          "text": "Approve both hires. She knows the work best, and two coordinators will clear the backlog quickly.",
+          "text": "Approve both coordinators now. She knows the work best, and customers cannot wait while you study the problem.",
           "correct": false,
-          "feedback": "This is A's third option in Parkinson's essay. The request may be sincere, but two coordinators create new routing, review and hand-off work, and the backlog often returns at a larger size. Hiring answers the feeling of overload before anyone has measured the work."
+          "feedback": "This is A's third option in Parkinson's essay: two juniors, not one equal. The request may be sincere. But in his account the new staff soon feel overworked too and start making work for each other. Hiring answers the feeling of overload before anyone has counted the work."
         },
         {
-          "text": "Tell her to prioritize better and decline any new staff for the year.",
+          "text": "Decline new staff for this year and ask her to set clearer priorities, so the team does more with the people it has.",
           "correct": false,
-          "feedback": "Refusing without data treats the overload as imagined and leaves a real problem unsolved. People then work around the approval step, which creates a different kind of mess. The aim is to find out how much of the work is real and which parts add nothing."
+          "feedback": "Refusing without data treats the overload as imagined. It may be real. It also leaves every existing approval step in place, so the slow work stays slow. The aim is to find out how much of the work is needed and which steps add nothing."
         },
         {
-          "text": "Ask her to log every approval request for two weeks along with its outcome, remove or delegate the steps that never changed a decision, and size the team from the work that remains.",
+          "text": "Have her log every approval request for two weeks, drop steps that never changed a decision, then size the team.",
           "correct": true,
-          "feedback": "Measuring first separates necessary work from work that exists only because earlier steps exist. Steps that never changed an outcome can go or move closer to the requester, and any hire is then based on hours of necessary work. It also treats her as a partner in the fix and not as someone asking for a favor."
+          "feedback": "Counting first separates needed work from work that exists only because earlier steps exist. Steps that never changed an outcome can go. Any hire is then based on hours of real work, written down, and not on the feeling of being buried."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "After an outage two years ago, an engineering VP required a director's approval for every production change. Releases now take nine days. Each approver says the step is essential, and nobody has proposed removing it, even though the cause of the outage was fixed long ago.",
-      "question": "Which force best explains why the step stays?",
+      "situation": "After an outage two years ago, an engineering VP required a director's approval for every production change. The bug that caused the outage was fixed long ago. Releases now take nine days. Each director says the step is essential, and nobody has proposed removing it.",
+      "question": "The delay is costly and the original risk is gone. Which force best explains why nobody removes the step?",
       "options": [
         {
-          "text": "Incentives and fear: approvers gain standing and protection from the step, and nobody is rewarded for removing it, since whoever removes it owns the next failure.",
+          "text": "Real risk: the approval still catches dangerous changes, so the directors are right to keep it.",
+          "correct": false,
+          "feedback": "The bug that caused the outage was fixed long ago, and nobody has pointed to a recent error the step caught. If it still prevented real failures, someone could name them. The step stays for a different reason."
+        },
+        {
+          "text": "Fear of blame: whoever removes the step will be blamed for any outage that follows.",
           "correct": true,
-          "feedback": "Each approver holds a small piece of authority and a shield against blame. Removing the step would give up both and would make the remover the person to blame if something breaks. The delay is spread across many teams and is hard to trace to one decision, so the cost of keeping the step stays invisible."
+          "feedback": "This is the blame half of the pattern the chapter describes. A sign-off added after a mistake means the next failure goes through someone else's approval. Removing it feels like an action we could be blamed for. Leaving it feels like doing nothing. The nine-day delay is spread across many teams, so nobody owns that cost."
         },
         {
-          "text": "Poor judgment: the people involved cannot see that the step is slow.",
+          "text": "Workload: the directors have too many changes to review, so approvals simply wait in a queue.",
           "correct": false,
-          "feedback": "The delay is visible to everyone who waits nine days for a release. The issue is not that people fail to see the cost. It is that the people who could remove the step are not rewarded for doing so and are exposed if it goes wrong."
-        },
-        {
-          "text": "Technology: the deployment tools force the approval to be manual.",
-          "correct": false,
-          "feedback": "Nothing in the situation points to a tool constraint, and tools do not explain why nobody has proposed removing the step. Even when a tool makes a step easy to automate, the step stays if the people around it gain from it."
+          "feedback": "A long queue explains why each release is slow. It does not explain why nobody proposes removing the step. More reviewers would only shorten the queue. The question is why the step itself survives."
         }
       ]
     },
     {
       "type": "card-flip",
       "front": "Bureaucracy appears when companies get large and lose the founders' culture. A small team of good people will not build it.",
-      "back": "Parkinson's essay points the other way. Growth comes from individually sensible choices, such as asking for help, adding a check after a mistake, or protecting a promotion path, and these choices start at small scale. In his Admiralty table, ships fell by about 68 percent while officials rose by 78 percent. A startup of twelve can already contain the pattern: the first manager, the first sign-off, the first form. Good culture does not prevent it, because the drivers are status and fear of blame, and good teams have both."
+      "back": "Parkinson's essay points the other way. Growth comes from sensible choices, such as an overworked official asking for two juniors. A sign-off added after a mistake works the same way. These choices start at small scale. In his Admiralty example, ships fell by about 68 percent while officials rose by about 78 percent. A startup of twelve can already contain the pattern: the first manager, the first approval step. Good intentions do not stop it, because it needs no bad intent. The drivers are wanting to look important and wanting to avoid blame. Good teams feel both."
     },
     {
       "type": "before-after",
-      "context": "A founder at a 25-person startup feels overloaded by requests and wants to keep the speed the company had at ten people.",
+      "context": "A founder at a 25-person startup feels overloaded by requests. She wants to keep the speed the company had at ten people. The question is which approach stops new layers from piling up.",
       "scenarioA": {
         "label": "Measure, then remove",
         "text": "She lists every approval and recurring meeting, records who asked for each and what it changed, and drops the ones that never changed an outcome. She puts a review date on every remaining rule. She asks for a hire only after writing down the weekly hours of work that person would do."
@@ -61,7 +61,7 @@
         "text": "She hires a deputy and two coordinators to handle the requests, adds a review step after a customer complaint, and schedules a weekly meeting so the new people stay aligned."
       },
       "correctScenario": "A",
-      "explanation": "Option B adds people and checks whose existence creates more work: routing, review and alignment meetings. Option A addresses the cause by making the cost of each step visible and by giving every rule an expiry date. In Parkinson's account, nothing slows growth because adding a layer costs the person who adds it nothing. Measurement and expiry dates are ways of making it cost something."
+      "explanation": "Option B adds people and checks, and each one creates more work: routing, review and alignment meetings. Option A goes after the cause. Every layer makes sense to the person who adds it, and nobody is rewarded for removing one. The cost is delay, spread across everyone, so nobody owns it. Option A puts that cost in hours next to each step, and gives every rule an owner and an end date."
     },
     {
       "type": "drag-match",
@@ -84,7 +84,7 @@
           "text": "The official asks for two subordinates, not one, so that neither becomes a rival"
         }
       ],
-      "correctOrder": ["c", "d", "a", "b"]
+      "correctOrder": ["c", "d", "b", "a"]
     }
   ],
   "principle": {

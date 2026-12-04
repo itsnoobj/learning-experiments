@@ -3,93 +3,93 @@
   "challenges": [
     {
       "type": "scenario-choice",
-      "situation": "Priya has two weeks to finish a report. A senior colleague who is also in line for the next promotion offers to read her draft and suggest changes. Priya fears that accepting will make her look less capable and that she will owe him a favour in return.",
+      "situation": "Priya presented a forecast to the leadership team, and her manager spotted a gap in one key assumption in front of everyone. She has a week to fix it. A former intern she trained now knows this kind of model better than she does.",
       "options": [
         {
-          "text": "Decline politely, because taking a rival's advice shows doubt in her own work and leaves her in his debt.",
+          "text": "Work on the fix alone first, and only bring the former intern in if she is still stuck after the deadline has passed.",
           "correct": false,
-          "feedback": "Declining keeps the draft private but guards a feeling more than the report. Fisher and colleagues describe how aid can feel like a threat to self-esteem, yet Zhao and Epley found that people asking for small favours underestimated how good helpers would feel."
+          "feedback": "This protects her image for a week and risks the forecast. Wiles tried the solo route for a whole autumn before he brought in his former student Taylor."
         },
         {
-          "text": "Accept every change he suggests, since he is senior and pushing back would look ungrateful after he offered his time.",
-          "correct": false,
-          "feedback": "Accepting everything avoids the discomfort of weighing the advice. Help is input she can test, and the decision about the report stays hers."
-        },
-        {
-          "text": "Accept the offer, test each suggestion against her own judgement, and thank him with a detail about what it changed.",
+          "text": "Ask the former intern to work on it with her, and name him on the corrected forecast.",
           "correct": true,
-          "feedback": "She takes the help and keeps the decision, and a specific thanks closes the loop without a ledger. If a suggestion is poor, she has lost a few minutes of reading."
+          "feedback": "This is the Wiles pattern: ask plainly, work side by side, and credit the help where others can see it. The open credit is the repayment, so there is no favour to pay back quietly later."
+        },
+        {
+          "text": "Ask the former intern quietly for the fix, present the corrected forecast as her own work, and buy him a nice lunch afterwards to square things up.",
+          "correct": false,
+          "feedback": "Hiding the help keeps a private ledger running, and lunch is a weak payment for real work. Wiles put Taylor's name on the paper itself, in the most public place his field has."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "Owens held the world record, had won almost every meet he entered, and had just fouled twice before a crowd of more than 100,000. One more foul would end his event. In his own accounts, a German rival stepped in at that moment.",
+      "situation": "Wiles had worked on Fermat's Last Theorem for seven years, almost entirely in secret. Newspapers around the world had reported his proof. Then a gap was found, and rumours spread that the proof had failed.",
       "question": "In general, what makes help hardest to accept for a person in a position like his?",
       "options": [
         {
-          "text": "A standing to protect: the better your record, the more a rival's rescue can feel like proof that you are slipping badly.",
+          "text": "A shortage of people: so few mathematicians worked on this kind of problem that there was nobody qualified enough to ask, whoever he might have tried.",
+          "correct": false,
+          "feedback": "There was someone qualified: Richard Taylor, his own former doctoral student. A lack of helpers does not explain why asking would feel costly."
+        },
+        {
+          "text": "A lack of time: with rumours spreading, he could not afford to spend months bringing another person up to speed on the work.",
+          "correct": false,
+          "feedback": "Help is worth more under time pressure, not less. Wiles and Taylor's months of work became part of the finished proof."
+        },
+        {
+          "text": "A public standing to protect: with everyone watching, asking can feel like admitting you got it wrong.",
           "correct": true,
-          "feedback": "Status and ego raise the price of help. The higher you stand, the more it can seem to say about you. Fisher and colleagues describe aid as a possible threat to self-esteem, strongest where the skill matters most to us. The sources do not say how Owens felt."
-        },
-        {
-          "text": "A shortage of time: with only one attempt left, he could not afford to stop and listen to anyone, whoever it was or however sensible the advice.",
-          "correct": false,
-          "feedback": "Time pressure is real, but it makes help more valuable, not less. A jumper with a single attempt left has the most to gain from a quick adjustment to the takeoff mark."
-        },
-        {
-          "text": "A lack of skill: he had never learned to judge his own run-up and could not tell whether any advice from a stranger was sound.",
-          "correct": false,
-          "feedback": "He held the world record in the event, so lack of skill does not explain why help would feel costly. Status does."
+          "feedback": "Status and ego raise the price of help. Fisher and colleagues argued that aid can threaten self-esteem most when it touches a skill we care about. Wiles asked anyway, and the proof is still known as his."
         }
       ]
     },
     {
       "type": "card-flip",
-      "front": "If I accept their help, I will owe them.",
-      "back": "The sense of obligation is real. In Regan's 1971 experiment, men who were given a soft drink later bought more raffle tickets from the giver, and the effect seemed to come from pressure to reciprocate. A debt still does not have to become a ledger. Owens credited Long for years and kept up contact with his family, and Abd al-Rahman accepted a host's friendship and directions while declining his wealth. Thank the person with a detail, then repay by passing it on."
+      "front": "If someone helps me finish it, it will not really be my achievement.",
+      "back": "Wiles invited his former student Richard Taylor to help when his proof had a public gap. They worked together for months, and one of the two papers that completed the proof carries both their names. The proof is still known as Wiles's, and he won the 2016 Abel Prize for it. Asking did not shrink the achievement. Crediting the help openly paid back most of what he owed."
     },
     {
       "type": "before-after",
       "context": "A junior analyst is offered help with a spreadsheet model by a peer who is competing for the same project.",
       "scenarioA": {
-        "label": "Accepts and names the help",
-        "text": "She says yes, asks the peer to check the formulas on one sheet for twenty minutes, thanks him afterwards with what he fixed, and offers to review his slides next week."
+        "label": "Takes the help quietly",
+        "text": "She lets the peer fix one sheet, leaves his fix out of the review, and privately feels she owes him a big favour."
       },
       "scenarioB": {
-        "label": "Declines to avoid owing",
-        "text": "She says she has it covered, stays late for three nights, and submits a model with an error in one formula that the peer would have noticed."
+        "label": "Takes the help and names it",
+        "text": "She asks the peer to check one sheet, then names his fix in the review and offers to return the favour."
       },
-      "correctScenario": "A",
-      "explanation": "The first analyst takes a bounded piece of help, names what it did and leaves the relationship open, so no debt builds up. The second protects her standing at the price of her model. Zhao and Epley's studies suggest that the peer may well have been glad to help, though their requests were mostly small favours."
+      "correctScenario": "B",
+      "explanation": "The first analyst gets the fix but keeps a hidden ledger running, which is what makes help feel like a debt. The second names the help in public, as Wiles did with Taylor's name on the joint paper, so the credit itself pays most of it back. Zhao and Epley's studies suggest the peer was likely glad to help."
     },
     {
       "type": "drag-match",
-      "instruction": "Order these events in the long jump on 4 August 1936, from first to last:",
+      "instruction": "Order these events in the Fermat proof, from first to last:",
       "items": [
         {
           "id": "a",
-          "text": "Long matches Owens's 7.87 metres in the final, and Owens answers with 7.94 and then 8.06"
+          "text": "Wiles invites his former student Richard Taylor to come and help"
         },
         {
           "id": "b",
-          "text": "Owens fouls his first two qualifying jumps and needs 7.15 metres to reach the final"
+          "text": "Questions from Nick Katz, who was checking the proof, expose a gap in one key step"
         },
         {
           "id": "c",
-          "text": "Long goes to the pit to congratulate Owens and the two walk arm in arm"
+          "text": "Annals of Mathematics prints Wiles's paper and the joint Taylor and Wiles paper in one issue"
         },
         {
           "id": "d",
-          "text": "Owens qualifies on his third jump and goes through to the afternoon final"
+          "text": "On 19 September 1994, Wiles sees that an old idea he had dropped, combined with the work he and Taylor had done, closes the gap"
         }
       ],
-      "correctOrder": ["b", "d", "a", "c"]
+      "correctOrder": ["b", "a", "d", "c"]
     }
   ],
   "principle": {
-    "text": "Accepting help is not a verdict on your ability, and it does not have to become a debt.",
-    "subtext": "Thank the person with specifics, and pay it forward."
+    "text": "We accept help without feeling weak or indebted by asking for it plainly and crediting it openly.",
+    "subtext": "Naming the help in public settles most of what we owe."
   },
-  "reflection": "What is one thing you have been doing the hard way to avoid owing someone, and who could you ask for a small, specific piece of help this week?"
+  "reflection": "What problem have you been working on alone so you would not look weak, and who could you ask for help this week and then credit openly?"
 }

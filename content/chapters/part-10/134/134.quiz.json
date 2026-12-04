@@ -3,93 +3,97 @@
   "challenges": [
     {
       "type": "scenario-choice",
-      "situation": "For three years a data analyst has kept a shared dataset clean, and every project in her department depends on it. Reports cite the projects and never the dataset. Her manager's slides do not mention her. She is thinking about quitting, or about demanding a promotion in the next meeting.",
+      "situation": "For two years a developer has written the internal tools her team uses every day. No one comments on them, and her manager's updates never mention them. She is starting to wonder whether the work is worth it.",
       "options": [
         {
-          "text": "Stop cleaning the dataset until someone notices what she does, so that the department sees what happens without it.",
+          "text": "Post each new tool in the company-wide channel with a demo video, and keep posting until people start to respond.",
           "correct": false,
-          "feedback": "Her work would be noticed, but as a failure and not as credit. It also punishes colleagues who did nothing wrong, and it ends the work she may still think is worth doing."
+          "feedback": "This makes notice the goal again. If the crowd stays quiet, she is back where she started, and she still has no one who will tell her whether the tools are good."
         },
         {
-          "text": "Keep a dated record of what the dataset enabled, add a factual line naming her role to the next report, and set a review date.",
+          "text": "Stop building new tools until her manager notices that something is missing, then explain what she had been doing.",
+          "correct": false,
+          "feedback": "The work would get noticed as a gap, not as value. It also hurts the team, and it puts the decision about whether her work matters in someone else's hands."
+        },
+        {
+          "text": "Write down what the tools are for, log each one by date, and ask one senior engineer if they are good.",
           "correct": true,
-          "feedback": "This keeps the work going and keeps the evidence in her hands, as Anning's late records could not. It asks for credit once and factually, and the review date makes continuing a choice and not a habit."
-        },
-        {
-          "text": "Say nothing and carry on indefinitely, since good work always gets recognized in the end and a demand could cost her goodwill at work.",
-          "correct": false,
-          "feedback": "Anning's credit came partly and late, and according to press reports an official road along Manjhi's route came only after his death. Recognition is possible, but nothing guarantees it, and silence with no record and no review can become a trap."
+          "feedback": "This is what Dickinson did: she knew what the poems were for, kept her own booklets, and asked one honest reader whether the work was alive. None of it depends on a crowd noticing."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "Everard Home's 1814 paper on the ichthyosaur named the landowner who sold it and did not mention the Annings who found it. William Conybeare presented Anning's plesiosaur to the Geological Society in 1824, according to her biographers without naming her. The Society did not admit women as Fellows until 1919.",
-      "question": "Which force best explains why her name is missing from these papers?",
+      "situation": "In April 1862 Dickinson sent four poems to a stranger, Thomas Wentworth Higginson, and asked whether her verse was \"alive.\" When he sent back criticism, she thanked him \"for the surgery.\" In June she asked him to be her teacher.",
+      "question": "Which need does her letter most clearly show?",
       "options": [
         {
-          "text": "Status: credit went to people with standing in the societies and the market, and she had neither.",
+          "text": "Status: she wanted a well-known magazine writer to help her get published and become famous.",
+          "correct": false,
+          "feedback": "In her June letter she said publishing was as foreign to her \"as Firmament to Fin\" and that her \"Barefoot-Rank\" was better. She was not asking for fame."
+        },
+        {
+          "text": "Identity: she wanted an honest outside reading of whether her verse was alive.",
           "correct": true,
-          "feedback": "Credit followed rank and membership more than the fieldwork. Hugh Torrens describes a wider pattern in which labourers who found fossils went unnamed while the gentlemen who bought them were cited."
+          "feedback": "She asked whether her verse was alive, not whether it would sell. One honest reader gave her a real answer in place of silence, and with it a truer sense of whether she was a poet."
         },
         {
-          "text": "Scarcity: there were too few fossils and too little space in the journals for everyone to be named.",
+          "text": "Belonging: she was lonely in Amherst and wanted a friendly pen pal, whatever he thought of the poems.",
           "correct": false,
-          "feedback": "Fossils were not the limit. Naming someone in a paper costs a few words, and the choice of whom to name reflects who is considered worth naming."
-        },
-        {
-          "text": "Trust: the scientists doubted that her finds were real, so they would not put her name to them.",
-          "correct": false,
-          "feedback": "Doubt did arise once, when Cuvier questioned the plesiosaur, but the same men kept buying from her and consulting her. They trusted the fossils and still did not name the finder."
+          "feedback": "If she only wanted company, criticism would have pushed her away. She thanked him for the criticism and asked for more of it."
         }
       ]
     },
     {
       "type": "card-flip",
-      "front": "If my work is good enough, it will eventually be noticed and credited.",
-      "back": "Sometimes it is, and often later or only in part. Anning received a tribute from the Geological Society about a year after she died, and, according to press reports, an official road along Manjhi's route was built only after his death. Credit follows standing and attention as well as quality. What you can control is whether the work is worth doing for its own reasons, whether you have a record of it, and whether you have set a date to decide if you should continue."
+      "front": "If nobody notices my work, it probably is not good enough to keep doing.",
+      "back": "Silence is not a verdict. Only about ten of Dickinson's poems were printed in her lifetime, all without her name. Nearly 1,800 were found after she died. What kept her going was knowing what the poems were for, her own booklets, and one honest reader. Those are things we can set up ourselves."
     },
     {
       "type": "before-after",
-      "context": "Two people have spent three years on work that no one reviews.",
+      "context": "Two people have spent three years on work that almost no one notices.",
       "scenarioA": {
-        "label": "Record, progress marker, review date",
-        "text": "The first keeps a dated log, picks one marker of progress each week, and has two colleagues who understand the work. In three months she will decide whether to continue."
+        "label": "Wait for the crowd",
+        "text": "The first keeps no record and shows the work to no one in particular. He checks every week for comments. Each quiet week makes him more certain the work is worthless."
       },
       "scenarioB": {
-        "label": "Wait and resent",
-        "text": "The second waits for someone to notice, keeps no record, and talks to no one about the work. Each year without praise makes him feel more certain that it is worthless."
+        "label": "Purpose, record, one reader",
+        "text": "The second has written down what the work is for and keeps a dated log. Every few weeks she sends a piece to one colleague who tells her plainly what is weak."
       },
-      "correctScenario": "A",
-      "explanation": "The first person keeps what she can control: a record, visible progress, and people who can judge the work. The second lets other people's attention decide whether the work has value, which is how the looking-glass self turns silence into doubt."
+      "correctScenario": "B",
+      "explanation": "The second person has a reason, proof of progress, and a real reading of the work, so silence from everyone else does not decide its value. The first lets the crowd's attention judge the work, which is how the looking-glass self turns silence into doubt."
     },
     {
       "type": "drag-match",
-      "instruction": "Order the steps for keeping going when no one notices, from first to last:",
+      "instruction": "Put the events of Dickinson's story in order:",
       "items": [
         {
           "id": "a",
-          "text": "Review in three months whether the work is advancing and whether this is still the right place"
+          "text": "She thanks Higginson \"for the surgery\" after he criticises her poems"
         },
         {
           "id": "b",
-          "text": "Write one sentence on what the work is for, without needing an audience"
+          "text": "She begins copying her poems into booklets tied with string"
         },
         {
           "id": "c",
-          "text": "Put the record where someone else can find it"
+          "text": "Her sister Lavinia finds nearly 1,800 poems"
         },
         {
           "id": "d",
-          "text": "Keep a dated record and one weekly marker of progress"
+          "text": "She writes to a stranger to ask whether her verse is \"alive\""
+        },
+        {
+          "id": "e",
+          "text": "She calls publishing as foreign to her \"as Firmament to Fin\" and asks him to be her teacher"
         }
       ],
-      "correctOrder": ["b", "d", "a", "c"]
+      "correctOrder": ["b", "d", "a", "e", "c"]
     }
   ],
   "principle": {
-    "text": "Credit often arrives late, goes to someone else, or never comes. The work has to be worth doing without it, and the record of it has to be yours.",
-    "subtext": "Decide what the work is for before you decide who should see it."
+    "text": "We keep going by deciding for ourselves what the work is for and keeping our own record of it. When the work cannot show its own quality, we also find one honest outside reader whose judgment we trust.",
+    "subtext": "One reader who tells us the truth is worth more than a crowd that never looks."
   },
-  "reflection": "Which of your current efforts has no audience? What is it for, in one sentence, and where is your own record of it?"
+  "reflection": "What is one piece of your work that no one notices? In one sentence, what is it for, and who is the one person you could ask whether it works?"
 }

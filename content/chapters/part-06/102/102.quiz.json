@@ -3,79 +3,79 @@
   "challenges": [
     {
       "type": "scenario-choice",
-      "situation": "A product manager has presented the quarterly update to her team many times, and it has always gone well. Before this one, she rewrites the opening six times, then starts timing her pauses in rehearsal and listening to the sound of her own voice. The day before, she wonders whether to rewrite the opening again.",
+      "situation": "A designer has an offer from another company. For three weeks she has switched her answer almost daily. On Monday the higher pay wins. By Wednesday her current team wins. Each friend she asks tips her the other way, and no new facts have come in for days.",
       "options": [
         {
-          "text": "Rewrite the opening a seventh time, then record herself and listen back for any pause that sounds odd, hurried or flat.",
-          "correct": false,
-          "feedback": "The sixth rewrite added nothing new, and a seventh will not either. When the same worry returns in the same words, more preparation is the loop. Blass's fixes in 1973 followed the same pattern: each one gave him one more thing to watch."
-        },
-        {
-          "text": "Stop rewriting, run the talk once for a colleague, and on the day keep her eyes on the people in the room.",
+          "text": "Put every reason on one page, strike the ones that cancel, and decide if a day adds nothing new.",
           "correct": true,
-          "feedback": "This ends the loop with a limit, practises under conditions close to the real ones, and moves her attention from her own performance to the audience. Blass could throw well to a catcher and not with a batter standing in, so a rehearsal with one real listener narrows that gap."
+          "feedback": "This is Franklin's method. Her reasons take turns winning because she never sees them all at once. One page fixes that, and the 'anything new?' test tells her the thinking is done. No new facts for days means it already is."
         },
         {
-          "text": "Skip rehearsal and improvise, because a talk she has given this many times should simply run on its own, without any help at all.",
+          "text": "Ask three more trusted friends, so that the next opinion she hears can finally break the tie between the two sides.",
           "correct": false,
-          "feedback": "Thinking is useful before an act. The trouble is thinking that has stopped producing new facts. Dropping all preparation swaps one extreme for the other. Blass did best when he went back to a simple plan, not to no plan."
+          "feedback": "Each friend has already tipped her the other way. More opinions bring the same reasons back in a new voice, so they keep taking turns winning. Franklin said he could not tell Priestley what to decide, but offered to tell him how."
+        },
+        {
+          "text": "Take another month to think it over, since a choice this big deserves as long as it takes to feel completely sure.",
+          "correct": false,
+          "feedback": "Time helps only while it brings something new. Franklin's stop rule was a day or two with nothing new of importance. She has had days of nothing new, so another month would mean more circling, not more facts."
         }
       ]
     },
     {
       "type": "card-flip",
-      "front": "The more carefully you watch yourself perform a skill, the better you will perform it.",
-      "back": "For a skill you already have, the opposite is often true. In a 2002 study by Sian Beilock and colleagues, experienced golfers putted more accurately when a second task distracted them than when they were told to attend to each step of the stroke. The same paper found that novices, and experts using their weaker foot in soccer dribbling, did better with step-by-step attention. Blass threw well to a catcher with nobody batting and badly with a batter in, and each fix added one more thing to watch. The record does not prove that watching caused it."
+      "front": "If you keep changing your mind about a choice, you need more time to think it through.",
+      "back": "Often the opposite. Franklin wrote that hard choices stay hard because the reasons do not all come to mind at once, so different wishes \"alternately prevail\" and take turns winning. More time brings the same reasons back. His fix was a page with every reason side by side, weighed and struck out in pairs. If a day or two more brought nothing new of importance, he decided."
     },
     {
       "type": "spot-the-force",
-      "situation": "In 1973 Steve Blass's arm did not hurt. Thrown to a catcher with nobody batting, his pitches were as good as ever. In games, he walked 84 batters in about 88 innings.",
-      "question": "What does this pattern most plausibly point to?",
+      "situation": "In September 1772 Joseph Priestley had been weighing Lord Shelburne's offer for weeks. His life in Leeds was comfortable and productive. The new job paid well and the work was light. He asked Benjamin Franklin for advice.",
+      "question": "According to Franklin's letter, why do choices like this stay so hard?",
       "options": [
         {
-          "text": "An arm injury that only hurt under the strain of a real game, which would explain the walks in games and not in warm-ups.",
+          "text": "Priestley did not yet have enough facts about the job, so he needed to ask Shelburne for many more details first.",
           "correct": false,
-          "feedback": "His arm was not sore, and the same arm threw well to a catcher. An injury would not switch on only when a batter stood in."
+          "feedback": "Franklin did not ask for more facts. He said the trouble is that the reasons we already have are not all in view at the same time."
         },
         {
-          "text": "A lost grip on the hitters, because a pattern pitcher who relied on knowing each batter had forgotten their weaknesses.",
-          "correct": false,
-          "feedback": "Nothing in the record suggests Blass forgot the hitters. What failed was control of the ball, the thing he was best known for."
-        },
-        {
-          "text": "A skill that was still there, failing under the conditions of being watched and judged, which fits fear and self-monitoring.",
+          "text": "We never see all the reasons at once, so whichever set is in view takes its turn winning.",
           "correct": true,
-          "feedback": "The skill survived when nobody was batting and failed when someone was. That is the signature of attention disrupting an automatic act. No source proves this was Blass's cause, so this is the best reading and not a finding."
+          "feedback": "Franklin wrote that one set of reasons comes to mind, then another, and the first drops out of sight. So different wishes \"alternately prevail.\" Putting them all on one page is the cure."
+        },
+        {
+          "text": "The two options were exactly equal in value, so no method of any kind could show which one was better for him.",
+          "correct": false,
+          "feedback": "Franklin did not treat the choice as a tie. He admitted reasons cannot be weighed as exactly as numbers, but said that with all of them in view he judged better."
         }
       ]
     },
     {
       "type": "drag-match",
-      "instruction": "Order the events in Blass's career, from first to last:",
+      "instruction": "Order the steps in Darwin's decision to marry, from first to last:",
       "items": [
         {
           "id": "a",
-          "text": "After pitching badly in the playoffs, he drops the effort to overpower hitters and wins the deciding World Series game"
+          "text": "The same worries come back, and Darwin puts Marry and Not Marry on one sheet"
         },
         {
           "id": "b",
-          "text": "In the 1971 playoffs he decides he must be different and tries to overpower the hitters"
+          "text": "Darwin jots April notes on life married and single"
         },
         {
           "id": "c",
-          "text": "The Pirates release him in the spring of 1975"
+          "text": "Darwin proposes to Emma Wedgwood"
         },
         {
           "id": "d",
-          "text": "In 1973 he walks 84 batters in about 88 innings with a healthy arm"
+          "text": "Darwin writes \"Marry\" three times and \"Q.E.D.\", then asks \"When?\""
         }
       ],
       "correctOrder": ["b", "a", "d", "c"]
     }
   ],
   "principle": {
-    "text": "Think before the act and after it. During a skill you already own, let it run.",
-    "subtext": "Overthinking is thinking that has stopped producing new facts."
+    "text": "When the same reasons keep taking turns and more thinking adds nothing new, stop and decide.",
+    "subtext": "Put every reason on one page, cross out the ones that cancel, then choose."
   },
-  "reflection": "Which skill of yours has started to feel like a machine you must operate step by step? What would you pay attention to if you looked at the outcome you want instead of your own steps?"
+  "reflection": "Which choice have you been circling, with the same reasons taking turns winning? What would one page of Pro and Con, and one more day, tell you?"
 }

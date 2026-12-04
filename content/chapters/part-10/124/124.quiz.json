@@ -40,14 +40,14 @@
         {
           "text": "Ego: the wish to be seen and credited has taken over from the work, like a king who builds to be looked at.",
           "correct": true,
-          "feedback": "Checking the name instead of the work suggests a monument-building impulse, like the inscription that asks visitors to compare. Terror management research links reminders of mortality to a stronger need to protect our self-image, although the multi-lab Many Labs 4 replication, with 17 labs, failed to reproduce a classic finding of the theory."
+          "feedback": "Checking the name instead of the work suggests a monument-building impulse, like the inscription that asks visitors to compare. Terror management theory says reminders of death push us to protect our self-esteem and cling to things that outlast us, such as a name. The evidence is mixed: the multi-lab Many Labs 4 project did not repeat the classic finding that thinking about death makes people defend their beliefs harder."
         }
       ]
     },
     {
       "type": "card-flip",
       "front": "Alfred Nobel read his own obituary, was horrified, and created the Nobel Prizes.",
-      "back": "This is a story often told, and no copy of the newspaper page seems to be cited, so some writers call it possibly apocryphal. What is documented is that Nobel signed his last will in Paris on 27 November 1895, leaving most of his fortune for prizes, and died on 10 December 1896. The lesson does not depend on the obituary: you can decide where to direct what you leave. Ramesses directed his toward stone."
+      "back": "This is a story often told, but nobody has produced the newspaper page, so treat it as a story. What is documented is that Nobel signed a will in Paris on 27 November 1895, leaving most of his fortune for prizes, and died on 10 December 1896. The lesson does not depend on the obituary: you can decide where to direct what you leave. Ramesses directed his toward stone."
     },
     {
       "type": "before-after",
@@ -73,7 +73,7 @@
         },
         {
           "id": "b",
-          "text": "The granite head and torso that Belzoni took from the temple reach London"
+          "text": "The granite head and torso that Belzoni took from the temple go on display in the British Museum"
         },
         {
           "id": "c",

@@ -6,7 +6,7 @@
       "situation": "A senior engineer on your team replies to junior colleagues' code review comments with one-liners like \"we'll handle that later.\" Two juniors have stopped commenting altogether. You aren't their manager, but the team respects you, and you want to raise it.",
       "options": [
         {
-          "text": "Ask privately: \"Can I share something I noticed in the last few reviews?\" Describe three specific replies and what followed (the juniors stopped commenting), ask what he sees, then stop talking.",
+          "text": "Ask privately if you can share something. Describe three specific replies and what followed (the juniors went quiet), then ask what he sees.",
           "correct": true,
           "feedback": "This keeps the stakes low (private), the description specific (three replies, one visible effect), and the conclusion open (\"what do you see?\"). It works like Nathan's story in one respect: the listener gets to reach the verdict himself, instead of defending against one. Asking permission first also turns him from a target into a participant."
         },
@@ -16,7 +16,7 @@
           "feedback": "A general reminder gives the person no mirror. He is unlikely to recognize himself in it, and the juniors still don't see anything change. Nathan's story worked because it matched the real case closely enough for David to see himself. Vague feedback feels safe to give, but it rarely lands because it points at nobody."
         },
         {
-          "text": "Tell him directly: \"You're dismissive, and it's driving the juniors away.\" It's honest, and softening it just wastes time.",
+          "text": "Tell him directly: \"You're dismissive, and it's driving the juniors away.\" It's honest, and softening it just wastes everyone's time.",
           "correct": false,
           "feedback": "Honesty isn't the problem; the label is. \"You're dismissive\" is a verdict on character, and verdicts invite defense (reactance): \"I'm busy, they should write better code.\" Describing the behavior and its effect gives the same information without handing him an identity to protect."
         }
@@ -28,17 +28,17 @@
       "question": "Why did the story work when a direct accusation probably wouldn't have?",
       "options": [
         {
-          "text": "It was gentler, so David felt less pain and was more willing to forgive himself.",
+          "text": "It was gentler than an accusation, so David felt less pain and found it much easier to forgive himself.",
           "correct": false,
           "feedback": "The story wasn't soft. David's own verdict was death and a fourfold repayment, and the account records serious consequences afterwards. What changed was not the amount of pain, but who delivered the judgment. Gentleness isn't the mechanism here."
         },
         {
-          "text": "It tricked David into condemning himself, so he couldn't take his judgment back.",
+          "text": "It tricked David into condemning himself out loud, so he couldn't take his own judgment back afterwards.",
           "correct": false,
           "feedback": "A trick would have worked against David's interests without his understanding. Nathan's parable was an honest mirror of the real case, and Nathan named the point immediately. Using a story to trap someone erodes trust. The story's power came from truth, not from a trap."
         },
         {
-          "text": "It moved the judgment away from David's status and self-defense. He judged a stranger honestly first, then recognized himself, so the conclusion was his own.",
+          "text": "It took David's status out of it. He judged a stranger, then saw himself, so the verdict was his own.",
           "correct": true,
           "feedback": "A king accused in public has to protect his standing, so his first move would be to defend. A story about a stranger takes standing out of the equation. David's sense of justice responded honestly, and by the time Nathan named the point, David had already pronounced the verdict. People hold conclusions they reach themselves more firmly than ones handed to them."
         }
@@ -47,7 +47,7 @@
     {
       "type": "card-flip",
       "front": "Good feedback should be blunt and unfiltered. Softening it just lets people off the hook.",
-      "back": "Blunt and effective are different things. A meta-analysis of 607 feedback studies (Kluger and DeNisi, 1996) found that feedback improved performance on average, but in over a third of cases it made performance worse. Feedback that threatens identity or status triggers defense before the content gets processed. Nathan's \"You are the man\" is as blunt as it gets, but it landed because David had already reached the verdict himself, and because Nathan had standing with him. Aim for specific and true, not harsh or hedged."
+      "back": "Blunt and effective are different things. In 1996, Kluger and DeNisi combined the results of 131 feedback studies and found that feedback improved performance on average, but in over a third of cases it made performance worse. Feedback that threatens identity or status triggers defense before the content gets processed. Nathan's \"You are the man\" is as blunt as it gets, but it landed because David had already reached the verdict himself, and because Nathan had standing with him. Aim for specific and true, not harsh or hedged."
     },
     {
       "type": "before-after",

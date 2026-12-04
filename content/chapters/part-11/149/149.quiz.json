@@ -3,97 +3,97 @@
   "challenges": [
     {
       "type": "scenario-choice",
-      "situation": "Three siblings inherit their father's small repair shop. One has worked in it for fifteen years, one lent money to keep it going, and one lives abroad and needs cash. Each says \"it is not about the money\" and proposes a different split. They are weeks from not speaking.",
+      "situation": "You and your two siblings inherit your father's small repair shop. You have worked in it for fifteen years, so you hold the most power. One sibling lent money to keep it going, and one lives abroad and needs cash. Each of you says \"it is not about the money\" and proposes a different split. You are weeks from not speaking.",
       "options": [
         {
-          "text": "Ask each to write what fair means to them, agree who decides and by when, check hours and loans against documents, and put the terms in writing.",
+          "text": "Divide everything equally at once and agree never to discuss the past, since equal shares are the one split nobody can openly call unfair.",
+          "correct": false,
+          "feedback": "Equal shares are one meaning of fair. After fifteen years in the shop, you may hold another, and so may the sibling who lent money. Agreeing never to discuss it leaves each private tally in place. Abram did not split equally. He named the strain and let the other person choose."
+        },
+        {
+          "text": "Say early that staying close matters more than the split, agree how you will decide, and let the others pick their share before you.",
           "correct": true,
-          "feedback": "They would be doing what the elder son in the parable never got the chance to do before the feast: stating what each person believes is owed, fixing the process before the outcome, and settling the facts by looking. Colquitt and colleagues found that process, respect and explanation each add to how fair people judge a situation, in workplace studies."
+          "feedback": "This follows Abram's three moves: name the strain before it grows, put the relationship ahead of the split, and use a process the others cannot call unfair because they chose first. In workplace studies, Colquitt and colleagues found that fairness of the process and of respect each, on its own, predicted how satisfied people were and how much they trusted the decision-maker."
         },
         {
-          "text": "Divide everything equally at once, since equal shares are the one split nobody can call unfair, and leave the past out of it to save the peace for now.",
+          "text": "Set the shares yourself, because you know the shop's value best and the others can check the books afterward.",
           "correct": false,
-          "feedback": "Equal shares are one meaning of fair, and the person who worked there for fifteen years may hold another. Leaving the question unsaid is how a grievance stays alive. The elder son's count of years and one goat came out only when the feast was already under way."
-        },
-        {
-          "text": "Let the sibling who runs the shop decide, because he knows its value best and the others will accept the result once they see the shop do well.",
-          "correct": false,
-          "feedback": "He may know the value best, and he is also a party to the dispute. The two others lose a say in the process, which is the part that research on procedural justice says people care about. Accepting a result on trust works only if the trust is already there."
+          "feedback": "You may know the value best, but you are also a party to the dispute. Abram was in the stronger position too, and he gave the choice away instead of keeping it. Checking the books afterward does not give the others a say in the process."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "The elder son in the parable was working in the field when his brother came home. When he hears the feast he tells his father, \"these many years I have served you ... but you never gave me a goat.\" He does not call the returning man his brother.",
-      "question": "Which force explains why the elder son's complaint comes out only at the feast?",
+      "situation": "In Genesis 13, Abram and his nephew Lot had both grown rich in animals. The land could not support both households living together, and their herdsmen began to fight. Abram and Lot themselves had not fallen out.",
+      "question": "Which force started the conflict between the two households?",
       "options": [
         {
-          "text": "Scarcity: the estate was running out, so every calf the father killed took something from the elder son.",
+          "text": "Envy: Lot resented that his uncle had silver and gold as well as his large flocks and herds.",
           "correct": false,
-          "feedback": "The father says that all he has is the elder son's, so the estate is not what is short. The complaint is about recognition, not about a dwindling stock of property."
+          "feedback": "The text gives Lot no complaint about his uncle's wealth. Lot had his own flocks, herds and tents, and the fighting was between the workers, not the two men."
         },
         {
-          "text": "Trust: he kept a private account of service and reward and never said it aloud, so the feast tested it.",
+          "text": "Status: the herdsmen fought to show the other camp whose master was the more important man in the family.",
+          "correct": false,
+          "feedback": "Nothing in the text says the herdsmen were fighting over rank. The reason it gives is that the land could not support both households together."
+        },
+        {
+          "text": "Scarcity: the land could not feed both herds at once.",
           "correct": true,
-          "feedback": "The count of years against one goat had been building silently. The feast made the imbalance visible, and until then nobody had been asked what he felt was owed. This chapter's principle is that such a question is easier to settle early."
-        },
-        {
-          "text": "Fear: he worried that his brother would be punished for wasting the property, so he stayed outside the house.",
-          "correct": false,
-          "feedback": "Nothing in the text says he feared for his brother. His words are about his own years of service and the goat he never received, and about the calf killed for the other son."
+          "feedback": "The text says the land could not support them living together. That shortage is what set the herdsmen against each other. Abram dealt with it by separating the households before the fight reached him and Lot."
         }
       ]
     },
     {
       "type": "card-flip",
-      "front": "If everyone says it is not about the money, it is not about the money.",
-      "back": "Money carries meaning: who was needed, who was loyal, who was trusted. In the parable the elder son's complaint is one goat, and the count behind it is years of work. People care about fairness even at a cost (Henrich and colleagues, 2001), and the process matters as well as the outcome (Colquitt and colleagues, 2001, in workplaces). Ask each person to write what fair means to them, agree the process first, then settle the numbers in writing."
+      "front": "The fairest way to keep the peace is to split everything exactly equally.",
+      "back": "Equal is only one meaning of fair. Abram did not split the land equally. He let Lot choose first, and Lot took the well-watered plain of the Jordan. Lot could not call the result unfair, because the choice was his. In workplace studies, fairness of the process and of respect each predicted how satisfied people were and how much they trusted the decision-maker, not only the outcome (Colquitt and colleagues, 2001). The bond held: when raiders captured Lot, Abram led 318 men to bring him back."
     },
     {
       "type": "before-after",
-      "context": "Two families must divide a late mother's savings among her children.",
+      "context": "Two brothers share a family farm. The land is not enough for both of them, and their workers have started arguing.",
       "scenarioA": {
-        "label": "Define, decide, document",
-        "text": "The first has each child write what fair means to them, agrees who decides and by when, sets the shares and writes them down with a date to review."
+        "label": "Wait, then take",
+        "text": "The older brother says nothing for months. Then he splits the farm himself and keeps the better fields, because he has worked them longest."
       },
       "scenarioB": {
-        "label": "Split and say nothing",
-        "text": "The second splits the money equally on the day of the funeral and says \"let us never discuss it again\", though one child quietly believes he did most of the caring."
+        "label": "Speak, then offer",
+        "text": "The older brother goes to his younger brother right away and tells him he wants no fight between them, because they are family. He proposes a split and lets his brother choose first."
       },
-      "correctScenario": "A",
-      "explanation": "The first family sets the process before the outcome and states the terms, as Vincent did in his letter to Theo. The second leaves the unspoken tally in place, as the elder son's count in the parable stayed unspoken until the feast."
+      "correctScenario": "B",
+      "explanation": "In scenario B the older brother does what Abram did: he names the strain while only the workers are fighting, puts the relationship first, and gives the first pick away. In scenario A he may have a fair claim, but he made the split alone, so his brother had no say and every reason to doubt it."
     },
     {
       "type": "drag-match",
-      "instruction": "Put the events of the parable in order, from first to last:",
+      "instruction": "Put the chain of cause and effect in order, from the problem to the proof that the peace held:",
       "items": [
         {
           "id": "a",
-          "text": "The elder son hears music, grows angry and refuses to go in"
+          "text": "Lot chooses the well-watered plain, and the households part with no quarrel recorded"
         },
         {
           "id": "b",
-          "text": "The younger son asks for his share and the father divides his livelihood"
+          "text": "The land cannot support both households, and the herdsmen start fighting"
         },
         {
           "id": "c",
-          "text": "The father tells the elder son that all he has is his, and gives his reason for the feast"
+          "text": "Raiders capture Lot, and Abram leads 318 men to bring him back"
         },
         {
           "id": "d",
-          "text": "The father runs to the returning younger son and orders a feast"
+          "text": "Abram gives Lot the first pick, so Lot cannot call the split unfair"
         },
         {
           "id": "e",
-          "text": "The elder son tells his father about his years of service and the goat he never received"
+          "text": "Abram tells Lot he wants no strife between them, because they are relatives"
         }
       ],
-      "correctOrder": ["b", "d", "a", "e", "c"]
+      "correctOrder": ["b", "e", "d", "a", "c"]
     }
   ],
   "principle": {
-    "text": "Fairness has more than one meaning: equal shares, shares by contribution and shares by need.",
-    "subtext": "Agree the meaning and the process first, the numbers second, and write both down."
+    "text": "Name the strain early, put the relationship first, and use a split the other person can see is fair.",
+    "subtext": "Abram had the most power and let Lot choose first. The family outlasted the deal."
   },
-  "reflection": "Which meaning of fair are you using in your own dispute, and have you asked the other person which one they use?"
+  "reflection": "In your own family's money question, what would it look like to let the other person choose first, and what are you afraid you would lose?"
 }

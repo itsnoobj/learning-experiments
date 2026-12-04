@@ -24,18 +24,18 @@
     },
     {
       "type": "spot-the-force",
-      "situation": "In 1938, newspapers across America reported mass panic after a radio drama of The War of the Worlds. A ratings survey that night found about 2 percent of 5,000 households tuned in, and newspapers were losing advertising to radio.",
+      "situation": "In 1938, newspapers across America reported mass panic after a radio play of The War of the Worlds. That night, a ratings service phoned about 5,000 households, and only about 2 percent said they were listening to a play. Newspapers were also losing advertising to radio.",
       "question": "Why did the panic story grow in the newspapers?",
       "options": [
         {
           "text": "Listeners flooded the streets and the papers simply reported what their reporters saw, because they had no interest in the story either way.",
           "correct": false,
-          "feedback": "A New York Daily News radio editor recalled empty streets that night, and no death has been conclusively linked to the broadcast. The papers did have an interest, since a story about reckless radio helped them argue for their own trustworthiness."
+          "feedback": "The record that night does not support a flood of panic. Only about 2 percent of the households phoned said they were listening to a play, and no death has been conclusively linked to the broadcast. The papers also had an interest, since they were losing advertising to radio."
         },
         {
           "text": "Papers had a motive to portray radio as reckless, and a story repeated by many outlets looked better established than it really was.",
           "correct": true,
-          "feedback": "Trust and uncertainty meet here. Few people heard the broadcast, but the repeated headlines made the panic seem certain, and later textbooks repeated it. Pooley and Socolow argue that the newspapers' motive helped the myth grow."
+          "feedback": "Trust and uncertainty meet here. Few people heard the play, but the repeated headlines made the panic seem certain, and newspapers and textbooks kept repeating it for decades. Pooley and Socolow argue that the papers, losing advertising to radio, had a motive to show radio as reckless."
         },
         {
           "text": "Orson Welles planned the panic as a publicity stunt, and the papers were only following the story he had arranged for them to tell.",

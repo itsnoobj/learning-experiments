@@ -3,70 +3,70 @@
   "challenges": [
     {
       "type": "scenario-choice",
-      "situation": "Dana leads a sales team. Sam, six months into the job, used a competitor's pricing sheet that a vendor had sent by mistake, and put the figures into a proposal. Sam admitted it the same day and is distraught. Policy lists dismissal for misuse of confidential information, and HR says the decision is yours.",
+      "situation": "Priya joined your operations team last year and has a strong record. Last weekend she covered a sick colleague's shift on top of her own. On the second night she skipped the required backup check, and a failed backup cost a day of data. Her teammates tell you this is not like her. Policy allows dismissal for skipping the check, and the decision is yours.",
       "options": [
         {
-          "text": "Withdraw the proposal, report the breach through the proper channel, and require a written account, training and a dated review for Sam.",
+          "text": "Dismiss her. The check exists because one miss can hurt the whole team, and anything softer tells everyone the rule bends for people we like.",
+          "correct": false,
+          "feedback": "The rule's purpose is real, and the pardon order said the same about sleeping guards. But it still spared Scott, because his case passed three tests: a first lapse after good conduct, an understandable cause and a record others vouched for. Priya passes all three. Dismissing her treats the rule as the only thing that matters."
+        },
+        {
+          "text": "Keep her on the rotation. Tell the team why: a first lapse, a double shift, a good record. Say it sets no precedent and the check stays.",
           "correct": true,
-          "feedback": "This takes the act seriously, repairs the harm and sets a condition and a date, as Taizong did when he told the prisoners when to return. It gives Sam a chance without hiding the breach, and it states a principle that others can see and apply."
+          "feedback": "This follows Scott's pardon. The reasons are said in the open, the exception is named as an exception, and the rule is restated for everyone. Priya goes back to the same work, the way Scott was sent back to duty."
         },
         {
-          "text": "Dismiss Sam at once, because anything less tells the team that the rules are soft and that admitting a breach earns no credit.",
+          "text": "Quietly take her off backup duty and say nothing to the team, so she is spared the embarrassment and the matter is closed.",
           "correct": false,
-          "feedback": "Strict enforcement is a legitimate option, but taking it automatically treats the rule as the whole of the question. Sam admitted the breach at once, and the purpose of the rule, protecting confidential data, can still be served. This is Javert's answer, with no room for what can happen after the act."
-        },
-        {
-          "text": "Quietly delete the figures from the proposal and say nothing, since nobody outside the team was hurt and Sam is already distraught.",
-          "correct": false,
-          "feedback": "Hiding it is neither justice nor mercy. The vendor and the competitor have a stake, and the rest of the team would be judged by a different standard than Sam. Mercy with no terms and no record cannot be defended later, and it is the unconditional kind that Ouyang Xiu warned would become a rule."
+          "feedback": "This is mercy with no reasons and no record. The team cannot see why she was spared, so it looks like a favor. Moving her off the work also withholds the trust a second chance is supposed to give."
         }
       ]
     },
     {
       "type": "before-after",
-      "context": "Two managers each give an employee a second chance after a serious policy breach.",
+      "context": "Two managers each decide to give an employee a second chance after a serious first-time breach.",
       "scenarioA": {
-        "label": "Terms and a date",
-        "text": "The first manager names what was broken and what it cost. She asks the employee to repay it, sets a review in ninety days, and tells the team that exceptions will be judged on the same basis."
+        "label": "Just this once",
+        "text": "The first manager tells the employee privately not to worry about it, just this once. Nobody else hears the reasons, and the rule is never mentioned again."
       },
       "scenarioB": {
-        "label": "Quiet forgiveness",
-        "text": "The second manager tells the employee not to worry, sets no conditions, and mentions it to nobody. Colleagues who followed the rule at personal cost hear about it later from the employee."
+        "label": "Named exception",
+        "text": "The second manager tells the team what happened and why this case is different. She says it sets no precedent, restates the rule, and puts the employee back on the same work."
       },
-      "correctScenario": "A",
-      "explanation": "The first manager gave the second chance a condition and a date, as Taizong did, so it can be defended as principle and checked later. The second manager's mercy is private and unconditional, which is why it will feel like favoritism and why Ouyang Xiu worried about mercy that becomes a standing practice."
+      "correctScenario": "B",
+      "explanation": "The second manager does what Scott's pardon order did. She gives the reasons, calls the mercy an exception, and keeps the rule in force. The first manager's quiet forgiveness may be kind, but nobody can check it, so the next person who breaks the rule will expect the same."
     },
     {
       "type": "card-flip",
-      "front": "Justice and mercy are opposites. Every act of mercy is a small injustice.",
-      "back": "They conflict only if one of them is made to stand for all of morality. Justice answers what was done, and mercy answers what can still be done. Taizong's release came with a date and a return. Ouyang Xiu accepted mercy as an occasional exception, and objected to making it a standing rule. In Hugo's novel, Valjean's unconditional mercy shows a limit of the law for Javert, who has made the law his whole identity. Together they point to a third path: mercy with a stated cost and a test."
+      "front": "If we show mercy once, we have broken the rule for everyone.",
+      "back": "Only if we hide why. The pardon order spared Scott for reasons specific to him: his good conduct until then, his inexperience and the officers who vouched for him. Then it said the mercy set no precedent and reminded every soldier why the rule exists. Ouyang Xiu drew the same line about Taizong's pardon: fine once in a while, harmful as a habit. Mercy named as an exception leaves the rule standing."
     },
     {
       "type": "spot-the-force",
-      "situation": "About four centuries after Taizong released more than 300 condemned prisoners, the statesman Ouyang Xiu wrote that the story did not prove what people said it proved. He accepted a pardon after a voluntary return as something that could be done once in a while.",
-      "question": "What best explains his doubt?",
+      "situation": "The order that spared William Scott listed reasons for the pardon. It then added that this mercy \"must not be understood as affording a precedent for any future case,\" and reminded soldiers that a sleeping guard can endanger the whole army.",
+      "question": "Why did the order include that warning?",
       "options": [
         {
-          "text": "He thought mercy toward murderers was always wrong, and used the story as an excuse to say so.",
+          "text": "To warn Scott himself that a second offense would mean execution with no trial and no appeal.",
           "correct": false,
-          "feedback": "He did not oppose mercy. He said a pardon after a voluntary return could be done occasionally. His objection was to treating one such case as proof, and to repeating it until it became the rule."
+          "feedback": "The warning was aimed at the whole army, not at Scott alone. It said no future case should count on this pardon, and it explained why sleeping on guard is so dangerous."
         },
         {
-          "text": "He suspected each side was guessing the other, the emperor expecting a return and the prisoners expecting a pardon.",
+          "text": "To make clear the pardon came from the President, so his own officers would not be blamed if it went badly.",
+          "correct": false,
+          "feedback": "The order did pass on the President's wish for mercy, but it backed that wish with reasons about Scott himself. The warning line is about future cases. It keeps the rule in force for everyone else, which is what made the exception safe to grant."
+        },
+        {
+          "text": "To spare Scott for his own reasons while keeping the death penalty real for everyone else.",
           "correct": true,
-          "feedback": "Ouyang argued that the return might be a bet on both sides. That makes it a weak test of who deserves mercy. He also held that a pardon repeated for everyone would end executions and could not be a standing law."
-        },
-        {
-          "text": "He believed the prisoners were never in danger, because Taizong had already decided to pardon every single one of them in advance.",
-          "correct": false,
-          "feedback": "Ouyang wrote that Taizong might have expected their return and a pardon, and that the prisoners might have expected it too. He did not claim the emperor had decided in advance, only that each side could have been guessing."
+          "feedback": "The order judged Scott as a person, with his good conduct until then, his inexperience and his officers' support. The warning kept the rule intact, so the mercy did not turn into a new rule that every sleeping guard could expect."
         }
       ]
     }
   ],
   "principle": {
-    "text": "Justice answers what a person did. Mercy answers what can still happen. They collide only when one is made to stand for all of morality.",
-    "subtext": "A second chance works best with a named cost, a specific test, and the honesty to call it an exception."
+    "text": "Someone deserves a second chance after a first lapse with an understandable cause, when people who know their record say it is out of character.",
+    "subtext": "Name the mercy as an exception and say why, so the rule still stands for everyone else."
   },
-  "reflection": "Think of a time you were harsh with someone, or lenient, and later wondered whether you had chosen well. What was the rule for, and what would a decision with a named cost and a clear test have looked like?"
+  "reflection": "Think of someone who broke a rule you care about. Was it a first lapse after good conduct, was there an understandable cause, and would the people who know them vouch that it was out of character? How would you explain your decision to everyone else who follows that rule?"
 }

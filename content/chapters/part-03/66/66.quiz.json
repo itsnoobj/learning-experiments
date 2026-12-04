@@ -3,93 +3,97 @@
   "challenges": [
     {
       "type": "scenario-choice",
-      "situation": "Your team just finished a one-hour kickoff. Everyone said they were aligned on 'making checkout faster.' You suspect the phrase means three different things to three people: page load time to engineering, fewer steps to design, and quicker payouts to merchants to finance. The meeting is over and people are already leaving.",
+      "situation": "You lead a project shared by four teams. The kickoff went well and everyone left with the same goal. Two months in, you notice small surprises: one team is waiting on work another team quietly dropped. Each lead reports to you in a monthly one-on-one, and the leads rarely see each other's updates.",
       "options": [
         {
-          "text": "Let it go. Nobody objected, and reopening a topic everyone just agreed on would spend the goodwill that a smooth one-hour meeting built up.",
+          "text": "Ask each lead for a written update every week, sent only to you, so you can spot conflicts early and settle them yourself.",
           "correct": false,
-          "feedback": "The smoothness is the warning sign. In the parable, every group accepted the sentence 'This is an elephant,' and the disagreement appeared only when the king asked what an elephant is like. Silence after a vague phrase often means nobody has been asked a question yet."
+          "feedback": "This makes you better informed, but the leads stay in the dark about each other. At Marshall the step that kept the center aligned was sending every note, with von Braun's comments, back to every writer. Each lab director read what the other labs had learned that week."
         },
         {
-          "text": "Ask each person to write one sentence on what 'faster checkout' will look like at launch, then read them aloud before anyone leaves.",
+          "text": "Book a second full-day offsite to rebuild the shared goal from scratch, then trust it to hold for the rest of the quarter.",
+          "correct": false,
+          "feedback": "A great meeting resets the picture once. Then each team goes back to learning things the others don't, and drift starts again. Von Braun's answer was a weekly habit, not one big meeting."
+        },
+        {
+          "text": "Ask each lead for one page every Monday, reply in the margins, and send the whole set back to all four.",
           "correct": true,
-          "feedback": "This is the king's question: what is it like? It surfaces three pictures in minutes, while correcting them is still cheap. Writing before talking matters too, because it stops the first confident answer from becoming everyone else's answer."
-        },
-        {
-          "text": "Send a detailed recap that spells out the goal as you understand it, and ask people to reply only if they see something that is wrong.",
-          "correct": false,
-          "feedback": "A recap sends your picture. Only people who already know their picture differs will reply, and the person holding the trunk and the person holding the tail will both read 'elephant' as confirming what they touched. Checking requires each person to produce their own version."
+          "feedback": "This copies the Monday Notes loop. Writing makes each lead say what they know, your replies connect people, and sharing the full set shows every lead what the others learned that week."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "At a kickoff, engineering, design and sales all agree to 'customer first.' Nobody asks what it means. Three weeks later engineering has delayed a launch to fix bugs, design has held it for another polish round, and sales has promised the original date to a major customer. Each group believes it kept the agreement.",
-      "question": "In the elephant parable, what does the phrase 'customer first' correspond to?",
+      "situation": "A platform team writes careful weekly notes. For a month they flag a risky data migration, and their manager replies to each note. But the notes go only to people on the platform team. The launch team, who must decide the release date, never sees them. The release goes ahead and the migration fails.",
+      "question": "Which part of the Marshall story does this match most closely?",
       "options": [
         {
-          "text": "The king's question, 'What is an elephant like?', which each group answers from its own experience.",
-          "correct": false,
-          "feedback": "The king's question is what exposes the different pictures. The kickoff never asked it, which is why the difference stayed hidden for three weeks."
-        },
-        {
-          "text": "The part each group touches: engineering's daily work shows it bugs, design's shows it polish, and sales' shows it promises.",
-          "correct": false,
-          "feedback": "That matches each group's own role and measures, which is where the different readings come from. The phrase itself corresponds to something all three groups share."
-        },
-        {
-          "text": "The servant's sentence, 'This is an elephant,' which every group accepted without objection while holding a different part.",
+          "text": "Marshall's seal warnings never reaching the managers who approved the launch.",
           "correct": true,
-          "feedback": "Everyone hears the same words and nods, as the blind groups did. The words are shared. The picture behind them is not, and each group's daily work keeps shaping its own picture."
+          "feedback": "Marshall's managers knew how serious the seal problem was, but that full warning never reached the people who had to decide. Here too the notes are read inside the team, but the news never reaches the launch team, who must act on it. That is the 'management isolation' the commission described."
+        },
+        {
+          "text": "Later directors collecting the Monday Notes but no longer writing in the margins.",
+          "correct": false,
+          "feedback": "Here the manager does reply to every note, so the margin habit is alive. What is missing is the other half: sending the news to the people outside the team who must act on it. That is the Challenger failure."
+        },
+        {
+          "text": "Von Braun asking, beside some cost figures, whether headquarters had seen them yet.",
+          "correct": false,
+          "feedback": "That margin comment is the fix, not the failure. Von Braun was checking that news reached the person at headquarters who needed it. Nobody on the platform team asked that question about the launch team."
         }
       ]
     },
     {
       "type": "card-flip",
-      "front": "Once a team has agreed on its goal, it stays aligned until someone changes the plan.",
-      "back": "Alignment fades even when nobody changes the plan. In the parable, every group accepted the same sentence, and the differences appeared only when the king asked what an elephant is like. After a kickoff, each person goes back to the part they touch every day, and that work keeps pulling their picture away from the others. Elizabeth Newton's 1990 tapping study shows how invisible the gap is: tappers predicted that listeners would name about half of the songs, and listeners named 3 of 120, or 2.5 percent. The check has to be repeated, not done once."
+      "front": "Once a team has agreed on its goal, a good kickoff keeps it aligned until someone changes the plan.",
+      "back": "Alignment drifts even when nobody changes the plan, because each group keeps learning things the others don't. Elizabeth Newton's 1990 tapping study shows how hidden the gap is: tappers expected listeners to name about half the songs, and listeners named 3 of 120. Marshall stayed aligned through a weekly loop. About two dozen managers sent von Braun one page every Monday, he wrote in the margins, and every writer got the whole set back."
     },
     {
       "type": "before-after",
-      "context": "Two ways to end a project kickoff. The goal is the same in both. The difference is what happens in the last five minutes and again at the one-third point of the project.",
+      "context": "Two ways to run weekly updates on the same project. The notes are equally honest in both. The difference is where they go after they are written.",
       "scenarioA": {
-        "label": "Confirm the agreement",
-        "text": "The lead summarizes the goal, asks 'Are we all aligned?' and gets nods. The meeting ends early and everyone feels good. Three weeks later design delivers a three-step flow that loads slowly, engineering delivers a fast flow with seven steps, and finance learns that payouts were never scoped."
+        "label": "Updates go up",
+        "text": "Each lead sends a weekly update to the project head, who reads them all carefully and fixes conflicts privately. The leads never see each other's notes. A risk the data team raises in week three is handled inside the head's office, and the customer team learns about it at launch."
       },
       "scenarioB": {
-        "label": "Check the pictures",
-        "text": "The lead asks everyone to write one sentence on what will be true when the project is done. Engineering writes 'page loads in under two seconds,' design writes 'checkout takes three steps,' and finance writes 'merchants are paid next day.' The team spends ten minutes deciding which comes first and what each group will give up, and repeats the exercise at the one-third point."
+        "label": "Updates go around",
+        "text": "Each lead sends one page on Monday. The project head writes short replies in the margins, such as 'Has the customer team seen this?', and sends the whole set back to every lead. The data team's week-three risk is read by all of them that same week."
       },
       "correctScenario": "B",
-      "explanation": "The first version feels better in the room and costs more later. The second spends ten uncomfortable minutes finding the mismatch while it is still words on paper, and repeats the check because pictures drift as people return to their own work. Alignment is a check repeated as the work moves, not a state reached in the meeting."
+      "explanation": "In the first version the head is well informed, but the leads drift apart and the outside team stays in the dark. The second version is what kept Marshall aligned under von Braun: margin replies, every note shared with every writer, and a nudge to pass news to the people outside who must act on it."
     },
     {
       "type": "drag-match",
-      "instruction": "Put the events of the elephant parable in order:",
+      "instruction": "Put the events of the Marshall story in order:",
       "items": [
         {
           "id": "a",
-          "text": "The king asks each group what an elephant is like"
+          "text": "Von Braun writes in the margins, and every writer gets a copy of the whole set"
         },
         {
           "id": "b",
-          "text": "Each group accepts the sentence without objection, holding a different part"
+          "text": "The Rogers Commission finds 'a tendency at Marshall to management isolation'"
         },
         {
           "id": "c",
-          "text": "The groups answer with a jar, a basket, a plow pole and a broom, and begin to hit one another"
+          "text": "Kurt Debus sends a weekly one-page note from Cape Canaveral"
         },
         {
           "id": "d",
-          "text": "The man tells every group the same sentence: 'This is an elephant'"
+          "text": "Thiokol engineers argue against launching Challenger in the cold, and Marshall does not pass their objection up"
+        },
+        {
+          "id": "e",
+          "text": "About two dozen lab directors and project managers are asked for one page by Monday morning"
         }
       ],
-      "correctOrder": ["d", "b", "a", "c"]
+      "correctOrder": ["c", "e", "a", "d", "b"]
     }
   ],
   "principle": {
-    "text": "Alignment is not agreement on a word. It is the same picture in every head, and pictures drift as soon as people return to their own part of the elephant.",
-    "subtext": "Agreement is cheap and happens in the meeting. Alignment shows up weeks later, when everyone builds what they pictured."
+    "text": "Alignment never lasts because each group's daily work changes what it knows, so what the groups know drifts apart. It lasts only while a regular loop carries each group's latest news to every group that has to act on it.",
+    "subtext": "Alignment is upkeep, not a milestone."
   },
-  "reflection": "Think of a project where everyone agreed at the start and was surprised at the end. What was the phrase everyone nodded at, and what did you each picture when you heard it? What question would have exposed the difference on day one?"
+  "reflection": "Think of a project that started aligned and drifted apart. What was each group learning that the others never heard about? Who outside your team needed that news and didn't get it, and what weekly habit would have carried it to them?"
 }

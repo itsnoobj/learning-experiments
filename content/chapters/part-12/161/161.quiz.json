@@ -3,93 +3,93 @@
   "challenges": [
     {
       "type": "scenario-choice",
-      "situation": "Lena is buying a laptop and has 40 models on her list. Several look good. A friend says to compare every one in a spreadsheet so that she does not miss the best. Another says to ask as many people as possible and buy the one most often recommended.",
+      "situation": "Lena is buying a laptop and has 40 models on her list. Several look good. One friend tells her to compare every model in a spreadsheet so she doesn't miss the best one. Another tells her to read reviews until one model clearly stands out.",
       "options": [
         {
-          "text": "Compare all 40 in a spreadsheet, because any model she leaves out could be the best and she would regret missing it.",
+          "text": "Build the spreadsheet of all 40, since any model she skips might be the best one and she would regret missing it.",
           "correct": false,
-          "feedback": "Chernev and colleagues found overload more likely when the set is complex and the person is unsure of her preferences. Without criteria, a bigger spreadsheet only adds columns."
+          "feedback": "That is maximizing. In the 2006 job-search study, students who hunted for the best did better on salary but felt less satisfied with the result. Ranking all 40 also keeps the decision complex, which the 2015 review linked to choice overload."
         },
         {
-          "text": "Ask as many people as she can and buy the most recommended model, since wider input reduces regret.",
-          "correct": false,
-          "feedback": "Other people's picks reflect their own needs, and 40 options turn into 40 opinions. She still has not said what she wants."
-        },
-        {
-          "text": "Write three must-haves and what good enough means, cut to six that meet them, and decide by a set date.",
+          "text": "Write her must-haves and one test first, then take the first model that passes.",
           "correct": true,
-          "feedback": "This sets criteria first and caps the comparison, which suits the conditions where overload appears: complex sets and unclear preferences. It also ends the search at a date."
+          "feedback": "This is what the servant did at the well. He set his test before anyone arrived and stopped at the first person who passed. Lena decides what good enough means before she looks."
+        },
+        {
+          "text": "Keep reading reviews until one model clearly stands out, because the right choice will become obvious with enough information.",
+          "correct": false,
+          "feedback": "With 40 good options, more reading rarely makes one stand out. She still hasn't said what she wants, and the 2015 review linked unclear preferences to choice overload."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "Iyengar and Lepper (2000) found that about 3 percent of shoppers who stopped at a 24-jam table bought a jar, against about 30 percent at a 6-jam table. In 2010 a meta-analysis of 50 experiments found an average effect of virtually zero, with large differences between studies.",
-      "question": "What is the most defensible conclusion?",
+      "situation": "Abraham's servant reaches the well in the evening, when many young women come to draw water. Before any of them arrive, he prays and fixes a test. The woman who gives him a drink and also offers to water his ten camels is the one.",
+      "question": "What made his choice work?",
       "options": [
         {
-          "text": "The jam study was wrong, so choice never overloads anyone and the 3 percent figure was a fluke of that one setting.",
+          "text": "It let him compare every woman who came to the well that evening and rank them before picking the best.",
           "correct": false,
-          "feedback": "The meta-analysis found large differences between studies, which suggests overload happens under some conditions. Chernev and colleagues found moderators that matter."
+          "feedback": "He never ranked anyone. Rebekah arrived before he finished praying, and once she passed his test he did not wait to see the others."
         },
         {
-          "text": "Too many options can hurt in some conditions, such as unclear preferences, but 24 against 6 is no rule.",
+          "text": "It was a sign from God, so the result had nothing to do with what the test checked.",
+          "correct": false,
+          "feedback": "In Genesis he asks God for it as a sign. But the sign he chose checks generosity and hard work, which is why it fits what he needed."
+        },
+        {
+          "text": "He set it in advance to check character, then stopped at the first who passed.",
           "correct": true,
-          "feedback": "Both reviews agree that the effect depends on conditions. The 2010 average was near zero, and the 2015 analysis found a significant effect once moderators were included."
-        },
-        {
-          "text": "The effect is universal because the field study used real shoppers and real purchases rather than imagined ones.",
-          "correct": false,
-          "feedback": "A real field setting is a strength, but a direct replication in a German supermarket found no negative effect, and the average across studies was near zero."
+          "feedback": "He named good enough before any woman arrived. Watering ten camels unasked shows generosity and hard work. When Rebekah passed, he stopped."
         }
       ]
     },
     {
       "type": "card-flip",
-      "front": "Having more options is always better, or always worse.",
-      "back": "Iyengar and Lepper (2000) found 3 percent bought after 24 jams against 30 percent after 6. The 2010 meta-analysis by Scheibehenne, Greifeneder and Todd found a mean effect near zero, and two replication attempts found no effect. Chernev and colleagues (2015) found overload more likely with complex sets, unclear preferences and an effort-minimizing goal. If you know what you want, more options help. If you do not, set criteria first."
+      "front": "To choose well among many good options, you have to look at all of them first.",
+      "back": "Abraham's servant set his test before anyone came to the well and stopped at Rebekah, the first woman who passed. Herbert Simon called this satisficing: taking the first option that is good enough. In 2006, Iyengar, Wells and Schwartz found that job seekers who hunted for the best got starting salaries about 20 percent higher but were less satisfied with their jobs."
     },
     {
       "type": "before-after",
-      "context": "Two shoppers face the same 40 laptops.",
+      "context": "Two people are choosing a flat from 30 good listings.",
       "scenarioA": {
-        "label": "Criteria first",
-        "text": "The first writes three must-haves before looking, drops any laptop that fails one, and buys the first that passes all three."
+        "label": "Test first",
+        "text": "The first writes a budget, an area and one test, that the landlord answers a question within a day. She views flats one at a time and signs for the first that passes."
       },
       "scenarioB": {
-        "label": "Everything at once",
-        "text": "The second has no must-haves, compares every spec on all 40 laptops, and keeps reopening the list whenever a new review appears."
+        "label": "See everything",
+        "text": "The second has no test. He views as many flats as he can, keeps a ranked list, and adds to it each time a new listing appears."
       },
       "correctScenario": "A",
-      "explanation": "The first shopper turns unclear preferences into clear ones and stops at good enough, which are the conditions where extra options stop causing trouble. The second has the conditions that the 2015 analysis linked to overload."
+      "explanation": "The first does what the servant did: she names good enough before she looks and stops at the first pass. The second has no clear idea of what he wants, which the 2015 review linked to overload. His list also keeps growing, so he never stops."
     },
     {
       "type": "drag-match",
-      "instruction": "Put these steps for choosing among many good options in the order that makes sense, first to last:",
+      "instruction": "Put the servant's steps in the order that made his choice work, first to last:",
       "items": [
         {
           "id": "a",
-          "text": "Take the first option that passes, or decide on a fixed date"
+          "text": "Rebekah offers to water all ten camels"
         },
         {
           "id": "b",
-          "text": "Write three must-haves and what good enough means"
+          "text": "He fixes his test in a prayer before anyone arrives"
         },
         {
           "id": "c",
-          "text": "Cut the list using only the must-haves"
+          "text": "Rebekah's family asks her, and she says, \"I will go\""
         },
         {
           "id": "d",
-          "text": "Close the tabs and rate your satisfaction after a week"
+          "text": "He asks whose daughter she is and learns she is Abraham's relative"
         }
       ],
-      "correctOrder": ["b", "c", "a", "d"]
+      "correctOrder": ["b", "a", "d", "c"]
     }
   ],
   "principle": {
-    "text": "More options help most when you know what you want, and hurt most when the options are hard to compare and your preferences are unclear.",
-    "subtext": "Decide what counts as good enough before you look, and stop when you reach it."
+    "text": "To choose among too many good options, decide what good enough looks like before you look, then take the first option that meets it and stop.",
+    "subtext": "Make the test check what really matters. When two options pass equally, take either one."
   },
-  "reflection": "For the decision you have been putting off, what are your three must-haves, and which options already fail one of them?"
+  "reflection": "For the decision you have been putting off, what one test would show you that an option is good enough, and could you apply it this week?"
 }
