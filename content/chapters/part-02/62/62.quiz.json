@@ -8,7 +8,7 @@
         {
           "text": "Wait until 4 and send the reply after approval. You followed the rule, so nobody can blame you if the vendor's deadline slips.",
           "correct": false,
-          "feedback": "This is Zhao Ang's advice: obey and stay safe. The deadline passes, and the delay becomes one more reason for your manager to check. Zhao rejected that path because the person nearest the facts owes the boss a plan, not just silence."
+          "feedback": "This is the advice Zhao's son gave: obey and stay safe. The deadline passes, and the delay becomes one more reason for your manager to check. Zhao rejected that path because the person nearest the facts owes the boss a plan, not just silence."
         },
         {
           "text": "Send the reply yourself now, then explain at 4 that it was urgent and there was no time to wait for them.",
@@ -24,7 +24,7 @@
     },
     {
       "type": "spot-the-force",
-      "situation": "Zhao Chongguo sent report after report with grain costs, troop numbers and twelve advantages of a farming garrison. Each report went to the court ministers for debate. Support rose from three in ten to five in ten, then eight in ten. Chancellor Wei Xiang said the general's plans were usually right.",
+      "situation": "Zhao Chongguo sent report after report with grain costs, troop numbers and twelve advantages of a farming garrison. Each report went to the court ministers for debate. Support rose from three in ten to five in ten, then eight in ten. The chancellor, the emperor's chief minister, said the general's plans were usually right.",
       "question": "Which force grew with each report until the emperor handed Zhao the decision?",
       "options": [
         {
@@ -35,7 +35,7 @@
         {
           "text": "Trust: checkable reports and a strong record let the court rely on his judgment.",
           "correct": true,
-          "feedback": "Each report gave the court numbers it could check and debate. Support climbed in steps, and Wei Xiang vouched for Zhao because his plans were usually right. That is trust being earned, one report at a time."
+          "feedback": "Each report gave the court numbers it could check and debate. Support climbed in steps, and the chancellor vouched for Zhao because his plans were usually right. That is trust being earned, one report at a time."
         },
         {
           "text": "Fear of the Qiang: the court agreed because the war was going badly and it had no other option.",

@@ -12,6 +12,7 @@ Map of the repo for AI agents. Detail lives in module READMEs and steering files
 | -------------------------------------------- | -------------------------------------------------------------------- |
 | Commands, code rules, test gotchas           | `.kiro/steering/typescript-nextjs.md`                                |
 | Content layout, quiz types, adding a mission | `.kiro/steering/content-authoring.md`                                |
+| Writing or rewriting mission text (required) | `.kiro/steering/writing-voice.md`                                    |
 | What a feature module does                   | `apps/web/modules/<name>/README.md`                                  |
 | Database tables and RLS                      | `supabase/schema.sql`                                                |
 | Deploy                                       | `.github/workflows/deploy.yml` (push to `main` builds and publishes) |

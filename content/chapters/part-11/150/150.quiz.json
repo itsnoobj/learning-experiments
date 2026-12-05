@@ -73,7 +73,7 @@
         },
         {
           "id": "b",
-          "text": "The first families from Roseto Valfortore arrive to work in the slate quarries"
+          "text": "The first families from a hill town in southern Italy arrive to work in the slate quarries"
         },
         {
           "id": "c",
@@ -81,7 +81,7 @@
         },
         {
           "id": "d",
-          "text": "The settlers hold their first celebration of Our Lady of Mount Carmel"
+          "text": "The settlers hold their first yearly religious feast"
         }
       ],
       "correctOrder": ["b", "d", "a", "c"]

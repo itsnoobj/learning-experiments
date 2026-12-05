@@ -81,7 +81,7 @@
         },
         {
           "id": "d",
-          "text": "A leather armchair sends the straw chair to the antechamber"
+          "text": "A leather armchair sends the straw chair out to the room by the door"
         }
       ],
       "correctOrder": ["b", "d", "c", "a"]

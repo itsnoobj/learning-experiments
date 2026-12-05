@@ -40,7 +40,7 @@
         {
           "text": "Ego: the wish to be seen and credited has taken over from the work, like a king who builds to be looked at.",
           "correct": true,
-          "feedback": "Checking the name instead of the work suggests a monument-building impulse, like the inscription that asks visitors to compare. Terror management theory says reminders of death push us to protect our self-esteem and cling to things that outlast us, such as a name. The evidence is mixed: the multi-lab Many Labs 4 project did not repeat the classic finding that thinking about death makes people defend their beliefs harder."
+          "feedback": "Checking the name instead of the work suggests a monument-building impulse, like the inscription that asks visitors to compare. Terror management theory says reminders of death push us to protect our self-esteem and cling to things that outlast us, such as a name. The evidence is mixed: a large project run in many labs did not repeat the classic finding that thinking about death makes people defend their beliefs harder."
         }
       ]
     },
@@ -73,7 +73,7 @@
         },
         {
           "id": "b",
-          "text": "The granite head and torso that Belzoni took from the temple go on display in the British Museum"
+          "text": "Today, a granite head and torso taken from the temple stand in the British Museum"
         },
         {
           "id": "c",
@@ -81,7 +81,7 @@
         },
         {
           "id": "d",
-          "text": "Shelley's sonnet appears in The Examiner under the name Glirastes"
+          "text": "Shelley's poem appears in a London weekly paper under a pen name"
         }
       ],
       "correctOrder": ["c", "a", "d", "b"]

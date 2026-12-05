@@ -24,13 +24,13 @@
     },
     {
       "type": "spot-the-force",
-      "situation": "Elijah told a crowd, and then God twice, that he alone was left as a faithful prophet. Earlier, a palace official named Obadiah had told him to his face that he hid a hundred of the LORD's prophets in caves.",
+      "situation": "Elijah told a crowd, and then God twice, that he alone was left as a faithful prophet. Earlier, a palace official named Obadiah had told him to his face that he hid a hundred of God's prophets in caves.",
       "question": "What kept Elijah repeating a claim he had reason to know was false?",
       "options": [
         {
           "text": "Incentives: saying he was alone would persuade God to make him king of Israel in place of the kings who had failed.",
           "correct": false,
-          "feedback": "Elijah asked for nothing like that. He asked to die. The story shows no bargain or reward on offer, and God later sends him to anoint other people as kings."
+          "feedback": "Elijah asked for nothing like that. He asked to die. The story shows no bargain or reward on offer, and God later sends him to name other people as kings."
         },
         {
           "text": "Status: he wanted the crowd and God to rank him above Obadiah and the hundred hidden prophets as the leading prophet.",
