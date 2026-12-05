@@ -5,7 +5,7 @@ fileMatchPattern: 'content/**'
 
 # Content authoring
 
-Content is JSON under `content/`. The app reads it at build time. Illustrations and audio come from the `be` repo tools (`tools/visuals/generate.mjs`, `tools/generate-audio.sh`).
+Content is JSON under `content/`. The app reads it at build time. All chapter text follows `.kiro/steering/writing-voice.md` (plain words, answer the title question, contrast rules, devil's advocate review). Illustrations and audio come from the `be` repo tools (`tools/visuals/generate.mjs`, `tools/generate-audio.sh`).
 
 ## Layout
 

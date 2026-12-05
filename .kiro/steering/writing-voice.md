@@ -29,6 +29,24 @@ Every mission title is a question ("Why does nobody own the problem?"). The whol
 - No vague sourcing ("later accounts", "some say", "it is reported"). If a fact is well documented, state it plainly. If it needs a source, name the source ("the official Spanish accident report says…"). If you cannot do either, cut the claim.
 - Do not tell the reader about your sources' problems unless it changes what they should believe. "Translations vary" or "accounts differ" only belongs in the text if the versions disagree on something that matters. If you are paraphrasing, just paraphrase.
 - Introduce unfamiliar people, places and groups in a few words the first time ("a Levite, a temple worker").
+- No insider words. Religious, historical or technical terms most readers wouldn't use ("tabernacle", "Pisgah", "the plains of Moab") get replaced with plain words ("the tent where they worshipped", "a mountain"). Keep a term only if the story needs it, and explain it in the same sentence.
+- Name a source once, in plain words ("The Bible tells…", "Confucius's students wrote down…"). Don't name the book, chapter or passage ("the book of Numbers", "in another passage") unless the reader needs it.
+
+## Keep the story on one track
+
+- Tell one episode. Don't bring in other episodes ("In another passage…", "Elsewhere he said…") to set up the key moment. If the reader needs background, give it as a plain fact in one or two sentences, and say why it matters.
+- Keep only the names, places and details the key moment needs. A mountain's name, someone's exact age or where they were buried stays only if it changes the lesson.
+- Before keeping a background paragraph, ask: "Would the key moment still make sense without this?" If yes, cut it. If no, shrink it to the one fact that matters.
+
+## The contrast
+
+The contrast is a second, short story. Its job is to teach something the main story didn't.
+
+- It must add a new angle: the opposite outcome (someone who tried the other way and failed), or the same idea in a different case (one person instead of a crowd, work instead of war). If it only repeats the main lesson in another setting, replace it.
+- It must be easy to picture. Prefer a familiar person, or an everyday setting like work, family or sport. Don't use stories that depend on symbols or traditions the reader has to decode (snakes in someone's hair, a council fire). If explaining the symbol takes a sentence, pick another story.
+- Introduce at most two new names.
+- End with one or two lines saying what the contrast adds that the main story didn't.
+- Test it: if a reader skipped the contrast, would they lose anything? If not, replace it.
 
 ## Sentences
 
@@ -40,6 +58,7 @@ Every mission title is a question ("Why does nobody own the problem?"). The whol
 ## Making the point
 
 - Say the lesson directly. Do not end a passage on a riddle the reader has to unpack ("The story answers by showing who started it"). Say what it shows.
+- No cryptic short lines that make the reader guess the link ("Only then came the skill." "That is judgment, in miniature."). They sound punchy but hide the point. Say what you mean: "Then he spent seven years teaching him to rule. He could teach skills, but not judgment."
 - Signposting is allowed and useful: "Here is the key moment." "This is the trap."
 - One contrast line per section is allowed when it makes the point sharper: "Caring is not the same as owning." Do not stack them.
 - A short rhetorical question is fine if the very next sentence answers it. Use at most one per section.
@@ -83,9 +102,9 @@ Every rewritten or new chapter gets one hostile read before it ships. The review
 
 1. **The answer.** After reading, can I answer the title question in one sentence? Write that sentence. If it is vague or wrong, the chapter fails.
 2. **The key moment.** Is there one clear moment where the answer shows up in the story? Does the story build to it, or wander?
-3. **Rereads.** Quote every sentence I had to read twice, every unexplained term, metaphor or name, and every vague source ("later accounts", "translations vary").
+3. **Rereads.** Quote every sentence I had to read twice, every unexplained term, metaphor or name, and every vague source ("later accounts", "translations vary"). List every word where a general reader would ask "what's that?" (for example "tabernacle", "book of Numbers"), and every side trip to another episode.
 4. **Logic gaps.** Anything that doesn't follow, or that a skeptic would push back on ("why didn't he just…?").
-5. **Fit.** Does the story actually fit the question, or does it illustrate something nearby? Does the contrast add a new angle or just repeat?
+5. **Fit.** Does the story actually fit the question, or does it illustrate something nearby? For the contrast, write one sentence on what it teaches that the main story didn't. If you can't, or it is hard to picture, the contrast fails.
 6. **Preachiness and filler.** Lines that lecture, hedge, or say nothing.
 7. **Facts.** Anything that changed from the source material or the previous version, and anything the quiz relies on that is now missing.
 
