@@ -24,7 +24,7 @@
     },
     {
       "type": "spot-the-force",
-      "situation": "The Qianlong Emperor announced that he would step down after 60 years, took the title Emperor Emeritus, and, according to Britannica, kept real power until his death in 1799.",
+      "situation": "The Qianlong Emperor announced that he would step down after 60 years, took the title Emperor Emeritus, and kept real power until his death in 1799.",
       "question": "What pattern does this show?",
       "options": [
         {
@@ -40,7 +40,7 @@
         {
           "text": "A handover that failed because the successor refused the job, so the old leader had to stay.",
           "correct": false,
-          "feedback": "Jiaqing took the throne. The problem was that the decisions stayed with his father."
+          "feedback": "His son took the throne. The problem was that the decisions stayed with his father."
         }
       ]
     },
