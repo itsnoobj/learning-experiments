@@ -30,12 +30,15 @@ Every mission title is a question ("Why does nobody own the problem?"). The whol
 - Do not tell the reader about your sources' problems unless it changes what they should believe. "Translations vary" or "accounts differ" only belongs in the text if the versions disagree on something that matters. If you are paraphrasing, just paraphrase.
 - Introduce unfamiliar people, places and groups in a few words the first time ("a Levite, a temple worker").
 - No insider words. Religious, historical or technical terms most readers wouldn't use ("tabernacle", "Pisgah", "the plains of Moab") get replaced with plain words ("the tent where they worshipped", "a mountain"). Keep a term only if the story needs it, and explain it in the same sentence.
+- Rare everyday words count too. Garden, farm, sailing and old household words ("trellis", "scullery", "gunwale") stop readers just like jargon does. Use the common word ("fence", "kitchen", "side of the boat"), or cut the detail if the story doesn't need it.
 - Name a source once, in plain words ("The Bible tells…", "Confucius's students wrote down…"). Don't name the book, chapter or passage ("the book of Numbers", "in another passage") unless the reader needs it.
 
 ## Keep the story on one track
 
 - Tell one episode. Don't bring in other episodes ("In another passage…", "Elsewhere he said…") to set up the key moment. If the reader needs background, give it as a plain fact in one or two sentences, and say why it matters.
 - Keep only the names, places and details the key moment needs. A mountain's name, someone's exact age or where they were buried stays only if it changes the lesson.
+- Don't tell a doubtful legend and then take it apart ("He wrote his Lives of the Artists in the 1500s… so this is a story told later… historians doubt it"). Readers don't need to see the fact-checking. Tell only the part that holds up, plainly. If the story only works with the legend, pick another story.
+- Every phrase has to earn its place. If a reader would ask "why is this here?", cut it.
 - Before keeping a background paragraph, ask: "Would the key moment still make sense without this?" If yes, cut it. If no, shrink it to the one fact that matters.
 
 ## The contrast
