@@ -13,7 +13,7 @@
         {
           "text": "Ask 'Any objections?' and, if nobody speaks up, record the decision as agreed and move on to the next item.",
           "correct": false,
-          "feedback": "In the Cabinet Room, nobody asked Schlesinger to say more, and he stayed quiet. An open 'Any objections?' works the same way. It puts the whole cost of dissent on the one person who speaks, and it treats silence as consent. Silence in a room that already leans one way mostly means people are adjusting to each other, not that they agree."
+          "feedback": "In the planning meetings, nobody asked Schlesinger to say more, and he stayed quiet. An open 'Any objections?' works the same way. It puts the whole cost of dissent on the one person who speaks, and it treats silence as consent. Silence in a room that already leans one way mostly means people are adjusting to each other, not that they agree."
         },
         {
           "text": "Go around the table, starting with the most senior engineer, and ask for her assessment before anyone else speaks.",
@@ -24,7 +24,7 @@
     },
     {
       "type": "spot-the-force",
-      "situation": "Arthur Schlesinger wrote the president a memo opposing the Bay of Pigs plan. In the Cabinet Room he raised only a few timid questions. Years later he wrote that his impulse to blow the whistle was 'simply undone by the circumstances of the discussion.'",
+      "situation": "Arthur Schlesinger wrote the president a memo opposing the Bay of Pigs plan. In the planning meetings he raised only a few timid questions. Years later he wrote that his impulse to blow the whistle was 'simply undone by the circumstances of the discussion.'",
       "question": "What was the main force keeping a man who had already put his doubts in writing quiet at the table?",
       "options": [
         {
@@ -81,7 +81,7 @@
         },
         {
           "id": "d",
-          "text": "In the Cabinet Room, confident briefers and a president who hopes for unanimity set the tone"
+          "text": "In the planning meetings, confident briefers and a president who hopes for unanimity set the tone"
         }
       ],
       "correctOrder": ["c", "d", "b", "a"]

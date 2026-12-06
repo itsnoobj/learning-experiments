@@ -8,12 +8,12 @@
         {
           "text": "Accept at once and add evening hours until the new target is safe, since ambitious people do not slow down.",
           "correct": false,
-          "feedback": "This is the string pulled too tight. In the Sona story, Sona was already straining, and pulling harder produced bleeding feet and a wish to quit. Restlessness and poor sleep are signs of effort pitched too high."
+          "feedback": "This is the string pulled too tight. In the Sona story, Sona was already straining, and pulling harder produced bleeding feet and a wish to quit. Restlessness and poor sleep are signs of effort that is too tight."
         },
         {
           "text": "Turn down all targets from now on and rest for a year, since contentment means wanting nothing more.",
           "correct": false,
-          "feedback": "This is the string left too loose. The Buddha did not tell Sona to drop effort. He told him to find the right pitch for it. Giving up all targets swaps restlessness for drift."
+          "feedback": "This is the string left too loose. The Buddha did not tell Sona to drop effort. He told him to tune it, like a lute string. Giving up all targets swaps restlessness for laziness."
         },
         {
           "text": "Write down what enough looks like, thank those who helped, and accept a target with a review date.",
@@ -47,7 +47,7 @@
     {
       "type": "card-flip",
       "front": "Once I reach the next goal, I will finally feel I have enough.",
-      "back": "We adapt. Philip Brickman and Donald Campbell described a hedonic treadmill in 1971: a raise or a title feels large for a while and then becomes the new baseline. Define enough before the goal, and use some of it now. In the Sona story, the Buddha did not tell a driven monk to stop. He asked him to find the pitch of effort that sounds right."
+      "back": "We adapt. Philip Brickman and Donald Campbell described a hedonic treadmill in 1971: a raise or a title feels large for a while and then becomes the new baseline. Define enough before the goal, and use some of it now. In the Sona story, the Buddha did not tell a driven monk to stop. He asked him to tune his effort like a lute string: firm, but not strained."
     },
     {
       "type": "before-after",
@@ -77,7 +77,7 @@
         },
         {
           "id": "c",
-          "text": "Sona keeps practising at a pitch of effort he can hold"
+          "text": "Sona keeps practising at a level of effort he can keep up"
         },
         {
           "id": "d",
@@ -88,8 +88,8 @@
     }
   ],
   "principle": {
-    "text": "Effort has a pitch: too high produces restlessness, and too low produces drift. Find the pitch you could keep for years.",
+    "text": "Like a lute string, effort should be firm but not strained: too tight produces restlessness, and too loose produces laziness. Find a level you could keep up for years.",
     "subtext": "Decide in advance which rewards you will not chase."
   },
-  "reflection": "What would enough look like for you, in numbers where you can use them? Is your effort pitched too tight or too slack right now, and what is one notch you could move it?"
+  "reflection": "What would enough look like for you, in numbers where you can use them? Is your effort too tight or too slack right now, and what is one notch you could move it?"
 }

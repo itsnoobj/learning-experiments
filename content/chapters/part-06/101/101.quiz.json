@@ -13,7 +13,7 @@
         {
           "text": "Settle the knowable items first: confirm the distributor and the import rules. Then enter in one city, with a clear sign that would tell the team to stop.",
           "correct": true,
-          "feedback": "This follows Hannibal's pattern. It learns what can be learned before the deadline (guides and the destination), accepts the unknown (customer reaction), and limits the downside by starting small with a defined turning-back point. It decides without waiting for certainty."
+          "feedback": "This follows Hannibal's pattern. It learns what can be learned before the deadline (the distributor and the import rules, like Hannibal's guides and allies), accepts the unknown (customer reaction), and limits the downside by starting small with a defined turning-back point. It decides without waiting for certainty."
         },
         {
           "text": "Enter every major city at once, since the unknowns cannot be reduced and speed will give the best chance.",
@@ -24,13 +24,13 @@
     },
     {
       "type": "spot-the-force",
-      "situation": "Hannibal had no certain knowledge of the route through the Alps. Before he marched, he sent envoys to the Gauls of the Po valley, gathered local guides and learned about the land on the other side. He still lost about half his army, and many later writers called the crossing reckless.",
+      "situation": "Hannibal had no certain knowledge of the route through the Alps. Before he marched, he sent messengers to the Gauls of northern Italy, hired local guides and learned whether the land on the other side could feed his army. He still lost about half his army, so the crossing can look reckless.",
       "question": "What best explains why the crossing was a sound decision in spite of the heavy losses?",
       "options": [
         {
           "text": "He had faith in his own judgement, and the strength of that belief carried the army through.",
           "correct": false,
-          "feedback": "Confidence is not a method. Polybius, who looked into the matter, said that Hannibal acted with sound practical sense, because he had found out what could be found out. Belief alone would have been the reckless version of the story."
+          "feedback": "Confidence is not a method. Polybius, the Greek historian who described the crossing, said that Hannibal acted with sound practical sense, because he had found out what could be found out. Belief alone would have been the reckless version of the story."
         },
         {
           "text": "He removed the unknowns that could be removed and accepted the rest as a price, so the decision was good even though the outcome was costly.",
@@ -40,14 +40,14 @@
         {
           "text": "He was lucky, because the weather happened to hold long enough for the army to cross.",
           "correct": false,
-          "feedback": "The sources describe snow, ambushes and a landslide, so the weather did not hold. Calling the result luck skips the preparation. Outcomes mix skill and chance, and it is the reasoning that we can control."
+          "feedback": "The army met snow on the pass, ambushes and a landslide, so the crossing was not easy luck. Calling the result luck skips the preparation. Outcomes mix skill and chance, and it is the reasoning that we can control."
         }
       ]
     },
     {
       "type": "card-flip",
       "front": "To decide well under uncertainty, gather more information until the risk is small enough to act.",
-      "back": "Some uncertainty never shrinks before the deadline. Studies find that people often wait for information that would not change their choice. A better approach is to split the unknowns into those you can learn in time and those you cannot, learn the first quickly, and decide on the second with the worst case in mind. Hannibal learned about guides, allies and the destination, and he accepted that he could not learn about the weather or the mountain tribes."
+      "back": "Some uncertainty never shrinks before the deadline. Amos Tversky and Eldar Shafir found that people often wait for information that would not change their choice. A better approach is to split the unknowns into those you can learn in time and those you cannot, learn the first quickly, and decide on the second with the worst case in mind. Hannibal learned about guides, allies and the destination, and he accepted that he could not learn about the weather or the mountain tribes."
     },
     {
       "type": "before-after",
@@ -88,7 +88,7 @@
     }
   ],
   "principle": {
-    "text": "Certainty usually arrives after the decision is due. Learn what can be learned, then commit to the rest with its price already counted.",
+    "text": "Certainty usually arrives after the decision is due. Learn what can be learned, then plan around the rest and commit.",
     "subtext": "Judge a decision by its reasoning, not only by how it turned out."
   },
   "reflection": "Which decision are you postponing because you want more certainty? List what you could learn before your deadline and what you cannot, and ask which questions would actually change your choice."

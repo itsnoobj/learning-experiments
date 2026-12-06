@@ -24,13 +24,13 @@
     },
     {
       "type": "spot-the-force",
-      "situation": "General Order 182 relieved McClellan in one short sentence. It gave no reasons and no criticism. McClellan had already heard Lincoln's concerns in person, and in writing in an October letter. He was allowed to stay a few days to hand over the army, and troops along his route were turned out in compliment.",
+      "situation": "Lincoln's order relieved McClellan in one short sentence. It gave no reasons and no criticism. McClellan had already heard what Lincoln wanted, in person, in a direct order and in a letter. He was allowed to stay a few days to hand over the army, and soldiers lined the road to salute him as he left.",
       "question": "Why does a short, plain order help to preserve dignity without weakening the decision?",
       "options": [
         {
           "text": "It hides the real reason, so the person never has to hear what went wrong.",
           "correct": false,
-          "feedback": "The reasons were not hidden. Lincoln had given them directly, in a private conversation and in a letter. The order was short because the case had already been made. Keeping reasons from the person would remove the fairness that makes the exit bearable."
+          "feedback": "The reasons were not hidden. Lincoln had given them directly, in person and in writing. The order was short because the case had already been made. Keeping reasons from the person would remove the fairness that makes the exit bearable."
         },
         {
           "text": "It leaves the door open, so that the person can hope to be reinstated if things improve.",
@@ -40,7 +40,7 @@
         {
           "text": "The reasons had already been given to him directly, so the final act only had to state the decision. Nothing in it added humiliation, and the standard had been clear for weeks.",
           "correct": true,
-          "feedback": "The order was the last step of a process, not the whole of it. The person had heard the standard, had time to meet it, and received a decision that announced the result and made no accusations. The same shape appears in Taizu's banquet, where the reason was stated honestly and the person left with his honor intact."
+          "feedback": "The order was the last step of a process, not the whole of it. The person had heard the standard, had time to meet it, and received a decision that announced the result and made no accusations. The same shape works in a layoff, as Airbnb showed in 2020: give the real reason, make no accusations, and make the exit generous."
         }
       ]
     },
@@ -65,7 +65,7 @@
     },
     {
       "type": "drag-match",
-      "instruction": "Order Lincoln's handling of McClellan from first to last:",
+      "instruction": "Put the steps of McClellan's removal in order, from first to last:",
       "items": [
         {
           "id": "a",
@@ -77,11 +77,11 @@
         },
         {
           "id": "c",
-          "text": "Allow a few days for the handover and have troops turned out to honor him as he leaves"
+          "text": "Allow a few days for the handover, with soldiers lining the road to salute him as he leaves"
         },
         {
           "id": "d",
-          "text": "Set a test and wait to see whether he passes it"
+          "text": "Decide privately on the line that would end his command, and wait to see whether he crosses it"
         }
       ],
       "correctOrder": ["b", "d", "a", "c"]

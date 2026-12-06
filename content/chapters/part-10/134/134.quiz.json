@@ -30,12 +30,12 @@
         {
           "text": "Status: she wanted a well-known magazine writer to help her get published and become famous.",
           "correct": false,
-          "feedback": "In her June letter she said publishing was as foreign to her \"as Firmament to Fin\" and that her \"Barefoot-Rank\" was better. She was not asking for fame."
+          "feedback": "In her June letter she said publishing was as far from her mind as the sky is from a fish (\"as Firmament to Fin\"). She was not asking for fame."
         },
         {
           "text": "Identity: she wanted an honest outside reading of whether her verse was alive.",
           "correct": true,
-          "feedback": "She asked whether her verse was alive, not whether it would sell. One honest reader gave her a real answer in place of silence, and with it a truer sense of whether she was a poet."
+          "feedback": "She asked whether her verse was alive, not whether it would sell. One honest reader gave her a real answer in place of silence."
         },
         {
           "text": "Belonging: she was lonely in Amherst and wanted a friendly pen pal, whatever he thought of the poems.",
@@ -77,7 +77,7 @@
         },
         {
           "id": "c",
-          "text": "Her sister Lavinia finds nearly 1,800 poems"
+          "text": "Her sister finds nearly 1,800 poems"
         },
         {
           "id": "d",
