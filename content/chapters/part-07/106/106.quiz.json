@@ -13,12 +13,12 @@
         {
           "text": "Let them finish, ask 'What else?' until they're done, then respond.",
           "correct": true,
-          "feedback": "This costs little. In Langewitz's study most patients finished in under two minutes, and Marvel's team found fewer late surprises when doctors asked for the full list. You may still end up at the template, with more confidence and with the other things you would have missed."
+          "feedback": "This costs little. In Langewitz's study most patients finished in under two minutes, and Marvel's team found that patients raised fewer new concerns at the end of the visit when doctors asked for the full list. You may still end up at the template, with more confidence and with the other things you would have missed."
         },
         {
           "text": "Nod, say nothing, and use the time to polish your answer.",
           "correct": false,
-          "feedback": "Silence alone is not listening. If your attention is on your reply, you are still hearing a version of the problem you expected. Nan-in's professor sat quiet while the tea poured, but his cup was still full of his own opinions."
+          "feedback": "Silence alone is not listening. If your attention is on your reply, you are still hearing a version of the problem you expected. Nan-in's professor came to ask about Zen, but his mind was already full of his own opinions."
         }
       ]
     },

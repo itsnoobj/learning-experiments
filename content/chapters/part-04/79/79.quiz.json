@@ -30,7 +30,7 @@
         {
           "text": "Weak enforcement. The thieves steal because the penalties are too light to deter them.",
           "correct": false,
-          "feedback": "Confucius says the opposite: a reward wouldn't make them steal if the leader were not greedy. He rejects the idea that penalties are the main lever. In his view, people who are held in line only by punishment avoid being caught but feel no shame."
+          "feedback": "Confucius says the opposite: a reward wouldn't make them steal if the leader were not greedy. He rejects the idea that penalties are the main lever. He taught that people held in line only by punishment avoid being caught but feel no shame."
         },
         {
           "text": "Ignorance. The people don't know the law well enough, so they need clearer instructions.",
@@ -38,16 +38,16 @@
           "feedback": "Nothing in the exchange suggests the people are confused. The law is not the problem. What matters is what people infer from watching the person above them, not what they know from reading."
         },
         {
-          "text": "Incentives as modeled from above. People infer what is acceptable and rewarded from what those in power take and tolerate.",
+          "text": "The leader's example. People judge what is allowed by what those in power take and tolerate.",
           "correct": true,
-          "feedback": "The leader's behavior sets the real price list. If the person at the top takes what he wants, theft looks normal from below, and no rule outweighs that signal. Culture is the sum of those signals, which is why changing it starts with the leader's own conduct."
+          "feedback": "People judge what is allowed by what the leader takes and puts up with. If the person at the top takes what he wants, stealing looks normal, and no rule outweighs that example. That is why changing a culture starts with the leader's own conduct."
         }
       ]
     },
     {
       "type": "card-flip",
       "front": "If a rule is clear, written down, and backed by penalties, people will follow it.",
-      "back": "Rules often change the meaning of an act, not just its cost. In a study of Israeli daycare centres, a fine for late pickup increased lateness: parents stopped treating it as a wrong and started treating it as a price. Confucius made a similar point: lead with punishments, and people avoid getting caught without developing any shame. Rules matter, but they work inside a culture, and the culture is set by what leaders do, reward, and overlook."
+      "back": "Rules often change the meaning of an act, not just its cost. In a study of Israeli daycare centres, a fine for late pickup increased lateness: parents stopped treating it as a wrong and started treating it as a price. Confucius made a similar point: lead with punishments, and people avoid getting caught without developing any shame. Rules matter, but they work only when leaders follow them too. The culture is set by what leaders do, reward, and overlook."
     },
     {
       "type": "before-after",
@@ -89,7 +89,7 @@
   ],
   "principle": {
     "text": "Rules say what is forbidden. Culture is what the leader does, rewards, and tolerates when the rulebook is silent.",
-    "subtext": "People learn it by watching, and faster than they read. The first test case is read like a signal flare."
+    "subtext": "People learn it by watching, and faster than they read. Everyone watches how the leader handles the first test case."
   },
   "reflection": "What is one behavior you ask of your team that you don't consistently do yourself? And what did the last person who brought you bad news learn from your reaction?"
 }

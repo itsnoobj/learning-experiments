@@ -24,30 +24,30 @@
     },
     {
       "type": "spot-the-force",
-      "situation": "In the Book of Genesis, Abram and his nephew Lot had both grown rich in animals. The land could not support both households living together, and their herdsmen began to fight. Abram and Lot themselves had not fallen out.",
+      "situation": "In the Bible, Abram and his nephew Lot had both grown rich in animals. The land could not support both households living together, and their herdsmen began to fight. Abram and Lot themselves had not fallen out.",
       "question": "Which force started the conflict between the two households?",
       "options": [
         {
           "text": "Envy: Lot resented that his uncle had silver and gold as well as his large flocks and herds.",
           "correct": false,
-          "feedback": "The text gives Lot no complaint about his uncle's wealth. Lot had his own flocks, herds and tents, and the fighting was between the workers, not the two men."
+          "feedback": "The Bible gives Lot no complaint about his uncle's wealth. Lot had his own flocks, herds and tents, and the fighting was between the workers, not the two men."
         },
         {
           "text": "Status: the herdsmen fought to show the other camp whose master was the more important man in the family.",
           "correct": false,
-          "feedback": "Nothing in the text says the herdsmen were fighting over rank. The reason it gives is that the land could not support both households together."
+          "feedback": "Nothing in the Bible says the herdsmen were fighting over rank. The reason the Bible gives is that the land could not support both households together."
         },
         {
           "text": "Scarcity: the land could not feed both herds at once.",
           "correct": true,
-          "feedback": "The text says the land could not support them living together. That shortage is what set the herdsmen against each other. Abram dealt with it by separating the households before the fight reached him and Lot."
+          "feedback": "The Bible says the land could not support them living together. That shortage is what set the herdsmen against each other. Abram dealt with it by separating the households before the fight reached him and Lot."
         }
       ]
     },
     {
       "type": "card-flip",
       "front": "The fairest way to keep the peace is to split everything exactly equally.",
-      "back": "Equal is only one meaning of fair. Abram did not split the land equally. He let Lot choose first, and Lot took the well-watered plain of the Jordan. Lot could not call the result unfair, because the choice was his. In workplace studies, fairness of the process and of respect each predicted how satisfied people were and how much they trusted the decision-maker, not only the outcome (Colquitt and colleagues, 2001). The bond held: when raiders captured Lot, Abram led 318 men to bring him back."
+      "back": "Equal is only one meaning of fair. Abram did not split the land equally. He let Lot choose first, and Lot took the well-watered Jordan valley. Lot could not call the result unfair, because the choice was his. In workplace studies, fairness of the process and of respect each predicted how satisfied people were and how much they trusted the decision-maker, not only the outcome (Colquitt and colleagues, 2001). The bond held: when raiders captured Lot, Abram led 318 men to bring him back."
     },
     {
       "type": "before-after",
@@ -69,7 +69,7 @@
       "items": [
         {
           "id": "a",
-          "text": "Lot chooses the well-watered plain, and the households part with no quarrel recorded"
+          "text": "Lot chooses the well-watered Jordan valley, and the households part with no quarrel recorded"
         },
         {
           "id": "b",
@@ -85,7 +85,7 @@
         },
         {
           "id": "e",
-          "text": "Abram tells Lot he wants no strife between them, because they are relatives"
+          "text": "Abram tells Lot he wants no fight between them, because they are family"
         }
       ],
       "correctOrder": ["b", "e", "d", "a", "c"]

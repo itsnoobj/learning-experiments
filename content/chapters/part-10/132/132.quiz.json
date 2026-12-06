@@ -18,7 +18,7 @@
         {
           "text": "Send a short note with who she is, the one-page analysis and one small question, and write similar notes to a few others.",
           "correct": true,
-          "feedback": "This follows the letter to Hardy: plain words about who she is, work that can be checked quickly and one small ask. Writing to several people allows for the silence that often follows."
+          "feedback": "This follows the letter to Hardy: plain words about who she is, work that can be checked quickly and one clear ask. Writing to several people allows for the silence that often follows."
         }
       ]
     },
@@ -47,7 +47,7 @@
     {
       "type": "card-flip",
       "front": "Mentors only take on people who already have credentials, so I need a title first.",
-      "back": "Ramanujan was a clerk with no degree. What he had was checkable content: pages of results that Hardy and Littlewood could test themselves. Credentials are a shortcut people use when they cannot judge the work quickly. If you give them something specific to check, you give them another way to decide. Ramanujan also had local supporters who helped him find readers."
+      "back": "Ramanujan was a clerk with no degree. What he had was checkable content: pages of results that Hardy and Littlewood could test themselves. Credentials are a shortcut people use when they cannot judge the work quickly. If you give them something specific to check, you give them another way to decide. Ramanujan also had local supporters who helped him find experts who could judge his work."
     },
     {
       "type": "before-after",
@@ -89,7 +89,7 @@
   ],
   "principle": {
     "text": "Ask with work in hand.",
-    "subtext": "Send something specific that a busy person can check quickly, and ask for one small thing."
+    "subtext": "Send something specific that a busy person can check quickly, and ask for one clear thing."
   },
   "reflection": "Whose work have you read closely enough to write to them about it? What is one page of your own work that they could judge in ten minutes?"
 }

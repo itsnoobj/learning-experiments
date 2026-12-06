@@ -30,12 +30,20 @@ Every mission title is a question ("Why does nobody own the problem?"). The whol
 - Do not tell the reader about your sources' problems unless it changes what they should believe. "Translations vary" or "accounts differ" only belongs in the text if the versions disagree on something that matters. If you are paraphrasing, just paraphrase.
 - Introduce unfamiliar people, places and groups in a few words the first time ("a Levite, a temple worker").
 - No insider words. Religious, historical or technical terms most readers wouldn't use ("tabernacle", "Pisgah", "the plains of Moab") get replaced with plain words ("the tent where they worshipped", "a mountain"). Keep a term only if the story needs it, and explain it in the same sentence.
+- Rare everyday words count too. Garden, farm, sailing and old household words ("trellis", "scullery", "gunwale") stop readers just like jargon does. Use the common word ("fence", "kitchen", "side of the boat"), or cut the detail if the story doesn't need it.
 - Name a source once, in plain words ("The Bible tells…", "Confucius's students wrote down…"). Don't name the book, chapter or passage ("the book of Numbers", "in another passage") unless the reader needs it.
 
 ## Keep the story on one track
 
 - Tell one episode. Don't bring in other episodes ("In another passage…", "Elsewhere he said…") to set up the key moment. If the reader needs background, give it as a plain fact in one or two sentences, and say why it matters.
 - Keep only the names, places and details the key moment needs. A mountain's name, someone's exact age or where they were buried stays only if it changes the lesson.
+- Don't tell a doubtful legend and then take it apart ("He wrote his Lives of the Artists in the 1500s… so this is a story told later… historians doubt it"). Readers don't need to see the fact-checking. Tell only the part that holds up, plainly. If the story only works with the legend, pick another story.
+- Every phrase has to earn its place. If a reader would ask "why is this here?", cut it.
+- Don't open by doubting the whole source ("a religious story, not a record we can check"). Also cut leftover defensive lines that answer a charge the reader never heard ("He was not gambling blindly").
+- Stick to the source. Don't invent a speech or scene to stage the key moment. Don't move a saying from elsewhere into the scene with "he said", so that it reads as part of the same conversation.
+- Introduce a thing before you refer to it ("her book" needs the book first). Don't track people by single letters ("E passes it to F…"). Readers can't follow more than two or three.
+- Keep numbers few and round ("about 68 percent", not "67.9 percent"). Keep only the numbers that do work for the point. If numbers invite arithmetic, they must add up.
+- When citing research, say what people in the study actually did, not the study's name or method ("the ultimatum game").
 - Before keeping a background paragraph, ask: "Would the key moment still make sense without this?" If yes, cut it. If no, shrink it to the one fact that matters.
 
 ## The contrast
@@ -62,6 +70,12 @@ The contrast is a second, short story. Its job is to teach something the main st
 - Signposting is allowed and useful: "Here is the key moment." "This is the trap."
 - One contrast line per section is allowed when it makes the point sharper: "Caring is not the same as owning." Do not stack them.
 - A short rhetorical question is fine if the very next sentence answers it. Use at most one per section.
+- The answer paragraph claims only what the story showed. Don't add steps, feelings or inner reasoning the story never showed. Don't credit someone with what another person did. Don't write a takeaway that contradicts the story's own evidence ("you don't need to be brilliant" after a story about genius).
+- Ask the question the story actually answers. If the title asks more than the story shows, close the gap in the story or narrow the question before tying it back to the title.
+- Spell out the cause. A claim like "it failed because X stayed quiet" needs the step that explains why X mattered.
+- One name per idea, everywhere. Once a key idea has a plain name, use that exact name in every section and in the quiz. Don't drift to synonyms ("laziness", then "drift"), new nicknames ("the art-supplies test") or labels that shift ("first sign", "warning sign"). If you drop a term from the story, drop it from the principle, the move and the quiz too.
+- Nothing new in later sections. The principle and move must not bring in an idea the story and contrast never set up, and no move step may contradict the answer.
+- At most one old quote plus its explanation in the key moment. A quote, explain, quote, explain chain reads like a translation exercise.
 - Keep the energy. Stakes, specifics and short punchy lines are good. Plain does not mean flat.
 
 ## Still banned

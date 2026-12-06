@@ -8,12 +8,12 @@
         {
           "text": "Attend more events and rank people more carefully, so that no time is wasted on useless contacts and each conversation has a purpose.",
           "correct": false,
-          "feedback": "Ranking people by use is the habit that makes networking feel dirty. Research by Casciaro and colleagues links instrumental networking to feelings of moral uncleanliness, and Clark and Mills found that people in friendly relationships react badly to being repaid or asked for repayment."
+          "feedback": "Ranking people by use is the habit that makes networking feel dirty. Research by Casciaro and colleagues links networking for gain to feeling morally unclean, and Clark and Mills found that people in friendly relationships react badly to being repaid or asked for repayment."
         },
         {
           "text": "Message former colleagues she enjoyed, ask one real question about their work, answer any request for help, and drop the ranking.",
           "correct": true,
-          "feedback": "This follows Erdős's pattern of attention and shared problems, and it uses dormant ties, which research finds to be useful. It does not ask for anything, so there is nothing to feel transactional."
+          "feedback": "This follows Erdős's pattern of giving first, and it uses old ties that have gone quiet, which research finds to be useful. It does not ask for anything, so there is nothing to feel transactional."
         },
         {
           "text": "Stop networking and rely on the quality of her work to bring opportunities, since good work is noticed anyway.",
@@ -28,40 +28,40 @@
       "question": "What does this episode show about how Erdős treated the people in his network?",
       "options": [
         {
-          "text": "He kept a ledger, because he lent the money and still expected the young man to repay him in full and on time.",
+          "text": "He kept count, because he lent the money and still expected the young man to repay him in full and on time.",
           "correct": false,
-          "feedback": "The account says the opposite. Erdős set no date for repayment and, when the man offered the money back, he sent it onward. A lender who keeps a ledger would have taken the repayment."
+          "feedback": "The story says the opposite. Erdős set no date for repayment and, when the man offered the money back, he sent it onward. A lender keeping count would have taken the repayment."
         },
         {
-          "text": "He treated help as something to pass on to others, not as a debt owed to himself, so he kept no ledger.",
+          "text": "He treated help as something to pass on to others, not as a debt owed to himself, so he kept no count of who owed whom.",
           "correct": true,
-          "feedback": "Erdős told the young man to do with the money what he himself had done, which was to lend it to someone who needed it. The gift moved along a chain of people and was not tallied against anyone. That is the difference between a favour and a transaction."
+          "feedback": "Erdős told the young man to do with the money what he himself had done, which was to lend it to someone who needed it. The help moved along a chain of people, and nobody kept count. That is the difference between a favor and a transaction."
         },
         {
           "text": "He used the loan to buy loyalty, so that the young man would owe him help whenever he asked.",
           "correct": false,
-          "feedback": "Nothing in Krauthammer's account says Erdős asked for anything in return. He gave the money away elsewhere too, including lecture fees given to Ramanujan's widow in India, so the story does not support a motive of buying loyalty."
+          "feedback": "Nothing in the story says Erdős asked for anything in return. He also gave most of his lecture fees to students, so the story does not support a motive of buying loyalty."
         }
       ]
     },
     {
       "type": "card-flip",
       "front": "If I ask someone for help, I am using them.",
-      "back": "Erdős knocked on doors and asked for a room, and he arrived saying \"My brain is open\", ready to work on the host's problem. He also lent and gave money without keeping a tally. Clark and Mills found that in friendly relationships people react badly to being repaid for a favor or asked for repayment, and Casciaro, Gino and Kouchaki found that people who think of networking as a way to get ahead feel morally unclean. A plain request, balanced with attention and credit, is a normal part of a good relationship. Keeping a ledger of favors is what makes it transactional."
+      "back": "Erdős needed a bed at each door, but he arrived saying \"My brain is open\", ready to work on the host's problem. He also lent and gave money without keeping count. Clark and Mills found that in friendly relationships people react badly to being repaid for a favor or asked for repayment. A plain request is a normal part of a good relationship. Keeping count of who owes whom is what makes it transactional."
     },
     {
       "type": "before-after",
       "context": "Two researchers spend a month building their networks.",
       "scenarioA": {
-        "label": "Ledger",
+        "label": "Keeping count",
         "text": "The first researcher contacts only people who can help with her next grant. She notes what each owes her and waits for an offer in return."
       },
       "scenarioB": {
-        "label": "Attention and problems",
-        "text": "The second writes to six former colleagues with a real question about their work, credits two of them in a talk and answers three requests for help the same week."
+        "label": "Giving first",
+        "text": "The second writes to six former colleagues with a real question about their work, asks for nothing, and answers three requests for help the same week."
       },
       "correctScenario": "B",
-      "explanation": "The second researcher gives attention and credit before asking for anything, and uses ties that have gone quiet. That fits Erdős's pattern, and it avoids the ledger that makes the first researcher's contacts feel like trades."
+      "explanation": "The second researcher gives before asking for anything, and uses ties that have gone quiet. That fits Erdős's pattern. The first researcher keeps count of who owes her, which makes every contact feel like a trade."
     },
     {
       "type": "drag-match",
@@ -77,7 +77,7 @@
         },
         {
           "id": "c",
-          "text": "The man, now teaching at Michigan, calls Graham to say he can pay the money back"
+          "text": "Years later, the man calls Graham to say he can pay the money back"
         },
         {
           "id": "d",
@@ -88,7 +88,7 @@
     }
   ],
   "principle": {
-    "text": "Give attention before you ask, and keep a relationship alive when you have nothing to ask for.",
+    "text": "Give before you ask, keep no count of who owes whom, and pass help on instead of paying it back.",
     "subtext": "Many of the ties that help are loose ones."
   },
   "reflection": "Who have you stopped hearing from that you enjoyed working with? What question could you ask them about their work this week, with nothing attached?"
