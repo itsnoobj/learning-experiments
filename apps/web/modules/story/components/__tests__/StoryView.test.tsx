@@ -45,3 +45,46 @@ describe('StoryView', () => {
     expect(screen.queryByRole('complementary')).not.toBeInTheDocument();
   });
 });
+
+describe('StoryView layout', () => {
+  it('drops the takeaway paragraph from the principle so it is not shown twice', () => {
+    const s = { principle: { content: 'Name the game.\n\nThen change it.' } };
+    render(<StoryView title="Chapter" sections={s} takeaway="Name the game." />);
+    expect(screen.getAllByText('Name the game.')).toHaveLength(1);
+    expect(screen.getByText('Then change it.')).toBeInTheDocument();
+  });
+
+  it('omits the principle section when the takeaway is all of it', () => {
+    const s = { principle: { content: 'Name the game.' } };
+    render(<StoryView title="Chapter" sections={s} takeaway="Name the game." />);
+    expect(screen.queryByRole('heading', { name: 'The Principle' })).not.toBeInTheDocument();
+  });
+
+  it('keeps "The Move" open and collapses the deeper sections', () => {
+    const s = {
+      psychology: { content: 'Why.' },
+      move: { content: 'Do this.' },
+    };
+    const { container } = render(<StoryView title="Chapter" sections={s} />);
+    expect(screen.getByRole('heading', { level: 2, name: 'The Move' })).toBeInTheDocument();
+    expect(container.querySelectorAll('details')).toHaveLength(1);
+  });
+
+  it('renders meta labels and media between the header and the sections', () => {
+    render(
+      <StoryView
+        title="Chapter"
+        sections={sections}
+        meta={['Chapter 9', '4 min read']}
+        media={<p>MEDIA</p>}
+      />,
+    );
+    expect(screen.getByText('Chapter 9')).toBeInTheDocument();
+    expect(screen.getByText('4 min read')).toBeInTheDocument();
+    const media = screen.getByText('MEDIA');
+    const situation = screen.getByRole('heading', { level: 2, name: 'The Situation' });
+    expect(
+      media.compareDocumentPosition(situation) & Node.DOCUMENT_POSITION_FOLLOWING,
+    ).toBeTruthy();
+  });
+});
