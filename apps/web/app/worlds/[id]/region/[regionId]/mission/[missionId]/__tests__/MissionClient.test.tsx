@@ -58,9 +58,27 @@ describe('MissionClient', () => {
     expect(screen.queryByRole('complementary', { name: 'Key takeaway' })).not.toBeInTheDocument();
   });
 
-  it('renders two Share buttons', () => {
+  it('renders one Share button, at the end of the page', () => {
     render(<MissionClient {...baseProps} />);
-    expect(screen.getAllByRole('button', { name: /share/i })).toHaveLength(2);
+    const share = screen.getByRole('button', { name: /share/i });
+    expect(screen.getByRole('navigation', { name: 'What to do next' })).toContainElement(share);
+  });
+
+  it('puts the title and takeaway before the illustration', () => {
+    render(<MissionClient {...baseProps} />);
+    const h1 = screen.getByRole('heading', { level: 1 });
+    const img = screen.getByRole('img', { name: /Why Do I Compare\?/ });
+    expect(h1.compareDocumentPosition(img) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+  });
+
+  it('shows the reading time', () => {
+    render(<MissionClient {...baseProps} />);
+    expect(screen.getByText('1 min read')).toBeInTheDocument();
+  });
+
+  it('gives the home link an accessible name', () => {
+    render(<MissionClient {...baseProps} />);
+    expect(screen.getByRole('link', { name: 'Home' })).toHaveAttribute('href', '/');
   });
 
   it('renders the quiz link', () => {

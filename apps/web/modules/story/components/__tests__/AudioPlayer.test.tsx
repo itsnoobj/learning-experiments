@@ -22,6 +22,12 @@ describe('AudioPlayer', () => {
 
   it('shows the time display', () => {
     render(<AudioPlayer src="/audio/ch1.mp3" />);
-    expect(screen.getByText('0:00 / 0:00')).toBeInTheDocument();
+    expect(screen.getAllByText('0:00')).toHaveLength(2);
+  });
+
+  it('cycles the playback speed', () => {
+    render(<AudioPlayer src="/test.mp3" />);
+    fireEvent.click(screen.getByRole('button', { name: 'Playback speed 1×' }));
+    expect(screen.getByRole('button', { name: 'Playback speed 1.25×' })).toBeInTheDocument();
   });
 });
