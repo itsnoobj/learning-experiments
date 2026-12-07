@@ -78,7 +78,7 @@ export function AudioPlayer({ src }: { src: string }) {
           <button
             type="button"
             onClick={cycleSpeed}
-            aria-label={`Playback speed ${speed}×`}
+            aria-label={`Speed ${speed}×`}
             className="audio-player__speed"
           >
             {speed}×

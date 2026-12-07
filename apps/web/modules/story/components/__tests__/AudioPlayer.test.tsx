@@ -27,7 +27,7 @@ describe('AudioPlayer', () => {
 
   it('cycles the playback speed', () => {
     render(<AudioPlayer src="/test.mp3" />);
-    fireEvent.click(screen.getByRole('button', { name: 'Playback speed 1×' }));
-    expect(screen.getByRole('button', { name: 'Playback speed 1.25×' })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Speed 1×' }));
+    expect(screen.getByRole('button', { name: 'Speed 1.25×' })).toBeInTheDocument();
   });
 });
