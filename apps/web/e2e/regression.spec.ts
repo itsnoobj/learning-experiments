@@ -150,16 +150,17 @@ test.describe('2. Chapter Page', () => {
     await page.goto(`/chapter/${MISSION}`);
 
     await expect(page.getByRole('heading', { name: chapter.title })).toBeVisible();
-    await expect(page.getByRole('img', { name: 'Chapter illustration' })).toBeVisible();
+    await expect(
+      page.getByRole('img', { name: `Illustration for “${chapter.title}”` }),
+    ).toBeVisible();
     await expect(page.getByRole('button', { name: 'Play' })).toBeVisible();
 
     // Expanded sections render as headings.
-    for (const header of ['The Situation', 'The Story', 'The Principle']) {
+    for (const header of ['The Situation', 'The Story', 'The Principle', 'The Move']) {
       await expect(page.getByRole('heading', { name: header, exact: true })).toBeVisible();
     }
     // Collapsible sections render their labels.
     await expect(page.getByText('The Contrast', { exact: true })).toBeVisible();
-    await expect(page.getByText('The Move', { exact: true })).toBeVisible();
 
     // Quiz link points to the hierarchical quiz route for mission 1.
     const quizLink = page.getByRole('link', { name: /Test Your Understanding/ });

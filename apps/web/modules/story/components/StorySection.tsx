@@ -1,3 +1,5 @@
+import { parseBlocks, renderInline } from '../lib/richText';
+
 export type StorySectionType =
   'situation' | 'story' | 'contrast' | 'principle' | 'psychology' | 'trap' | 'move';
 
@@ -6,7 +8,7 @@ export interface StorySectionProps {
   type: StorySectionType;
   /** Optional override for the section header label. */
   title?: string;
-  /** Section body text; blank lines split it into paragraphs. */
+  /** Section body text; blank lines split paragraphs, `- ` / `1. ` lines make lists. */
   content: string;
   /** If true, section renders inside a collapsible `<details>` element. */
   collapsible?: boolean;
@@ -23,93 +25,61 @@ const DEFAULT_LABELS: Record<StorySectionType, string> = {
   move: 'The Move',
 };
 
+/** Sections drawn as a highlighted card instead of plain prose. */
+const CARD_SECTIONS: Partial<Record<StorySectionType, string>> = {
+  principle: 'story-card story-card--principle',
+  move: 'story-card story-card--move',
+};
+
+function SectionBody({ content }: { content: string }) {
+  return (
+    <div className="story-prose">
+      {parseBlocks(content).map((block, index) => {
+        if (block.kind === 'p') return <p key={index}>{renderInline(block.text)}</p>;
+        const items = block.items.map((item, i) => <li key={i}>{renderInline(item)}</li>);
+        return block.kind === 'ul' ? (
+          <ul key={index}>{items}</ul>
+        ) : (
+          <ol key={index} start={block.start === 1 ? undefined : block.start}>
+            {items}
+          </ol>
+        );
+      })}
+    </div>
+  );
+}
+
 /** Renders one labelled section of a chapter with type-aware styling. */
 export function StorySection({ type, title, content, collapsible = false }: StorySectionProps) {
-  const isPrinciple = type === 'principle';
-  const paragraphs = content.split(/\n{2,}/).filter((p) => p.trim().length > 0);
-
   const label = title ?? DEFAULT_LABELS[type] ?? type;
-
-  const header = (
-    <h2
-      style={{
-        fontSize: isPrinciple ? '1.3rem' : '1.1rem',
-        fontWeight: 700,
-        textTransform: 'uppercase',
-        letterSpacing: '0.06em',
-        color: isPrinciple ? 'var(--color-gold)' : 'var(--color-text-dim)',
-        margin: '0 0 var(--spacing-sm)',
-        cursor: collapsible ? 'pointer' : undefined,
-      }}
-    >
-      {label}
-    </h2>
-  );
-
-  const body = paragraphs.map((paragraph, index) => (
-    <p
-      key={index}
-      style={{
-        fontSize: isPrinciple ? '1.2rem' : '1rem',
-        fontWeight: isPrinciple ? 600 : 400,
-        fontStyle: isPrinciple ? 'italic' : 'normal',
-        lineHeight: 1.7,
-        margin: '0 0 var(--spacing-md)',
-        color: isPrinciple ? 'var(--color-gold)' : 'var(--color-text)',
-      }}
-    >
-      {paragraph}
-    </p>
-  ));
+  const isPrinciple = type === 'principle';
 
   if (collapsible) {
     return (
-      <details style={{ marginBottom: 'var(--spacing-xl, 2.5rem)' }}>
-        <summary
-          style={{
-            listStyle: 'none',
-            cursor: 'pointer',
-            display: 'flex',
-            alignItems: 'center',
-            gap: '0.75rem',
-            padding: '0.75rem 1rem',
-            borderRadius: '0.5rem',
-            border: '1px solid var(--color-border, rgba(255,255,255,0.1))',
-            background: 'var(--color-surface, rgba(255,255,255,0.03))',
-          }}
-        >
-          <span
-            style={{
-              fontSize: '0.7rem',
-              color: 'var(--color-gold, #c9a84c)',
-              transition: 'transform 0.2s',
-            }}
-            className="details-arrow"
-            aria-hidden="true"
-          >
+      <details className="story-details">
+        <summary>
+          <span className="details-arrow" aria-hidden="true">
             ▶
           </span>
-          <span
-            style={{
-              fontSize: '0.85rem',
-              fontWeight: 600,
-              textTransform: 'uppercase',
-              letterSpacing: '0.06em',
-              color: 'var(--color-text-dim)',
-            }}
-          >
-            {label}
+          <span className="story-details__label">{label}</span>
+          <span className="story-details__hint" aria-hidden="true">
+            Read more
           </span>
         </summary>
-        <div style={{ marginTop: 'var(--spacing-md, 1rem)', paddingLeft: '0.25rem' }}>{body}</div>
+        <SectionBody content={content} />
       </details>
     );
   }
 
   return (
-    <section style={{ marginBottom: 'var(--spacing-xl, 2.5rem)' }}>
-      {header}
-      {body}
+    <section className={`story-section ${CARD_SECTIONS[type] ?? ''}`.trim()}>
+      <h2
+        className="story-section__label"
+        style={isPrinciple ? { color: 'var(--color-gold)' } : undefined}
+      >
+        {label}
+      </h2>
+      <SectionBody content={content} />
     </section>
   );
 }

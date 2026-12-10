@@ -47,7 +47,7 @@
     {
       "type": "card-flip",
       "front": "The US armed services stayed separate for decades because nobody saw the problem.",
-      "back": "Everyone saw it. Eisenhower told Congress in 1958 that separate ground, sea and air warfare was \"gone forever.\" General David Jones, chairman of the Joint Chiefs, called for change in 1982. Grenada showed the cost in 1983. The silos lasted because each officer's promotions ran up through his own service, and joint jobs were seen as career-ending. They began to fade when the 1986 law made a joint tour the rule for becoming a general or admiral."
+      "back": "Everyone saw it. Eisenhower told Congress in 1958 that separate ground, sea and air warfare was \"gone forever.\" Grenada showed the cost in 1983. The silos lasted because each officer's promotion was decided inside his own service, and joint jobs were seen as career-ending. They began to fade when the 1986 law made a joint tour the rule for becoming a general or admiral."
     },
     {
       "type": "before-after",
@@ -77,7 +77,7 @@
         },
         {
           "id": "c",
-          "text": "More new generals and admirals have joint experience, and senior officers think jointly"
+          "text": "More new generals and admirals have joint experience, and joint jobs no longer slow promotions"
         },
         {
           "id": "d",
@@ -93,7 +93,7 @@
   ],
   "principle": {
     "text": "Change what gets people promoted, and the behavior follows.",
-    "subtext": "Silos exist because careers and rewards run up through each group, so work across the line costs the person doing it and pays someone else."
+    "subtext": "Silos exist because people get promoted for work inside their own group, not for helping other groups."
   },
   "reflection": "Think of one piece of work that crosses into another group. Who decides your next promotion, and would helping that other group count for anything in their eyes?"
 }
