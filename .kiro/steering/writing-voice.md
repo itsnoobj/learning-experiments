@@ -14,7 +14,7 @@ These rules sit on top of the per-batch writer rules (lengths, fact-checking, ci
 Every mission title is a question ("Why does nobody own the problem?"). The whole chapter exists to answer it, and the story is the main tool for that.
 
 - Before writing, state the answer in one plain sentence. Every section serves that answer. Cut anything that doesn't.
-- The story's key moment must show the answer happening, not just a dramatic event. Mark it ("Here is the key moment.").
+- The story's key moment must show the answer happening, not just a dramatic event. Do not label it ("Here is the key moment."). A fresh paragraph and plain facts make it stand out. A label repeated in every chapter reads like a template.
 - The story's last paragraph links the story back to the title question in plain words. A reader who reads only the title and that paragraph should know the answer.
 - The principle's first sentence answers the title question directly.
 - If the story only half fits the question, say so in your report. A better-fitting story beats better wording.
@@ -67,7 +67,7 @@ The contrast is a second, short story. Its job is to teach something the main st
 
 - Say the lesson directly. Do not end a passage on a riddle the reader has to unpack ("The story answers by showing who started it"). Say what it shows.
 - No cryptic short lines that make the reader guess the link ("Only then came the skill." "That is judgment, in miniature."). They sound punchy but hide the point. Say what you mean: "Then he spent seven years teaching him to rule. He could teach skills, but not judgment."
-- Signposting is allowed and useful: "Here is the key moment." "This is the trap."
+- Signposting is allowed when it is specific to the story ("This is the trap."). Never use a stock label that every chapter repeats, such as "Here is the key moment."
 - One contrast line per section is allowed when it makes the point sharper: "Caring is not the same as owning." Do not stack them.
 - A short rhetorical question is fine if the very next sentence answers it. Use at most one per section.
 - The answer paragraph claims only what the story showed. Don't add steps, feelings or inner reasoning the story never showed. Don't credit someone with what another person did. Don't write a takeaway that contradicts the story's own evidence ("you don't need to be brilliant" after a story about genius).
