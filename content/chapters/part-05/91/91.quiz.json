@@ -18,36 +18,36 @@
         {
           "text": "Report closing time next to repeat contacts and refund requests as one chain, and propose that the team be judged on issues resolved without a repeat contact, agreed with billing.",
           "correct": true,
-          "feedback": "This puts the cost where the decision-makers can see it and pairs the local number with the downstream one. It also gives the two teams a shared measure, so neither can win by pushing work onto the other. That is the same fix the Dutch water boards used: make the unit of responsibility match the unit of risk."
+          "feedback": "This puts the cost where the decision-makers can see it and pairs the local number with the downstream one. It also gives the two teams a shared measure, so neither can win by pushing work onto the other. That is the same fix the Dutch water boards used: judge people on the whole system they depend on."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "In 1958, localities across China reported how many sparrows they had killed, and provincial newspapers printed the counts. Scientists had warned that sparrows also eat insects, but no report tracked insects or harvests. By spring 1959, insect outbreaks were reported in the countryside and many city trees had lost their leaves.",
-      "question": "What best explains why many locally sensible efforts produced a national harm?",
+      "situation": "In 2008, Sears split into more than 30 units, and each unit president was paid on their own unit's profit. Later, a team proposed a price cut at several dozen Kmart stores to bring in more shoppers. Every unit president agreed it was a good idea. None of them would pay their share of the $2 million it cost, and the plan died.",
+      "question": "What best explains why a plan everyone liked never happened?",
       "options": [
         {
-          "text": "The reported measure was local and easy to see, while the cost showed up later, elsewhere, and in no one's report.",
+          "text": "The cost would hit one unit's profit, while the gain would land in other units' reports, and each president was paid only on their own.",
           "correct": true,
-          "feedback": "Incentives pointed at the sparrow count. The cost, more insects and a smaller harvest, arrived in a different place and season and belonged to no unit's report. When rewards track the visible local measure and costs fall outside every report, local success and global failure grow together."
+          "feedback": "Each president was judged on one number, their own unit's profit. More shoppers would help the whole store, but the gain was spread across other units. When every reward tracks a part and nobody is paid for the whole, good ideas for the whole have no one to pay for them."
         },
         {
-          "text": "Local officials did not understand the campaign and carried it out badly, so the damage came from poor execution.",
+          "text": "The unit presidents did not understand retail, so they could not see the value of the price cut.",
           "correct": false,
-          "feedback": "The problem was not poor execution. Local leaders, schools and workplaces carried it out with great energy, and the sparrows nearly disappeared. The campaign failed because the target was executed well. Replacing the officials with more capable ones would have produced the same result."
+          "feedback": "They did see the value. They all agreed the plan was good. The problem was not knowledge. It was that paying for it would lower their own profit and their own bonus. Replacing them with retail experts under the same pay rules would likely give the same answer."
         },
         {
-          "text": "The central government did not have enough control over local officials to enforce the campaign.",
+          "text": "The company did not have $2 million to spend at the time.",
           "correct": false,
-          "feedback": "Control was not the gap. The campaign was pushed hard from the center and enforced locally, and the reports show how widely it was followed. More control would have meant more sparrows killed. The missing piece was a measure of the cost, and the center was not looking at one."
+          "feedback": "Money was not the gap. $2 million was small for a company with tens of billions in sales. The gap was that no part of the company owned the result as a whole, so no part would spend its own money on it."
         }
       ]
     },
     {
       "type": "card-flip",
       "front": "If every team performs well against its own targets, the organization as a whole will perform well.",
-      "back": "Not necessarily. Adding up local successes does not give a global success, because each team's gains can be paid for by another team, or by a result no team is watching. In 1958, every locality that reported many dead sparrows looked successful, and the cost appeared later in the harvest. Targets work best when they are tied to a shared outcome and paired with a measure of what they might harm. The question to ask is not whether our number went up. It is who pays when our number goes up."
+      "back": "Not necessarily. Adding up local successes does not give a global success, because each team's gains can be paid for by another team, or by a result no team is watching. At Sears, each unit could protect its own profit while the store as a whole lost shoppers. Targets work best when they are tied to a shared outcome and paired with a measure of what they might harm. The question to ask is not whether our number went up. It is who pays when our number goes up."
     },
     {
       "type": "before-after",
@@ -61,34 +61,34 @@
         "text": "Each team is judged on its own best number: tickets closed per hour, bookings signed, features shipped. Teams meet only if something breaks. Anything between the teams belongs to nobody's report."
       },
       "correctScenario": "A",
-      "explanation": "A shared outcome gives each team a reason to look at the others, and the monthly review makes side effects visible while they are still small. Local goals alone reward each team for pushing cost across a boundary where no one is measuring it. That is how the sparrow count could rise while the harvest fell."
+      "explanation": "A shared outcome gives each team a reason to look at the others, and the monthly review makes side effects visible while they are still small. Local goals alone reward each team for pushing cost across a boundary where no one is measuring it. That is how every Sears unit could guard its own profit while the company shrank."
     },
     {
       "type": "drag-match",
-      "instruction": "Order the steps by which a local target turns into a global failure, from first to last:",
+      "instruction": "Order the steps by which local goals turn into a failure of the whole, from first to last:",
       "items": [
         {
           "id": "a",
-          "text": "Each unit improves its own number and is rewarded for it"
+          "text": "Each team protects its number and refuses costs that would help another team"
         },
         {
           "id": "b",
-          "text": "The harm is finally noticed and the target is reversed, after the damage is done"
+          "text": "The whole company loses, even though many teams hit their targets"
         },
         {
           "id": "c",
-          "text": "A target is set on a measure that is easy to see and count"
+          "text": "Each team is judged only on its own number"
         },
         {
           "id": "d",
-          "text": "Costs build up elsewhere, later, in a place no unit's report covers"
+          "text": "Shared work, like keeping customers, belongs to nobody and slips"
         }
       ],
       "correctOrder": ["c", "a", "d", "b"]
     }
   ],
   "principle": {
-    "text": "Every team can win its own game and still lose the whole. Measure at the level where the damage shows up.",
+    "text": "Every team can win its own game and still lose the whole. Tie each team's result to a measure of the whole.",
     "subtext": "A local number tells you what a team did. A shared outcome tells you whether it helped."
   },
   "reflection": "Think of a number you are proud of at work. Who downstream has to deal with what it leaves behind? What would you see if you asked them?"

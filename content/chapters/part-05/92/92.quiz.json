@@ -8,7 +8,7 @@
         {
           "text": "Ask the product line head what result would make the pilot worth continuing. Invite someone from that group to be a reviewer, and agree on written milestones with an end date before your sponsor leaves.",
           "correct": true,
-          "feedback": "This turns a threat into a shared test. It gives the people the pilot touches a stake in the result, and it records the terms while your sponsor still has the authority to approve them. The plan also holds after the sponsor moves, which is the point where protected ideas usually fail."
+          "feedback": "This turns a threat into a shared test. It gives the people the pilot touches a stake in the result, and it records the terms while your sponsor still has the authority to approve them. The plan also holds after the sponsor moves, when the core business would otherwise be the only judge."
         },
         {
           "text": "Defend the pilot at the review with the strongest customer data you have, and ask your sponsor to overrule the objection before leaving.",
@@ -38,16 +38,16 @@
           "feedback": "The fleet returned in 1433 with envoys from many states. After 1435 it was the Ming officials who limited the size and frequency of foreign delegations and stopped providing passage home. The change came from the court, not from abroad."
         },
         {
-          "text": "The officials who judged the fleet were not neutral. It was run by their rivals, bypassed their budgets and control, and lost its imperial protector, so no one with power had a reason to defend it.",
+          "text": "The fleet was judged by officials it had bypassed, using their own measures of cost and border defence, and its imperial protector was gone, so no one with power spoke for it.",
           "correct": true,
-          "feedback": "Cost was the reason given, but fear and status explain the pattern better. The fleet belonged to the eunuchs and the emperor, and the civil officials had no control over it. Once the sponsor was gone, the people it threatened held the decision. Reasons like cost or fit came afterward, as the way to say it."
+          "feedback": "Cost and the Mongol threat were real concerns, and the officials judged the fleet by them. They were also the fleet's rivals, and it had bypassed their budgets and control. While an emperor backed it, that judgment was held off. Once Xuande died, the people with the most reason to doubt it held the decision."
         }
       ]
     },
     {
       "type": "card-flip",
       "front": "Good ideas die in big companies because leaders examine them and conclude that they are bad.",
-      "back": "Most promising ideas are never judged on their merits. They fade because the people who would lose budget, standing or control from them are asked to judge, and the idea's sponsor is not in the room. The objection is stated in neutral terms: cost, timing, fit. The fear underneath is not. The Ming fleet was not shut down because anyone proved the voyages failed. It ended when the person protecting it was gone and its rivals controlled the offices, the budgets and the records."
+      "back": "Most promising ideas are never judged on their own terms. They are judged by the core business, with its measures and needs, often by the people who would lose budget, standing or control. The objection is stated in neutral terms: cost, timing, fit. The Ming fleet was not shut down because anyone proved the voyages failed. It was measured against the court's new needs by officials it had bypassed, once the person protecting it was gone."
     },
     {
       "type": "before-after",
@@ -73,23 +73,23 @@
         },
         {
           "id": "b",
-          "text": "A powerful sponsor shields the project from the groups it threatens"
-        },
-        {
-          "id": "c",
-          "text": "The records and know-how are lost, so the idea is hard to restart"
+          "text": "A powerful sponsor shields the project from the core business's judgment"
         },
         {
           "id": "d",
           "text": "The sponsor leaves, and the people the project threatens now hold the decision"
+        },
+        {
+          "id": "e",
+          "text": "The core business judges it by its own costs and needs"
         }
       ],
-      "correctOrder": ["b", "d", "a", "c"]
+      "correctOrder": ["b", "d", "e", "a"]
     }
   ],
   "principle": {
-    "text": "A new idea survives in a large organization only while someone powerful shields it from the people it threatens.",
-    "subtext": "Build protection into the design, so the idea does not depend on one person's stay."
+    "text": "New ideas die in big companies because the core business is their judge, and a sponsor can only delay its verdict.",
+    "subtext": "Give the idea its own budget, its own measures and a stake for the groups it threatens, so it does not depend on one person's stay."
   },
   "reflection": "Think of a new idea in your organization that faded without anyone deciding against it. Who benefited from the old way? Who spoke for the idea at the last review?"
 }
