@@ -17,6 +17,18 @@ Map of the repo for AI agents. Detail lives in module READMEs and steering files
 | Database tables and RLS                      | `supabase/schema.sql`                                                |
 | Deploy                                       | `.github/workflows/deploy.yml` (push to `main` builds and publishes) |
 
+## Mission content
+
+Three files work together. Read them in this order:
+
+| File                                           | Job                                                                                    | When                                                    |
+| ---------------------------------------------- | -------------------------------------------------------------------------------------- | ------------------------------------------------------- |
+| `.kiro/steering/writing-voice.md`              | How to pick and write a story that lands, and the devil's advocate review              | Before you write or rewrite any mission text (required) |
+| `.kiro/steering/content-authoring.md`          | JSON format, section lengths, quiz types, audio, checklist for changing a story        | When you edit anything under `content/`                 |
+| `be` repo: `.kiro/skills/new-mission/SKILL.md` | Step-by-step procedure for a new mission: workspace, quiz, scene, audio, manifests, PR | When you create a new mission                           |
+
+If they disagree: writing-voice wins on voice, content-authoring wins on format, and fact-checking wins on facts.
+
 ## Layout
 
 - `apps/web/app/` routes. `apps/web/modules/` feature modules. `apps/web/lib/` data and Supabase helpers. `apps/web/store/` Zustand stores. `apps/web/shared/` cross-module pieces. `apps/web/e2e/` Playwright.

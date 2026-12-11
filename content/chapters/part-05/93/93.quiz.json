@@ -24,30 +24,30 @@
     },
     {
       "type": "spot-the-force",
-      "situation": "In 1957, Khrushchev moved Soviet factories from industry ministries to regional councils. Factories that needed parts from other regions now had to deal with other councils. In September 1965, the Central Committee returned industry to branch management, and the same year a reform made profitability and sales the main measures of an enterprise's success.",
-      "question": "Which explanation best accounts for why redrawing the structure did not solve the problem?",
+      "situation": "After 9/11, the US government merged 22 agencies into a new Department of Homeland Security. The FBI and the CIA stayed out. The 9/11 Commission later found that the CIA had tracked two future hijackers in 2000, but did not tell the FBI until August 2001.",
+      "question": "Which explanation best accounts for why the new department did not fix the failure behind 9/11?",
       "options": [
         {
-          "text": "The regional councils were staffed by less capable managers than the ministries had been.",
+          "text": "The agencies moved into the new department had weaker staff than the FBI and the CIA.",
           "correct": false,
-          "feedback": "There is no sign that capability explains it. The problems the 1965 Central Committee meeting named were about links between enterprises in different regions and the separation of science from production. Those come from the structure of the work and how it was planned and measured, not from the quality of individual managers."
+          "feedback": "Nothing in the commission's findings points to weak staff in the merged agencies. The failure it described was in what the CIA and FBI knew and did not share. Better people in the new department could not fix a gap between two agencies outside it."
         },
         {
-          "text": "The reform changed who reported to whom, but the weaknesses sat in how enterprises were planned and judged, and those followed the factories into the new structure.",
+          "text": "The reorg changed who 22 agencies reported to, but the failure lived in how information moved between two agencies it left alone.",
           "correct": true,
-          "feedback": "A reorg moves authority and reporting lines. It does not change the targets, supply links and measures that decide how work flows. Soviet economists were still debating planning and management methods in the early 1960s, and the 1965 reform changed the measures of success. That was the layer the 1957 reform left alone."
+          "feedback": "A reorg moves boxes and reporting lines. The 9/11 failure was a piece of information that sat in one agency and did not reach another. The new department did not include either agency, and it did not change their rules for sharing. So the gap stayed where it was."
         },
         {
-          "text": "The reform was undone only because Khrushchev's rivals wanted to reverse his legacy after he left office.",
+          "text": "The new department was too big to manage, so nothing inside it could work well.",
           "correct": false,
-          "feedback": "Politics did play a part, and the reform was about power from the start. But the problems were already visible before Khrushchev fell in 1964: the councils were merged, new coordinating bodies were added, and economists debated the system. Rivals could undo the structure because it had already failed to deliver the promised results."
+          "feedback": "Size may have made the department hard to run, but that is not why it missed the cause. Even a perfectly run department could not fix a failure that sat between the CIA and the FBI, which were never part of it."
         }
       ]
     },
     {
       "type": "card-flip",
       "front": "When a team is underperforming, the fastest way to fix it is to change who it reports to.",
-      "back": "A change to reporting lines is the fastest thing a leader can announce, but speed of announcement is not speed of improvement. Reporting lines decide who has authority. They do not decide what the team is measured on, what approvals it needs, or how information moves. If the cause lives in those, the problem comes along into the new structure. Khrushchev moved the factories in 1957, and by 1965 the system returned to its starting structure, with new measures of enterprise success added. Find where the work waits before you decide where the boxes go."
+      "back": "A change to reporting lines is the fastest thing a leader can announce, but speed of announcement is not speed of improvement. Reporting lines decide who has authority. They do not decide what the team is measured on, what approvals it needs, or how information moves. If the cause lives in those, the problem comes along into the new structure. After 9/11, the US merged 22 agencies into one department, while the failure sat in the gap between the CIA and the FBI. Find where the work waits before you decide where the boxes go."
     },
     {
       "type": "before-after",
@@ -68,10 +68,6 @@
       "instruction": "Order the steps by which a reorganization fails to fix a problem, from first to last:",
       "items": [
         {
-          "id": "a",
-          "text": "Patches and a further reorganization follow, and the structure drifts back toward the old one"
-        },
-        {
           "id": "b",
           "text": "The structure is redrawn and authority moves to different people"
         },
@@ -82,6 +78,10 @@
         {
           "id": "d",
           "text": "A slow result is blamed on the structure of the organization"
+        },
+        {
+          "id": "a",
+          "text": "Attention moves to the new chart, and the real cause is left unfixed"
         }
       ],
       "correctOrder": ["d", "b", "c", "a"]

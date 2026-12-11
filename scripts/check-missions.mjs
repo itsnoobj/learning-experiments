@@ -15,6 +15,7 @@ import { existsSync, readFileSync, readdirSync } from 'fs';
 import { join, dirname } from 'path';
 import { fileURLToPath } from 'url';
 import { countSentences, MAX_SITUATION_SENTENCES } from './lib/situation-length.mjs';
+import { countWords, MAX_STORY_WORDS } from './lib/story-length.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, '..');
@@ -118,6 +119,10 @@ for (const id of idsToCheck) {
         const situationSentences = countSentences(chapter.sections.situation?.content);
         if (situationSentences > MAX_SITUATION_SENTENCES) {
           warnings.push(`Situation has ${situationSentences} sentences (target 2-4, warning above ${MAX_SITUATION_SENTENCES})`);
+        }
+        const storyWords = countWords(chapter.sections.story?.content);
+        if (storyWords > MAX_STORY_WORDS) {
+          warnings.push(`Story has ${storyWords} words (target about 400, warning above ${MAX_STORY_WORDS})`);
         }
         const present = ALL_SECTIONS.filter(s => chapter.sections[s]?.content);
         checks.sections = `${present.length}/${ALL_SECTIONS.length} (${present.join(', ')})`;

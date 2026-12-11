@@ -5,7 +5,7 @@ fileMatchPattern: 'content/**'
 
 # Content authoring
 
-Content is JSON under `content/`. The app reads it at build time. All chapter text follows `.kiro/steering/writing-voice.md` (plain words, answer the title question, contrast rules, devil's advocate review). Illustrations and audio come from the `be` repo tools (`tools/visuals/generate.mjs`, `tools/generate-audio.sh`).
+Content is JSON under `content/`. The app reads it at build time. All chapter text follows `.kiro/steering/writing-voice.md` (plain words, answer the title question, contrast rules, devil's advocate review). Illustrations come from the `be` repo (`tools/visuals/generate.mjs`). Audio comes from the queue script `scripts/audio-queue.sh` in the parent humandynamics folder (see "Audio" below).
 
 ## Layout
 
@@ -20,7 +20,18 @@ Content is JSON under `content/`. The app reads it at build time. All chapter te
 Fields: `id`, `part` (number), `section`, `title`, `forces` (at least one), `connections`, `audio`, `visual`, and `sections`.
 `sections` is an object keyed by type (not an array). Required: `situation`. Optional: `story`, `contrast`, `principle`, `psychology`, `trap`, `move`. Each is `{ title?, content }`.
 
-Situation length: aim for 2-4 sentences in new chapters. `npm run check-missions` warns only above 12 sentences (`MAX_SITUATION_SENTENCES` in `scripts/lib/situation-length.mjs`). Many existing chapters run 5-11 and do not warn.
+Section lengths (whole chapter about 1,000-1,300 words):
+
+| Section    | Target                                     | Voice              |
+| ---------- | ------------------------------------------ | ------------------ |
+| situation  | 2-4 sentences, a moment at work or home    | "you"              |
+| story      | about 400 words, hard limit 450            | third person       |
+| contrast   | 100-150 words                              | third person       |
+| principle  | 2-3 sentences, first one answers the title | "we"               |
+| psychology | 150-250 words, the biases and drivers      | "we"               |
+| move       | numbered steps to try this week            | "we" or imperative |
+
+`npm run check-missions` warns when a story is over 450 words (`scripts/lib/story-length.mjs`) or a situation is over 12 sentences (`scripts/lib/situation-length.mjs`).
 
 ## Quiz JSON
 
@@ -28,16 +39,36 @@ Fields: `chapterId`, `challenges` (at least one), `principle: { text, subtext? }
 Challenge `type` is one of `scenario-choice`, `spot-the-force`, `card-flip`, `matching`, `before-after`, `drag-match`.
 
 - Missions 1-17 use `matching` (pairs of `left` and `right`). Do not use `drag-match` there.
-- Missions 19 and 24-61 still use `drag-match` (`items` plus `correctOrder`). Missions 18 and 20-23 have none. The component still exists, so keep it working.
+- Missions 19, 24-61 and most of 62+ use `drag-match` (`items` plus `correctOrder`). Missions 18 and 20-23 have none. The component still exists, so keep it working.
 - Option-based types need at least 2 options, each with `text`, `correct`, `feedback`.
 
 ## Add a mission
 
-1. Write `<id>.json` and `<id>.quiz.json` in `content/chapters/part-XX/<id>/`.
-2. Add the illustration and audio from the `be` tools. Put the SVG next to the JSON.
-3. Add the mission to `content/hierarchy.json` if it is not listed.
-4. From the repo root run `bash scripts/sync-assets.sh`, then `npm run check-missions`.
-5. If the mission changes titles or counts, update `apps/web/e2e/regression.spec.ts`.
+Follow the `new-mission` skill in the `be` repo (`.kiro/skills/new-mission/SKILL.md`). It covers the workspace, quiz, scene, audio, manifests and PR. In short: write the JSON, add the SVG and audio, add the id to `hierarchy.json`, run `bash scripts/sync-assets.sh` and `npm run check-missions`, and update `apps/web/e2e/regression.spec.ts` if titles or counts change.
+
+## Change a mission's story
+
+When a story is replaced, or its answer changes (as in 91, 92 and 93), the old story lives on in other places. Update all of them in the same PR.
+
+1. Follow writing-voice.md, including the devil's advocate review. Check the facts before you write.
+2. Search the mission's two JSON files for the old story's names, places and dates (`grep -i "<old name>" content/chapters/part-*/<id>/*`). Fix every hit.
+3. Chapter: the contrast's closing lines (they compare with the main story), the principle, psychology items and move steps that quote the old story or argue the old answer.
+4. Quiz: `spot-the-force` situation and options (usually retell the story), `card-flip` back, `before-after` explanation, `drag-match` steps, feedback that names the story, and `principle`.
+5. Illustration: the scene must show the new key moment, and the caption (the `<text>` at y=560) must match the new answer. `generate.mjs` only holds scenes for 1-17. For a later mission, write a one-off script that reuses its canvas helpers, write the SVG next to the JSON, and delete the script. Then run `bash scripts/sync-assets.sh` to rebuild the PNG and OG image. Look at the PNG.
+6. Audio: record it again (below).
+7. Run `npm run check-missions` and `node scripts/readability.mjs <id>`.
+
+## Audio
+
+- A new story, or a changed answer, gets new audio in the same PR. A trim or wording fix that keeps the same story and answer does not. Add its id to the audio re-record list in `docs/TODOs.md` (parent humandynamics folder) instead.
+- The queue runs one recording at a time (two at once filled the disk). Queue every mission that needs audio as soon as its text is final, so they run back to back.
+- To record one: `scripts/audio-queue.sh retry <id>`, delete any older `<id> ...` lines in `~/.audioq/queue.txt`, then `add <id> --fe <this worktree>` and `start`. Check `~/.audioq/current` names this worktree. The mp3 lands in this worktree's `apps/web/public/content/`.
+- Do not edit the text while its audio is recording. If the text changes, stop, `retry`, and start again.
+- A recording takes 15-40 minutes. If the PR merges first, put the mp3 in a new PR from main.
+
+## Merge conflicts on chapter text
+
+If main changed a chapter while your branch also changed it, keep main's text and apply your change to it again. For example, apply a sweep such as removing a phrase. Do not take your branch's older copy.
 
 ## Validation
 
