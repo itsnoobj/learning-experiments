@@ -20,9 +20,18 @@ Content is JSON under `content/`. The app reads it at build time. All chapter te
 Fields: `id`, `part` (number), `section`, `title`, `forces` (at least one), `connections`, `audio`, `visual`, and `sections`.
 `sections` is an object keyed by type (not an array). Required: `situation`. Optional: `story`, `contrast`, `principle`, `psychology`, `trap`, `move`. Each is `{ title?, content }`.
 
-Story length: about 400 words, hard limit 450 (see writing-voice.md). `npm run check-missions` warns above 450 (`MAX_STORY_WORDS` in `scripts/lib/story-length.mjs`).
+Section lengths (whole chapter about 1,000-1,300 words):
 
-Situation length: aim for 2-4 sentences in new chapters. `npm run check-missions` warns only above 12 sentences (`MAX_SITUATION_SENTENCES` in `scripts/lib/situation-length.mjs`). Many existing chapters run 5-11 and do not warn.
+| Section    | Target                                     | Voice              |
+| ---------- | ------------------------------------------ | ------------------ |
+| situation  | 2-4 sentences, a moment at work or home    | "you"              |
+| story      | about 400 words, hard limit 450            | third person       |
+| contrast   | 100-150 words                              | third person       |
+| principle  | 2-3 sentences, first one answers the title | "we"               |
+| psychology | 150-250 words, the biases and drivers      | "we"               |
+| move       | numbered steps to try this week            | "we" or imperative |
+
+`npm run check-missions` warns when a story is over 450 words (`scripts/lib/story-length.mjs`) or a situation is over 12 sentences (`scripts/lib/situation-length.mjs`).
 
 ## Quiz JSON
 
@@ -35,11 +44,7 @@ Challenge `type` is one of `scenario-choice`, `spot-the-force`, `card-flip`, `ma
 
 ## Add a mission
 
-1. Write `<id>.json` and `<id>.quiz.json` in `content/chapters/part-XX/<id>/`.
-2. Add the illustration and audio from the `be` tools. Put the SVG next to the JSON.
-3. Add the mission to `content/hierarchy.json` if it is not listed.
-4. From the repo root run `bash scripts/sync-assets.sh`, then `npm run check-missions`.
-5. If the mission changes titles or counts, update `apps/web/e2e/regression.spec.ts`.
+Follow the `new-mission` skill in the `be` repo (`.kiro/skills/new-mission/SKILL.md`). It covers the workspace, quiz, scene, audio, manifests and PR. In short: write the JSON, add the SVG and audio, add the id to `hierarchy.json`, run `bash scripts/sync-assets.sh` and `npm run check-missions`, and update `apps/web/e2e/regression.spec.ts` if titles or counts change.
 
 ## Change a mission's story
 
