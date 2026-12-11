@@ -18,6 +18,19 @@ Every mission title is a question ("Why does nobody own the problem?"). The whol
 - The story's last paragraph links the story back to the title question in plain words. A reader who reads only the title and that paragraph should know the answer.
 - The principle's first sentence answers the title question directly.
 - If the story only half fits the question, say so in your report. A better-fitting story beats better wording.
+- Fit the exact question, not a nearby one. A story about a bad target that everyone carried out well shows Goodhart's law. It does not show teams that each win while the whole loses. Name the mechanism the title asks about, then check that the story shows that mechanism.
+- Do not sell one cause as the only cause. If history shows several causes, name the others in one sentence, then say why the one you chose answers the question. A skeptic who knows the history must not be able to say "you left out the main reason".
+
+## Pick a story readers can hold
+
+- Prefer a story most readers already know, or can picture with no background: a famous event, a well-known company, a sport, a family. If the story needs more than two new institutions, ranks or foreign terms explained, pick another.
+- One episode, few names, few dates. If readers must track more than three dates or three named groups, cut or pick another story.
+
+## Length
+
+- Story: about 400 words. Hard limit 450. The early missions (1-30) average about 400, and they read best.
+- To cut, remove background first, then side details, then extra numbers. Never cut the key moment or the answer paragraph.
+- The goal is not short for its own sake. The reader should finish with the answer in one sentence and remember the scene that showed it.
 - Give the reader only the context they need: who, where, and why it matters, in two or three sentences. Skip background that doesn't serve the answer.
 
 ## Words
@@ -54,6 +67,7 @@ The contrast is a second, short story. Its job is to teach something the main st
 - It must be easy to picture. Prefer a familiar person, or an everyday setting like work, family or sport. Don't use stories that depend on symbols or traditions the reader has to decode (snakes in someone's hair, a council fire). If explaining the symbol takes a sentence, pick another story.
 - Introduce at most two new names.
 - End with one or two lines saying what the contrast adds that the main story didn't.
+- Check the contrast's facts against the answer. If the contrast says "there was no protector", make sure there really was none.
 - Test it: if a reader skipped the contrast, would they lose anything? If not, replace it.
 
 ## Sentences
