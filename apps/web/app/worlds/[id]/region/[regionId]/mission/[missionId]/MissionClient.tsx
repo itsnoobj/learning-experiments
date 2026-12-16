@@ -13,6 +13,7 @@ import { getKeyTakeaway } from '@/lib/articleSeo';
 import { shareUrl } from '@/lib/shareUrl';
 
 import { GameAwareLink } from './GameAwareLink';
+import { MarkReadOnView } from './MarkReadOnView';
 
 /** Props for {@link MissionClient}. */
 export interface MissionClientProps {
@@ -84,6 +85,8 @@ export function MissionClient({
           }
         />
       </div>
+
+      <MarkReadOnView chapterId={missionId} />
 
       <nav className="mission-next" aria-label="What to do next">
         <p className="mission-next__lead">Done reading? Check what stuck.</p>
