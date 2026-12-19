@@ -24,30 +24,30 @@
     },
     {
       "type": "spot-the-force",
-      "situation": "In 1957, Khrushchev moved Soviet factories from industry ministries to regional councils. Factories that needed parts from other regions now had to deal with other councils. In September 1965, the Central Committee returned industry to branch management, and the same year a reform made profitability and sales the main measures of an enterprise's success.",
-      "question": "Which explanation best accounts for why redrawing the structure did not solve the problem?",
+      "situation": "After 9/11, the US created the Department of Homeland Security in 2002 and a new center to connect the dots in 2004. In 2009 a father warned the US embassy in Nigeria that his son had become an extremist. The warning, a spy report about a Nigerian man and the son's visa record sat in different offices. The son boarded a flight to Detroit with a bomb.",
+      "question": "Which explanation best accounts for why two reorgs did not stop the same kind of failure?",
       "options": [
         {
-          "text": "The regional councils were staffed by less capable managers than the ministries had been.",
+          "text": "The new department and the new center hired weaker staff than the old agencies had.",
           "correct": false,
-          "feedback": "There is no sign that capability explains it. The problems the 1965 Central Committee meeting named were about links between enterprises in different regions and the separation of science from production. Those come from the structure of the work and how it was planned and measured, not from the quality of individual managers."
+          "feedback": "Nothing in the story points to weak staff. The warning was received, written up and sent to Washington. The failure came after that, when the pieces were not put together."
         },
         {
-          "text": "The reform changed who reported to whom, but the weaknesses sat in how enterprises were planned and judged, and those followed the factories into the new structure.",
+          "text": "The reorgs changed who reported to whom, but the failure lived in how a clue moved from one desk to the next, and that stayed the same.",
           "correct": true,
-          "feedback": "A reorg moves authority and reporting lines. It does not change the targets, supply links and measures that decide how work flows. Soviet economists were still debating planning and management methods in the early 1960s, and the 1965 reform changed the measures of success. That was the layer the 1957 reform left alone."
+          "feedback": "The President's own words were that the government failed to integrate what it already had. The warning, the spy report and the visa record each sat in a different place, and a misspelled name broke the visa search. A new chart did not change any of those steps."
         },
         {
-          "text": "The reform was undone only because Khrushchev's rivals wanted to reverse his legacy after he left office.",
+          "text": "The plot was too well hidden for any structure to catch.",
           "correct": false,
-          "feedback": "Politics did play a part, and the reform was about power from the start. But the problems were already visible before Khrushchev fell in 1964: the councils were merged, new coordinating bodies were added, and economists debated the system. Rivals could undo the structure because it had already failed to deliver the promised results."
+          "feedback": "The plot was not hidden. The bomber's own father reported him to the US embassy five weeks before the flight. The government had the clues. It did not link them."
         }
       ]
     },
     {
       "type": "card-flip",
       "front": "When a team is underperforming, the fastest way to fix it is to change who it reports to.",
-      "back": "A change to reporting lines is the fastest thing a leader can announce, but speed of announcement is not speed of improvement. Reporting lines decide who has authority. They do not decide what the team is measured on, what approvals it needs, or how information moves. If the cause lives in those, the problem comes along into the new structure. Khrushchev moved the factories in 1957, and by 1965 the system returned to its starting structure, with new measures of enterprise success added. Find where the work waits before you decide where the boxes go."
+      "back": "A change to reporting lines is the fastest thing a leader can announce, but speed of announcement is not speed of improvement. Reporting lines decide who has authority. They do not decide what the team is measured on, what approvals it needs, or how information moves. If the cause lives in those, the problem comes along into the new structure. After 9/11, the US redrew its chart twice. In 2009 a father's warning still did not reach the people who could stop his son from boarding a plane. Find where the work waits before you decide where the boxes go."
     },
     {
       "type": "before-after",
@@ -68,10 +68,6 @@
       "instruction": "Order the steps by which a reorganization fails to fix a problem, from first to last:",
       "items": [
         {
-          "id": "a",
-          "text": "Patches and a further reorganization follow, and the structure drifts back toward the old one"
-        },
-        {
           "id": "b",
           "text": "The structure is redrawn and authority moves to different people"
         },
@@ -82,9 +78,18 @@
         {
           "id": "d",
           "text": "A slow result is blamed on the structure of the organization"
+        },
+        {
+          "id": "a",
+          "text": "Attention moves to the new chart, and the real cause is left unfixed"
         }
       ],
-      "correctOrder": ["d", "b", "c", "a"]
+      "correctOrder": [
+        "d",
+        "b",
+        "c",
+        "a"
+      ]
     }
   ],
   "principle": {

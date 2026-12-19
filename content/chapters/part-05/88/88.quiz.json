@@ -8,7 +8,7 @@
         {
           "text": "Approve both coordinators now. She knows the work best, and customers cannot wait while you study the problem.",
           "correct": false,
-          "feedback": "This is A's third option in Parkinson's essay: two juniors, not one equal. The request may be sincere. But in his account the new staff soon feel overworked too and start making work for each other. Hiring answers the feeling of overload before anyone has counted the work."
+          "feedback": "This is the official's third option in Parkinson's essay: two juniors, not one equal. The request may be sincere. But in his account the new staff soon feel overworked too and start making work for each other. Hiring answers the feeling of overload before anyone has counted the work."
         },
         {
           "text": "Decline new staff for this year and ask her to set clearer priorities, so the team does more with the people it has.",
@@ -35,7 +35,7 @@
         {
           "text": "Fear of blame: whoever removes the step will be blamed for any outage that follows.",
           "correct": true,
-          "feedback": "This is the blame half of the pattern the chapter describes. A sign-off added after a mistake means the next failure goes through someone else's approval. Removing it feels like an action we could be blamed for. Leaving it feels like doing nothing. The nine-day delay is spread across many teams, so nobody owns that cost."
+          "feedback": "This is the blame half of the pattern, which the Arthashastra's king shows from the top. A sign-off added after a mistake means the next failure goes through someone else's approval. Removing it feels like an action we could be blamed for. Leaving it feels like doing nothing. The nine-day delay is spread across many teams, so nobody owns that cost."
         },
         {
           "text": "Workload: the directors have too many changes to review, so approvals simply wait in a queue.",
