@@ -29,6 +29,7 @@ If you cannot write the scene sentence, pick another story. If it only half fits
 - **One concrete anchor.** One object, number or line carries the idea: the poor man's lamb, two silver coins, "Oh, yes.", the $2 million price cut nobody would pay. Build to it and give it room.
 - **Let the reader judge first.** The reader reaches the answer a beat before the text says it. David condemns the rich man, then hears "You are the man."
 - **Show, then say once.** The mechanism happens in an action, not a summary. Then the last lines state the answer plainly, in the story's own terms, once.
+- **Retell test.** A reader can retell the story to a friend in two sentences, with the anchor in it: "The US reorganized twice to connect the dots. Eight years later a father warned the embassy, and his son still got on a plane with a bomb." If the retelling needs a chart, a list of dates or the word "structure", pick a story with a sharper scene. (93's first two stories, a Soviet reorg and the 9/11 merger, passed every other check and failed this one.)
 - **Length:** about 400 words, limit 450. Cut background first, then side episodes, then numbers. Never cut the anchor or the answer.
 
 ## 4. Do not write a template
@@ -71,7 +72,7 @@ A short second story that teaches something new: the opposite outcome, the fix, 
 1. `node scripts/readability.mjs <id>`: grade 8 or below, no sentence over 30 words.
 2. Devil's advocate review, as a busy, smart reader new to the story:
    1. **Answer:** Write it in one sentence. Vague or wrong means the chapter fails.
-   2. **Anchor:** Name the scene and the detail you will remember tomorrow. None means the story fails.
+   2. **Anchor:** Name the scene and the detail you will remember tomorrow. None means the story fails. Then retell the story in two sentences. If you cannot, it fails.
    3. **Rereads:** Quote every sentence read twice and every unexplained term.
    4. **Logic:** What would a skeptic push back on ("why didn't he just…?", "what about the other cause?")
    5. **Fit:** Does the story show the title's exact mechanism? What does the contrast add?
