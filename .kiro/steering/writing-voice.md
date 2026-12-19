@@ -7,6 +7,8 @@ fileMatchPattern: 'content/chapters/**'
 
 The title is a question. The story answers it with one scene the reader will remember. The reader should finish with the answer in one sentence and the picture of the moment that proved it.
 
+A story is worth telling only if the reader wants to pass it on. It must be easy to share, and the reader must feel proud to know it.
+
 This file wins on voice over batch rules. Facts rules win over everything.
 
 ## 1. Before you write, write two sentences
@@ -21,6 +23,7 @@ If you cannot write the scene sentence, pick another story. If it only half fits
 - Prefer what readers can picture with no background: a famous event, a known company, a sport, a family.
 - One episode over hours or days, not a summary of decades. At most three dates, three named groups, two new terms. (92 spans 30 years and eight dates with no scene. 69 spans one minute of cockpit talk.)
 - If it needs a doubtful legend, invented speech or borrowed quote, pick another.
+- **Proud to share.** Pick a story with a fact most people don't know about an event they do know, or a detail that surprises: the father who warned the embassy, the misspelled name. The reader should feel smarter for knowing it and want to say "Did you know…?" at work or at dinner. A story that only proves the point, with nothing surprising in it, fails this test.
 
 ## 3. Make it land
 
@@ -72,7 +75,7 @@ A short second story that teaches something new: the opposite outcome, the fix, 
 1. `node scripts/readability.mjs <id>`: grade 8 or below, no sentence over 30 words.
 2. Devil's advocate review, as a busy, smart reader new to the story:
    1. **Answer:** Write it in one sentence. Vague or wrong means the chapter fails.
-   2. **Anchor:** Name the scene and the detail you will remember tomorrow. None means the story fails. Then retell the story in two sentences. If you cannot, it fails.
+   2. **Anchor:** Name the scene and the detail you will remember tomorrow. None means the story fails. Then retell the story in two sentences. If you cannot, it fails. Last, ask: would I be proud to tell this to a friend? If not, pick another story.
    3. **Rereads:** Quote every sentence read twice and every unexplained term.
    4. **Logic:** What would a skeptic push back on ("why didn't he just…?", "what about the other cause?")
    5. **Fit:** Does the story show the title's exact mechanism? What does the contrast add?
