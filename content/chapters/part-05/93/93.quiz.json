@@ -24,30 +24,30 @@
     },
     {
       "type": "spot-the-force",
-      "situation": "After 9/11, the US government merged 22 agencies into a new Department of Homeland Security. The FBI and the CIA stayed out. The 9/11 Commission later found that the CIA had tracked two future hijackers in 2000, but did not tell the FBI until August 2001.",
-      "question": "Which explanation best accounts for why the new department did not fix the failure behind 9/11?",
+      "situation": "After 9/11, the US created the Department of Homeland Security in 2002 and a new center to connect the dots in 2004. In 2009 a father warned the US embassy in Nigeria that his son had become an extremist. The warning, a spy report about a Nigerian man and the son's visa record sat in different offices. The son boarded a flight to Detroit with a bomb.",
+      "question": "Which explanation best accounts for why two reorgs did not stop the same kind of failure?",
       "options": [
         {
-          "text": "The agencies moved into the new department had weaker staff than the FBI and the CIA.",
+          "text": "The new department and the new center hired weaker staff than the old agencies had.",
           "correct": false,
-          "feedback": "Nothing in the commission's findings points to weak staff in the merged agencies. The failure it described was in what the CIA and FBI knew and did not share. Better people in the new department could not fix a gap between two agencies outside it."
+          "feedback": "Nothing in the story points to weak staff. The warning was received, written up and sent to Washington. The failure came after that, when the pieces were not put together."
         },
         {
-          "text": "The reorg changed who 22 agencies reported to, but the failure lived in how information moved between two agencies it left alone.",
+          "text": "The reorgs changed who reported to whom, but the failure lived in how a clue moved from one desk to the next, and that stayed the same.",
           "correct": true,
-          "feedback": "A reorg moves boxes and reporting lines. The 9/11 failure was a piece of information that sat in one agency and did not reach another. The new department did not include either agency, and it did not change their rules for sharing. So the gap stayed where it was."
+          "feedback": "The President's own words were that the government failed to integrate what it already had. The warning, the spy report and the visa record each sat in a different place, and a misspelled name broke the visa search. A new chart did not change any of those steps."
         },
         {
-          "text": "The new department was too big to manage, so nothing inside it could work well.",
+          "text": "The plot was too well hidden for any structure to catch.",
           "correct": false,
-          "feedback": "Size may have made the department hard to run, but that is not why it missed the cause. Even a perfectly run department could not fix a failure that sat between the CIA and the FBI, which were never part of it."
+          "feedback": "The plot was not hidden. The bomber's own father reported him to the US embassy five weeks before the flight. The government had the clues. It did not link them."
         }
       ]
     },
     {
       "type": "card-flip",
       "front": "When a team is underperforming, the fastest way to fix it is to change who it reports to.",
-      "back": "A change to reporting lines is the fastest thing a leader can announce, but speed of announcement is not speed of improvement. Reporting lines decide who has authority. They do not decide what the team is measured on, what approvals it needs, or how information moves. If the cause lives in those, the problem comes along into the new structure. After 9/11, the US merged 22 agencies into one department, while the failure sat in the gap between the CIA and the FBI. Find where the work waits before you decide where the boxes go."
+      "back": "A change to reporting lines is the fastest thing a leader can announce, but speed of announcement is not speed of improvement. Reporting lines decide who has authority. They do not decide what the team is measured on, what approvals it needs, or how information moves. If the cause lives in those, the problem comes along into the new structure. After 9/11, the US redrew its chart twice. In 2009 a father's warning still did not reach the people who could stop his son from boarding a plane. Find where the work waits before you decide where the boxes go."
     },
     {
       "type": "before-after",
@@ -84,7 +84,12 @@
           "text": "Attention moves to the new chart, and the real cause is left unfixed"
         }
       ],
-      "correctOrder": ["d", "b", "c", "a"]
+      "correctOrder": [
+        "d",
+        "b",
+        "c",
+        "a"
+      ]
     }
   ],
   "principle": {
