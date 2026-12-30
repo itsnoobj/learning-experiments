@@ -29,7 +29,7 @@
     },
     {
       "type": "spot-the-force",
-      "situation": "The Morgenthau Plan proposed destroying German industry after WWII. Congress initially supported it.",
+      "situation": "In 1944 President Roosevelt approved the Morgenthau Plan, which aimed to strip German industry after World War II. In 1947, US orders in Germany still said to take no steps to rebuild its economy.",
       "question": "What force made zero-sum extraction feel like the 'safe' choice?",
       "options": [
         {
@@ -71,8 +71,8 @@
     },
     {
       "type": "card-flip",
-      "front": "The OPEC trap",
-      "back": "Maximum extraction from a fixed position provokes substitution, efficiency, and escape — shrinking your future share."
+      "front": "The tariff trap",
+      "back": "Trying to win by making others lose invites them to hit back. After the 1930 Smoot-Hawley Tariff, other countries raised their own taxes, and US exports to Europe fell by about two-thirds."
     },
     {
       "type": "matching",
@@ -83,8 +83,8 @@
           "right": "Positive-sum — creating more value than you capture builds an ecosystem"
         },
         {
-          "left": "OPEC embargo (restrict supply, maximize price)",
-          "right": "Zero-sum extraction that triggers substitution and competition"
+          "left": "Smoot-Hawley Tariff (tax imports to protect home sellers)",
+          "right": "Zero-sum move that triggered retaliation and shrank trade"
         },
         {
           "left": "Salary negotiation with a fixed budget",
@@ -96,7 +96,7 @@
         },
         {
           "left": "Vendor locking customers with switching costs",
-          "right": "Extraction that eventually provokes escape (like OPEC)"
+          "right": "Extraction that eventually provokes escape"
         }
       ]
     },
@@ -116,7 +116,7 @@
     }
   ],
   "principle": {
-    "text": "The zero-sum instinct comes from ancestral environments where resources genuinely were fixed — one tribe's territory was another tribe's loss. But in most modern contexts (business, careers, relationships, knowledge), value is created, not merely distributed."
+    "text": "Most pies can grow. Treat one as fixed, and you often make it fixed."
   },
   "reflection": "Where in your life are you treating an expandable pie as fixed? What would it look like to grow it instead of fighting over slices?"
 }
