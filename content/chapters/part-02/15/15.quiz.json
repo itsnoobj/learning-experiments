@@ -3,121 +3,121 @@
   "challenges": [
     {
       "type": "scenario-choice",
-      "situation": "Your engineering team shares an on-call rotation. One engineer consistently does the minimum during their shifts — responding slowly, leaving partial notes, pushing issues to the next person. Everyone notices. Nobody confronts it. Why?",
+      "situation": "You run a small delivery company. Every company in your city promises 15-minute delivery, and every one loses money on it and pushes riders to drive too fast. You want to stop. Your two biggest rivals have said in private that they want to stop too, but none of you will go first. What do you do?",
       "options": [
         {
-          "text": "Diffusion of responsibility — in a shared rotation, no single person feels accountable for confronting the free-rider, and each person hopes someone else will handle it",
+          "text": "Propose that all three companies announce the same new delivery window on the same day, and ask the city to set a safety rule that covers every company.",
           "correct": true,
-          "feedback": "This is the bystander effect in a professional context — diffusion of responsibility. In a group, each person feels 1/N responsible for confronting the issue. Fear (B), politics (C), and standards (D) might contribute, but the primary mechanism is that nobody feels it's specifically THEIR job to act. The fix: assign clear ownership of on-call quality (shrink the responsible group to one person) or make performance visible (dashboards)."
+          "feedback": "This removes the cost of going first. If every company changes on the same day, no customer can switch to a rival that still promises 15 minutes. A city rule also binds any new company that enters later."
         },
         {
-          "text": "Fear of conflict — engineers are non-confrontational and avoid difficult conversations",
+          "text": "Drop the 15-minute promise on your own and trust customers to reward you for doing the right thing.",
           "correct": false,
-          "feedback": "Not quite. This is the bystander effect in a professional context — diffusion of responsibility. In a group, each person feels 1/N responsible for confronting the issue."
+          "feedback": "Some customers may reward you, but many will switch to a rival that still delivers in 15 minutes. You pay the full cost alone, and the riders at the other companies still drive too fast."
         },
         {
-          "text": "The free-rider is politically protected — people sense that confronting them would backfire",
+          "text": "Keep the promise until a rival drops it first, then follow.",
           "correct": false,
-          "feedback": "Not quite. This is the bystander effect in a professional context — diffusion of responsibility. In a group, each person feels 1/N responsible for confronting the issue."
+          "feedback": "Every company is thinking the same thing. If all of you wait for someone else to go first, nobody ever moves. This is how the banks in 2007 kept dancing."
         },
         {
-          "text": "The team lacks clear standards for on-call quality",
+          "text": "Keep the promise but quietly let delivery times slip.",
           "correct": false,
-          "feedback": "Not quite. This is the bystander effect in a professional context — diffusion of responsibility. In a group, each person feels 1/N responsible for confronting the issue."
+          "feedback": "This hides the change without fixing it. Customers notice the broken promise, and your rivals keep the pressure on their riders. Nothing in the market changes."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "The Montreal Protocol (ozone) succeeded while climate agreements fail — despite both being environmental collective action problems.",
-      "question": "What structural difference made ozone solvable?",
+      "situation": "In July 2007, Citigroup's chief, Chuck Prince, said in public that the easy money for risky loans would end and things would get hard. He added: \"As long as the music is playing, you've got to get up and dance. We're still dancing.\" Four months later, Citigroup's losses cost him his job.",
+      "question": "Why did Citigroup keep making risky loans after its own chief had named the danger?",
       "options": [
         {
-          "text": "Incentives — CFC alternatives were cheap and concentrated in one industry, making cooperation's cost low enough that free-riding incentives were weak",
+          "text": "Incentives: if Citigroup stopped alone, its rivals would take the deals and fees, and it would still be hurt when the market fell.",
           "correct": true,
-          "feedback": "The Montreal Protocol succeeded because structural incentives aligned: alternatives existed (cheap to cooperate), costs were concentrated in one industry (few players with disproportionate impact), and consequences were near-term. Climate fails because cooperation is expensive (entire economy must change), costs are diffuse (every industry), and consequences are distant. It's not about fear, trust, or will — it's about game structure."
+          "feedback": "Prince saw the danger. The problem was the choice he faced. Stopping alone meant paying the cost now and still sharing the damage later. Every big bank faced the same sum, so every big bank kept going."
         },
         {
-          "text": "Fear — the 'hole in the ozone' imagery scared people more than gradual warming",
+          "text": "Ignorance: Prince did not understand how risky the loans were.",
           "correct": false,
-          "feedback": "Not quite. The Montreal Protocol succeeded because structural incentives aligned: alternatives existed (cheap to cooperate), costs were concentrated in one industry (few players with disproportionate impact), and consequences were near-term. Climate fails because cooperation is expensive (entire economy must change), costs are diffuse (every industry), and consequences are distant."
+          "feedback": "Not quite. Prince said in public that things would get hard when the money dried up. He knew. The problem was that stopping alone would cost Citigroup more than going on."
         },
         {
-          "text": "Trust — 1987 had more international cooperation and less geopolitical tension",
+          "text": "Fear: Prince was afraid of being blamed for the crash.",
           "correct": false,
-          "feedback": "Not quite. The Montreal Protocol succeeded because structural incentives aligned: alternatives existed (cheap to cooperate), costs were concentrated in one industry (few players with disproportionate impact), and consequences were near-term. Climate fails because cooperation is expensive (entire economy must change), costs are diffuse (every industry), and consequences are distant."
+          "feedback": "Not quite. A bank that stopped alone would not have avoided blame or damage. The cost of stopping first, with rivals still lending, is what kept Citigroup in."
         },
         {
-          "text": "Power — the US and Europe had more political will for environmental action in the 1980s",
+          "text": "Greed: Prince personally wanted bigger bonuses than the other bank chiefs.",
           "correct": false,
-          "feedback": "Not quite. The Montreal Protocol succeeded because structural incentives aligned: alternatives existed (cheap to cooperate), costs were concentrated in one industry (few players with disproportionate impact), and consequences were near-term. Climate fails because cooperation is expensive (entire economy must change), costs are diffuse (every industry), and consequences are distant."
+          "feedback": "Not quite. Pay played a part across the industry, but the story turns on the choice every bank faced. A bank that stopped alone lost business and still got hit by the crash."
         }
       ]
     },
     {
       "type": "card-flip",
-      "front": "Collective action problem",
-      "back": "Everyone benefits from cooperation, but nobody has individual incentive to cooperate first — because free-riding on others' cooperation is cheaper"
+      "front": "If everyone in an industry knows a practice is harmful, they will stop it.",
+      "back": "Knowing is not enough. In July 2007 the head of America's largest bank said the easy money would end, and he kept lending anyway. The first firm to stop pays the full cost at once, while the harm of going on is shared and comes later. So each firm keeps going until something makes them all stop together."
     },
     {
       "type": "card-flip",
-      "front": "Free-riding",
-      "back": "Enjoying the benefits of others' cooperation without contributing yourself. Rational for individuals, catastrophic for groups."
+      "front": "The cost of going first",
+      "back": "The loss a firm or person takes by stopping a shared bad habit before the others do. Rivals take the business, and the shared harm still arrives. When this cost is high, everyone waits."
     },
     {
       "type": "card-flip",
-      "front": "Diffusion of responsibility",
-      "back": "In large groups, each person feels 1/N responsible. At large N, nobody feels responsible enough to act. Cooperation never starts."
+      "front": "A rule that binds everyone",
+      "back": "A standard, law or agreement that makes all players stop at the same time. The Montreal Protocol bound every country that joined to cut CFCs on one schedule. Once every rival had to stop, stopping no longer meant losing to them."
     },
     {
       "type": "card-flip",
-      "front": "Conditional cooperation",
-      "back": "Most people will cooperate IF they see others cooperating. The deadlock is everyone waiting for everyone else to go first."
+      "front": "Waiting for others to go first",
+      "back": "Most people will do their share once they see others doing theirs. When everyone waits for that signal, nobody moves. A public first step, or a joint start date, breaks the wait."
     },
     {
       "type": "matching",
-      "instruction": "Match each concept to its description:",
+      "instruction": "Match each situation to what it shows:",
       "pairs": [
         {
-          "left": "Climate change (195 countries, decades away, whole-economy costs)",
-          "right": "Structurally unsolvable through voluntary cooperation alone — too many players, too diffuse, too long-term"
+          "left": "Citigroup keeps lending in 2007 after its chief says the music will stop",
+          "right": "The cost of going first: a bank that stopped alone would lose deals and still be hit by the crash"
         },
         {
-          "left": "Montreal Protocol (few CFC producers, cheap alternative, visible hole)",
-          "right": "Structurally solvable — concentrated costs, cheap cooperation, visible evidence, near-term stakes"
+          "left": "The Montreal Protocol binds every country that joins to cut CFCs on one schedule",
+          "right": "A rule that binds everyone, so no maker has to stop first"
         },
         {
-          "left": "Making team contributions visible on a shared dashboard",
-          "right": "Breaks free-riding by removing anonymity — conditional cooperators activate when they see others contributing"
+          "left": "Three rival firms announce the same change on the same day",
+          "right": "A joint step that removes the cost of going first"
         },
         {
-          "left": "Breaking a 50-person shared-resource problem into five 10-person groups",
-          "right": "Shrinking the group so social monitoring and reputation effects function"
+          "left": "One engineer writes the documentation while the rest of the team ships features",
+          "right": "One person pays the cost while everyone shares the benefit"
         },
         {
-          "left": "One person documenting code while everyone else benefits without contributing",
-          "right": "Classic free-rider problem — the contributor bears costs while benefits are shared equally"
+          "left": "Each firm says, \"We will stop when the others do\"",
+          "right": "Everyone waits for a signal, so nobody moves"
         }
       ]
     },
     {
       "type": "before-after",
-      "context": "Which response shows better understanding of the underlying dynamics?",
+      "context": "Your industry relies on a practice that everyone agrees will cause harm. Two ways to respond:",
       "scenarioA": {
-        "label": "Redesigning the game",
-        "text": "Moral appeal alone fails in collective action problems. I make contributions visible, reduce cooperation costs, shrink the group to where monitoring works, and go first to break the 'waiting for others' deadlock. I fix the structure, not the people."
+        "label": "Change the rules for everyone",
+        "text": "I find two rivals who also want to stop. We agree on a shared standard, announce it on the same day, and ask our trade group to make it a rule for all members. Inside my team, I build the cost into the plan so no single person pays it."
       },
       "scenarioB": {
-        "label": "Appealing to conscience",
-        "text": "If we all just did the right thing — contributed fairly, stopped free-riding, cooperated — the problem would be solved. People need to be more responsible."
+        "label": "Appeal to conscience",
+        "text": "I give a talk at the industry conference about why the practice is wrong and ask every company to do the right thing. Then I wait to see who stops first."
       },
       "correctScenario": "A",
-      "explanation": "The stronger response redesigns the game — making contributions visible, lowering cooperation costs, shrinking the group — because moral appeal alone cannot fix a collective-action problem."
+      "explanation": "Everyone already knows the practice is harmful, as Prince did in 2007. Telling them again does not change the cost of going first. A shared standard and a common start date remove that cost, so firms can stop without losing to their rivals."
     }
   ],
   "principle": {
-    "text": "Collective action problems arise when the individually rational choice (free-ride) produces a collectively irrational outcome (everyone defects, everyone suffers). The larger the group, the worse the problem — because individual contributions are invisible and enforcement is impossible.",
-    "subtext": "The structural conditions that make collective action solvable: few players, cheap alternatives, visible contributions, symmetric costs/benefits, near-term consequences, and enforceable agreements. When these exist, cooperation emerges naturally. When they don't, moral appeal alone will fail."
+    "text": "Whole industries do the wrong thing together when the first firm to stop pays the full cost at once, while the harm of going on is shared and comes later.",
+    "subtext": "Each firm can see the danger and still keep going, because its rivals do. The fix is a rule that makes everyone stop at the same time, so no one has to go first."
   },
-  "reflection": "What collective action problem is your team or organization stuck in? Which of the structural conditions for cooperation is missing?"
+  "reflection": "What does your team or industry keep doing that everyone knows is wrong? What would it cost you to stop alone, and what rule would let everyone stop together?"
 }
