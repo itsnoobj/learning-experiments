@@ -24,23 +24,23 @@
     },
     {
       "type": "spot-the-force",
-      "situation": "Elizabeth Holmes started Theranos genuinely wanting to revolutionize healthcare. As the technology failed, she escalated with fake demonstrations and intimidation of whistleblowers rather than admitting the technology wasn't ready.",
-      "question": "What drove the escalation from vision to fraud?",
+      "situation": "Elizabeth Holmes promised a machine that could run hundreds of tests from one drop of blood. By the end of 2014, it ran only 15 of the more than 240 tests Theranos offered. By then Walgreens sold the tests, famous names sat on the board, and the company was valued at about $9 billion. Theranos did not tell the public.",
+      "question": "What kept Theranos from admitting the machine was not ready?",
       "options": [
         {
-          "text": "Greed — she wanted to maintain her billionaire status and couldn't afford to admit failure.",
-          "correct": false,
-          "feedback": "Holmes lived modestly and wasn't motivated by wealth. The real driver was deeper: identity preservation. 'I am a visionary who will change healthcare' was so fused with her self-concept that admitting failure felt like annihilation — not financial loss, but existential threat."
-        },
-        {
-          "text": "Identity preservation — the real motive (being seen as a visionary) gradually overtook the stated motive (help patients) without conscious choice, because admitting failure would destroy the identity.",
+          "text": "The cost of the truth: each new backer and deal made admitting the gap more expensive.",
           "correct": true,
-          "feedback": "The gap widened not through deliberate fraud but through the unconscious priority of identity over mission. Each rationalization ('it'll work eventually') preserved the visionary identity while the stated mission receded. People don't always know their own real motives — especially when those motives are about who they need to be."
+          "feedback": "Early on, the truth would have cost a few investors. After Walgreens and a $9 billion price, it would have cost the whole company. When a promise and a stronger pressure point different ways, people follow the pressure."
         },
         {
-          "text": "Sunk cost fallacy — she'd invested too many years to turn back, so she kept pushing forward even when the evidence was against her.",
+          "text": "Nobody inside the company knew the machine had problems.",
           "correct": false,
-          "feedback": "Sunk cost is a factor, but it doesn't explain the specific escalation to fraud. What makes someone fabricate results isn't 'I've spent too long on this' — it's 'admitting failure would destroy who I am.' The identity motive is what makes the sunk cost feel unsurvivable."
+          "feedback": "People inside knew. In 2014 an employee, Tyler Shultz, emailed Holmes that the lab had ignored failed quality checks. Theranos pressed him with lawyers instead of fixing the problem."
+        },
+        {
+          "text": "The board told her to keep quiet about the machine.",
+          "correct": false,
+          "feedback": "Nothing in the story says that. When Tyler Shultz went to his grandfather on the board, his grandfather stood by Holmes. The board believed the promise."
         }
       ]
     },
@@ -84,12 +84,17 @@
           "text": "They don't know their own real motives — identity or safety needs override stated goals unconsciously"
         }
       ],
-      "correctOrder": ["a", "b", "c", "d"]
+      "correctOrder": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
     }
   ],
   "principle": {
-    "text": "Watch the incentives, not the words.",
-    "subtext": "The gap between what people say and do usually isn't deception — it's a hierarchy of motives they haven't examined. Make it safe to tell the truth, and the gap closes."
+    "text": "Watch what the truth would cost them, not only what they say.",
+    "subtext": "A promise is made once. The pressure against it grows every day. Lower the cost of honesty, and more promises are kept."
   },
   "reflection": "Think of a commitment you made recently that you haven't fully kept. What's your stated reason? And if you're honest — what incentive or need is actually winning? What would make it safe for you to say that out loud?"
 }
