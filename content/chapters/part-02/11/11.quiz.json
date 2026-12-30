@@ -33,9 +33,9 @@
           "feedback": "The quote contains no sign of that. The controller reasons about the union's own importance. The costly preparation, the FAA's contingency plan, is what the quote leaves out."
         },
         {
-          "text": "A firm record that the government backs down, built on the 1969 and 1970 sickouts, which he believed would repeat.",
+          "text": "A firm record that the government backs down, built on the 1970 strike, which he believed would repeat.",
           "correct": false,
-          "feedback": "The record was mixed. After the 1969 and 1970 sickouts the FAA fired about 100 local leaders and suspended most participants. The controller's comment does not rest on that history."
+          "feedback": "The record was mixed. After the 1970 strike the FAA fired about 100 local leaders and suspended most of the others. The controller's comment does not rest on that history."
         },
         {
           "text": "His own side's leverage, which described what the strikers needed to be true more than anything the other side had done.",
@@ -69,7 +69,7 @@
       "items": [
         {
           "id": "a",
-          "text": "About 450 controllers stay home for two days; the FAA stops recognizing the union for a time"
+          "text": "PATCO backs Reagan in the 1980 election"
         },
         {
           "id": "b",
@@ -84,7 +84,12 @@
           "text": "Reagan fires 11,345 controllers who have not returned"
         }
       ],
-      "correctOrder": ["a", "b", "c", "d"]
+      "correctOrder": [
+        "b",
+        "a",
+        "c",
+        "d"
+      ]
     }
   ],
   "principle": {
