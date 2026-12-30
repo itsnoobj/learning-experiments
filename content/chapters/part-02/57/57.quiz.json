@@ -24,7 +24,7 @@
     },
     {
       "type": "spot-the-force",
-      "situation": "In June 1952 Rickover received the Legion of Merit from the Navy secretary for the Nautilus work. According to Time, soon afterwards a selection board passed him over for the second time, despite pleas from the Navy secretary and from his own superiors.",
+      "situation": "In June 1952 the Navy Secretary gave Rickover a medal for the Nautilus work at the keel-laying. The very next day, a selection board passed him over for the second time, despite letters for his promotion from the Navy Secretary and his own bosses.",
       "question": "What does this episode show about being passed over?",
       "options": [
         {
@@ -47,7 +47,7 @@
     {
       "type": "card-flip",
       "front": "Rickover proves that if you keep working hard after being passed over, you will be promoted.",
-      "back": "Not exactly. Rickover was passed over twice, in 1951 and 1952, and was then selected in 1953 after the press, Congress and the Navy secretary acted. The case shows a person who kept the visible work going so that influential people had something to argue for. It is one case, our main source is an admiring 1954 Time profile, and the chapter treats the reversal as help from others, not a guarantee."
+      "back": "Not exactly. Rickover was passed over twice, in 1951 and 1952, and was selected in 1953 only after newspapers, Congress and a new Navy Secretary acted. His work did not promote him by itself. It gave people with power something to point to when they argued for him. Benedict Arnold, passed over in 1777, kept count of what he was owed instead, and it ended in treason."
     },
     {
       "type": "before-after",
@@ -88,7 +88,13 @@
           "text": "A specially instructed board selects Rickover for rear admiral"
         }
       ],
-      "correctOrder": ["b", "a", "d", "c", "e"]
+      "correctOrder": [
+        "b",
+        "a",
+        "d",
+        "c",
+        "e"
+      ]
     }
   ],
   "principle": {
