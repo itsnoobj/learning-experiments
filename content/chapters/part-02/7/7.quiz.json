@@ -3,121 +3,111 @@
   "challenges": [
     {
       "type": "scenario-choice",
-      "situation": "Two VPs in a company disagree about product direction. Both have dug in publicly. Neither will back down in meetings. The conflict is paralyzing the team. What's the Kennedy move?",
+      "situation": "You are about to negotiate a contract with a new client. Neither side has named a price yet. You know your costs well, and you have a good idea what similar work sells for. The client has asked you to send a proposal first.",
       "options": [
         {
-          "text": "Create a private channel (1-on-1 with each VP separately) to find a synthesis that lets both claim contribution, then present the joint solution publicly",
+          "text": "Send a clear proposal with a well-supported price near the top of the fair range.",
           "correct": true,
-          "feedback": "This is a chicken game — both VPs can't back down publicly without losing face. Kennedy's move was the back-channel: private communication that lets both sides cooperate without the audience cost. A 50/50 split (option D) often satisfies nobody. Escalation (option B) creates a loser. Waiting (option C) lets the crash happen. The back-channel changes the game from 'who yields publicly' to 'who gets credit for the synthesis.'"
+          "feedback": "Here your first move claims something that lasts. A first price becomes the reference point, and the counteroffer moves toward it. You know the market, so you lose little by going first and gain a lot."
         },
         {
-          "text": "Escalate to the CEO and force a decision from above",
+          "text": "Refuse to name a price and insist the client goes first.",
           "correct": false,
-          "feedback": "Not quite. This is a chicken game — both VPs can't back down publicly without losing face. Kennedy's move was the back-channel: private communication that lets both sides cooperate without the audience cost."
+          "feedback": "Waiting helps when your first move is a guess that shows your hand. You are not guessing here. You know the market, and a first price would set the terms. Refusing also risks the deal."
         },
         {
-          "text": "Let the conflict play out — eventually one will yield when they see the team impact",
+          "text": "Name a low price so the client feels it is a bargain.",
           "correct": false,
-          "feedback": "Not quite. This is a chicken game — both VPs can't back down publicly without losing face. Kennedy's move was the back-channel: private communication that lets both sides cooperate without the audience cost."
+          "feedback": "Going first does set the reference point, but a low first price sets it against you. The rest of the talk will move around that low number."
         },
         {
-          "text": "Propose a compromise that splits the difference between both positions",
+          "text": "Send several very different prices and let the client pick.",
           "correct": false,
-          "feedback": "Not quite. This is a chicken game — both VPs can't back down publicly without losing face. Kennedy's move was the back-channel: private communication that lets both sides cooperate without the audience cost."
+          "feedback": "This shows your hand without claiming anything. The client will simply pick the lowest price."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "Japanese nemawashi involves consulting every stakeholder privately before any formal meeting. The person who proposes in the meeting has already secured agreement.",
-      "question": "What force gives the last-mover power here?",
+      "situation": "In the 1976 European Championship final, Antonín Panenka took the deciding penalty. Goalkeepers must dive before they can see where the ball goes, and Sepp Maier dived to his left. Panenka chipped the ball softly into the middle of the goal, and Czechoslovakia won.",
+      "question": "Why did going first lose here?",
       "options": [
         {
-          "text": "Uncertainty — by gathering everyone's positions first, the last-mover eliminates uncertainty and constructs a proposal no one can object to",
+          "text": "The keeper's dive was a guess that the kicker could see and answer, so the kicker who waited had more information.",
           "correct": true,
-          "feedback": "Nemawashi is fundamentally about information advantage: the last-mover knows everyone's position, red lines, and preferences. They use this to construct a proposal that's already pre-approved. It's not about authority (anyone can do nemawashi), trust (the relationships are instrumental), or fear (people could still object). It's about eliminating uncertainty — the last-mover operates with complete information while first-movers operate blind."
+          "feedback": "Maier had to commit first, and his move did not claim anything lasting. It only showed Panenka where not to put the ball."
         },
         {
-          "text": "Power — the person doing nemawashi has more organizational authority to consult widely",
+          "text": "Maier was a weak goalkeeper.",
           "correct": false,
-          "feedback": "Not quite. Nemawashi is fundamentally about information advantage: the last-mover knows everyone's position, red lines, and preferences. They use this to construct a proposal that's already pre-approved."
+          "feedback": "Maier was one of the best keepers in the world. Any keeper has to move first on a penalty. The order of moves beat him, not a lack of skill."
         },
         {
-          "text": "Trust — the slow, personal approach builds deeper trust than rapid first-movers",
+          "text": "Panenka got lucky with a wild kick.",
           "correct": false,
-          "feedback": "Not quite. Nemawashi is fundamentally about information advantage: the last-mover knows everyone's position, red lines, and preferences. They use this to construct a proposal that's already pre-approved."
+          "feedback": "Panenka had practiced this kick for a long time after training. He built it to use the keeper's early dive against him."
         },
         {
-          "text": "Fear — stakeholders are afraid to object in the formal meeting after private agreement",
+          "text": "Going second always wins.",
           "correct": false,
-          "feedback": "Not quite. Nemawashi is fundamentally about information advantage: the last-mover knows everyone's position, red lines, and preferences. They use this to construct a proposal that's already pre-approved."
+          "feedback": "Not always. In Connect Four, the first player can always win by starting in the middle column. Going first wins when the first move claims something lasting."
         }
       ]
     },
     {
       "type": "card-flip",
-      "front": "First-mover advantage",
-      "back": "Exists when the game rewards commitment, framing, and lock-in. Setting standards, defining markets, establishing norms. You win by making others respond to YOUR frame."
+      "front": "When does going first win?",
+      "back": "When the first move claims something that lasts and that others must work around: a first price, a standard, the middle column in Connect Four. The others then play on your terms."
     },
     {
       "type": "card-flip",
-      "front": "Last-mover advantage",
-      "back": "Exists when the game rewards information and adaptation. Complex negotiations, uncertain markets, multi-stakeholder decisions. You win by knowing everyone's position before acting."
-    },
-    {
-      "type": "card-flip",
-      "front": "The game of chicken",
-      "back": "Two players driving at each other — whoever swerves is 'weak' but if neither swerves, both crash. Commitment becomes both weapon and trap."
-    },
-    {
-      "type": "card-flip",
-      "front": "Kennedy's blockade (the third option)",
-      "back": "Refusing the binary (invade or accept), introducing a graduated response that shifts the next move to the opponent and creates time for face-saving resolution."
+      "front": "When does going first lose?",
+      "back": "When the first move is only a guess or an offer the other side can see and then answer. Maier's dive told Panenka where not to put the ball. The one who moves second plays with more information."
     },
     {
       "type": "matching",
-      "instruction": "Match each concept to its description:",
+      "instruction": "Match each situation to the better timing:",
       "pairs": [
         {
-          "left": "Startup launching a product in a brand-new category",
-          "right": "First-mover advantage — framing the category and capturing network effects early"
+          "left": "Making the first offer in a price negotiation you understand well",
+          "right": "Go first: the first number becomes the reference point"
         },
         {
-          "left": "Amazon entering markets after others prove demand",
-          "right": "Last-mover advantage — learning from first-movers' mistakes, entering with superior execution"
+          "left": "Guessing which way a penalty taker will shoot",
+          "right": "Go second if you can: the first move is a guess the other side can see"
         },
         {
-          "left": "Two countries in a tariff escalation war",
-          "right": "Chicken game — both lose from escalation but neither wants to be seen yielding first"
+          "left": "Setting the file format everyone in a new industry will use",
+          "right": "Go first: the standard lasts and others must build around it"
         },
         {
-          "left": "Doing private 1-on-1s before a big team proposal",
-          "right": "Nemawashi — eliminating uncertainty by gathering positions before committing publicly"
+          "left": "Stating your limit before you know what the other side wants",
+          "right": "Go second: your move only shows your hand"
         },
         {
-          "left": "CEO publicly announcing a pivot before securing board buy-in",
-          "right": "First-mover gamble — framing power but risks being opposed publicly with no exit"
+          "left": "Dropping the first disc in Connect Four",
+          "right": "Go first: a disc in the middle column can never be taken back"
         }
       ]
     },
     {
       "type": "before-after",
-      "context": "Which response shows better understanding of the underlying dynamics?",
+      "context": "Which way of thinking about timing is stronger?",
       "scenarioA": {
-        "label": "Timing is strategic",
-        "text": "I diagnose the game first. Does it reward commitment (go first) or information (go last)? In chicken dynamics, I look for the third option. I never let 'appearing strong' override the question of what actually produces the best outcome."
+        "label": "Ask what the move leaves behind",
+        "text": "Before I move, I ask whether my move claims something lasting or only shows my hand. If it locks something in, I move early. If it is a guess the other side can answer, I wait and let them move first."
       },
       "scenarioB": {
         "label": "Speed is always power",
-        "text": "I need to move first — set the agenda, stake my position, force others to respond. Hesitation is weakness. The first-mover captures the market/conversation/frame."
+        "text": "I always move first. Waiting looks weak, and the first mover sets the agenda."
       },
       "correctScenario": "A",
-      "explanation": "The stronger response diagnoses the game before acting — moving first when it rewards commitment, last when it rewards information — instead of assuming going first always wins."
+      "explanation": "Going first wins only when the first move claims something lasting, like the middle column in Connect Four. When the first move is a guess, like a goalkeeper's dive, the one who moves second has the advantage."
     }
   ],
   "principle": {
-    "text": "First-mover advantage is real but conditional. It exists when: - The game rewards commitment (standards, platforms, network effects) - Framing the conversation gives lasting structural power - Speed creates lock-in that's expensive to reverse",
-    "subtext": "Last-mover advantage is equally real. It exists when: - The game rewards information (complex negotiations, uncertain markets) - Others' positions reveal weaknesses you can exploit - Patience allows you to build a better response"
+    "text": "Going first wins when the first move claims something that lasts. It loses when the first move only shows your hand.",
+    "subtext": "Before you move, ask what your move leaves behind. If it locks something in, move early. If it is a guess the other side can answer, wait."
   },
-  "reflection": "In your current most important negotiation or decision, is it a first-mover or last-mover game? Are you playing the timing correctly?"
+  "reflection": "Think of a choice you face this month. Will your first move lock something in, or will it only show the others your plan?"
 }
