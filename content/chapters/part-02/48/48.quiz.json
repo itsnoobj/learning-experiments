@@ -11,89 +11,89 @@
           "feedback": "The objection is about an old loss, not about the new system's benefits. The chapter says that treating this as a logic problem misses the loss behind it. Charts do not address a fear of losing records."
         },
         {
-          "text": "Treat it like the monkeys: the team is pulling down anyone who tries, so replace the people who remember the old problem.",
+          "text": "Make the new system mandatory from Monday, since the old fear has no basis and the savings are clear.",
           "correct": false,
-          "feedback": "The fable shows a rule that outlived its cause, and the chapter's first step is to find the cause and check whether it still applies. Replacing the people who hold the memory skips that step and confirms their fear."
+          "feedback": "Forcing the change confirms the fear that their concerns do not matter. The chapter's first step is to find out what people would lose and deal with it."
         },
         {
           "text": "Ask what happened last time and whether it could happen again, then name the loss and offer a trial on a single task.",
           "correct": true,
-          "feedback": "This follows the Move: ask where the rule came from, name the loss, and make the first step tiny. If the old reason no longer applies, say so. If it still applies, deal with it first."
+          "feedback": "This follows the Move: find out what people would lose, name the loss, and make the first step tiny. If the old risk no longer applies, say so. If it still applies, deal with it first."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "In the monkey fable, the water is turned off. Every monkey that was sprayed is replaced, and the monkeys now in the cage have never been sprayed. They still pull down any newcomer who climbs.",
-      "question": "What does this part of the fable show?",
+      "situation": "In 1975 a Kodak engineer built the first digital camera. He told managers it could compete with film in 15 to 20 years. Their answer: \"That's cute — but don't tell anyone about it.\" Kodak made most of its money from film.",
+      "question": "Why did managers hold back a camera that could one day help their company?",
       "options": [
         {
-          "text": "The monkeys are afraid of losing the banana, which is the kind of loss that the chapter says people resist.",
+          "text": "They could not see any benefit, because the first camera was slow and the pictures were poor.",
           "correct": false,
-          "feedback": "The monkeys lose nothing by climbing except being pulled down. The chapter says the fable shows resistance that outlives its cause. The loss people fear is covered in the principle and psychology sections."
+          "feedback": "They heard the 15-to-20-year forecast. The benefit was visible but far away. The chapter says people resist what they would lose, not what they cannot see."
         },
         {
-          "text": "Resistance can outlive its cause, because monkeys who never saw the reason keep enforcing the rule.",
+          "text": "The gain was years away and uncertain, while the loss of film profits, skills and careers was close and certain.",
           "correct": true,
-          "feedback": "This is the chapter's reading of the fable. It also matches the imagined team, where nobody present was there when the earlier rollout went badly, and the rule persists."
+          "feedback": "A loss felt now weighs more than a gain promised later. Kodak's managers saw digital coming and still protected the business that paid them."
         },
         {
-          "text": "Experimenters have shown in a laboratory that monkeys behave this way, so people must do the same.",
+          "text": "They were lazy and did not want to do the hard work of building a new product.",
           "correct": false,
-          "feedback": "The chapter says the ladder experiment as told never happened. What is documented is Stephenson's smaller 1967 study of monkeys avoiding an object after air blasts, and a fable is not evidence about people."
+          "feedback": "Kodak later did build digital cameras, and in 2005 it led US sales. The problem was not effort. It kept treating digital as a way to protect film and prints."
         }
       ]
     },
     {
       "type": "card-flip",
-      "front": "The five-monkeys ladder experiment is a famous study showing that people resist change out of habit.",
-      "back": "The ladder experiment as told never happened. What is documented is Stephenson's 1967 study, where monkeys trained to avoid an object by air blasts passed the avoidance to untrained partners, according to secondary accounts. The chapter tells the ladder story as a fable and maps it to a team: resistance can outlive its cause and be enforced by people who never experienced it."
+      "front": "If people can see that a change will help them, they will make it.",
+      "back": "Seeing the benefit is not enough. Kodak's managers saw where digital was heading in 1975 and still told its inventor to keep quiet, because the gain was years away and the loss of film was immediate. Fujifilm made the change by naming the loss and giving its film experts new work."
     },
     {
       "type": "before-after",
       "context": "A manager must introduce a new scheduling tool to a team that has used the old one for years. Two openings for the first meeting.",
       "scenarioA": {
         "label": "Opening A",
-        "text": "\"I know this means re-learning something you are already good at, and that is a real cost. Does anyone remember why we kept the old way, and who would like to try it on one task this week?\""
+        "text": "\"I know this means re-learning something you are already good at, and that is a real cost. What would you lose with the new tool, and who would like to try it on one task this week?\""
       },
       "scenarioB": {
         "label": "Opening B",
         "text": "\"The new tool is faster and it is mandatory from Monday. Here are the numbers that prove it.\""
       },
       "correctScenario": "A",
-      "explanation": "Opening A names the loss, asks where the old rule came from, and makes the first step tiny. Opening B treats the problem as one of logic and forces the change, which the chapter says confirms the fear and hardens resistance into identity."
+      "explanation": "Opening A names the loss, asks what people would lose, and makes the first step tiny. Opening B treats the problem as one of logic and forces the change, which the chapter says confirms the fear and hardens resistance into identity."
     },
     {
       "type": "drag-match",
-      "instruction": "Put the steps of the monkey fable in order:",
+      "instruction": "Put the events of the Kodak story in order:",
       "items": [
         {
           "id": "a",
-          "text": "One monkey is replaced by a newcomer, who is pulled down when it climbs"
+          "text": "Managers tell Sasson: \"That's cute — but don't tell anyone about it\""
         },
         {
           "id": "b",
-          "text": "The water is turned off"
+          "text": "Kodak leads US sales of digital cameras"
         },
         {
           "id": "c",
-          "text": "Whenever a monkey climbs, all five are sprayed"
+          "text": "Sasson builds a toaster-sized camera that uses no film"
         },
         {
           "id": "d",
-          "text": "No monkey in the cage has ever been sprayed, and none climbs"
+          "text": "Kodak files for bankruptcy"
         },
         {
           "id": "e",
-          "text": "The monkeys learn to pull down any monkey that tries"
+          "text": "Sasson tells managers digital could compete with film in 15 to 20 years"
         }
       ],
-      "correctOrder": ["c", "e", "b", "a", "d"]
+      "correctOrder": ["c", "e", "a", "b", "d"]
     }
   ],
   "principle": {
     "text": "People do not resist change as such. They resist what they would lose.",
-    "subtext": "A rule can outlive its reason when people who never learned the reason enforce it. Find where the rule came from, then name the loss."
+    "subtext": "The gain is years away and the loss is now. Name the loss, and give people's skills a place in what comes next."
   },
-  "reflection": "What change are you resisting, and what would you lose? Is there an old rule behind your resistance that nobody has checked recently?"
+  "reflection": "What change are you resisting, and what would you lose? Is the gain far away while the loss is close?"
 }
