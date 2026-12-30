@@ -3,93 +3,98 @@
   "challenges": [
     {
       "type": "scenario-choice",
-      "situation": "A senior engineer is asked to take on a mentoring session every Friday — on top of an already full schedule. She's exhausted, and her own work is slipping. But she's always been 'the person who shows up for others.' Saying no feels physically wrong.",
+      "situation": "A product lead pushed hard for a launch date. A week before launch, a tester reports that the payment flow fails for some users. The lead feels a strong urge to dismiss it. Delaying would mean the people who doubted the date were right.",
       "options": [
         {
-          "text": "Say yes — the team needs her, and a few more weeks won't hurt.",
+          "text": "Launch on the date. Holding firm under pressure is what leaders do.",
           "correct": false,
-          "feedback": "This is the loop. 'A few more weeks' is always the justification, and the cost compounds invisibly. If saying no feels like identity-death rather than a simple decision, the yes isn't generosity — it's compulsion."
+          "feedback": "Holding firm only counts as strength if you could also stop. Here the urge to dismiss the report comes from not wanting to look wrong, not from the facts."
         },
         {
-          "text": "Decline this one clearly: 'I can't this time.' Watch what happens inside — if it feels like self-betrayal, that's the information.",
+          "text": "Treat the report as a fact about the product, check it, and move the date if the fault is real.",
           "correct": true,
-          "feedback": "One deliberate 'no' tests whether the behavior is a choice or a cage. If declining a single request feels like identity collapse, that reveals the ego driving it — not generosity."
+          "feedback": "This separates the plan from the self. A strong lead can go on or stop, as the facts say. Changing the date is not a defeat. Ignoring a real fault to save face is."
         },
         {
-          "text": "Say yes but set a boundary that she'll only do 30 minutes instead of an hour.",
+          "text": "Ask the tester to keep the report quiet until after launch.",
           "correct": false,
-          "feedback": "Half-measures preserve the identity while pretending to address the problem. The issue isn't duration — it's that she can't refuse at all. Negotiating terms instead of testing the 'no' avoids confronting the real pattern."
+          "feedback": "This hides the warning to protect the lead's image. It is the same move as treating a safety concern as an insult: the warning becomes the enemy, not the fault."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "Karna in the Mahabharata gives away his invincible armor to an enemy disguised as a beggar — knowing it will likely mean his death in battle the next day. He has been warned this would happen. He gives it away anyway.",
-      "question": "What force primarily drives Karna to choose death over refusal?",
+      "situation": "A deep-sea expert warns Stockton Rush that his Titan sub needs an independent check before it carries more clients. Rush replies that he takes such warnings as \"a serious personal insult\" and keeps diving. Five years later, Titan implodes.",
+      "question": "What force turns the warning into an insult?",
       "options": [
         {
-          "text": "Genuine generosity — he truly cares more about others than himself.",
+          "text": "Bold courage. Inventors must ignore people who say no.",
           "correct": false,
-          "feedback": "Genuine generosity can say no when the cost is self-destruction. Karna's giving is compulsive — he literally cannot refuse even when it kills him. That's not generosity choosing. That's identity demanding."
+          "feedback": "Courage can still check the hull. Rush's boldness could only go one way, so it was not a free choice. It was protecting his image."
         },
         {
-          "text": "Ego disguised as virtue — his identity as 'the one who never refuses' is more important than survival.",
+          "text": "Ego disguised as strength. Listening would mean his critics were right, so refusing to listen felt brave.",
           "correct": true,
-          "feedback": "Karna would rather die as the generous one than live as someone who once said no. The identity — not kindness — is the master. When virtue can't bend even to save your life, it's ego wearing a noble mask."
+          "feedback": "Yes. A warning about the hull became an attack on him. Once that happened, backing down felt like defeat, and the refusal to listen felt like courage."
         },
         {
-          "text": "Honor and duty — his warrior code requires him to give to anyone who asks.",
+          "text": "Lack of information. He did not know the hull could fail.",
           "correct": false,
-          "feedback": "The warrior code is the story the ego tells to justify the compulsion. Others in the same tradition say no when appropriate. Karna can't — because for him, the code isn't a guideline. It's the only self he has."
+          "feedback": "He had the information. His own head of marine operations and outside experts told him. The problem was not what he knew, but what listening would cost his pride."
         }
       ]
     },
     {
       "type": "card-flip",
-      "front": "If someone always shows up for others, that's just who they are — it's genuine strength and selflessness.",
-      "back": "Genuine strength is flexible — it can say yes or no depending on the situation. If the behavior can't bend, if saying no feels like identity collapse rather than a simple choice, it's not virtue. It's a compulsion wearing a virtue's name. The tell is rigidity: ego-driven strength can only do one thing."
+      "front": "A leader who never backs down is showing strength.",
+      "back": "Strength can go on or turn back, as the facts say. Shackleton turned back 180 kilometres from the South Pole to save his men. If backing down feels impossible, the \"strength\" is protecting an image, not the goal."
     },
     {
       "type": "before-after",
-      "context": "A manager is known for 'never backing down' in negotiations — both with vendors and with her own team.",
+      "context": "A manager is known for never backing down in negotiations, with vendors and with her own team.",
       "scenarioA": {
         "label": "The 'never backs down' manager",
         "text": "Refuses to concede any point in a vendor negotiation even when the vendor's counter-offer is actually better for the company. She can't yield because yielding 'isn't who she is.' The deal falls through."
       },
       "scenarioB": {
         "label": "The clear-eyed negotiator",
-        "text": "Holds firm on the points that matter, concedes on the points where the vendor's proposal genuinely improves the outcome. She separates conviction from identity — she can change position without changing who she is."
+        "text": "Holds firm on the points that matter, concedes on the points where the vendor's proposal genuinely improves the outcome. She separates conviction from identity. She can change position without changing who she is."
       },
       "correctScenario": "B",
-      "explanation": "The first manager's 'strength' is brittle — it can only do one thing because doing the other would expose what's underneath. The second has genuine confidence: flexible enough to adapt, secure enough that yielding a point doesn't threaten her sense of self."
+      "explanation": "The first manager's firmness can only go one way, because yielding would feel like losing. The second can hold or bend as the facts say, so her firmness is a choice, not a defence of her image."
     },
     {
       "type": "drag-match",
-      "instruction": "Put these diagnostic steps in the right order to test whether a behavior is genuine virtue or ego in disguise:",
+      "instruction": "Put these steps in order to check whether your firmness is strength or ego:",
       "items": [
         {
           "id": "a",
-          "text": "Take a behavior you're proud of (generosity, toughness, loyalty)"
+          "text": "Set your turn-back point before you start"
         },
         {
           "id": "b",
-          "text": "Ask: could I do the opposite if the situation genuinely required it?"
+          "text": "Notice when a warning feels like a personal attack"
         },
         {
           "id": "c",
-          "text": "Notice who actually benefits — them, or your image of yourself?"
+          "text": "Rewrite the warning as a fact about the plan, not about you"
         },
         {
           "id": "d",
-          "text": "Try one deliberate exception and watch what happens inside"
+          "text": "Check it against your turn-back point and go on or stop"
         }
       ],
-      "correctOrder": ["a", "b", "c", "d"]
+      "correctOrder": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
     }
   ],
   "principle": {
-    "text": "Ego's favourite disguise is virtue.",
-    "subtext": "The person who can never say no calls it generosity. The one who never backs down calls it conviction. But when the behaviour can't bend — when it's compulsive rather than chosen — it's not virtue. It's identity protecting itself at any cost."
+    "text": "Ego dresses up a refusal to bend as courage.",
+    "subtext": "Real strength can go on or turn back, as the facts say. When a warning feels like an insult and backing down feels like losing, the strength protects an image, not the goal."
   },
-  "reflection": "What's a behavior you consider a strength that you literally cannot imagine not doing — even when it costs you? What would happen to your sense of self if you did the opposite, just once?"
+  "reflection": "When did a concern about your work feel like an attack on you? What would you have done if you had heard it as a fact about the plan?"
 }
