@@ -24,7 +24,7 @@
     },
     {
       "type": "spot-the-force",
-      "situation": "Google's Project Aristotle found that the best hospital nursing units reported MORE medication errors than average units — not fewer. The same pattern held across all team types.",
+      "situation": "In the early 1990s, Amy Edmondson found that the hospital nursing teams with the best leaders and relationships had more medication errors on record than other teams, not fewer.",
       "question": "What does higher error reporting in top teams actually indicate?",
       "options": [
         {
@@ -84,7 +84,12 @@
           "text": "'That's an interesting angle — here's why I see it differently'"
         }
       ],
-      "correctOrder": ["a", "d", "c", "b"]
+      "correctOrder": [
+        "a",
+        "d",
+        "c",
+        "b"
+      ]
     }
   ],
   "principle": {
