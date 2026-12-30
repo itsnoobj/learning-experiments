@@ -8,46 +8,46 @@
         {
           "text": "Open the file tonight and restructure the outline the way you would have done it, then tell your colleague you only 'tightened it up' so they do not feel overruled.",
           "correct": false,
-          "feedback": "This is the bow grab. It fixes the outline and teaches your colleague that delegated work gets rewritten, so they will start waiting for your edits. The more you hold the work, the less able they become to do it without you."
+          "feedback": "This takes the decision back. It fixes the outline and teaches your colleague that delegated work gets rewritten, so they will start waiting for your edits. The more decisions you keep, the less able they become to work without you."
         },
         {
           "text": "Say nothing and wait for the final draft. You delegated it, so any interference would show a lack of trust, and a rough first version is how they learn.",
           "correct": false,
-          "feedback": "This swings to the other failure. Without the reins, your colleague has no view of what the executives look for first, and you have no view of the field. Krishna did not disappear after Arjuna dropped the bow. He kept driving and talking. Silence is not the same as trust."
+          "feedback": "This swings to the other failure. You have given away the goal along with the decisions. Your colleague does not know what the executives look for first, and you have no view of how it is going. Schulze did not just hand out money. He said what it was for. Silence is not the same as trust."
         },
         {
           "text": "Ask what they are weighing in the structure, tell them the one thing you would worry about (what the executives look for first), and leave the outline decision with them.",
           "correct": true,
-          "feedback": "This keeps the reins and returns the bow. You supply context only you have, and the decision stays with them. If their structure fails the reader, they will see why with your context. If it works, you learn there was another good way."
+          "feedback": "This keeps the goal and returns the decision. You supply context only you have, and the choice of structure stays with them. If their structure fails the reader, they will see why with your context. If it works, you learn there was another good way."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "On the first day of the war, Arjuna lets his bow slip and sits down in his chariot. Krishna does not take over the fight, and he does not leave Arjuna alone. He keeps driving, talks through what is at stake, and then says: think it over fully, then do as you choose.",
-      "question": "Why does Krishna's approach work where both hovering and abandoning would fail?",
+      "situation": "At Ritz-Carlton, Horst Schulze let every employee spend up to $2,000 to fix a guest's problem without asking anyone. He kept the goal, a guest who comes back, and the limit. Almost nobody ever spent the full amount.",
+      "question": "Why did Schulze keep control even though nobody signed off on each decision?",
       "options": [
         {
-          "text": "He splits the job: he keeps direction and context (the reins) and hands back the decision and the doing (the bow).",
+          "text": "He kept the goal and the limit himself, and gave away only the choices inside them.",
           "correct": true,
-          "feedback": "Hovering holds both the reins and the bow, so the other person never acts. Abandoning drops both, so the other person acts blind. Krishna keeps what only he can supply, the view of the whole field, and leaves Arjuna what only Arjuna can do."
+          "feedback": "Control lived in what staff were trying to do and how far they could go, not in approvals. With those two things fixed, he did not need to see each act. Staff used far less than the limit because they knew the goal."
         },
         {
-          "text": "He gives Arjuna a precise script for each move and checks that it is followed, so that nothing is left to chance.",
+          "text": "He hired only staff so skilled that they needed no guidance at all.",
           "correct": false,
-          "feedback": "A script would be hovering in a quieter form. Krishna asks Arjuna to think it through fully and then choose, and the decision is left with Arjuna. A script would also leave Arjuna unprepared for the moments it did not cover."
+          "feedback": "The rule covered everyone, from the newest housekeeper up. Skill was not the point. A clear goal and a clear limit told every employee what good looked like and how far to go."
         },
         {
-          "text": "He trusts Arjuna's skill and steps back, because one of the finest archers alive does not need any guidance.",
+          "text": "He checked every payment afterward and punished anyone who spent too much.",
           "correct": false,
-          "feedback": "Arjuna's skill was never the problem. His distress was. Skill without a view of the larger picture left him unable to act. Delegating to a capable person does not mean withholding context."
+          "feedback": "Nothing in the story says that. Checking every act afterward would bring back the approvals in a slower form. The design worked because staff did not have to ask."
         }
       ]
     },
     {
       "type": "card-flip",
       "front": "Delegating well means letting go completely and trusting people to figure it out.",
-      "back": "Letting go completely is abdication, not delegation. You lose your view of the field and the other person loses the context only you have. In the epic's picture, Arjuna held the bow and Krishna kept the reins: direction, context, a view of the whole, and a conversation at the moment it was needed. The part handed over is the decision and the doing. Research on self-determination by Deci and Ryan finds that people do better and care more when they own their choices, and heavy check-ins can read as distrust. The aim is not less involvement but a different kind: context and checkpoints in place of edits."
+      "back": "Letting go completely is walking away, not delegating. You lose your view of the work, and the other person loses the context only you have. Ritz-Carlton gave every employee up to $2,000 to fix a guest's problem without asking, but the company still set the goal and the limit. Research on self-determination by Deci and Ryan finds that people do better and care more when they own their choices. The aim is not less involvement but a different kind: a clear goal, clear limits, and one checkpoint in place of edits."
     },
     {
       "type": "before-after",
@@ -57,11 +57,11 @@
         "text": "The manager hands over the project with a short message and checks in daily to 'see how it's going.' By midweek she is rewriting slides. By Friday her colleague has stopped making decisions and sends every question to her. The result is polished, late, and credited to the manager."
       },
       "scenarioB": {
-        "label": "Reins and bow",
+        "label": "Goal and limits",
         "text": "The manager writes down the goal, limits, and what 'good' looks like. She explains why it matters and who is affected, asks her colleague to describe the plan back, and schedules one review at the midpoint. In between, when she feels the urge to step in, she asks, 'What are you weighing?' The colleague presents the result to the executives himself."
       },
       "correctScenario": "B",
-      "explanation": "The second manager keeps the reins and returns the bow. She gives context early, checks once where mistakes are cheap, and lets the other person decide and present. The first manager holds both and teaches her colleague to wait. Control that lives in context and checkpoints lasts longer than control that lives in edits."
+      "explanation": "The second manager keeps the goal and the limits and gives away the decisions. She gives context early, checks once where mistakes are cheap, and lets the other person decide and present. The first manager keeps every decision and teaches her colleague to wait. Control that lives in a clear goal and limits lasts longer than control that lives in edits."
     },
     {
       "type": "drag-match",
@@ -69,27 +69,32 @@
       "items": [
         {
           "id": "a",
-          "text": "Krishna hands the decision back, and Arjuna picks up the bow"
+          "text": "A package arrives with Joshie and a binder of photos"
         },
         {
           "id": "b",
-          "text": "Arjuna chooses Krishna, unarmed, over Krishna's army"
+          "text": "Schulze lets every employee spend up to $2,000 without asking"
         },
         {
           "id": "c",
-          "text": "On the first day of the war, Arjuna lets his bow slip and sits down"
+          "text": "A boy leaves his stuffed giraffe, Joshie, at the hotel"
         },
         {
           "id": "d",
-          "text": "Krishna keeps the reins and talks through the larger picture"
+          "text": "Staff take Joshie to the pool, the spa and the security office"
         }
       ],
-      "correctOrder": ["b", "c", "d", "a"]
+      "correctOrder": [
+        "b",
+        "c",
+        "d",
+        "a"
+      ]
     }
   ],
   "principle": {
-    "text": "Delegate the bow and keep the reins. The reins are direction, context, and a view of the whole field. The bow is the doing and the deciding.",
-    "subtext": "Take the reins away and you have abdicated. Reach for the bow and you have not delegated at all."
+    "text": "Keep the goal and the limits. Give away the decisions inside them.",
+    "subtext": "Give away the goal and the limits too, and you have walked away. Keep every decision, and you have not delegated at all."
   },
-  "reflection": "Think of something you handed off and then quietly took back. What was the bow, and what were the reins? Could you have given the bow away and kept the reins by saying one thing at the start and checking once in the middle?"
+  "reflection": "Think of something you handed off and then quietly took back. Did you ever say the goal and the limits out loud? What one number or rule could you set next time, so you do not need to approve each step?"
 }

@@ -8,60 +8,60 @@
         {
           "text": "Keep drafting messages to the board and checking the news for a recall, since any other plan would be giving up on what he has earned.",
           "correct": false,
-          "feedback": "Su Shi was in fact recalled, but only in 1086, after years at Huangzhou, and he could not have known when. Waiting with no other plan leaves the days empty and the status loss in charge."
+          "feedback": "Waiting with no other plan leaves the days empty and the lost role in charge. Beethoven did not wait for his ears to heal. He kept working with what the deafness had left him."
         },
         {
-          "text": "Separate the work from the rank, start a daily routine and a dated project, keep two friends, and delay big decisions.",
+          "text": "Separate the work from the role, start a daily routine and a dated project, keep two friends, and delay big decisions.",
           "correct": true,
-          "feedback": "This follows Su Shi's pattern: a plain routine on the Eastern Slope, a project of his own, friends in a boat. It treats the setback as a change of position that does not decide the person, and keeps options open."
+          "feedback": "This follows Beethoven's pattern. He named what the setback had taken and what it had left, and he went back to work on the part that remained. It treats the setback as a change of position that does not decide the person, and keeps options open."
         },
         {
           "text": "Take the exile as proof that his career is over, stop trying, and wait for whatever small advisory work turns up.",
           "correct": false,
-          "feedback": "This is the forecasting error that Gilbert and Wilson describe: overestimating how long and how hard a setback will hurt. Su Shi and Dostoevsky both went on to do their best-known work after theirs."
+          "feedback": "This is the forecasting error that Gilbert and Wilson describe: overestimating how long and how hard a setback will hurt. Beethoven and Dostoevsky both went on to do their best-known work after theirs."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "After his arrest and trial, Su Shi lost his office, his salary and his place at court. He could still write. When he took the name Dongpo, he named himself after a hillside he farmed, not after a rank.",
-      "question": "Which force was he working against with the new name?",
+      "situation": "In 1802, going deaf, Beethoven wrote a letter to his brothers that he never sent. He said he had to live like an exile and had come close to ending his life. Only his art held him back. Within a year he was deep in work on the Eroica symphony.",
+      "question": "What did Beethoven do that let him build a new life after the setback?",
       "options": [
         {
-          "text": "Status: losing rank leaves a vacuum in which we keep comparing ourselves with those who still hold it.",
+          "text": "He separated what the deafness took, the star pianist's life, from what it left, the music in his head, and built on what was left.",
           "correct": true,
-          "feedback": "Ebaugh describes a gap after an old role ends, in which people are unsure who they are. A name based on a place and a daily activity does not depend on rank, so the comparison has less to hold on to."
+          "feedback": "The letter names the one thing that kept him going. He did not wait for his hearing to return. He gave his days to the work the deafness could not reach, and wrote some of his greatest music after."
         },
         {
-          "text": "Scarcity: he had too little food to feed the household, so the name was about the harvest he needed.",
+          "text": "He waited quietly in the village until his hearing recovered, then went back to his old career.",
           "correct": false,
-          "feedback": "He was poor, and farming helped. The name was about how he described himself and not about the harvest."
+          "feedback": "His hearing never recovered. It kept getting worse, and from about 1818 friends wrote to him in notebooks. He went back to Vienna and kept working without waiting for a cure."
         },
         {
-          "text": "Power: he wanted to take revenge on the officials who convicted him, and to show he could still shape opinion.",
+          "text": "He told everyone about his deafness at once, so people would forgive him for seeming cold.",
           "correct": false,
-          "feedback": "There is no sign of revenge in the Red Cliff piece. It speaks of the wind and the moon, which belong to no one."
+          "feedback": "He did the opposite. He hid it for years, and he never sent the letter. It was found only after his death."
         }
       ]
     },
     {
       "type": "card-flip",
       "front": "A setback that removes the life I planned means the best part of my life is over.",
-      "back": "We forecast our feelings badly, and tend to overestimate how long a bad event will hurt, as Gilbert, Wilson and colleagues found. Su Shi's exile began in 1080 and the Red Cliff pieces came in 1082. Dostoevsky wrote his brother on the day of the mock execution that life is \"in ourselves, not in what is outside us\", and then served four years of hard labour. This does not mean that exile is good. It means that the plan was one possible self, and others can be made."
+      "back": "We forecast our feelings badly, and tend to overestimate how long a bad event will hurt, as Gilbert, Wilson and colleagues found. In 1802 Beethoven wrote that his deafness made him live like an exile, and that he had come close to ending his life. Within a year he was writing the Eroica. Dostoevsky wrote to his brother on the day of the mock execution that life is \"in ourselves, not in what is outside us\". This does not mean a setback is good. It means the plan was one possible self, and others can be made."
     },
     {
       "type": "before-after",
       "context": "Two people each lose a position they had worked toward for ten years.",
       "scenarioA": {
-        "label": "Rank first",
+        "label": "Old role first",
         "text": "The first refuses everything below the lost title, keeps comparing herself with those who kept theirs, and fills the days with messages asking to be reinstated."
       },
       "scenarioB": {
         "label": "Work first",
-        "text": "The second keeps a daily task with a visible result, starts a project with a date, sees a few friends who do not care about rank, and decides nothing permanent for three months."
+        "text": "The second keeps a daily task with a visible result, starts a project with a date, sees a few friends who do not care about status, and decides nothing permanent for three months."
       },
       "correctScenario": "B",
-      "explanation": "The second person does what Su Shi did: farms the slope, writes the piece, invites guests onto the boat. The first lets rank decide who she is, which keeps the vacuum open and the comparison running."
+      "explanation": "The second person does what Beethoven did: names what is left and goes back to work on it. The first lets the lost role decide who she is, which keeps the vacuum open and the comparison running."
     },
     {
       "type": "drag-match",
@@ -73,7 +73,7 @@
         },
         {
           "id": "b",
-          "text": "Write the plan you lost as two columns: the work itself and the rank"
+          "text": "Write the plan you lost as two columns: the work itself and the role around it"
         },
         {
           "id": "c",
@@ -84,12 +84,17 @@
           "text": "Write down how you expect to feel in three months and check it then"
         }
       ],
-      "correctOrder": ["b", "c", "a", "d"]
+      "correctOrder": [
+        "b",
+        "c",
+        "a",
+        "d"
+      ]
     }
   ],
   "principle": {
-    "text": "A setback can take the position without taking the person. Begin with something small, daily and real.",
-    "subtext": "Let the new shape come from the work and not from the old rank."
+    "text": "A setback can take the position without taking the person. Build from what it left.",
+    "subtext": "Let the new shape come from the work, not from the old plan."
   },
-  "reflection": "Which part of the life you planned was the work itself, and which part was the rank? What small daily task could you start this week in the place where you are?"
+  "reflection": "Which part of the life you planned was the work itself, and which part was the role around it? What did your setback leave you, and what could you start with it this week?"
 }
