@@ -8,7 +8,7 @@
         {
           "text": "Present the sign-up gain and mention that the extra tickets are probably a side effect of having more users.",
           "correct": false,
-          "feedback": "This explains the troubling number away before checking it. If tickets rose faster than sign-ups, the flow may be hurting, and the 'side effect' story would hide that. Treating good news as a finding and bad news as noise is the pattern that kept the Dreyfus verdict in place."
+          "feedback": "This explains the troubling number away before checking it. If tickets rose faster than sign-ups, the flow may be hurting, and the 'side effect' story would hide that. Treating good news as a finding and bad news as noise is how the FBI explained away the part of the Madrid print that did not match."
         },
         {
           "text": "Before drafting, write down what result would show the flow is hurting. Then pull the ticket and step-three drop-off data, compare them with the sign-up gain, and report both with what each means.",
@@ -24,23 +24,23 @@
     },
     {
       "type": "spot-the-force",
-      "situation": "By 1896 the General Staff had been shown that another officer's handwriting matched the unsigned note and that the secret file contained nothing that applied to Dreyfus. They kept the verdict, treated the two cases as separate, and moved the officer who raised the matter out of Paris.",
-      "question": "Which force best explains why they kept the verdict?",
+      "situation": "In 2004 FBI examiners matched a fingerprint from the Madrid train bombing to Brandon Mayfield, a lawyer in Oregon. A whole section of the print did not match his finger, and they said it must have come from a second touch. When Spanish police reported no match, the examiners said they were \"absolutely confident\" before asking why.",
+      "question": "Which explanation best accounts for how the examiners handled the parts that did not fit?",
       "options": [
         {
-          "text": "They lacked information. Nobody had told them the evidence was weak.",
+          "text": "The print was too blurry for anyone to judge, so any reading was a guess.",
           "correct": false,
-          "feedback": "Picquart told them directly, with handwriting samples and the secret file. The problem was not a gap in information. The information arrived and was refused, which points to something other than ignorance."
+          "feedback": "The Spanish police judged the same print and found no match, and they later named its real source. The print could be read. The examiners read it through the match they had already made."
         },
         {
-          "text": "Reviewing the case would have taken more effort than the staff had time for.",
-          "correct": false,
-          "feedback": "Effort did not stop them. They put considerable effort into new material, including a forged letter, to protect the verdict. People who are simply busy do not manufacture evidence."
-        },
-        {
-          "text": "Identity. The verdict was tied to their institution's reputation and their own careers, so admitting the error cost more than ignoring the evidence.",
+          "text": "Once they believed the print was Mayfield's, details that fit counted as proof and details that did not got an explanation.",
           "correct": true,
-          "feedback": "Once a position is part of who we are, contrary evidence feels like an attack and the mind sorts facts by whether they protect it. The officers' careers and the army's standing were bound up with the first verdict, so every new fact was judged by that standard."
+          "feedback": "The investigators found that the examiners began to \"find\" features that were not there, because they had seen them in Mayfield's print. Each excuse for a mismatch sounded reasonable alone. Together they protected a belief that was wrong."
+        },
+        {
+          "text": "The examiners wanted to frame Mayfield because of his religion.",
+          "correct": false,
+          "feedback": "The investigators found that religion played no role in the first match. His background likely made the examiners slower to doubt it later. The main cause was how a belief, once formed, shaped how they read every new detail."
         }
       ]
     },
@@ -84,11 +84,16 @@
           "text": "Ask someone with no stake to challenge how you read what you found"
         }
       ],
-      "correctOrder": ["c", "a", "d", "b"]
+      "correctOrder": [
+        "c",
+        "a",
+        "d",
+        "b"
+      ]
     }
   ],
   "principle": {
-    "text": "A belief we have defended becomes part of who we are, and then the mind hunts for proof instead of tests.",
+    "text": "Once we hold a belief, every new fact gets read through it: facts that fit count as proof, and facts that do not fit get an excuse.",
     "subtext": "Decide what would change your mind before you start looking, and look there first."
   },
   "reflection": "Think of a belief you have held for years about a person, a tool or a plan. What would you have to see to change it, and when did you last go looking for that?"
