@@ -18,19 +18,19 @@
         {
           "text": "Announce that the family's plan is selfish and that he is leaving, since they have not asked what he wants.",
           "correct": false,
-          "feedback": "This may be how he feels, but it turns a question about money and duty into a question about loyalty. Mencius's Shun refuses the plan and keeps the people."
+          "feedback": "This may be how he feels, but it turns a question about money and duty into a question about loyalty. Even Rowling, who went her own way, never blamed her parents for their fear."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "Michelangelo's contract with the Ghirlandaio brothers gave his father 24 florins over three years, in a time when it was rare for so young an apprentice to be paid at all. Condivi, in a book that Michelangelo helped to shape, says that the family beat him for drawing.",
+      "situation": "Michelangelo's father and uncles beat him for drawing. Then his father signed a three-year contract with the Ghirlandaio workshop. Families usually paid a master to train a boy, but here the masters would pay Michelangelo 24 florins.",
       "question": "What does the contract show about how the family's stance changed?",
       "options": [
         {
           "text": "The family came to believe that art was a noble calling and that Michelangelo was gifted.",
           "correct": false,
-          "feedback": "The sources do not say this. Unger notes that the money could help a family short of cash, and the contract describes a trade in a workshop."
+          "feedback": "Nothing in the record says the family changed its view of art. The contract describes a paid place in a respected workshop."
         },
         {
           "text": "Michelangelo won the argument by showing his father how talented he was with a pen.",
@@ -40,14 +40,14 @@
         {
           "text": "It answered the family's worries about money and standing, so saying yes cost less.",
           "correct": true,
-          "feedback": "The family got a respectable workshop and payment. Unger suggests that the money helped wear down Lodovico's resistance. Such a change in cost is often easier to make than a change of mind."
+          "feedback": "The family got a respected workshop, a fixed term and money coming in. Lodovico could say yes without admitting his son was right. Changing the cost of yes is often easier than changing a mind."
         }
       ]
     },
     {
       "type": "card-flip",
       "front": "If I follow my own path, I am betraying my family.",
-      "back": "Loyalty and a different path can both be real. Shun, in Mencius's account, refuses the plan and keeps his longing for his parents. Marcia's work on identity foreclosure suggests that commitments taken on without exploring them can be fragile. Self-determination research finds that people persist longer at what they choose. Answer your family's worry, say what you will keep doing for them, and choose the path."
+      "back": "Loyalty and a different path can both be real. Rowling went around her parents' plan, and still said she did not blame them for fearing she would be poor. Marcia's work on identity foreclosure suggests that commitments taken on without exploring them can be fragile. Self-determination research finds that people persist longer at what they choose. Answer your family's worry, say what you will keep doing for them, and choose the path."
     },
     {
       "type": "before-after",

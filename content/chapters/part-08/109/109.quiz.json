@@ -8,12 +8,12 @@
         {
           "text": "Hold firm on both. Giving way on anything would look weak.",
           "correct": false,
-          "feedback": "Defending everything with the same force leaves no room to agree, and it spends your credibility on points that do not need it. Begin held firm on Jerusalem, yet he gave up airbases and sent the settlements to the Knesset."
+          "feedback": "Defending everything with the same force leaves no room to agree, and it spends your credibility on points that do not need it. Apple held firm on one thing only, after it had given the FBI everything else it had."
         },
         {
           "text": "Say the date is the non-negotiable item, and offer flexibility on the budget schedule and the scope in return.",
           "correct": true,
-          "feedback": "You have sorted your demands into what you cannot give and what you can trade, and you offer a trade. Sadat and Begin each held a point that mattered most to them and moved on others."
+          "feedback": "You have sorted your demands into what you cannot give and what you can trade, and you offer a trade. Apple gave freely on data and help, and held firm on the one tool it would not build."
         },
         {
           "text": "Split both differences down the middle so that nobody wins.",
@@ -24,23 +24,23 @@
     },
     {
       "type": "spot-the-force",
-      "situation": "In Fisher and Ury's account, Egypt demanded the whole Sinai and Israel wanted to keep part of it, and no map satisfied both. The interests underneath were Egypt's sovereignty and Israel's security.",
-      "question": "What made agreement possible on the Sinai?",
+      "situation": "After the San Bernardino attack, Apple handed the FBI the phone's iCloud backups and sent engineers to help. When a judge ordered it to write software that would switch off the iPhone's erase-after-ten-guesses limit, Apple refused and said so in a public letter that listed everything it had already given.",
+      "question": "Why did listing what Apple had given make its refusal stronger?",
       "options": [
         {
-          "text": "Each side asked for a little less than it wanted.",
+          "text": "It made the FBI feel guilty, so it backed down.",
           "correct": false,
-          "feedback": "This is the split-the-difference habit. The maps had already tried that, and none worked because both positions were defended as wholes."
+          "feedback": "The FBI did not back down. It kept the case going until an outside firm opened the phone. The list mattered because it showed where Apple's line was."
         },
         {
-          "text": "A stronger mediator pressed one side to give up more.",
-          "correct": false,
-          "feedback": "Carter's pressure mattered, but pressure alone does not explain the Sinai arrangement. Fisher and Ury point to the interests underneath."
-        },
-        {
-          "text": "The talks moved from positions on a map to interests that could both be met: sovereignty for Egypt and security for Israel.",
+          "text": "It showed the refusal was about one specific line, not an unwillingness to help.",
           "correct": true,
-          "feedback": "A position can be met in few ways, and an interest in many. Once the question became sovereignty and security, solutions that satisfied both appeared."
+          "feedback": "Giving freely on cheap items makes the one refusal believable. Apple's no came after a list of yeses, so it read as a principle, not as stubbornness."
+        },
+        {
+          "text": "It split the difference, so each side got half of what it wanted.",
+          "correct": false,
+          "feedback": "Nothing was split. Apple gave everything on one side of its line and nothing on the other. That is sorting, not meeting in the middle."
         }
       ]
     },
@@ -61,7 +61,7 @@
         "text": "You accept the price rise and the delivery day in return for a longer contract. You say once, calmly, that the inspection clause stays, and explain why. The supplier agrees."
       },
       "correctScenario": "B",
-      "explanation": "The second approach sorts demands into what you can give and what you cannot, makes the concessions explicit trades, and states the fixed point once with its reason. Lin Xiangru's yielding in the street and holding at the pillar followed the same split."
+      "explanation": "The second approach sorts demands into what you can give and what you cannot, makes the concessions explicit trades, and states the fixed point once with its reason. Apple did the same when it gave the FBI data and help but would not build software to unlock other phones."
     },
     {
       "type": "drag-match",
