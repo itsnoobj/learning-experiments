@@ -6,48 +6,48 @@
       "situation": "A new project lead keeps the roadmap vague. When you ask for details she gives you only the task in front of you, and you realize that she is the only person who sees how the pieces fit.",
       "options": [
         {
-          "text": "Treat it as the Oak Ridge rule: limited knowledge is fine for running a dial and reporting a fault, so wait until your task needs more.",
+          "text": "Accept it. If she wanted you to know more, she would tell you.",
           "correct": false,
-          "feedback": "Limited knowledge fit the operators at Oak Ridge because their task was to run a dial and report. Your project is more like the Los Alamos work, where something has to be worked out, and there the scientists needed free exchange."
+          "feedback": "Holding the full picture gives her control, and the cost of not knowing falls on you and the team, not on her. Waiting means the team works blind, like the dial operators at Oak Ridge."
         },
         {
-          "text": "Ask what her position rewards, and propose naming her in the credits when the pieces you contribute help the team finish.",
+          "text": "Ask what her position rewards, and propose naming her in the credits when the pieces she shares help the team finish.",
           "correct": true,
-          "feedback": "This follows the Move: look at the incentive before blaming the person, and make sharing lead to credit. It also keeps in mind that her motive may be wanting to stay needed, which is different from Groves's security motive."
+          "feedback": "This follows the Move: look at the incentive before blaming the person, and make sharing lead to credit. If sharing feels safe and rewarded, she has less reason to hold the picture alone."
         },
         {
-          "text": "Assume she is acting from the same motive as General Groves, so her secrecy has a legitimate security reason.",
+          "text": "Go around her and collect the roadmap from other people in secret.",
           "correct": false,
-          "feedback": "Groves limited knowledge to prevent leaks in wartime. An office roadmap has no such reason, so the chapter treats the two cases as having a similar structure but different motives."
+          "feedback": "This builds a second hidden source of knowledge and adds distrust, which research links to more hiding, not less."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "At Oak Ridge, administrators told about 10,000 young women running the calutrons nothing about what the work was for. The National Park Service notes that they ran the dials more efficiently than scientists, because they reported problems to supervisors.",
-      "question": "What does this part of the story show?",
+      "situation": "General Groves ran the Manhattan Project on one rule: each person knows only what their job needs. The rule kept 10,000 Oak Ridge workers and even Vice President Truman in the dark. Stalin learned of the project years earlier from spies.",
+      "question": "What made Groves hold the secret so tightly?",
       "options": [
         {
-          "text": "Limited knowledge can help for a narrow task, so withholding is not always a cost to the work.",
+          "text": "Holding it felt like control. Every person who knew was a risk to him, and the cost of not knowing fell on others.",
           "correct": true,
-          "feedback": "The chapter does not claim that withholding always fails. At Oak Ridge it fit a narrow task, and the women worked well. The cost shows where the work needs people to work something out, as at Los Alamos."
+          "feedback": "Yes. That is the pull behind most hoarding. The holder feels safer, the people left out pay the cost, and, as Potsdam showed, the secret does not always stay with the holder anyway."
         },
         {
-          "text": "Hoarding information always makes a system worse, because the women could not improve the process.",
+          "text": "He did not trust Truman personally.",
           "correct": false,
-          "feedback": "The park service reports that they ran the dials more efficiently than scientists did. The chapter claims that the cost depends on the task, not that it is always present."
+          "feedback": "The rule applied to everyone, from the dial operators to the Vice President. It was about control of the secret, not about one man."
         },
         {
-          "text": "The women were hoarding information to make themselves indispensable to the project.",
+          "text": "He wanted to make sure the Soviet Union learned about the bomb first.",
           "correct": false,
-          "feedback": "The women were given no information. They were not holders of knowledge who chose to keep it. The administrators decided who knew what, which is the structure the chapter compares to an office."
+          "feedback": "The opposite. The rule was meant to keep the secret from spies, and it failed at that. Stalin knew because of spies, not because of Groves."
         }
       ]
     },
     {
       "type": "card-flip",
-      "front": "General Groves limited what Manhattan Project workers knew because he wanted leverage over them, like an office hoarder.",
-      "back": "The chapter says otherwise. Groves limited knowledge to prevent leaks in wartime, which is a different motive from an office hoarder who wants to stay needed. What the two share is the structure: one party decides who knows what, and others work with pieces. The psychology section covers why individuals hoard, and it notes that the indispensability idea is a hypothesis we could not cite."
+      "front": "Keeping information tight protects it.",
+      "back": "It protects the holder's sense of control. The Manhattan Project kept even Vice President Truman in the dark, yet Stalin already knew from his spies. The people left out pay the cost, and the secret may leak anyway."
     },
     {
       "type": "before-after",
@@ -65,31 +65,36 @@
     },
     {
       "type": "drag-match",
-      "instruction": "Put this chain of cause and effect from Oak Ridge in order:",
+      "instruction": "Put this chain of cause and effect in order:",
       "items": [
         {
           "id": "a",
-          "text": "The women report problems to supervisors instead of adjusting the process themselves"
+          "text": "Each extra person who knows feels like a risk to the holder"
         },
         {
           "id": "b",
-          "text": "Groves wants to prevent leaks in wartime"
+          "text": "The holder shares only what each job strictly needs"
         },
         {
           "id": "c",
-          "text": "The park service notes that the women ran the dials more efficiently than scientists"
+          "text": "People who lack the full picture work blind"
         },
         {
           "id": "d",
-          "text": "Administrators give the operators no information about what the work is for"
+          "text": "The holder does not feel the cost, so the habit continues"
         }
       ],
-      "correctOrder": ["b", "d", "a", "c"]
+      "correctOrder": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
     }
   ],
   "principle": {
-    "text": "Withholding knowledge gives the holder control over people who need it.",
-    "subtext": "In a wartime weapons program that control was the aim. In most offices it mostly costs the team. Reward sharing and make it safe to be replaceable."
+    "text": "People hoard information because holding it feels like control.",
+    "subtext": "The cost of not knowing falls on the people left out, so the holder rarely feels it. Make sharing safe and rewarded, and there is less reason to hold back."
   },
   "reflection": "What knowledge do you hold that others need? What would make it feel safe enough to share, and what in your workplace currently rewards keeping it?"
 }
