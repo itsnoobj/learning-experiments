@@ -4,8 +4,16 @@
   "part": 7,
   "section": "A",
   "title": "How Do I Persuade Without Manipulating?",
-  "forces": ["trust", "power"],
-  "connections": ["61", "80", "71", "51"],
+  "forces": [
+    "trust",
+    "power"
+  ],
+  "connections": [
+    "61",
+    "80",
+    "71",
+    "51"
+  ],
   "audio": "103.mp3",
   "visual": "103.svg",
   "sections": {
@@ -14,7 +22,7 @@
     },
     "story": {
       "title": "The Story",
-      "content": "In February 1933, the United States was deep in the Great Depression. Franklin Roosevelt had just won the presidency. He asked Frances Perkins, who had run New York State's labor department for him, to come to his house. She tells the story in her 1946 memoir, The Roosevelt I Knew.\n\nRoosevelt came straight to the point. He wanted her as Secretary of Labor.\n\nPerkins did not want the job for its own sake. She would take it only if Roosevelt backed her program. Then she laid out all of it. It included aid for the unemployed, public works, and federal laws on minimum wages and maximum hours. It included unemployment insurance, old-age insurance and an end to child labor. She thought he might find it too ambitious for a country in a depression. She put all of it on the table anyway. If he wanted a quieter Secretary of Labor, he was free to say so.\n\nRoosevelt backed her whole program and told her to carry it out. She had her yes.\n\nPerkins knew of one more problem. Raising it now could make him take the yes back. She raised it anyway, before she accepted. \"Have you considered,\" she asked, that laws like these \"might be considered unconstitutional?\" In other words, the Supreme Court might strike them down. Roosevelt admitted it was a problem. He said they could work something out when the time came. Neither had a real answer. He kept his backing anyway, with the risk in plain view. Only then did she accept the job.\n\nTwo years later the risk arrived. In May 1935 the Supreme Court struck down the National Recovery Administration, which had set wages and hours in many industries. Roosevelt had agreed to this risk with open eyes, so the ruling gave him no reason to feel misled. Perkins kept a wage and hour bill drafted and waiting. After his re-election in 1936, Roosevelt asked her, \"What happened to that nice unconstitutional bill you had tucked away?\" Ideas from her bill went into the Fair Labor Standards Act of 1938. That law set a national minimum wage.\n\nSo how do we persuade without manipulating? We do what Perkins did. She showed Roosevelt everything she wanted. She named the worst cost before she accepted. He was free to say no at every step. So his yes covered the hard part too. When the hard part came, he had already accepted it, and he came back to the plan instead of dropping it."
+      "content": "Shortly after he won re-election in 1936, President Franklin Roosevelt asked his Secretary of Labor, Frances Perkins, a question: \"What happened to that nice unconstitutional bill you had tucked away?\"\n\nThe joke was almost four years old. It began on the day she took the job.\n\nIn February 1933, the United States was deep in the Great Depression. Roosevelt had just won the presidency. He asked Perkins, who had run New York State's labor department for him, to come to his house. She tells the story in her memoir, The Roosevelt I Knew. He came straight to the point. He wanted her as Secretary of Labor.\n\nShe had come ready with reasons he should not appoint her. When those got nowhere, she tried something else. She told him what she would want to do if she took the job. She laid out all of it: aid for the unemployed, public works, laws on minimum wages and maximum hours, unemployment and old-age insurance, and an end to child labor. She thought he might find it too ambitious for a country in a depression.\n\nRoosevelt backed all of it and told her to carry it out. She had her yes.\n\nThen she raised the one problem that could make him take it back. She asked whether he had considered that laws like these might be found unconstitutional. In other words, the Supreme Court might strike them down. Roosevelt admitted it was a problem. He said they could work something out when the time came. He kept his backing with the risk in plain view. Only then did she accept.\n\nIn May 1935 the risk arrived. The Supreme Court struck down the National Recovery Administration, which had set wages and hours in many industries. Perkins kept a wage and hour bill drafted and waiting. After the 1936 election came his question about the nice unconstitutional bill. Ideas from her bill went into the Fair Labor Standards Act of 1938, which set the first national minimum wage.\n\nThe joke shows that Roosevelt's yes still held after the hard part came. Perkins showed him everything she wanted and named the worst cost before she accepted. He was free to say no at every step. So when the Court struck, he came back to her plan instead of feeling tricked. That is how we persuade without manipulating: show the whole aim and its real cost, and leave the other person free to refuse."
     },
     "contrast": {
       "title": "The Contrast",
