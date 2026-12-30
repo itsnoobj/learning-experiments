@@ -30,12 +30,12 @@
         {
           "text": "Belonging comes from shared ancestry alone, so the settlers needed no activities to bring them together.",
           "correct": false,
-          "feedback": "The settlers did share a home town, and they still built feasts, clubs, gardens and a wine rivalry. Shared ancestry gave them a start, and the routines gave them reasons to meet again."
+          "feedback": "The settlers did share a home town, and they still built a feast, clubs and flower gardens. Shared ancestry gave them a start, and the routines gave them reasons to meet again."
         },
         {
           "text": "Belonging grows from repeated shared activities that give people reasons to meet again.",
           "correct": true,
-          "feedback": "A prize, a garden and a rival made people look at each other's work, talk and return. In this chapter's reading, such routines turn a stranger into someone who is expected, and the contest does that without any programme of belonging."
+          "feedback": "A prize and a garden made people look at each other's work, talk and return. In this chapter's reading, such routines turn a stranger into someone who is expected, and the contest does that without any programme of belonging."
         },
         {
           "text": "Belonging comes from prizes, because people join a community only when they are paid to take part.",
@@ -77,7 +77,7 @@
         },
         {
           "id": "c",
-          "text": "The Marconi Club is formed"
+          "text": "The priest offers prizes for the best flowers"
         },
         {
           "id": "d",
