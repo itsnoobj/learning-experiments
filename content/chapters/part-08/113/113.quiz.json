@@ -24,23 +24,23 @@
     },
     {
       "type": "spot-the-force",
-      "situation": "In 506 BC, Wu Zixu's army took the capital of Chu. King Ping, who had killed Wu's father and brother, was long dead. Wu dug up the king's tomb and whipped the corpse three hundred times. His friend Shen Baoxu, a Chu official, sent word: \"Is your revenge not too much?\"",
-      "question": "What does this episode show about revenge?",
+      "situation": "In the 2006 World Cup final, Marco Materazzi insulted Zinedine Zidane's sister. Zidane headbutted him in the chest and was sent off ten minutes before the end of extra time. France lost the penalty shootout. Later, FIFA banned Materazzi for two matches and Zidane for three.",
+      "question": "What does this show about revenge?",
       "options": [
         {
-          "text": "Revenge ends once the target is dead, so it was complete.",
+          "text": "The revenge was justified, because the insult was real and Zidane hit only the man who made it.",
           "correct": false,
-          "feedback": "The target was already dead. The whipping reached no one who could feel it, and it did not restore the father and brother Wu had lost."
+          "feedback": "The wrong was real and the target was right. But Zidane's teammates and his country paid for the headbutt too. The person who is wronged cannot control where the cost lands."
         },
         {
-          "text": "When the wronged person has power and judges the amount alone, revenge can pass the point where it repairs anything.",
+          "text": "Even a real wrong and the right target do not keep revenge from landing on others. A third party was better placed to set the price.",
           "correct": true,
-          "feedback": "Wu Zixu had been wronged and had the army to act. He decided the amount himself. His friend's question, and Sima Qian's comment on the poison of resentment, mark that it had gone past repair."
+          "feedback": "Zidane acted in seconds and his team lost its captain in a final. FIFA weighed both wrongs, punished both men and was done within weeks. That is accountability set by someone else."
         },
         {
-          "text": "Revenge works best when it is carried out by an army.",
+          "text": "Revenge is fine as long as you apologize afterward.",
           "correct": false,
-          "feedback": "Power makes revenge possible, not wise. The story of Wu Zixu shows what happens when the person wronged is also the one who decides how far to go."
+          "feedback": "Zidane did apologize, and it did not give France back the final. An apology after the fact cannot undo who else paid."
         }
       ]
     },
@@ -84,7 +84,12 @@
           "text": "Check who else would be hurt, and hand the amount of accountability to someone else"
         }
       ],
-      "correctOrder": ["c", "a", "b", "d"]
+      "correctOrder": [
+        "c",
+        "a",
+        "b",
+        "d"
+      ]
     }
   ],
   "principle": {
