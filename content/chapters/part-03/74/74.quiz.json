@@ -8,46 +8,46 @@
         {
           "text": "Say 'No, sounds good.' You can raise problems later if they actually show up, and nobody likes the person who slows a meeting down.",
           "correct": false,
-          "feedback": "This is Bhishma in the dice hall. The one moment when the objection could change the decision passes in silence, and the group leaves with false confidence. 'Later' is too late: once the cutover starts, the same concern costs far more to act on, and you will be raising it as a critic, not as a colleague who warned them."
+          "feedback": "This is the silent yes. The one moment when the objection could change the decision passes, and the group leaves with false confidence. 'Later' is too late: once the cutover starts, the same concern costs far more to act on, and you will be raising it as a critic, not as a colleague who warned them."
         },
         {
           "text": "Agree in the meeting, then give the migration tasks lower priority than your other work and keep notes on every delay.",
           "correct": false,
-          "feedback": "This is the half-commitment Duryodhana accused Bhishma of: loyal on paper, reduced in effort. It also guarantees the plan has less than a full supporter, and it makes failure more likely, which then feels like proof that you were right. Nobody can plan around a yes that does not mean yes."
+          "feedback": "This is half commitment: loyal on paper, reduced in effort. It gives the plan less than a full supporter and makes failure more likely, which then feels like proof that you were right. Nobody can plan around a yes that does not mean yes."
         },
         {
           "text": "Say it once, with specifics: 'Quarter-close is the risk. If the cutover slips into it we cannot reconcile. I'd move it a month. If you still want to go now, I'm in, and I'll take the data migration.'",
           "correct": true,
-          "feedback": "This is disagree-and-commit done in order. The objection is specific, spoken where the decision is made, and gives the director something to weigh. The commitment is stated aloud and backed with the hardest piece of work. If the director holds the date, your effort goes into making it succeed, not into a file of evidence."
+          "feedback": "This is disagree-and-commit done in order, the way Justice Reed did it. The objection is specific, spoken where the decision is made, and gives the director something to weigh. The commitment is stated aloud and backed with the hardest piece of work."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "Bhishma advised the Kauravas to return the Pandavas' share of the kingdom. When they refused, he fell silent in the dice hall, then took command of their army. Years earlier he had tied his name to a lifelong vow of loyalty to the throne.",
-      "question": "What best explains why his objection never became a clear 'no' in the room where it counted?",
+      "situation": "In 1953, Justice Stanley Reed told the other justices he would dissent in Brown v. Board of Education. Months later he dropped the dissent, wrote no separate opinion, and signed the ruling. It came out 9 to 0.",
+      "question": "What made Reed's final vote a real commitment, not just going along?",
       "options": [
         {
-          "text": "His vow had become his identity. To object publicly to the throne felt like betraying himself, so loyalty replaced voice. The objection leaked out later as half-hearted fighting.",
+          "text": "He had already argued his view in full, where the decision was made. Then he joined without any note of doubt that opponents could quote.",
           "correct": true,
-          "feedback": "When our identity is built on loyalty, speaking against the group feels like self-betrayal, not honest input. Bhishma kept the loyalty and dropped the voice. The disagreement did not vanish: it showed up as holding back in battle and, finally, as telling the enemy how to beat him."
+          "feedback": "Yes. Reed did both halves in the open. His objection reached the people deciding while it could change the outcome. His yes was whole, so the ruling carried the full weight of a unanimous court."
         },
         {
-          "text": "He did not know what Duryodhana intended, so he had no basis for an objection until it was too late.",
+          "text": "He never really disagreed. He was waiting to see which way the others voted.",
           "correct": false,
-          "feedback": "He knew. He had already urged the Kauravas to give back the Pandavas' share, and he was present for the dice game. The problem was not missing information but where and how he used it. Information that is not voiced in the decision room does not change the decision."
+          "feedback": "He did disagree. He told the conference he did not think separate schools broke the Constitution and planned a dissent. The commitment matters because the disagreement was real."
         },
         {
-          "text": "He wanted the Kaurava throne for himself and was waiting for the right moment to act.",
+          "text": "He was ordered to join by the Chief Justice.",
           "correct": false,
-          "feedback": "In the epic, he had given up any claim to the throne long before, as part of his vow. His problem was the opposite of ambition: a commitment so total that it left no room for dissent."
+          "feedback": "A Chief Justice cannot order a vote. Warren talked with Reed and pointed out the cost of a lone dissent. Reed weighed it and chose to join."
         }
       ]
     },
     {
       "type": "card-flip",
       "front": "'Disagree and commit' means keeping quiet about your doubts so the team can move fast.",
-      "back": "It means the opposite of quiet. In his 2016 shareholder letter, Jeff Bezos wrote that it is not privately thinking the team is wrong and letting it go. It is a candid statement of your view, a chance for others to weigh it, and then a sincere commitment to their path. The disagreement is fully spoken before the decision, and the commitment is fully real after it. Silence is not commitment. It is Bhishma's version: a yes on the surface, and the doubt left to leak out later."
+      "back": "It means the opposite of quiet. In his 2016 shareholder letter, Jeff Bezos wrote that it is not privately thinking the team is wrong and letting it go. It is a candid statement of your view, a chance for others to weigh it, and then a sincere commitment to their path. Justice Reed argued against the Brown ruling in private, then signed it with no note of doubt, so it came out 9 to 0."
     },
     {
       "type": "before-after",
@@ -84,7 +84,12 @@
           "text": "Let the decider weigh your view and make the call"
         }
       ],
-      "correctOrder": ["b", "d", "c", "a"]
+      "correctOrder": [
+        "b",
+        "d",
+        "c",
+        "a"
+      ]
     }
   ],
   "principle": {
