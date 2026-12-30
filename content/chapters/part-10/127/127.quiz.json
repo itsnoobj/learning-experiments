@@ -24,7 +24,7 @@
     },
     {
       "type": "spot-the-force",
-      "situation": "Plutarch says the Athenians replaced the ship's rotten timbers over many years, and philosophers argued about whether it was still the same ship. The Athenians kept sending it to Delos every year.",
+      "situation": "Plutarch says the Athenians replaced the ship's rotten timbers over many years, and philosophers argued about whether it was still the same ship. The Athenians kept sending it on its yearly voyage.",
       "question": "What does the continuing voyage suggest about what made it Theseus's ship?",
       "options": [
         {
@@ -47,7 +47,7 @@
     {
       "type": "card-flip",
       "front": "If I change my habits, my job and my city, I am no longer me.",
-      "back": "Plutarch says the Athenians replaced the ship's timbers one at a time and still sent it to Delos every year. In this chapter's reading, habits, tastes and places are the planks, and the vow is what we value and are committed to. Strohminger and Nichols found in 2014 that people judge identity mostly by moral traits such as honesty and compassion, so a change of job or city need not end the person. The end of history illusion (Quoidbach, Gilbert and Wilson, 2013) also means we expect to change less than we will, so the real task is choosing what to keep."
+      "back": "Plutarch says the Athenians replaced the ship's timbers one at a time and still sent it on its yearly voyage. In this chapter's reading, habits, tastes and places are the planks, and the vow is what we value and are committed to. Strohminger and Nichols found in 2014 that people judge identity mostly by moral traits such as honesty and compassion, so a change of job or city need not end the person. The end of history illusion (Quoidbach, Gilbert and Wilson, 2013) also means we expect to change less than we will, so the real task is choosing what to keep."
     },
     {
       "type": "before-after",
@@ -73,22 +73,22 @@
         },
         {
           "left": "The vow",
-          "right": "The purpose that kept the ship sailing to Delos every year while its timbers were replaced"
+          "right": "The purpose that kept the ship making its yearly voyage while its timbers were replaced"
         },
         {
-          "left": "Hobbes's twist",
-          "right": "A second ship built from the discarded planks, which raises the question of which one is the original"
+          "left": "Nintendo's taxis and instant rice",
+          "right": "Growth that dropped the old purpose, and failed"
         },
         {
-          "left": "Ashoka after Kalinga",
-          "right": "A changed aim, with the throne kept"
+          "left": "Nintendo's toys and video games",
+          "right": "New planks that kept the old purpose of making games people play"
         }
       ]
     }
   ],
   "principle": {
-    "text": "Replace the planks and keep the vow. We stay ourselves through the commitments we keep and the changes we can explain.",
-    "subtext": "Ask of any change what it replaces."
+    "text": "Replace the planks and keep the vow. We stay ourselves through the few commitments we keep while everything else changes.",
+    "subtext": "Ask of any change whether it replaces a plank or drops the vow."
   },
   "reflection": "Which commitments would you keep through any change in the next five years, and which things that you now treat as part of you are only planks?"
 }
