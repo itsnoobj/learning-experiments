@@ -8,37 +8,37 @@
         {
           "text": "Wait until tomorrow, when the analysis is finished, so you can send everyone a complete and carefully worded account.",
           "correct": false,
-          "feedback": "Customers keep using the product in the meantime, and the damage grows. In 1982 the recall of lot MC2880 and the Mailgrams went out within hours, before anyone knew who had poisoned the capsules. The wait mostly protects the sender from an imperfect message."
+          "feedback": "Customers keep using the product in the meantime, and the damage grows. In 1982 the Food and Drug Administration told the whole country to stop taking the capsules before anyone knew who had poisoned them. The wait mostly protects the sender from an imperfect message."
         },
         {
           "text": "Send a short note saying you are 'experiencing some challenges' and will share more when you can, without naming the data problem.",
           "correct": false,
-          "feedback": "This hides the fact that someone needs in order to act. It resembles the 'quality control is very rigid' sentence: it manages how the sender looks and gives the reader nothing to do."
+          "feedback": "This hides the fact that someone needs in order to act. It resembles McNeil's first statements: they managed how the company looked and gave the reader nothing to do."
         },
         {
           "text": "Tell affected customers today what happened, what to do and when you will update them, and correct anything you get wrong.",
           "correct": true,
-          "feedback": "This follows the first-day pattern in the Tylenol story: the fact, who must act, what they should do and a point at which the instruction is revisited, as in the Food and Drug Administration's 'until the series of deaths can be clarified'."
+          "feedback": "This follows the Food and Drug Administration's warning in the Tylenol story: who must act, what they should do and until when. Don't take the capsules until the deaths are explained."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "While capsules were being recalled, a Johnson & Johnson spokesman said, 'Our quality control is very rigid.' McNeil officials insisted the poison had not entered at their plants, although labs at those plants keep cyanide supplies. Newsweek later reported that McNeil officials backed away from their first assertions that no cyanide was used at the firm.",
+      "situation": "As people died from poisoned Tylenol in 1982, McNeil insisted the poison could not have got in at its plants. When Chicago's medical examiner said McNeil used cyanide for tests, a spokeswoman said the cyanide never came near the area where Tylenol was made. About a week later the company admitted its labs used cyanide for testing.",
       "question": "Why did this wording work against the company?",
       "options": [
         {
-          "text": "It said what the customer should do, which alarmed people more than silence would have, and it named the wrong lot.",
+          "text": "It told customers what to do, which alarmed people more than silence would have.",
           "correct": false,
-          "feedback": "The sentence gave no instruction. The instructions came from the recalls, the Mailgrams and the Food and Drug Administration. This option describes the opposite of what the sentence did."
+          "feedback": "The statements gave no instruction at all. The instruction came from the Food and Drug Administration. This option describes the opposite of what the company said."
         },
         {
           "text": "It answered a question about the company's reputation when people were asking what to do, and a claim in it had to be withdrawn.",
           "correct": true,
-          "feedback": "Customers needed to know whether to take a capsule. Reassurance about the company's own processes came before the facts were known, and when the claim about cyanide was walked back, it cost credibility the company needed for its next message."
+          "feedback": "Customers needed to know whether to take a capsule. The company's defence of its own plants came before the facts were known, and when it had to admit its labs used cyanide, it lost credibility it needed for its next message."
         },
         {
-          "text": "It named the plants, which sent investigators to the wrong place, and it delayed the recall of capsules from the Chicago stores by several days.",
+          "text": "It named the plants, which sent investigators to the wrong place and delayed the recall.",
           "correct": false,
           "feedback": "Investigators concluded that the tampering happened after shipment, and nothing in the record says the sentence misdirected them. The problem was the purpose of the sentence, which was self-defence before the facts were in."
         }
@@ -47,7 +47,7 @@
     {
       "type": "card-flip",
       "front": "How I word bad news doesn't matter, as long as the facts are the same.",
-      "back": "In Tversky and Kahneman's 1981 experiment, the same two programmes were described in lives saved and in lives lost. 72 percent chose the sure option in the first frame, and 78 percent chose the gamble in the second. Their abstract reports predictable shifts of preference when the same problem is framed differently. In the Tylenol story, two sentences from the same days carried different frames: the Food and Drug Administration's told people what to do and until when, and the company's told them its quality control was rigid. Choose the frame by what helps the listener act, not by what spares you."
+      "back": "In Tversky and Kahneman's 1981 experiment, the same two programmes were described in lives saved and in lives lost. 72 percent chose the sure option in the first frame, and 78 percent chose the gamble in the second. In the Tylenol story, the Food and Drug Administration told people what to do and until when, while the company's first words defended its plants. Choose the frame by what helps the listener act, not by what spares you."
     },
     {
       "type": "before-after",
@@ -61,30 +61,35 @@
         "text": "'Do not use product from lots X and Y until we tell you it is clear. Return it for a refund. We will update you on Friday, even if nothing has changed.'"
       },
       "correctScenario": "B",
-      "explanation": "The second statement does what the early Tylenol recalls and the Food and Drug Administration's warning did: it says who must act, what to do and when the instruction will be revisited. The first resembles the quality-control sentence, which defended the company and gave the listener nothing to do."
+      "explanation": "The second statement does what the Food and Drug Administration's warning and the nationwide recall did: it says who must act, what to do and when the instruction will be revisited. The first resembles McNeil's early defence of its plants, which gave the listener nothing to do."
     },
     {
       "type": "drag-match",
-      "instruction": "Order the first days of the Tylenol response, from first to last:",
+      "instruction": "Order the first days of the Tylenol story, from first to last:",
       "items": [
         {
           "id": "a",
-          "text": "The company recalls lot MC2880 and sends Mailgrams to physicians, hospitals and wholesalers"
+          "text": "McNeil insists the poison could not have got in at its plants"
         },
         {
           "id": "b",
-          "text": "The company recalls all Tylenol capsules nationwide and offers a tablet exchange"
+          "text": "Johnson & Johnson recalls every Tylenol capsule in the country and offers tablets instead"
         },
         {
           "id": "c",
-          "text": "Chicago authorities alert McNeil and Johnson & Johnson early on Thursday"
+          "text": "People near Chicago die after taking Extra-Strength Tylenol capsules"
         },
         {
           "id": "d",
-          "text": "The recall widens to lot 1910MD and the Food and Drug Administration warns consumers nationwide"
+          "text": "The company admits its labs use cyanide for testing"
         }
       ],
-      "correctOrder": ["c", "a", "d", "b"]
+      "correctOrder": [
+        "c",
+        "a",
+        "b",
+        "d"
+      ]
     }
   ],
   "principle": {
