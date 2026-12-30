@@ -13,41 +13,41 @@
         {
           "text": "Settle the knowable items first: confirm the distributor and the import rules. Then enter in one city, with a clear sign that would tell the team to stop.",
           "correct": true,
-          "feedback": "This follows Hannibal's pattern. It learns what can be learned before the deadline (the distributor and the import rules, like Hannibal's guides and allies), accepts the unknown (customer reaction), and limits the downside by starting small with a defined turning-back point. It decides without waiting for certainty."
+          "feedback": "This is how Mission Control worked. It learns what can be learned before the deadline (the distributor and the import rules, like the meaning of every alarm), accepts the unknown (customer reaction), and limits the downside by starting small with a defined turning-back point. It decides without waiting for certainty."
         },
         {
           "text": "Enter every major city at once, since the unknowns cannot be reduced and speed will give the best chance.",
           "correct": false,
-          "feedback": "Accepting uncertainty does not mean ignoring what can be known or sizing the bet to be survivable. This option skips the distributor and import checks and risks the whole company on the unknown. Hannibal prepared guides and allies before he committed."
+          "feedback": "Accepting uncertainty does not mean ignoring what can be known or sizing the bet to be survivable. This option skips the distributor and import checks and risks the whole company on the unknown. Mission Control learned every alarm before landing day."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "Hannibal had no certain knowledge of the route through the Alps. Before he marched, he sent messengers to the Gauls of northern Italy, hired local guides and learned whether the land on the other side could feed his army. He still lost about half his army, so the crossing can look reckless.",
-      "question": "What best explains why the crossing was a sound decision in spite of the heavy losses?",
+      "situation": "During the first Moon landing, a 1202 alarm came on. Shortly before the flight, a practice landing had been called off over an alarm like it, wrongly. After that, the team listed every alarm and what it meant. On the day, Mission Control said go within seconds. Then Armstrong flew past a crater full of boulders and landed with about 30 seconds of fuel left.",
+      "question": "What best explains why Mission Control could decide in seconds, and why the landing still worked when the computer's path failed?",
       "options": [
         {
-          "text": "He had faith in his own judgement, and the strength of that belief carried the army through.",
+          "text": "The astronauts and controllers were confident, and that confidence carried the landing through.",
           "correct": false,
-          "feedback": "Confidence is not a method. Polybius, the Greek historian who described the crossing, said that Hannibal acted with sound practical sense, because he had found out what could be found out. Belief alone would have been the reckless version of the story."
+          "feedback": "Confidence is not a method. In the practice run, the same controller was not sure about an alarm, and he called off the landing. What changed by landing day was not his confidence. It was the list of every alarm and what it meant."
         },
         {
-          "text": "He removed the unknowns that could be removed and accepted the rest as a price, so the decision was good even though the outcome was costly.",
+          "text": "They learned what could be learned before the day, and kept a way to change course for what nobody could know.",
           "correct": true,
-          "feedback": "A decision should be judged by the quality of its reasoning given what could be known, not only by the result. Hannibal cut the avoidable unknowns, accepted the unavoidable ones and had allies waiting at the destination. The losses were the price of the unavoidable part."
+          "feedback": "The meaning of a 1202 could be found out in advance, so the team found it out and decided in seconds. Where the boulders lay could not be known, so the plan kept a pilot who could take over and fuel to look for another spot. When the computer's path failed, Armstrong changed the method and kept the goal."
         },
         {
-          "text": "He was lucky, because the weather happened to hold long enough for the army to cross.",
+          "text": "They were lucky. The alarm happened to be harmless and a flat spot happened to be nearby.",
           "correct": false,
-          "feedback": "The army met snow on the pass, ambushes and a landslide, so the crossing was not easy luck. Calling the result luck skips the preparation. Outcomes mix skill and chance, and it is the reasoning that we can control."
+          "feedback": "The alarm being harmless was not luck. The team knew it was harmless because it had studied every alarm after the failed practice run. Calling the result luck skips the preparation. Outcomes mix skill and chance, and the reasoning is the part we can control."
         }
       ]
     },
     {
       "type": "card-flip",
       "front": "To decide well under uncertainty, gather more information until the risk is small enough to act.",
-      "back": "Some uncertainty never shrinks before the deadline. Amos Tversky and Eldar Shafir found that people often wait for information that would not change their choice. A better approach is to split the unknowns into those you can learn in time and those you cannot, learn the first quickly, and decide on the second with the worst case in mind. Hannibal learned about guides, allies and the destination, and he accepted that he could not learn about the weather or the mountain tribes."
+      "back": "Some uncertainty never shrinks before the deadline. Amos Tversky and Eldar Shafir found that people often wait for information that would not change their choice. A better approach is to split the unknowns into those you can learn in time and those you cannot, learn the first quickly, and decide on the second with the worst case in mind. Mission Control learned the meaning of every alarm before the Moon landing. It could not learn where the boulders were, so it kept a pilot ready to take over."
     },
     {
       "type": "before-after",
@@ -84,7 +84,12 @@
           "text": "Separate what you can learn before the deadline from what you cannot, and learn the first"
         }
       ],
-      "correctOrder": ["c", "d", "a", "b"]
+      "correctOrder": [
+        "c",
+        "d",
+        "a",
+        "b"
+      ]
     }
   ],
   "principle": {

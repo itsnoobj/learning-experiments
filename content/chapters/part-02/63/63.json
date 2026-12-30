@@ -4,8 +4,15 @@
   "part": 2,
   "section": "D",
   "title": "How Do I Deal With Passive Aggression?",
-  "forces": ["fear"],
-  "connections": ["37", "53", "60", "73"],
+  "forces": [
+    "fear"
+  ],
+  "connections": [
+    "37",
+    "53",
+    "60",
+    "73"
+  ],
   "audio": "63.mp3",
   "visual": "63.svg",
   "sections": {
@@ -13,7 +20,7 @@
       "content": "A colleague says \"Sure, happy to help\" and then hands the work in two days late. Your idea gets a flat \"Interesting!\" in the meeting, and the next email starts with \"Per my last message.\" None of it is rude enough to point at. You leave every exchange unsure whether you are being punished, and for what."
     },
     "story": {
-      "content": "Early Muslim histories tell this story. In 630 CE, Muhammad's army won a hard battle at Hunayn, near Mecca, and took thousands of camels and sheep. Muhammad gave large shares to leaders of the Quraysh, his own tribe from Mecca. Many of them had fought him for years and had only just joined him.\n\nHe gave nothing to the Ansar, whose name means \"the helpers\". They were the people of Medina, who had taken Muhammad in when Mecca drove him out.\n\nThe Ansar did not complain to him. They complained to each other. Some younger Ansar grumbled that they had been fighting these men until a few weeks ago, and now these men got the reward.\n\nSa'd, a leader of the Ansar, told Muhammad that his people resented the shares. Muhammad asked Sa'd where he stood. Sa'd said he was one of his people, so he felt it too. Muhammad told him to gather the Ansar in a tent, with no one else present.\n\nMuhammad said he had heard what they were saying. He reminded them of the good that had come to them through him. They gave only a polite reply: God and his messenger have done us more good than we can repay. It said nothing about the camels. That gap between polite words and a hidden grudge is what passive aggression looks like.\n\nMuhammad asked why they would not answer him. They asked what they could possibly say. So he said their complaint for them, and told them it would be true: you came to us rejected, and we believed you. You came driven out, and we took you in.\n\nThen he answered it. He had given a small piece of this world to win over people new to the faith. He trusted the Ansar's faith, so he did not need to buy it. He asked if they were not content that others went home with sheep and camels, while they went home with him. If everyone else went one way and the Ansar another, he said, he would go with the Ansar.\n\nThe Ansar wept and said they were content with him as their share.\n\nSo how do we deal with passive aggression? Muhammad did not ignore the grumbling or punish it. He met the people who felt it, in private. When they gave a polite non-answer, he said their complaint at its strongest, then answered it with the real reason and a promise. A grudge that is spoken and answered has no reason to leak out sideways.",
+      "content": "Early Muslim histories tell this story. In 630, Muhammad's army won a hard battle at Hunayn, near Mecca, and took thousands of camels and sheep. He gave the biggest shares to leaders from Mecca and nearby tribes. Many of them had fought against him for years and had joined him only weeks before.\n\nHe gave nothing to the Ansar, \"the helpers\". They were the people of Medina, who had taken Muhammad in when Mecca drove him out, and had fought beside him ever since.\n\nThe Ansar did not complain to Muhammad. They complained to each other. Some of the younger men said that they had been fighting these men until a few weeks ago, and now these men got the reward. The talk spread until one of their leaders brought it to Muhammad. Muhammad told him to gather the Ansar in an enclosure, away from everyone else.\n\nHe told them he had heard what they were saying. He reminded them of the good that had come to them through him. They gave only a polite reply: God and his messenger have done us more good than we can repay. It said nothing about the camels. The grudge was still there, behind a polite face.\n\nMuhammad asked why they would not answer him. They asked what they could possibly say. So he said it for them, and told them it would be true. You came to us rejected, and we believed you. You came driven out, and we took you in. You came in need, and we helped you.\n\nThen he answered it. He had given a small piece of this world to win over people new to the faith. He trusted the Ansar's faith, so he did not need to buy it. He asked if they were not content that others went home with sheep and camels, while they went home with him. If everyone else took one mountain pass and the Ansar took another, he said, he would take the Ansar's.\n\nThe Ansar wept until their beards were wet, and said they were content with him as their share.\n\nSo how do we deal with passive aggression? Muhammad did not ignore the grumbling, and he did not punish it. He met the people who felt it, in private, and asked. When they hid behind a polite answer, he said their complaint for them at its strongest and called it fair. Then he gave the real reason and a promise. The camels went home with the new allies. The grudge did not go home with the Ansar.",
       "title": "The Story"
     },
     "contrast": {

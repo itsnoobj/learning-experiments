@@ -4,8 +4,16 @@
   "part": 10,
   "section": "B",
   "title": "How Do I Earn a Living Without Selling Out What Matters?",
-  "forces": ["scarcity", "identity"],
-  "connections": ["33", "34", "36", "59"],
+  "forces": [
+    "scarcity",
+    "identity"
+  ],
+  "connections": [
+    "33",
+    "34",
+    "36",
+    "59"
+  ],
   "audio": "130.mp3",
   "visual": "130.svg",
   "sections": {
@@ -14,7 +22,7 @@
     },
     "story": {
       "title": "The Story",
-      "content": "Baruch Spinoza was a Dutch philosopher, born in Amsterdam in 1632. In 1656 the city's Jewish community expelled him. By 1670 he was renting rooms in The Hague. He earned his living mainly by grinding lenses for glasses and scientific instruments. A small yearly allowance, arranged by a friend who had died, also helped.\n\nThat year he published a book on religion and politics without his name on it. It argued that the Bible should be read as history. It also argued that a state does better when it lets people think and write freely. Many ministers and scholars attacked it.\n\nOn 16 February 1673 a letter arrived from the university town of Heidelberg, in Germany. Johann Ludwig Fabritius, a professor there, wrote it for the German prince who ruled the region. The prince offered Spinoza a regular post as professor of philosophy, at the same salary as the other professors. The letter promised \"the most ample freedom in philosophical teaching.\" The prince trusted that Spinoza would not misuse it \"to disturb the religion publicly established.\"\n\nSpinoza replied on 30 March. He wrote that if he had ever wanted a professorship, this was the one he would have wished for. He praised the freedom it offered. Then he explained why he hesitated.\n\nSpinoza did not just weigh the salary. He listed what the job would take from him.\n\nFirst, his time. If he taught young students, he thought he would have to give up his own research.\n\nSecond, his freedom. He could not tell where its limits lay. Almost anything he said might look like a threat to the established religion.\n\nThird, his quiet. Even in a private life, he had seen people twist and condemn what was said. He expected worse in a public post.\n\nHe wrote that he was not holding out for a better offer. He valued his quiet, and he thought he could keep it only by staying away from public lecturing. He asked Fabritius to ask the prince for more time to think it over.\n\nHe never took the post and never held another. He kept grinding lenses and kept writing. He died in 1677, at 44.\n\nSo how do you earn a living without selling out? Spinoza did not refuse money. He earned it from lenses and accepted a friend's help. What he refused was one job whose real price was his time, his freedom and his quiet. He named that price before paying it, and he judged it higher than the salary."
+      "content": "In 1673 the Dutch philosopher Baruch Spinoza was 40 and lived in rented rooms in The Hague. He earned his living by grinding lenses for glasses and scientific instruments. A small yearly allowance, arranged by a friend who had died, also helped.\n\nThree years earlier, he had published a book on religion and politics without his name on it. It argued that the Bible should be read as history, and that a state does better when it lets people think and write freely. Many ministers and scholars attacked it.\n\nOn February 16, 1673, a professor in Heidelberg, Germany, wrote to him on behalf of the prince who ruled the region. The prince offered Spinoza a post as professor of philosophy, at the same salary as the other professors. The letter promised \"the most ample freedom in philosophical teaching.\" Then came one condition. The prince trusted that Spinoza would not misuse that freedom \"to disturb the religion publicly established.\"\n\nIt was a steady salary and a real title, for a man who ground glass for a living.\n\nSpinoza replied on March 30. If he had ever wanted a professorship, he wrote, this was the one he would have wished for. Then he explained why he hesitated. He did not argue about the salary. He listed what the job would take from him.\n\nHis time. If he taught young students, he would have to give up his own research.\n\nHis freedom. He could not tell where the prince's condition began. Almost anything he taught might look like a threat to the established religion.\n\nHis quiet. Even as a private man, he had seen people twist what was said. In a public post, he expected worse.\n\nHe was not holding out for a better offer, he wrote. He valued his quiet, and he could keep it only by staying away from public teaching.\n\nHe never took the post. He went back to his lenses and finished his greatest book, the Ethics, in 1675. He died in 1677, at 44.\n\nSpinoza did not refuse money. He earned it from lenses and took a friend's help. What he refused was a salary whose real price was his time, his freedom and his quiet, hidden inside one polite condition. He named that price before he paid it, and judged it higher than the salary."
     },
     "contrast": {
       "title": "The Contrast",

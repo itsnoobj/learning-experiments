@@ -22,6 +22,8 @@ If you cannot write the scene sentence, pick another story. If it only half fits
 
 - Prefer what readers can picture with no background: a famous event, a known company, a sport, a family.
 - One episode over hours or days, not a summary of decades. At most three dates, three named groups, two new terms. (92 spans 30 years and eight dates with no scene. 69 spans one minute of cockpit talk.)
+- **No lesson before the story.** If the reader must learn who a people, place or old source is before the scene makes sense ("the Gauls", "Carthage", "Polybius says"), each one counts as a new term. Two or more, and you need another story. (101's Hannibal story needed Carthage, Rome, the Gauls, mountain tribes and Polybius before the march began.)
+- **One story, one mission.** Before you pick, run `grep -ril "<name>" content/chapters` for the person and the event. If another mission already tells it, as story or contrast, pick another. (Eisenhower's D-Day note is 81; the Hudson landing is 78; Bezos is 25 and 74.)
 - If it needs a doubtful legend, invented speech or borrowed quote, pick another.
 - **Proud to share.** Pick a story with a fact most people don't know about an event they do know, or a detail that surprises: the father who warned the embassy, the misspelled name. The reader should feel smarter for knowing it and want to say "Did you know…?" at work or at dinner. A story that only proves the point, with nothing surprising in it, fails this test.
 

@@ -24,7 +24,7 @@
     },
     {
       "type": "spot-the-force",
-      "situation": "In Darley and Latané's experiments, a person having a seizure was helped 85% of the time when one person heard it, but only 31% when five people heard it. Same emergency, same ability to help.",
+      "situation": "In a 1968 test, a voice on an intercom had a seizure. Students who thought they were the only listener went for help 85% of the time before it ended. Students who thought four others were also listening went only 31% of the time.",
       "question": "What psychological mechanism explains why MORE helpers produces LESS help?",
       "options": [
         {
@@ -40,7 +40,7 @@
         {
           "text": "Fear of embarrassment — with more witnesses, the social cost of acting incorrectly (looking foolish) increases, so people hold back.",
           "correct": false,
-          "feedback": "Evaluation apprehension is one factor but not the primary one. Even in anonymous experiments (where no one can see who acts), the effect persists. The dominant mechanism is diffusion: 'With five people here, my individual obligation approaches zero.' It's a math problem, not a courage problem."
+          "feedback": "Evaluation apprehension is one factor but not the primary one. Even in anonymous experiments (where no one can see who acts), the effect persists. The dominant mechanism is diffusion: 'With four others listening, my individual obligation approaches zero.' It's a math problem, not a courage problem."
         }
       ]
     },

@@ -24,7 +24,7 @@
     },
     {
       "type": "spot-the-force",
-      "situation": "In December 1839 Carlyle began a letter to Emerson: \"What a time since we have written to one another!\" He said that he feared it was he who had gone silent and that he \"absolutely could not write.\" Emerson's letter, written four days later, said that it gave him \"great joy to write to my friend once more.\"",
+      "situation": "After a long silence, Carlyle wrote to Emerson in December 1839: \"What a time since we have written to one another!\" He said he feared the silence was his own fault. Four days later, before Carlyle's letter arrived, Emerson wrote that it gave him great joy to write to his friend once more. The two letters crossed at sea.",
       "question": "What helped the friendship survive this gap?",
       "options": [
         {
@@ -65,7 +65,7 @@
     },
     {
       "type": "drag-match",
-      "instruction": "Put these events from the Carlyle and Emerson letters in order, from first to last:",
+      "instruction": "Put these events from the Carlyle and Emerson story in order, from first to last:",
       "items": [
         {
           "id": "a",
@@ -73,18 +73,23 @@
         },
         {
           "id": "b",
-          "text": "Emerson visits Carlyle's Scottish farmhouse and writes to him nine months later"
+          "text": "Emerson visits Carlyle's farmhouse in Scotland for about a day"
         },
         {
           "id": "c",
-          "text": "Carlyle and Emerson write to each other after a gap, and the two letters cross"
+          "text": "Each man writes first, and the two letters cross at sea"
         },
         {
           "id": "d",
-          "text": "Emerson writes that he is anxious about Carlyle's silence and sends news of a Boston edition of Sartor"
+          "text": "A long silence falls, and neither man writes"
         }
       ],
-      "correctOrder": ["b", "d", "a", "c"]
+      "correctOrder": [
+        "b",
+        "a",
+        "d",
+        "c"
+      ]
     }
   ],
   "principle": {

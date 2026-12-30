@@ -8,46 +8,46 @@
         {
           "text": "Tell them they are being dramatic and that the whole team works just as hard as they do.",
           "correct": false,
-          "feedback": "This skips the feeling. The angel never told Elijah he was being dramatic. He brought food and said the journey was too great. Waving the hurt away makes the fact you give next much harder to hear."
+          "feedback": "This skips the feeling. The referee never mocked Neymar's fall, and part of a victim story is often true. Waving the hurt away makes the fact you give next much harder to hear."
         },
         {
           "text": "Agree that it sounds unfair and go to the manager this afternoon, because three complaints in a month means something is clearly wrong with the team.",
           "correct": false,
-          "feedback": "This acts on the one-sided story. God did not agree that Elijah was alone, and he did not do what Elijah asked. Repeating a claim three times does not make it true. Elijah said it three times and was still wrong."
+          "feedback": "This acts on the one-sided story, like a referee who gives the penalty without watching the replay. Three complaints in a month do not make a claim true. Check one fact first."
         },
         {
           "text": "Say it sounds exhausting, mention that Priya helped last week, and ask what one thing they could do this week.",
           "correct": true,
-          "feedback": "This follows how Elijah was handled. Care for the feeling first, hand back a next step that is theirs to take, and correct the story with one fact (the seven thousand)."
+          "feedback": "This is the referee's way. Care for the feeling, check the story against one fact you know, and hand back a next step that is theirs to take."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "Elijah told a crowd, and then God twice, that he alone was left as a faithful prophet. Earlier, a palace official named Obadiah had told him to his face that he hid a hundred of God's prophets in caves.",
-      "question": "What kept Elijah repeating a claim he had reason to know was false?",
+      "situation": "At the 2018 World Cup, Neymar was fouled 23 times in four games, more than any other player. Over the same games he spent almost 14 minutes on the ground, and against Costa Rica he fell when a defender's hand only brushed his shirt.",
+      "question": "Why does a player who really is fouled a lot still exaggerate falls?",
       "options": [
         {
-          "text": "Incentives: saying he was alone would persuade God to make him king of Israel in place of the kings who had failed.",
-          "correct": false,
-          "feedback": "Elijah asked for nothing like that. He asked to die. The story shows no bargain or reward on offer, and God later sends him to name other people as kings."
-        },
-        {
-          "text": "Status: he wanted the crowd and God to rank him above Obadiah and the hundred hidden prophets as the leading prophet.",
-          "correct": false,
-          "feedback": "Elijah never compares himself with Obadiah or argues about rank. He erases the others from the story rather than competing with them. That points to how he saw himself, not to a contest."
-        },
-        {
-          "text": "Identity: being the last faithful one gave him a story about himself that felt true and gave him moral standing.",
+          "text": "Incentives: a fall that looks bad can win a free kick or a penalty, so exaggerating pays off often enough to keep doing it.",
           "correct": true,
-          "feedback": "Being the injured one protects how we see ourselves. If I was wronged, I cannot also have been at fault. That is why the claim survived Obadiah's news, and why God answered with a fact rather than an argument."
+          "feedback": "Playing victim gets rewarded with sympathy, attention or a penalty. When the reward comes even some of the time, the habit stays. That is why the referee's check matters: once the replay decides, the long roll earns nothing."
+        },
+        {
+          "text": "He was badly injured every time he fell.",
+          "correct": false,
+          "feedback": "Some fouls were real, but the replay showed the Costa Rica fall was not caused by a pull. Neymar later said in an ad, 'sometimes I do' exaggerate."
+        },
+        {
+          "text": "He did not know the referee could watch a replay.",
+          "correct": false,
+          "feedback": "Video replays were well known at that World Cup. The habit came from what falls had earned him before, not from not knowing the rules."
         }
       ]
     },
     {
       "type": "card-flip",
-      "front": "If someone is playing victim, the danger they describe is probably made up.",
-      "back": "Often the danger is real. Jezebel really did swear to have Elijah killed. What was false was \"I, even I only, am left.\" So the story treats the threat and the feeling as real, and still corrects the one-sided part with a fact: seven thousand people had stayed faithful."
+      "front": "If someone plays victim, their pain is probably made up.",
+      "back": "Often part of it is real. Neymar was the most fouled player at the 2018 World Cup. What was false was one fall in the box. So the referee treated the pain as real and still checked the one claim that would change the game, the penalty."
     },
     {
       "type": "before-after",
@@ -61,43 +61,50 @@
         "text": "'That sounds heavy. Sam drove you to the airport on Saturday, though. What's one thing you want to get done this week?'"
       },
       "correctScenario": "B",
-      "explanation": "Response B does what God did at Horeb when Elijah repeated his speech. It stays calm, gives one fact that corrects the story, and hands back a next step. Response A gets sharper with the repeat. God asked the same question twice and got the same speech twice, and he neither gave in nor got angry."
+      "explanation": "Response B is what the referee did. It stays calm, gives one fact that corrects the story, and hands back a next step. Response A gets sharper with the repeat. Kuipers did not mock Neymar's fall. He checked the replay and gave the game back to the players."
     },
     {
       "type": "drag-match",
-      "instruction": "Put the steps in the order they happen in the story, from the broom tree to Elisha:",
+      "instruction": "Put the steps in the order they happen in the story, from the fall to the ad:",
       "items": [
         {
           "id": "a",
-          "text": "God tells Elijah that seven thousand in Israel never worshipped Baal"
+          "text": "The video team asks the referee to look again"
         },
         {
           "id": "b",
-          "text": "An angel wakes Elijah and tells him to eat"
+          "text": "The referee points to the penalty spot"
         },
         {
           "id": "c",
-          "text": "Elijah finds Elisha plowing a field"
+          "text": "Neymar says in a TV ad, \"sometimes I do\" exaggerate"
         },
         {
           "id": "d",
-          "text": "God asks, \"What are you doing here, Elijah?\" for the second time"
+          "text": "The referee takes the penalty away and play goes on"
         },
         {
           "id": "e",
-          "text": "Elijah sits under a broom tree and asks to die"
+          "text": "Neymar falls when a defender's hand brushes his shirt"
         },
         {
           "id": "f",
-          "text": "God tells Elijah, \"Go, return on your way,\" and gives him three jobs"
+          "text": "Neymar scores in the 97th minute"
         }
       ],
-      "correctOrder": ["e", "b", "d", "f", "a", "c"]
+      "correctOrder": [
+        "e",
+        "b",
+        "a",
+        "d",
+        "f",
+        "c"
+      ]
     }
   ],
   "principle": {
-    "text": "Care for the feeling, but don't act on the one-sided story.",
-    "subtext": "Hand back one next step, give one fact that corrects it, and don't get sharper each time the story returns."
+    "text": "Care for the pain, but check one fact before you act on the story.",
+    "subtext": "Skip the lecture, hand back a next step that is theirs, and check the same calm way each time the story returns."
   },
   "reflection": "Think of the last time you said, or thought, \"I'm the only one who...\" Who did that story leave out? What is one next step that was yours to take?"
 }

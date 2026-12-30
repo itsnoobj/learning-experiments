@@ -3,93 +3,93 @@
   "challenges": [
     {
       "type": "scenario-choice",
-      "situation": "A hospice volunteer, fourteen months in, now works longer hours than anyone and finishes less. She answers every suggestion with \"we tried that\" and has stopped seeing her friends. The coordinator wants to help.",
+      "situation": "A team lead on a fast-growing project works late most nights and sleeps about five hours. She says she feels fine and is proud of her output. Her manager sees that she now snaps in meetings and misses small details.",
       "options": [
         {
-          "text": "Give her more responsibility so that she feels valued, needed and busy, since she is clearly committed to the work.",
+          "text": "Praise her dedication and give her the next big launch, since she clearly cares and says she is fine.",
           "correct": false,
-          "feedback": "Freudenberger warned that the dedicated are the people most prone to burn-out, and that pressure to give more adds to the load. More responsibility feeds the pattern of long hours and little result."
+          "feedback": "Her own report is the least reliable sign here. Huffington also felt she was doing well until she woke on her office floor. More load feeds the pattern."
         },
         {
-          "text": "Tell her that cynicism is unprofessional and ask her to keep it out of meetings and out of the volunteers' room.",
-          "correct": false,
-          "feedback": "This treats a sign as a character problem. In Freudenberger's account the \"house cynic\" is a symptom, along with exhaustion and withdrawal, so correcting it as an attitude leaves the cause in place."
-        },
-        {
-          "text": "Suggest a long rest away with support, and make clear that leaving for a while is not a failure and she can return.",
+          "text": "Tell her what you have seen, ask her to count her sleep and her hours against finished work for two weeks, and set a date to talk again.",
           "correct": true,
-          "feedback": "This follows Freudenberger's first step: a long rest away, with a supportive group that treats the leave as a positive. It is his suggestion from experience, so treat it as reasoned and not proven."
+          "feedback": "This gives her the outside view she cannot easily get from the inside, and a planned check with a date. It does not depend on how she feels."
+        },
+        {
+          "text": "Say nothing. If she were burning out, she would notice and ask for help.",
+          "correct": false,
+          "feedback": "From the inside, burnout often looks like hard work that is going well. The person is often the last to see it, so waiting for her to notice can mean waiting for a collapse."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "Freudenberger observed that the burning-out volunteer spends \"a greater and greater number of physical hours\" at the clinic while \"less and less is being accomplished,\" and has often lost most of his friends.",
-      "question": "Which reading of this pattern fits his account best?",
+      "situation": "Arianna Huffington worked about 18 hours a day and believed her company depended on her. On a college tour she kept her daughter's no-work rule by day and worked late each night. Until she fell and broke her cheekbone, nothing looked wrong to her.",
+      "question": "Which force best explains why she did not see the warning signs?",
       "options": [
         {
-          "text": "Identity: the clinic has become the person's world, so hours rise as results fall (our reading of his account).",
+          "text": "Identity: the site was part of who she was, and the belief that everything depended on her made the long nights feel like duty.",
           "correct": true,
-          "feedback": "He describes someone with nowhere else to go who has lost friends outside the clinic. The pull of the cause keeps the hours up, while the results fall. We label this our interpretation of his description."
+          "feedback": "When work is part of who you are, overwork feels like commitment. That is why the pattern looked normal to her from the inside."
         },
         {
-          "text": "Laziness: output has fallen, so the person is simply not trying as hard as the other volunteers who finish more.",
+          "text": "Scarcity: the company had no money, so she had no choice but to work all night.",
           "correct": false,
-          "feedback": "Freudenberger says the opposite. The people most prone to burn-out are the dedicated and committed, and they work too much, too long and too intensely. Falling output is a sign, and effort is not what is missing."
+          "feedback": "The story says nothing about money. The site was growing fast. What she lacked was sleep, and she cut it herself."
         },
         {
-          "text": "A shortage of money, since long hours for little pay is the only cause that Freudenberger names in the essay.",
+          "text": "Laziness: she had let her health slide because she did not care about it.",
           "correct": false,
-          "feedback": "He mentions long hours for minimal pay as part of what makes dedicated people prone to it, but he names several factors, including pressure to give, boredom and a fading ideal. Pay alone is not the account."
+          "feedback": "The opposite. She was working harder than almost anyone and keeping a promise to her daughter. Burnout hits people who care a lot."
         }
       ]
     },
     {
       "type": "card-flip",
-      "front": "Burnout is just being very tired, and a holiday fixes it.",
-      "back": "Rest is part of Freudenberger's advice, but fatigue is only one feature. His essay also describes cynicism, rigidity and withdrawal. The WHO definition lists three dimensions: exhaustion, mental distance or cynicism, and reduced professional efficacy. A holiday may ease the first and leave the others. The WHO classes burn-out as an occupational phenomenon and not a medical condition."
+      "front": "If I were burning out, I would know.",
+      "back": "Often you would not. Huffington felt she was succeeding until she woke on her office floor with a broken cheekbone, and doctors found nothing wrong except the way she lived. In a 2003 study, people who slept six hours a night for two weeks did as badly as people kept awake for up to two nights, yet said they felt only slightly sleepy. The check must be made on purpose."
     },
     {
       "type": "before-after",
-      "context": "A volunteer coordinator notices that her own hours have grown and her patience has shortened. Two responses.",
+      "context": "A founder has worked late every night for months before a launch. She feels fine. Two responses.",
       "scenarioA": {
         "label": "Response A",
-        "text": "She decides that the slump is laziness, adds an early shift each day to catch up, and keeps quiet about how tired she has become."
+        "text": "She trusts how she feels, adds another late night to catch up, and plans to rest after the launch."
       },
       "scenarioB": {
         "label": "Response B",
-        "text": "She tracks hours against finished work for two weeks, sees that hours are up and results are down, and talks to a colleague about the load."
+        "text": "On a date she set earlier, she counts last week's sleep and hours against finished work, asks her partner what they have seen, and hands one task to a colleague."
       },
       "correctScenario": "B",
-      "explanation": "Response B turns Freudenberger's sign, more hours and less accomplished, into a check, and shares the load. Response A adds to the hours that he described as part of the pattern. The check is a reasoned self-test and not a diagnosis."
+      "explanation": "Response B is a planned check, like Ardern's summer test of her own tank. It uses numbers and another person's view, not feelings. Response A trusts the feeling that, from the inside, says everything is fine."
     },
     {
       "type": "drag-match",
-      "instruction": "Put Freudenberger's suggested response in order:",
+      "instruction": "Put the steps of a planned tank check in order:",
       "items": [
         {
           "id": "a",
-          "text": "A staff member shows signs: quick anger, cynicism, and falling results"
+          "text": "Put a check date in your calendar before you feel tired"
         },
         {
           "id": "b",
-          "text": "People who care ask the person to take a long rest away from the clinic"
+          "text": "On that date, count last week's sleep and your hours against finished work"
         },
         {
           "id": "c",
-          "text": "A support group helps the person see that leaving is a positive and not a failure"
+          "text": "Ask someone close to you what they have seen"
         },
         {
           "id": "d",
-          "text": "The person returns to the clinic at some future time, when rested"
+          "text": "Decide what to cut or hand off before the next stretch"
         }
       ],
       "correctOrder": ["a", "b", "c", "d"]
     }
   ],
   "principle": {
-    "text": "Burnout is a pattern and not a bad week: exhaustion that rest does not fix, a growing distance from the work, and a sense that effort no longer produces anything.",
-    "subtext": "In Freudenberger's observation it strikes the dedicated, and the signs appear in behaviour before the person names them."
+    "text": "From the inside, burnout does not look like a crisis. It looks like committed work: long hours, short sleep and the belief that everything depends on you.",
+    "subtext": "The person inside is often the last to see it, so the check must be made on purpose, before the body makes it."
   },
-  "reflection": "Of the three features, exhaustion, distance and a sense that your effort does not matter, which is strongest for you right now?"
+  "reflection": "When did you last check your own tank on purpose? What would you find if you counted last week's sleep and your hours against what you finished?"
 }

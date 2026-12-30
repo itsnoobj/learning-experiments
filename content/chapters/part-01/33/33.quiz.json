@@ -18,42 +18,42 @@
         {
           "text": "Ask management to increase the bonus — if the incentive is big enough, motivation will stay high.",
           "correct": false,
-          "feedback": "More money doesn't fix the replacement problem. It accelerates it. Now the team needs an even bigger reward next time to feel the same engagement. The old man's trick works in reverse too: once you're paying, you can only pay more. Never less."
+          "feedback": "More money doesn't fix the replacement problem. It accelerates it. Now the team needs an even bigger reward next time to feel the same engagement."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "A developer used to contribute to open source every weekend for fun. Their company started a '20% time' program rewarding open source contributions with promotion points. Six months later, they haven't contributed to anything outside that program.",
-      "question": "What happened to their weekend contributions?",
+      "situation": "At a blood center in Gothenburg, Sweden, people who had never given blood were asked to take the health check needed to become donors. With no pay, 52 of every 100 women signed up. When offered 50 kronor (about $7), 30 did. When they could give the 50 kronor to charity instead, sign-ups went back up.",
+      "question": "Why did a payment cut sign-ups?",
       "options": [
         {
-          "text": "Overjustification — the promotion points replaced curiosity as the reason. Now contributing without points feels like unpaid work.",
+          "text": "The payment changed what the act meant. Giving blood turned from a gift into a sale at a low price.",
           "correct": true,
-          "feedback": "The brain reappraised: 'Why do I do this? For promotion points.' Once that frame is set, contributing without the external reward feels like loss rather than play. The internal reason was overwritten, not supplemented."
+          "feedback": "The check and the needle were the same in every group. Only the meaning changed. When women could turn the money back into a gift for charity, the donors came back."
         },
         {
-          "text": "They're just busy and the program gives them structured time.",
+          "text": "Fifty kronor was too little money to matter, so people ignored it.",
           "correct": false,
-          "feedback": "They had time before — weekends. The difference isn't availability. It's that weekend contributions now feel voluntary in the bad sense: 'why would I do this for free when the company pays for it during the week?' The reward created a comparison that didn't exist before."
+          "feedback": "If people had ignored the money, sign-ups would have stayed the same. They fell by almost half, so the payment did matter. It changed why people came."
         },
         {
-          "text": "They realized they only liked open source because it looked good on their resume.",
+          "text": "People who are paid are lazier than people who volunteer.",
           "correct": false,
-          "feedback": "They did it for years before any career benefit was attached. The pattern is textbook overjustification: introduce an external reason, watch the internal reason fade. They didn't discover a hidden motive — one was installed over the original."
+          "feedback": "The groups were alike except for the offer. The charity option, with the same money, brought sign-ups back. The cause was the meaning of the money, not the type of person."
         }
       ]
     },
     {
       "type": "card-flip",
       "front": "Paying people more for what they love should make them love it more.",
-      "back": "The opposite is often true. Payment converts the relationship from 'I do this because I choose to' into 'I do this because I'm compensated.' Now removing the payment removes the reason entirely. The old man understood: making something transactional doesn't add motivation. It replaces motivation with dependency on the transaction."
+      "back": "The opposite is often true. Payment converts the relationship from 'I do this because I choose to' into 'I do this because I'm compensated.' Now removing the payment removes the reason entirely. In Sweden, offering women 50 kronor to sign up as blood donors cut sign-ups by almost half."
     },
     {
       "type": "before-after",
       "context": "A manager wants their team of designers to be more creative and experimental in their work.",
       "scenarioA": {
-        "label": "The old man's mistake (in reverse)",
+        "label": "A prize for the result",
         "text": "Announces: 'Best experimental design each month wins a $500 bonus.' The team produces safe, crowd-pleasing work that looks experimental but takes no real risks — because now failure has a cost (losing the bonus)."
       },
       "scenarioB": {
@@ -84,7 +84,12 @@
           "text": "Pay raise conditional on specific measurable targets"
         }
       ],
-      "correctOrder": ["a", "b", "c", "d"]
+      "correctOrder": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
     }
   ],
   "principle": {

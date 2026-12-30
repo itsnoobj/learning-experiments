@@ -3,93 +3,98 @@
   "challenges": [
     {
       "type": "scenario-choice",
-      "situation": "A first-generation college graduate joins a prestigious consulting firm. During a team dinner, colleagues casually reference boarding school stories and family holiday homes. She feels a familiar tightening — the sense that she doesn't belong here. She has an insight about the client problem they're discussing, but the words won't come out.",
+      "situation": "A first-generation college graduate joins a well-known consulting firm. At a team dinner, colleagues joke about boarding school and family holiday homes. She feels the old sense that she doesn't belong. She has a useful idea about the client problem they are discussing, but the words won't come out.",
       "options": [
         {
-          "text": "She should work harder to fit in — learn the cultural references, adopt the mannerisms, minimize the differences. Eventually the shame will fade as she assimilates.",
+          "text": "Work harder to fit in. Learn the references, copy the manners and hide the differences until the feeling fades.",
           "correct": false,
-          "feedback": "This is Karna's strategy: prove your way out of shame through performance and mimicry. It doesn't work because the hiding itself reinforces the shame. Every successful performance says 'I belong' while the internal voice says 'only because they don't know the real you.'"
+          "feedback": "Hiding keeps shame's prediction safe from any test. Each time she passes as someone else, the inner voice says she is accepted only because they don't know the real her."
         },
         {
-          "text": "She should recognize shame is silencing her, and speak her insight — not as a confession of background, but simply as a contribution. The act of speaking breaks the loop.",
+          "text": "Notice that shame is silencing her, and share the idea as a plain contribution. Her background does not need to come up for her to speak.",
           "correct": true,
-          "feedback": "Shame survives in silence. Speaking — even when it feels like exposure — is what breaks the cycle. She doesn't need to announce her background. She just needs to stop letting shame veto her contributions. The insight has value regardless of her origin."
+          "feedback": "Shame predicts that speaking will cost her her place. Speaking tests that prediction. She does not need to confess anything. She only needs to stop letting shame decide when she talks."
         },
         {
-          "text": "She should accept that these environments weren't designed for people like her and find a workplace where she naturally fits instead.",
+          "text": "Accept that places like this weren't built for people like her, and look for a job where she fits.",
           "correct": false,
-          "feedback": "This is shame speaking in a reasonable voice. 'People like me don't belong here' sounds like self-awareness but is actually shame's core narrative. Her discomfort is real — but the conclusion that she should therefore leave is shame deciding for her."
+          "feedback": "This is shame in a reasonable voice. 'People like me don't belong here' sounds like self-awareness, but it is shame's own verdict deciding for her."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "Karna fights on Duryodhana's side in the Kurukshetra war — the side he knows is unjust — because Duryodhana crowned him king when no one else would acknowledge his skill.",
-      "question": "What force primarily drives Karna's loyalty to the wrong side?",
+      "situation": "At the 1988 Olympics, Greg Louganis hit his head on the diving board and cut his scalp. He had HIV and had told almost no one. A team doctor stitched the cut without gloves. Louganis wanted to warn him but said nothing.",
+      "question": "What force kept Louganis silent?",
       "options": [
         {
-          "text": "Genuine friendship and shared values with Duryodhana — they truly believed in the same cause.",
-          "correct": false,
-          "feedback": "Karna knew Duryodhana's cause was unjust. His loyalty wasn't values-based — it was gratitude-based. When shame has made you invisible, anyone who sees you earns a loyalty that transcends judgment. That's not friendship. That's debt."
-        },
-        {
-          "text": "Shame-driven gratitude — when someone validates you in the moment shame is loudest, you become loyal to them regardless of alignment.",
+          "text": "Shame: he believed the truth would make people turn away from him, so speaking felt more dangerous than staying quiet.",
           "correct": true,
-          "feedback": "Shame makes us loyal to whoever first relieves it. Duryodhana's validation wasn't friendship — it was a political move. But to a man publicly humiliated for his birth, it felt like rescue. And rescue creates debt that overrides values, judgment, even self-preservation."
+          "feedback": "Louganis wrote that he was in a panic and wanted to warn the doctor. Shame about HIV, and the fear of public disgrace, made the words impossible to say. His coach's fear that he might be barred from competing added to it."
         },
         {
-          "text": "Strategic self-interest — Duryodhana's side offered him the best path to power and recognition.",
+          "text": "Indifference: he did not care about the doctor's safety.",
           "correct": false,
-          "feedback": "Karna already had extraordinary skill. Krishna offered him the Pandava throne — revealing his true royal birth. Karna refused. His loyalty to Duryodhana wasn't strategic. It was the binding force of shame-gratitude: 'he saw me when no one else would.'"
+          "feedback": "He did care. He later wrote that he was in a total panic that he might harm someone. The silence came from fear of what speaking would cost him."
+        },
+        {
+          "text": "Ignorance: he did not know HIV could spread through blood.",
+          "correct": false,
+          "feedback": "He knew, which is why he panicked. Knowing the risk and still staying quiet is what shows how strong shame can be."
         }
       ]
     },
     {
       "type": "card-flip",
-      "front": "If people knew the full truth about my background / past / struggles, they would think less of me.",
-      "back": "This is shame's core prediction — and it's almost always wrong. Research shows that vulnerability generates connection, not rejection, in most contexts. The thing you're hiding is often the source of your depth, empathy, and unique perspective. Kintsugi teaches that the crack, filled with gold, becomes the most beautiful part. What you hide as weakness is frequently what others would recognize as strength."
+      "front": "If people knew the truth about my past or my struggles, they would think less of me.",
+      "back": "This is shame's main prediction, and it is often wrong. It survives because we never test it. Kevin Love feared looking weak if anyone knew about his panic attack. When he told the whole story, the response overwhelmed him."
     },
     {
       "type": "drag-match",
-      "instruction": "Order shame's self-reinforcing loop from trigger to entrenchment:",
+      "instruction": "Put shame's loop in order, from the trigger to the point where it grows stronger:",
       "items": [
         {
           "id": "a",
-          "text": "Something triggers the 'I don't belong' feeling"
+          "text": "Something triggers the feeling that you don't belong"
         },
         {
           "id": "b",
-          "text": "Shame predicts that speaking will confirm unworthiness"
+          "text": "Shame predicts that speaking will cost you your place"
         },
         {
           "id": "c",
-          "text": "You stay silent to avoid exposure"
+          "text": "You stay silent to avoid being seen"
         },
         {
           "id": "d",
-          "text": "Silence is interpreted by shame as proof: 'See? You know you don't belong'"
+          "text": "The prediction is never tested, so it grows stronger"
         }
       ],
-      "correctOrder": ["a", "b", "c", "d"]
+      "correctOrder": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
     },
     {
       "type": "before-after",
-      "context": "Two leaders both grew up in poverty — a fact they rarely share.",
+      "context": "Two managers both grew up poor, a fact they rarely mention at work.",
       "scenarioA": {
-        "label": "Karna's pattern",
-        "text": "Hides his background completely. Overcompensates with expensive suits, name-dropping, aggressive confidence. Is grateful to the first mentor who 'accepted' him, staying loyal even when the mentor's ethics become questionable. Spends energy maintaining an image rather than speaking his actual perspective."
+        "label": "Hide it",
+        "text": "He hides his background completely. He works hard to look like everyone else and stays quiet when the talk turns to money or family. He spends energy on keeping up the image instead of sharing what he really thinks."
       },
       "scenarioB": {
-        "label": "Kintsugi pattern",
-        "text": "Doesn't lead with his background, but doesn't hide it either. When relevant, shares what growing up without resources taught him — resourcefulness, reading people, operating without safety nets. His team trusts him more because he's legible. His background becomes a visible strength, not a hidden liability."
+        "label": "Let it be known",
+        "text": "She doesn't lead with her background, but she doesn't hide it. When it matters, she says what growing up without money taught her. A junior colleague later tells her that hearing it made him feel he could speak up too."
       },
       "correctScenario": "B",
-      "explanation": "The kintsugi pattern doesn't require theatrical vulnerability or oversharing. It simply refuses to let shame control what's visible. When the crack is shown rather than hidden, it becomes gold — a source of credibility, depth, and trust. Hiding drains energy and creates distance. Selective honesty creates connection."
+      "explanation": "Hiding keeps shame's prediction alive. Letting the truth be known tests it, and it often helps others the way DeRozan's words helped Kevin Love."
     }
   ],
   "principle": {
-    "text": "Shame survives in silence.",
-    "subtext": "It convinces you that hiding is safer than being seen. But every silence confirms its story. The exit is speech — even small speech — to someone who won't weaponize it."
+    "text": "Shame silences you because it predicts that speaking will cost you your place.",
+    "subtext": "Silence keeps that prediction from being tested, so it grows. Tell one safe person, and the prediction loses its grip."
   },
-  "reflection": "What's one thing about your background, past, or self that you actively hide in professional settings? What would change if one trusted person knew? What is shame protecting you from — and is that protection still serving you?"
+  "reflection": "What is one thing you hide at work or with friends? Who is one safe person you could tell?"
 }

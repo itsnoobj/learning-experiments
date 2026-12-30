@@ -24,18 +24,18 @@
     },
     {
       "type": "spot-the-force",
-      "situation": "In the parable, a man is hit by an empty boat drifting on the river and pushes it away without anger. In the second telling, the same collision happens with a boatman sitting in the other boat. This time the man shouts, shouts again, and finally curses.",
+      "situation": "In the parable, an empty boat drifting on the river bumps a man's boat, and he does not get angry. In the second telling, the same collision happens with a boatman sitting in the other boat. This time the man shouts, shouts again, and finally curses.",
       "question": "What changed between the two collisions?",
       "options": [
         {
           "text": "The second collision was harder, so the damage was greater and his anger was simply proportionate to how much worse the hit felt.",
           "correct": false,
-          "feedback": "The parable keeps the collision the same: same river, same knock, same dented hull. If the damage differed, the story would only teach that bigger problems cause bigger anger, which nobody needs a parable for."
+          "feedback": "The parable keeps the collision the same: same river, same bump. If the bump differed, the story would only teach that bigger problems cause bigger anger, which nobody needs a parable for."
         },
         {
           "text": "Nothing about the collision itself. A person in the boat gave him someone to blame, so the event became personal and ego entered the scene.",
           "correct": true,
-          "feedback": "The damage, the river and the bump are identical. The only variable is an imagined opponent. Once there is someone to beat, we start defending our standing instead of dealing with the problem. In a review, the objection is the boat and the colleague is the boatman."
+          "feedback": "The river and the bump are identical. The only variable is an imagined opponent. Once there is someone to beat, we start defending our standing instead of dealing with the problem. In a review, the objection is the boat and the colleague is the boatman."
         },
         {
           "text": "The boatman in the second boat was careless, and the man's anger grew in proportion to the other person's share of the fault.",
@@ -47,7 +47,7 @@
     {
       "type": "card-flip",
       "front": "If I truly believe in my idea, I should keep fighting for it until others see it my way. Letting go means I didn't believe in it enough.",
-      "back": "Conviction and persistence are not the same thing. In the parable the damage was the same with or without a boatman, and only the heat changed. Fighting harder is useful only if it adds information. The test in the story is to continue when we hold evidence others lack and being wrong would cost other people, and to let go when the argument is about who wins or the decision is cheap to reverse. The oak in Aesop's fable believed in its strength and was uprooted. The reed bent its stalk and kept its root."
+      "back": "Conviction and persistence are not the same thing. In the parable the bump was the same with or without a boatman, and only the heat changed. The third shout added nothing but curses. Fighting harder is useful only if it adds information. The test is to continue when we hold evidence others lack and being wrong would cost other people, and to let go when the argument is about who wins or the decision is cheap to reverse. The oak in Aesop's fable believed in its strength and was uprooted. The reed bent its stalk and kept its root."
     },
     {
       "type": "before-after",
@@ -77,7 +77,7 @@
         },
         {
           "id": "c",
-          "text": "An empty boat strikes his boat, and he pushes it away without anger"
+          "text": "An empty boat bumps his boat, and he does not get angry"
         },
         {
           "id": "d",

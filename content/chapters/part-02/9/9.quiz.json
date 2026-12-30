@@ -29,13 +29,13 @@
     },
     {
       "type": "spot-the-force",
-      "situation": "Mark Zuckerberg wore a hoodie to Wall Street investor meetings in 2010. Analysts were scandalized, but his status only increased.",
+      "situation": "Mark Zuckerberg wore his hoodie to the first big investor meeting before Facebook's 2012 share sale, while his board wore suits. One analyst called it a mark of immaturity, but everyone in the room knew exactly who he was.",
       "question": "What force made this countersignal work?",
       "options": [
         {
-          "text": "Power — his status was so established (worth $10B) that NOT signaling communicated 'I don't need your approval,' which only the very powerful can afford",
+          "text": "Power — his status was so established (already a billionaire) that NOT signaling communicated 'I don't need your approval,' which only the very powerful can afford",
           "correct": true,
-          "feedback": "Countersignaling works through power: only someone whose position is unquestionable can afford to not play the signaling game. The room already knew Zuckerberg was worth billions — the hoodie said 'I'm beyond needing to impress you.' If an unknown 26-year-old did the same thing, it would read as incompetence, not power. The mechanism is power-based, not identity or trust."
+          "feedback": "Countersignaling works through power: only someone whose position is unquestionable can afford to not play the signaling game. The room already knew Zuckerberg was worth billions — the hoodie said 'I'm beyond needing to impress you.' If an unknown 27-year-old did the same thing, it would read as incompetence, not power. The mechanism is power-based, not identity or trust."
         },
         {
           "text": "Identity — the hoodie was authentic to his identity as a tech founder and signaled he wouldn't change for anyone",
@@ -61,7 +61,7 @@
     },
     {
       "type": "card-flip",
-      "front": "Job market signaling (Spence)",
+      "front": "Education as a signal",
       "back": "Education works as a signal not because of knowledge gained, but because completing it demonstrates underlying qualities (intelligence, persistence) that employers can't observe directly."
     },
     {
@@ -79,7 +79,7 @@
       "instruction": "Match each concept to its description:",
       "pairs": [
         {
-          "left": "MBA from a top school ($200k + 2 years)",
+          "left": "MBA from a top school (high fees + 2 years without pay)",
           "right": "Costly signal of discipline, class, and network — works because it's expensive to fake"
         },
         {
@@ -87,7 +87,7 @@
           "right": "Countersignal — status so established that informality reads as confidence, not ignorance"
         },
         {
-          "left": "Gazelle bouncing high in front of a predator",
+          "left": "Gazelle bouncing high in front of a cheetah",
           "right": "Honest signal: 'I'm so fit I can waste energy — don't bother chasing me'"
         },
         {

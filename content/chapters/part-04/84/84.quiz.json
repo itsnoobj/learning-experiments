@@ -13,7 +13,7 @@
         {
           "text": "Meet in private, say the decision in your first sentence, give the reason once, and bring a one-page summary of the last day, pay, benefits and what the team will be told.",
           "correct": true,
-          "feedback": "This follows the shape of Lincoln's order, which stated the decision and nothing more because the reasons had been given earlier. A direct opening spares the person the anxiety of waiting. One reason, said once, is enough. Having the practical details ready shows that you took the decision seriously."
+          "feedback": "A direct opening spares the person the anxiety of waiting. One reason, said once, is enough. Having the practical details ready shows that you took the decision seriously, and a private meeting means they hear it before anyone else."
         },
         {
           "text": "Send the news in an email on Friday evening, so that the person has the weekend to take it in before you see them.",
@@ -24,30 +24,30 @@
     },
     {
       "type": "spot-the-force",
-      "situation": "Lincoln's order relieved McClellan in one short sentence. It gave no reasons and no criticism. McClellan had already heard what Lincoln wanted, in person, in a direct order and in a letter. He was allowed to stay a few days to hand over the army, and soldiers lined the road to salute him as he left.",
-      "question": "Why does a short, plain order help to preserve dignity without weakening the decision?",
+      "situation": "In April 2018 Arsenal's manager of 22 years, Arsène Wenger, called his players together at 9:45 in the morning and told them he would leave at the end of the season. The club waited so they could hear it from him, then posted his own statement. Days later he said, \"The timing was not really my decision.\"",
+      "question": "How did the club keep Wenger's dignity without softening the decision?",
       "options": [
         {
-          "text": "It hides the real reason, so the person never has to hear what went wrong.",
+          "text": "It kept the decision open, so he could hope to stay if the team won a trophy that spring.",
           "correct": false,
-          "feedback": "The reasons were not hidden. Lincoln had given them directly, in person and in writing. The order was short because the case had already been made. Keeping reasons from the person would remove the fairness that makes the exit bearable."
+          "feedback": "The decision was final, and the statement said so. Leaving hope in a final decision is a form of the mum effect. It looks kind and prolongs the pain."
         },
         {
-          "text": "It leaves the door open, so that the person can hope to be reinstated if things improve.",
+          "text": "It hid the fact that he was leaving until the last day of the season, so he could work without pressure.",
           "correct": false,
-          "feedback": "The decision was final, and the order said so. Leaving hope in a final decision is a form of the mum effect. It looks kind and prolongs the pain. Dignity does not need uncertainty."
+          "feedback": "The news went out the same morning. Hiding it would have left the players and fans to hear it from rumors. Dignity needs a clear message, not a secret."
         },
         {
-          "text": "The reasons had already been given to him directly, so the final act only had to state the decision. Nothing in it added humiliation, and the standard had been clear for weeks.",
+          "text": "It kept the decision firm but gave him the telling: he heard it first, told his players himself, and spoke in his own words.",
           "correct": true,
-          "feedback": "The order was the last step of a process, not the whole of it. The person had heard the standard, had time to meet it, and received a decision that announced the result and made no accusations. The same shape works in a layoff, as Airbnb showed in 2020: give the real reason, make no accusations, and make the exit generous."
+          "feedback": "The club gave away everything except the decision. He told his team before the world knew, and he had a month of goodbyes. The same idea works in a layoff, as Airbnb showed in 2020: give the real reason, make no accusations, and make the exit generous."
         }
       ]
     },
     {
       "type": "card-flip",
       "front": "Being kind when firing someone means softening the message until the person leaves the room feeling okay.",
-      "back": "Softening usually makes the experience worse. When the message is vague, the person leaves unsure whether they are being let go, and they may spend days or weeks hoping, asking and bargaining. Rosen and Tesser's 1970 work on the mum effect describes our tendency to avoid delivering bad news, and that tendency is about our comfort, not theirs. Kindness here means being clear, giving the reason once, keeping the process fair, and letting the person leave with their standing intact. Lincoln's order was short and plain, and McClellan had known the standard for weeks."
+      "back": "Softening usually makes the experience worse. When the message is vague, the person leaves unsure whether they are being let go, and they may spend weeks hoping and bargaining. Rosen and Tesser's 1970 work on the mum effect describes our urge to avoid bad news, and that urge is about our comfort, not theirs. Kindness means a firm, clear decision and a delivery that protects their pride. Arsenal did not soften Wenger's exit. It let him tell it himself."
     },
     {
       "type": "before-after",
@@ -65,30 +65,30 @@
     },
     {
       "type": "drag-match",
-      "instruction": "Put the steps of McClellan's removal in order, from first to last:",
+      "instruction": "Put the steps of Wenger's exit in order, from first to last:",
       "items": [
         {
           "id": "a",
-          "text": "Issue a short order that states the decision and makes no accusation"
+          "text": "Wenger tells his players at an early meeting that he will leave"
         },
         {
           "id": "b",
-          "text": "Tell him in person and in writing what is expected and how to advance"
+          "text": "The club waits so the players can hear it from him first"
         },
         {
           "id": "c",
-          "text": "Allow a few days for the handover, with soldiers lining the road to salute him as he leaves"
+          "text": "Both teams line up to applaud him at his last home game"
         },
         {
           "id": "d",
-          "text": "Decide privately on the line that would end his command, and wait to see whether he crosses it"
+          "text": "The club posts Wenger's own statement before the players leave the room"
         }
       ],
-      "correctOrder": ["b", "d", "a", "c"]
+      "correctOrder": ["b", "a", "d", "c"]
     }
   ],
   "principle": {
-    "text": "A person can lose a role without losing their dignity. Dignity comes from a clear standard, an honest reason, and an exit that lets them hold their head up.",
+    "text": "A person can lose a role without losing their dignity. Keep the decision firm, and give away the rest: they hear it first, tell it in their own words, and leave with a real goodbye.",
     "subtext": "Firm and cruel are different things. The decision can be final while the delivery stays kind."
   },
   "reflection": "Think of a decision about someone's role that you have been delaying. Has the person heard the standard clearly, in person and in writing? What would you want the last conversation to feel like for them?"

@@ -3,65 +3,65 @@
   "challenges": [
     {
       "type": "scenario-choice",
-      "situation": "Two senior engineers are competing for the same principal engineer role. One notices himself withholding helpful code review feedback from the other, thinking: 'Why help my competition?' He recognizes this isn't who he wants to be but feels the competitive pressure justifying it.",
+      "situation": "Two senior engineers are competing for the same principal engineer role. One of them notices that he is holding back useful feedback in the other's code review. He thinks: \"If his code gets better, he looks better. Why should I help?\" What should he do?",
       "options": [
         {
-          "text": "It's rational self-interest — in a zero-sum promotion race, helping your competitor directly hurts your chances. He should focus his mentoring energy on people who aren't competing with him.",
+          "text": "Keep the feedback to himself. In a race for one job, helping the rival hurts his own chances.",
           "correct": false,
-          "feedback": "This is the Karna pattern: organizing behavior around beating the rival rather than being excellent. Withholding feedback makes HIM worse (less generous, less collaborative, less of a principal-level engineer). The promotion committee will see the pattern. And even if he wins, he's become someone who withholds help from colleagues — which IS who he'll be as a principal."
+          "feedback": "This turns the goal from doing excellent work into beating one person. Once that happens, holding back help looks fair, and the next step will look fair too. It also makes him a worse colleague, which the people choosing the principal engineer will notice."
         },
         {
-          "text": "The moment he noticed himself withholding help is the signal: competition has shifted from excellence-mode to threat-mode. The fix is giving the feedback generously — because the person he becomes through the competition matters more than the outcome.",
+          "text": "Treat the urge as a warning sign that the goal has moved from the work to the person. Give the feedback fully, as he would for anyone else.",
           "correct": true,
-          "feedback": "The Arjuna test: is this competition making me more or less of who I want to be? Withholding help is a corruption signal — the rivalry is now degrading his character rather than building it. A principal engineer is defined by elevating others. If he can't do that under competitive pressure, he's not demonstrating principal-level behavior. Give the feedback. Let the competition elevate both."
+          "feedback": "The urge to hold back is the first step Senna took on a much bigger scale. Giving the feedback keeps the goal on the work and keeps the rival a person, not a target. It also shows the leadership a principal engineer needs."
         },
         {
-          "text": "He should talk to his manager and ask them to make the promotion process more transparent — the ambiguity is creating unhealthy competition between teammates.",
+          "text": "Ask his manager to make the promotion process clearer, so the competition feels less personal.",
           "correct": false,
-          "feedback": "Process transparency helps, but it doesn't solve the internal problem: his identity is threatened by the rival's potential win. Even with perfect process clarity, the Karna pattern can persist. The primary fix is internal: separate identity from outcome ('their winning doesn't diminish me') and define his standard internally ('I want to be excellent') rather than relatively ('I need to beat them')."
+          "feedback": "A clearer process can help, but it does not change what he does in this review. The problem is that the goal has moved to beating one person. He can fix that himself today."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "Karna was arguably the more talented archer in the Mahabharata — yet his rivalry with Arjuna led him to progressively worse decisions: fighting for the wrong side, participating in Draupadi's humiliation, giving away his armor out of pride.",
-      "question": "What made Karna's superior talent insufficient to overcome his rivalry's corruption?",
+      "situation": "In 1990, Ayrton Senna needed only for neither car to finish to win the Formula 1 title. When Alain Prost led into the first corner, Senna drove flat out into his car. A year later he said, \"I didn't care if we crashed; I went for it.\" After Prost retired, Senna pulled him onto the top step of the podium and greeted him on TV as \"our dear friend Alain.\"",
+      "question": "What made Senna drive into Prost at the first corner?",
       "options": [
         {
-          "text": "Bad luck and systemic disadvantage — Karna was denied his birthright and fought against rigged systems that favored Arjuna, forcing him into compromises.",
-          "correct": false,
-          "feedback": "Karna DID face systemic disadvantage (caste denial, birthright concealment). But the corruption of his judgment came from HOW he responded to that injustice — by organizing his entire identity around proving himself against Arjuna. This made him choose allies (Duryodhana) and actions (Draupadi's humiliation) based on rivalry utility rather than values. The system was unfair. His response to the unfairness is what corroded him."
-        },
-        {
-          "text": "His competition was organized around grievance (proving something TO someone) rather than excellence (becoming something FOR himself) — and that organizing principle poisoned every decision downstream.",
+          "text": "Identity: beating Prost had become the goal, so any move that stopped him looked fair.",
           "correct": true,
-          "feedback": "When beating the rival becomes the organizing principle, every downstream decision is filtered through 'does this help me beat Arjuna?' rather than 'is this right?' This is why Karna allies with Duryodhana (gives him a platform against Arjuna), participates in evil acts (proves loyalty to his patron), and makes self-destructive choices (pride over strategy). The mode of competition — not the lack of talent — determined his fate."
+          "feedback": "Prost said Senna's main motivation was to focus on him and on beating him. With the goal fixed on one person, crashing into him became a way to win. Once Prost stopped racing, the target was gone, and Senna could treat him as a friend."
         },
         {
-          "text": "Karna's fatal flaw was his generosity — giving away his divine armor and weapons when asked, leaving him vulnerable in the final battle.",
+          "text": "Incentives: the rules rewarded a crash, so any driver in his place would have done the same.",
           "correct": false,
-          "feedback": "Generosity was one of Karna's genuine virtues. But even that was corrupted by the rivalry: he gave away his armor partly because refusing would undermine his identity as 'more generous than Arjuna.' When even virtues are performed in competition with a rival rather than expressed from internal values, they become liabilities rather than strengths."
+          "feedback": "Not quite. A crash did hand Senna the title, but most drivers would not have driven into a rival on purpose. What made it look fair to Senna was that beating Prost had become the goal."
+        },
+        {
+          "text": "Fear: Senna was afraid of losing his seat at McLaren if he lost the title.",
+          "correct": false,
+          "feedback": "Not quite. Nothing in the story points to fear for his job. Prost himself said Senna's motivation was to focus on him and on beating him."
         }
       ]
     },
     {
       "type": "card-flip",
-      "front": "Healthy competition requires caring deeply about winning — you can't improve without the drive to beat your rival.",
-      "back": "The drive to improve and the drive to beat someone are different neural circuits. Approach motivation ('I want to reach that level') enhances performance and creativity. Threat motivation ('I can't let them beat me') narrows thinking and degrades judgment over time. Federer didn't need to hate Nadal to improve — he used Nadal's level as proof that more was possible. You can care deeply about excellence without organizing your identity around defeating a specific person. The first sustains you. The second corrodes you."
+      "front": "To compete hard, you need to want to beat your rival.",
+      "back": "Wanting to win the race and wanting to beat one person are different goals. When the goal becomes the person, any move that stops them starts to look fair. Senna drove into Prost at the first corner in 1990. Federer and Nadal fought for the same titles for 15 years and stayed friends, because they aimed at the title, not at each other."
     },
     {
       "type": "before-after",
-      "context": "Two modes of rivalry in the Mahabharata, same level of talent, opposite outcomes.",
+      "context": "Two ways to handle a fierce rival for the same goal.",
       "scenarioA": {
-        "label": "Arjuna (compete toward)",
-        "text": "Uses Karna's excellence as proof that higher levels exist. Trains to perfect his art, not to defeat a person. Competition expands his capability, deepens his character. Makes better decisions under pressure because his organizing principle is 'become excellent' not 'beat him.' Wins — and remains someone he respects."
+        "label": "Aim at the race",
+        "text": "She measures herself against a standard she wrote down, not against her rival. She decided in advance what she will not do to win. When the rival does well, she asks what she can learn from it."
       },
       "scenarioB": {
-        "label": "Karna (compete against)",
-        "text": "Organizes identity around proving superiority over Arjuna. Allies with the wrong side (utility over values). Participates in acts beneath him (loyalty to rivalry patron). Gives away advantages out of pride. Greater natural talent, progressively worse judgment. The rivalry doesn't sharpen him — it narrows him until catastrophe."
+        "label": "Aim at the rival",
+        "text": "He tracks every win his rival has and feels each one as his own loss. He tells himself the rival bent the rules first, so he can bend them too. Beating this one person has become the proof that he is good enough."
       },
       "correctScenario": "A",
-      "explanation": "Same rivalry, same level of talent, opposite organizing principles. Arjuna competes toward (excellence as standard) and expands. Karna competes against (the rival as target) and narrows. The difference isn't talent or circumstances — it's whether the competition makes you more or less of who you want to be."
+      "explanation": "Aiming at the race keeps the rival a person and keeps her lines where she drew them. Aiming at the rival makes any move that stops him look fair, which is how Senna came to drive into Prost at the first corner."
     },
     {
       "type": "drag-match",
@@ -84,12 +84,17 @@
           "text": "Maintaining respect for the rival while pushing yourself harder"
         }
       ],
-      "correctOrder": ["a", "b", "c", "d"]
+      "correctOrder": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
     }
   ],
   "principle": {
-    "text": "Competition makes you more — or makes you less. The test: is the rivalry expanding who you are, or narrowing you into someone you dislike?",
-    "subtext": "Compete toward excellence, not against a person. The first builds you up. The second corrodes you — regardless of who gets the trophy."
+    "text": "We become someone we dislike when the goal slides from winning to beating one person, because then any move that stops that person starts to look fair.",
+    "subtext": "We stay ourselves by aiming at the race, not the rival, and by deciding before the pressure comes what we will not do to win."
   },
-  "reflection": "Think of your current rivalry or competition. Are you in Arjuna-mode (using them as proof of what's possible) or Karna-mode (organizing around grievance)? What behavior would shift you from one to the other?"
+  "reflection": "Think of a rival you have now. Is your goal to win the race, or to beat that person? What is one line you will not cross to win?"
 }

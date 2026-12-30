@@ -3,93 +3,98 @@
   "challenges": [
     {
       "type": "scenario-choice",
-      "situation": "A colleague invites you to 'just a quick coffee chat' where she casually mentions she's putting together a proposal and 'it would really help if you could present the technical section — you're so much better at this than me.' You feel flattered but something feels off: the deadline is tomorrow, she's already committed you in the proposal deck, and saying no now would make HER look bad to leadership.",
+      "situation": "A colleague stops you in the hall. She says leadership already expects you to present the technical part of her proposal tomorrow, and she has put your name in the slides. \"You're so much better at this than me,\" she says. Saying no now would make her look bad.",
       "options": [
         {
-          "text": "Help her out — she clearly respects your skills, the deadline is real, and being a team player is important. You can discuss boundaries later.",
+          "text": "Agree. She clearly respects you, the deadline is real, and you can talk about it later.",
           "correct": false,
-          "feedback": "This is Shakuni's structure in miniature: (1) dress the trap as flattery/hospitality, (2) create a situation where saying no has social cost, (3) make you complicit before you've consciously decided. 'Discuss boundaries later' never happens because the next 'quick favor' uses the same pattern. The time to establish boundaries is NOW — not after compliance."
+          "feedback": "The setup uses praise, a deadline and the cost of saying no to get a yes before you think. \"Later\" rarely comes, and the next request will follow the same pattern."
         },
         {
-          "text": "Recognize the setup: flattery → manufactured urgency → social cost of refusal. Say 'I need to think about this overnight' — breaking the urgency. If the opportunity is real, it survives 24 hours. If it's manipulation, the delay exposes it.",
+          "text": "Say you will answer by the end of the day, then ask your manager whether leadership really expects you.",
           "correct": true,
-          "feedback": "Slowing down is the primary defense against manipulation. 'I'll think about it' buys you time to check: Was I genuinely consulted, or presented with a fait accompli? Is the urgency real, or manufactured? Am I making this choice freely, or has the social cost of 'no' been deliberately inflated? Legitimate requests survive a delay. Manipulative setups require immediate compliance."
+          "feedback": "This slows the decision down and checks the key claim through someone she does not control. If leadership really expects you, nothing is lost. If not, you have seen the setup before you agreed."
         },
         {
-          "text": "Confront her directly: 'I feel like I'm being manipulated here. You committed me without asking and are using flattery to get compliance.' Call out the pattern clearly.",
+          "text": "Tell her you can see she is trying to manipulate you.",
           "correct": false,
-          "feedback": "Naming the pattern is powerful, but direct accusation often triggers DARVO ('I'm just asking for help! You're being paranoid!'). A better move is to name what you need ('I need time to decide') rather than accuse ('you're manipulating me'). The first protects you. The second starts a conflict where the manipulator has home-field advantage."
+          "feedback": "An accusation starts an argument on her terms, and you may be wrong. You do not need to judge her motives. You need time and a check you control."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "Shakuni's dice game destroyed the Pandavas — not through force but through a sequence: a social invitation they couldn't refuse, a challenge that honor required accepting, loaded dice, and gradual escalation from small stakes to everything.",
-      "question": "Why was Yudhishthira — described as the wisest of the Pandavas — unable to see or stop the manipulation?",
+      "situation": "In July 2024 a Ferrari manager got WhatsApp messages and then a call from what sounded like CEO Benedetto Vigna, about a secret deal that needed a currency transaction. The manager said, \"Sorry, Benedetto, but I need to identify you,\" and asked the title of a book Vigna had recommended to him. The caller hung up.",
+      "question": "Why did the question work?",
       "options": [
         {
-          "text": "He was blinded by gambling addiction — once he started winning and losing, the dopamine cycle took over and rational thinking was impossible.",
+          "text": "It made the caller angry, so he gave himself away.",
           "correct": false,
-          "feedback": "Gambling psychology played a role in the escalation, but doesn't explain why he entered the game or why he couldn't stop at major loss points. The deeper mechanism: his own values (honor, duty, keeping commitments) were being weaponized against him. He couldn't refuse because refusing violated his code. Manipulation doesn't exploit weakness — it exploits strength."
+          "feedback": "The caller did not get angry. He hung up, because he had no way to answer."
         },
         {
-          "text": "His own values — honor, duty, commitment to rules — were weaponized against him. The manipulation worked BECAUSE of his integrity, not despite it. His strengths became the levers of his destruction.",
+          "text": "It checked a fact the scammers could not reach, outside the setup they had built.",
           "correct": true,
-          "feedback": "This is the deepest insight about manipulation: it targets strengths. Yudhishthira's sense of honor (can't refuse a challenge), his fairness (believes the game is legitimate), his commitment consistency (can't reverse a wager already made) — these are virtues in normal contexts. Shakuni turned each one into a constraint. Intelligence doesn't protect against manipulation that uses your specific intelligence as its tool."
+          "feedback": "The scammers controlled the phone number, the voice and the story. They did not know about a private talk about a book. A check outside their control ended the scam."
         },
         {
-          "text": "He trusted the social contract — as a king and cousin, he believed Duryodhana would follow basic rules of fairness. He simply couldn't conceive of someone cheating at that level.",
+          "text": "It proved the manager was an expert in AI voices.",
           "correct": false,
-          "feedback": "Trust in the social contract was one factor, but Vidura explicitly warned him the game was rigged. The information was available. What made it unusable was that acting on the warning would require Yudhishthira to violate his own code (refuse a legitimate-seeming invitation from family). The manipulation was designed so that the ONLY escape route ran through his own values."
+          "feedback": "He noticed a slight mechanical tone, but he did not try to prove the voice was fake. He asked something only the real Vigna would know."
         }
       ]
     },
     {
       "type": "card-flip",
-      "front": "Smart people don't get manipulated — if you're intelligent and aware, you can see through manipulation attempts.",
-      "back": "Intelligence is NOT protective against manipulation — it's often the vector OF manipulation. Smart people are manipulated through sophisticated rationalizations, through their trust in their own judgment, and through their willingness to engage with complex scenarios. Research consistently shows that fraud and manipulation victims span all intelligence levels. The protective factor isn't IQ — it's pattern recognition: knowing what manipulation LOOKS LIKE before you're inside it. Yudhishthira was described as the wisest man alive. He was still destroyed by Shakuni's dice."
+      "front": "Myth: If I doubt a request, I should ask more questions on the same call.",
+      "back": "A check helps only if the other person cannot fake the answer. The Arup worker in Hong Kong doubted a request, then joined a video call where every face was fake, and sent about $25 million. Check through a channel you choose, like a number you already have."
     },
     {
       "type": "before-after",
-      "context": "Shakuni's five-step manipulation structure applied to a modern workplace scenario.",
+      "context": "An email from your CEO asks you to buy gift cards for a client today and keep it quiet. Which response is better?",
       "scenarioA": {
-        "label": "The setup (Shakuni's design)",
-        "text": "Step 1: Frame it as opportunity ('We'd love your input on this initiative'). Step 2: Use your values as leverage ('You always said you believe in collaboration'). Step 3: Escalate gradually (small tasks → larger commitments). Step 4: Create asymmetry (they have information you don't). Step 5: Make reversal costly ('We already told leadership you're leading this')."
+        "label": "Check inside the frame",
+        "text": "You reply to the email to ask if it is really the CEO. A reply comes back within a minute: \"Yes, it's me, please hurry.\" You buy the cards."
       },
       "scenarioB": {
-        "label": "The defense (Vidura's wisdom)",
-        "text": "Slow down ('I'll think about it'). Check: are my values being used as constraints? Get outside perspective (is this normal?). Name what's happening ('I notice I'm being asked to commit before I have full information'). Refuse to play on someone else's timeline ('If this is real, it survives 24 hours')."
+        "label": "Check outside the frame",
+        "text": "You do not reply. You call the CEO's assistant on the number in the company directory and ask whether the request is real."
       },
       "correctScenario": "B",
-      "explanation": "Manipulation works through speed, isolation, and weaponized values. The defense works through delay, external reality-checking, and naming the pattern. You can't out-clever a manipulator inside their game (the dice are loaded). But you can refuse to sit at the table until you've verified the game is fair."
+      "explanation": "In A, the person who sent the email answers the check, so the check proves nothing. In B, you use a channel the sender does not control. A real request survives that call, and a scam does not."
     },
     {
       "type": "drag-match",
-      "instruction": "Order Shakuni's manipulation steps from first (setup) to last (trap closed):",
+      "instruction": "Order the steps for handling a request that might be manipulation, from first to last:",
       "items": [
         {
           "id": "a",
-          "text": "Create context where saying no is socially costly"
+          "text": "Notice the pressure signs: urgency, secrecy, a new channel"
         },
         {
           "id": "b",
-          "text": "Make the target's own values the weapon of compliance"
+          "text": "Say you will answer later, so you do not decide on the spot"
         },
         {
           "id": "c",
-          "text": "Escalate gradually so each step feels like natural continuation"
+          "text": "Check through a channel you choose, or ask something only the real person knows"
         },
         {
           "id": "d",
-          "text": "Make reversal feel worse than continuing (sunk cost trap)"
+          "text": "Act only after the check comes back clean"
         }
       ],
-      "correctOrder": ["a", "b", "c", "d"]
+      "correctOrder": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
     }
   ],
   "principle": {
-    "text": "Manipulation targets strengths, not weaknesses. It works BECAUSE of your integrity, trust, and fairness — not despite them.",
-    "subtext": "The defense isn't cynicism. It's pattern recognition: seeing the setup before you're at the table with loaded dice."
+    "text": "Manipulation keeps you inside a setup someone else built. Step outside before you act: slow down, and check through something the other person does not control.",
+    "subtext": "A Ferrari manager asked a fake CEO about a book, and the call ended."
   },
-  "reflection": "Think of a time you agreed to something and only realized later that you'd been maneuvered. Which of your values was used as the lever? How would slowing down — 'I'll think about it' — have changed the outcome?"
+  "reflection": "Think of a time you agreed to something under pressure and regretted it. What was the pressure: a deadline, a secret, or someone's authority? What check could you have made outside that setup?"
 }

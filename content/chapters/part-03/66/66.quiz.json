@@ -38,9 +38,9 @@
           "feedback": "Here the manager does reply to every note, so the margin habit is alive. What is missing is the other half: sending the news to the people outside the team who must act on it. That is the Challenger failure."
         },
         {
-          "text": "Von Braun asking, beside some cost figures, whether headquarters had seen them yet.",
+          "text": "Von Braun's office sending every writer a copy of all the notes, with his comments.",
           "correct": false,
-          "feedback": "That margin comment is the fix, not the failure. Von Braun was checking that news reached the person at headquarters who needed it. Nobody on the platform team asked that question about the launch team."
+          "feedback": "That step is the fix, not the failure. It made sure each group's news reached every other group that needed it. Here the notes never leave the platform team, so the launch team never sees them."
         }
       ]
     },
@@ -88,7 +88,13 @@
           "text": "About two dozen lab directors and project managers are asked for one page by Monday morning"
         }
       ],
-      "correctOrder": ["c", "e", "a", "d", "b"]
+      "correctOrder": [
+        "c",
+        "e",
+        "a",
+        "d",
+        "b"
+      ]
     }
   ],
   "principle": {

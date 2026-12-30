@@ -29,28 +29,28 @@
     },
     {
       "type": "spot-the-force",
-      "situation": "Tata Group has given away 66% of its holding company to charity for 150 years. This isn't just generosity — it solves a specific business problem.",
+      "situation": "Charitable trusts own about two-thirds of Tata Sons, the Tata group's holding company, and have for most of a century. This isn't just generosity — it solves a specific business problem.",
       "question": "What force does the costly signal counteract?",
       "options": [
         {
           "text": "Trust — in a low-trust market, the irrefutably costly sacrifice proves 'we care beyond profit' in a way advertising never could",
           "correct": true,
-          "feedback": "Tata's core problem is trust — operating in an environment where companies regularly cut corners and break promises. The 66% charitable ownership is a costly signal that directly builds trust: you cannot fake 150 years of giving away the majority of your profits. It's not primarily about power display (potlatch) or status — it's about credible communication of trustworthiness in a noisy market."
+          "feedback": "Tata's core problem is trust — operating in an environment where companies regularly cut corners and break promises. The 66% charitable ownership is a costly signal that directly builds trust: you cannot fake a century of giving away most of your dividends. It's not primarily about power display (potlatch) or status — it's about credible communication of trustworthiness in a noisy market."
         },
         {
           "text": "Power — giving away wealth demonstrates dominance like the potlatch chiefs",
           "correct": false,
-          "feedback": "Not quite. Tata's core problem is trust — operating in an environment where companies regularly cut corners and break promises. The 66% charitable ownership is a costly signal that directly builds trust: you cannot fake 150 years of giving away the majority of your profits."
+          "feedback": "Not quite. Tata's core problem is trust — operating in an environment where companies regularly cut corners and break promises. The 66% charitable ownership is a costly signal that directly builds trust: you cannot fake a century of giving away most of your dividends."
         },
         {
           "text": "Status — philanthropy elevates the family's social position in Indian society",
           "correct": false,
-          "feedback": "Not quite. Tata's core problem is trust — operating in an environment where companies regularly cut corners and break promises. The 66% charitable ownership is a costly signal that directly builds trust: you cannot fake 150 years of giving away the majority of your profits."
+          "feedback": "Not quite. Tata's core problem is trust — operating in an environment where companies regularly cut corners and break promises. The 66% charitable ownership is a costly signal that directly builds trust: you cannot fake a century of giving away most of your dividends."
         },
         {
           "text": "Scarcity — giving away creates artificial scarcity of Tata family involvement, making it more valued",
           "correct": false,
-          "feedback": "Not quite. Tata's core problem is trust — operating in an environment where companies regularly cut corners and break promises. The 66% charitable ownership is a costly signal that directly builds trust: you cannot fake 150 years of giving away the majority of your profits."
+          "feedback": "Not quite. Tata's core problem is trust — operating in an environment where companies regularly cut corners and break promises. The 66% charitable ownership is a costly signal that directly builds trust: you cannot fake a century of giving away most of your dividends."
         }
       ]
     },

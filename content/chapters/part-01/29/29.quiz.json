@@ -8,70 +8,70 @@
         {
           "text": "Say where the approach would work, then: \"In this load case I see a difference. Can we look at the benchmark together?\"",
           "correct": true,
-          "feedback": "This follows Franklin's method. He began by noting where the other view would be right, then said how the present case seemed different. It keeps your point and gives the other person room to change their mind."
+          "feedback": "This keeps your point and lets the colleague keep their pride. You grant what is true first, then show the difference, and you look at the data together instead of against each other."
         },
         {
           "text": "Show the benchmark and walk through each line where the plan breaks, until the colleague concedes in front of the room.",
           "correct": false,
-          "feedback": "You may win the point and lose goodwill. Franklin's Quaker friend described a man who was not content with being in the right. Pressing until someone concedes in front of others is that pattern."
+          "feedback": "You may win the point and lose the colleague. Like Carnegie at the dinner, you would prove someone wrong in front of an audience, and they would remember the shame, not the benchmark."
         },
         {
           "text": "Say nothing in the meeting and tell the manager afterward, so that the colleague hears your concern later and privately.",
           "correct": false,
-          "feedback": "This avoids the argument and pays a different cost. The colleague learns about your view secondhand. Franklin did not stop giving his opinions. He changed how he gave them."
+          "feedback": "This avoids the argument and pays a different cost. The colleague hears your view secondhand. The goal is not to hide the point. It is to make it in a way that lets them keep face."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "Franklin's Quaker friend told him he was generally thought proud, \"not content with being in the right when discussing any point,\" and gave several instances.",
-      "question": "What was the friend describing?",
+      "situation": "At a London dinner, Dale Carnegie corrected a man who said a Shakespeare line came from the Bible. Carnegie's friend Frank Gammond, a Shakespeare expert, kicked him under the table and said the man was right. On the way home he told Carnegie: why prove to a man that he is wrong?",
+      "question": "Why did Gammond take the wrong side?",
       "options": [
         {
-          "text": "Franklin being wrong on the facts too often to be taken seriously by the people who argued with him.",
+          "text": "He was not sure where the line came from, so he picked the answer that would end the argument fastest.",
           "correct": false,
-          "feedback": "The complaint was the opposite. Franklin could be right and still be \"overbearing and rather insolent.\" The cost lay in the manner of winning."
+          "feedback": "Gammond knew exactly: Hamlet, Act Five, Scene Two. He chose to give up a point he knew he could win."
         },
         {
-          "text": "A cost of winning: people found his manner overbearing, and it cost goodwill even when he was right.",
+          "text": "Winning would cost the man face in front of the table, and he would connect that shame with Carnegie.",
           "correct": true,
-          "feedback": "Ego and trust meet here. The friend described a reputation, and Franklin accepted it. He named no specific friendship lost, so the cost he reports is the loss of goodwill."
+          "feedback": "Ego and trust meet here. Carnegie had the facts, but proving the man wrong in public would make him feel foolish, and he would remember who did it."
         },
         {
-          "text": "A lack of skill at arguing, which left him frustrated and loud whenever he tried to make a point in company.",
+          "text": "He wanted to teach Carnegie a lesson by making him look foolish in front of the other guests.",
           "correct": false,
-          "feedback": "Franklin says he was fond of argument and often prevailed. The friend's complaint was about excess, and skill was not the issue."
+          "feedback": "Gammond did not explain himself at the table. He waited until they were alone, and he did it to protect the other man's pride, not to shame Carnegie."
         }
       ]
     },
     {
       "type": "card-flip",
       "front": "If I am right and can prove it, the other person should be grateful.",
-      "back": "Proof does not guarantee goodwill. Franklin was often right in argument, yet a friend told him that his manner made people think him overbearing. After he changed how he spoke, he reported readier acceptance. That account is one man's report, written late in life, and it fits research on teams in which relationship conflict hurts satisfaction and performance."
+      "back": "Proof does not bring goodwill. Carnegie was right about the Shakespeare line, but proving it in public would have shamed the other man. As Carnegie later put it, if you win an argument, you lose it."
     },
     {
       "type": "drag-match",
-      "instruction": "Put the events in Franklin's account in order:",
+      "instruction": "Put the events of the dinner in order:",
       "items": [
         {
           "id": "a",
-          "text": "As a teenager he and John Collins enjoy trying to confute one another"
+          "text": "A man at dinner says a Shakespeare line comes from the Bible"
         },
         {
           "id": "b",
-          "text": "A Quaker friend tells him he is thought proud and overbearing, and gives instances"
+          "text": "Carnegie corrects him in front of the table"
         },
         {
           "id": "c",
-          "text": "He resolves to change and forbids himself words like \"certainly\" and \"undoubtedly\""
+          "text": "The man grows more sure, and they ask Gammond to decide"
         },
         {
           "id": "d",
-          "text": "He begins replies by noting where the other person's view would be right"
+          "text": "Gammond kicks Carnegie under the table and says the man is right"
         },
         {
           "id": "e",
-          "text": "He reports more pleasant conversations and a readier hearing for his opinions"
+          "text": "On the way home Gammond asks why anyone should prove a man wrong"
         }
       ],
       "correctOrder": ["a", "b", "c", "d", "e"]
@@ -88,12 +88,12 @@
         "text": "Says where the proposal would work, then says, \"In this case I see a difference. Help me think through a load scenario I cannot solve.\""
       },
       "correctScenario": "B",
-      "explanation": "Engineer B uses Franklin's method of granting what is true before stating the difference. Engineer A may win the point and costs the colleague's goodwill. Both could be right on the facts. The difference is in what the colleague does next time."
+      "explanation": "Engineer B grants what is true before stating the difference, so the colleague can change their mind without losing face. Engineer A may win the point, like Paul over the guitar part, and get only quiet in return. Both could be right on the facts. The difference is in what the colleague does next time."
     }
   ],
   "principle": {
-    "text": "Every argument has two layers: the point and the relationship.",
-    "subtext": "A win on the point can cost goodwill, and the cost shows up later in what people stop telling you."
+    "text": "Every argument has two parts: the point and the person.",
+    "subtext": "Prove someone wrong in public and you take the point, but they lose face, and they connect that loss with you."
   },
   "reflection": "Think of the last argument you won. Did the other person bring you their next idea, or did they stop? What did winning cost?"
 }

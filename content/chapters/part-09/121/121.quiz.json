@@ -24,30 +24,30 @@
     },
     {
       "type": "spot-the-force",
-      "situation": "Matt Levine wrote that if you criticize your boss by email and he thanks you for it in front of a conference audience, that is a different kind of power move than firing you. Dalio showed Haskel's email at TED after circulating it inside Bridgewater.",
-      "question": "What is Levine's point?",
+      "situation": "At TED in 2017, Ray Dalio showed a colleague's email that gave him a 'D-' for running a meeting badly. In his book he also wrote that some things stay private at Bridgewater, such as a person's medical problems and the timing of big trades.",
+      "question": "What rule explains where Dalio drew the line?",
       "options": [
         {
-          "text": "Transparency is always a trick, and no leader can be sincere about it.",
+          "text": "Share everything with everyone, with no exceptions, because any secret damages trust.",
           "correct": false,
-          "feedback": "Levine does not claim that Dalio was insincere. He points out that publicizing a kind of candor shows who controls the story, and that is a narrower and more defensible claim."
+          "feedback": "Dalio says the opposite. Radical transparency, in his words, is not total transparency. Medical problems and the timing of big trades stay private."
         },
         {
-          "text": "Openness can still be an exercise of power when the person at the top decides what is shown, when and to whom.",
+          "text": "Share the truth about the work with everyone it affects, starting with the boss's mistakes, and keep private what belongs to the person.",
           "correct": true,
-          "feedback": "Transparency checks authority only if it applies to the person at the top as much as to everyone else. Whoever controls the record keeps a kind of control, even when they are generous with it."
+          "feedback": "The D- email was about how a meeting was run, so everyone in it had a claim to it. A colleague's illness affects nobody's work but their own, so it stays private."
         },
         {
-          "text": "Employees should never write critical emails to their bosses.",
+          "text": "Share criticism of junior staff openly, but keep criticism of leaders private to protect their authority.",
           "correct": false,
-          "feedback": "This is not what Levine says. His column is about what it means when the boss turns the email into a public story, and not about whether employees should write criticism."
+          "feedback": "Dalio did the reverse: he showed criticism of himself, the most powerful person at the firm, to a hall full of strangers."
         }
       ]
     },
     {
       "type": "card-flip",
       "front": "If I have nothing to hide, I should be happy for everything to be recorded and shared.",
-      "back": "Being seen does change behavior, and in the coffee-room study people paid nearly three times as much when eyes were pictured above the honesty box. It can also make people careful instead of candid, and a recording can be replayed to people who were not there. The question is who sees what, for what purpose, and whether the rule applies to the person at the top. Dalio's own account keeps illness and deeply personal problems out of the open."
+      "back": "Being seen does change behavior, and in the coffee-room study people paid nearly three times as much when eyes were pictured above the honesty box. It can also make people careful instead of candid, and a recording can be replayed to people who were not there. The question is who sees what, for what purpose, and whether the rule applies to the person at the top. Dalio's own rule keeps a person's medical problems out of the open."
     },
     {
       "type": "before-after",
@@ -61,7 +61,7 @@
         "text": "The second lead starts by sharing one of her own mistakes. She writes down what is shared and with whom, keeps personal matters out, and asks the team whether the rule is working."
       },
       "correctScenario": "B",
-      "explanation": "The second lead applies the rule to herself first, states the limits, and checks the result. The first asks for openness that only runs one way, which is the pattern that Levine's column warns about."
+      "explanation": "The second lead applies the rule to herself first, states the limits, and checks the result. The first asks for openness that only runs one way: the people with the least power take all the risk."
     },
     {
       "type": "drag-match",

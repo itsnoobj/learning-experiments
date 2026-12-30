@@ -3,120 +3,120 @@
   "challenges": [
     {
       "type": "scenario-choice",
-      "situation": "Two SaaS companies have been matching each other's feature releases for 18 months. Neither has gained market share. Both teams are exhausted. A PM proposes 'we should just focus on our top 3 use cases and make them incredible instead of matching their feature list.' Is this the right move?",
+      "situation": "Two software companies have matched each other's feature releases for 18 months. Neither has won more customers, and both teams are exhausted. A product manager proposes: 'Let's stop copying their list and make our top three uses much better, because that is what customers complain about.' Is this the right move?",
       "options": [
         {
-          "text": "Yes — this is the Southwest strategy. Stop matching the competitor feature-for-feature and compete on a different axis (depth/quality vs. breadth) where escalation isn't the dynamic.",
+          "text": "Yes. It stops answering the rival's last move and competes on something customers asked for, which the feature race does not count.",
           "correct": true,
-          "feedback": "This is the classic arms-race escape: change the axis of competition. Matching feature-for-feature hasn't produced market share gain — it's pure escalation tax. Option B is the trap logic that keeps you in the race. Option C is too cautious — customers rarely articulate what they want this clearly. Option D still operates within the race frame. The PM is proposing the Southwest move: refuse the race, compete differently."
+          "feedback": "Right. Eighteen months of matching moved nobody ahead, so it was pure race cost. Like Dollar Shave Club, the product manager picks a contest the race does not count, here quality on the three uses customers care about."
         },
         {
-          "text": "No — stopping the feature race means falling behind while the competitor continues adding features customers expect",
+          "text": "No. If they stop matching, the rival will look ahead and customers will leave.",
           "correct": false,
-          "feedback": "Not quite. This is the classic arms-race escape: change the axis of competition. Matching feature-for-feature hasn't produced market share gain — it's pure escalation tax."
+          "feedback": "Not quite. This is the fear that keeps a race going. Eighteen months of matching won no customers, so matching is not what keeps them. Name the customers you would really lose before you assume you would lose any."
         },
         {
-          "text": "Only if customers explicitly say they want fewer, better features rather than more features",
+          "text": "Only if customers say in a survey that they want fewer features.",
           "correct": false,
-          "feedback": "Not quite. This is the classic arms-race escape: change the axis of competition. Matching feature-for-feature hasn't produced market share gain — it's pure escalation tax."
+          "feedback": "Not quite. Customers rarely ask for fewer features. The product manager already has a signal: customers complain about the top three uses. That is enough to compete on them instead of on the rival's list."
         },
         {
-          "text": "Yes, but only temporarily — use the breathing room to leapfrog them with a major release later",
+          "text": "Yes, but only for a while, to save up for a bigger feature launch that beats the rival.",
           "correct": false,
-          "feedback": "Not quite. This is the classic arms-race escape: change the axis of competition. Matching feature-for-feature hasn't produced market share gain — it's pure escalation tax."
+          "feedback": "Not quite. A bigger launch to beat the rival is just the next blade. It keeps the rival's last move as the plan. The way out is a different contest, not a pause before a larger step in the same race."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "During the Cold War, both superpowers built 70,000 nuclear warheads when 500 would have provided identical deterrence.",
-      "question": "What force drove the escalation far beyond rational need?",
+      "situation": "In 2003 Schick launched a four-blade razor, one more than Gillette's Mach3. In 2005 Gillette announced a five-blade razor, a year and a half after The Onion had joked about exactly that.",
+      "question": "What force drove Gillette to add a fifth blade?",
       "options": [
         {
-          "text": "Scarcity — relative military position felt scarce (zero-sum), and each side feared ANY gap could be exploited, driving overinvestment beyond absolute need",
+          "text": "Scarcity: the top spot on the shelf could belong to only one brand, so falling one blade behind felt like losing it",
           "correct": true,
-          "feedback": "The core force is scarcity of relative position — each side perceived military advantage as zero-sum. Any gap, however small, felt existentially threatening. This drove investment far beyond what absolute deterrence required. Fear (C) contributed to overestimation, but the driving force was the zero-sum competition for relative advantage. Neither side wanted total dominance (B) — they wanted to ensure the other couldn't gain even slight superiority."
+          "feedback": "Right. The race was for a position only one brand could hold. Once Schick had more blades, Gillette's best razor looked second best. Matching was about relative position, not about a better shave."
         },
         {
-          "text": "Power — both nations wanted to dominate the other completely, not just deter them",
+          "text": "Identity: Gillette saw itself as an inventor and wanted to keep inventing",
           "correct": false,
-          "feedback": "Not quite. The core force is scarcity of relative position — each side perceived military advantage as zero-sum. Any gap, however small, felt existentially threatening."
+          "feedback": "Not quite. The fifth blade followed Schick's fourth. The move answered a rival, which points to the fight for one top spot, not to a wish to invent."
         },
         {
-          "text": "Fear — paranoia about the other side's secret capabilities drove constant overbuilding",
+          "text": "Power: Gillette wanted to push Schick out of the market",
           "correct": false,
-          "feedback": "Not quite. The core force is scarcity of relative position — each side perceived military advantage as zero-sum. Any gap, however small, felt existentially threatening."
+          "feedback": "Not quite. Gillette's aim was not to remove Schick but to avoid looking behind it. The force is the scarce top position on the shelf."
         },
         {
-          "text": "Identity — both nations defined themselves as superpowers and needed arsenals to match that identity",
+          "text": "Fear: Gillette worried its blades were unsafe",
           "correct": false,
-          "feedback": "Not quite. The core force is scarcity of relative position — each side perceived military advantage as zero-sum. Any gap, however small, felt existentially threatening."
+          "feedback": "Not quite. Nothing in the story is about safety. Gillette added a blade because a rival had one more, a fight over the scarce top position."
         }
       ]
     },
     {
       "type": "card-flip",
-      "front": "Arms race",
-      "back": "Competition for relative position that consumes resources without improving anyone's absolute situation. Both sides spend more; neither gains advantage."
+      "front": "Arms race in business",
+      "back": "Rivals copy each other's last move so they do not fall behind. Each step is reasonable, so nobody stops first, and both spend more without getting ahead for long."
     },
     {
       "type": "card-flip",
-      "front": "Mutually Assured Destruction (MAD)",
-      "back": "The ugly stable equilibrium: peace through certainty of mutual annihilation. Nobody chose it; it emerged from escalation logic."
+      "front": "The five-blade joke",
+      "back": "In February 2004 The Onion joked that Gillette would answer Schick's four blades with five. In September 2005 Gillette announced the five-blade Fusion."
     },
     {
       "type": "card-flip",
-      "front": "The Southwest strategy",
-      "back": "Escape the arms race by competing on a different axis entirely. Don't win the race — change what race you're running."
+      "front": "The Dollar Shave Club move",
+      "back": "Do not add the next blade. Compete on something the race does not count, such as price and convenience, and make the leader answer you."
     },
     {
       "type": "card-flip",
-      "front": "Escalation tax",
-      "back": "Resources spent purely to maintain relative position vs. competitors — producing no customer value and no sustainable advantage."
+      "front": "The dollar auction",
+      "back": "Martin Shubik auctioned a dollar bill where the runner-up also paid. Each bid to escape second place was sensible, and bids often went above a dollar."
     },
     {
       "type": "matching",
-      "instruction": "Match each concept to its description:",
+      "instruction": "Match each situation to what it shows:",
       "pairs": [
         {
-          "left": "Two companies endlessly matching each other's feature releases",
-          "right": "Business arms race — relative position unchanged, both teams exhausted, customers indifferent"
+          "left": "Schick launches four blades, then Gillette launches five",
+          "right": "An arms race: each rival answers the other's last move"
         },
         {
-          "left": "Southwest flying one aircraft type while competitors operate twelve",
-          "right": "Refusing the complexity arms race — competing on cost/simplicity instead"
+          "left": "Dollar Shave Club mails a cheap twin-blade razor every month",
+          "right": "Leaving the race by competing on price and convenience"
         },
         {
-          "left": "Tech salary war where all companies pay 50% more but hire the same number",
-          "right": "Arms race in compensation — relative positions unchanged, everyone poorer"
+          "left": "Every tech company raises pay, and each keeps about the same team",
+          "right": "A race for position: everyone spends more, nobody gains ground"
         },
         {
-          "left": "US and USSR agreeing to SALT treaties limiting warheads",
-          "right": "Mutual de-escalation — both sides agree to stop simultaneously"
+          "left": "Bidders pay more than a dollar to win a dollar bill",
+          "right": "Escalation: each step is sensible, the total is not"
         },
         {
-          "left": "Startup ignoring the incumbent's feature set and solving the problem differently",
-          "right": "Changing the game rather than escalating within it"
+          "left": "Managers told to beat a rival earn less than managers told to earn a profit",
+          "right": "Watching the rival instead of the customer"
         }
       ]
     },
     {
       "type": "before-after",
-      "context": "Which response shows better understanding of the underlying dynamics?",
+      "context": "A rival has just launched a new feature. Which response shows better understanding of arms races?",
       "scenarioA": {
-        "label": "Match or fall behind",
-        "text": "They added X, so we must add X. If we stop matching, they'll pull ahead and we'll lose customers. We have to keep up."
+        "label": "Match it",
+        "text": "They added it, so we must add it too, and maybe one more. If we stop matching, we will look behind."
       },
       "scenarioB": {
-        "label": "Escape or redefine",
-        "text": "I ask: is this investment improving my absolute position (customer value) or just maintaining relative position? If it's only relative, I'm paying an escalation tax. I look for the Southwest move — a different axis where this race doesn't apply."
+        "label": "Check who asked",
+        "text": "First I ask which customers we would really lose if we did not match. If I cannot name them, I put the money into what our customers complain about instead."
       },
       "correctScenario": "B",
-      "explanation": "The stronger response asks whether the spending improves its absolute position or only its relative one, and moves to escape or redefine the competition rather than feed the race."
+      "explanation": "Response A is how Gillette got to five blades: answer the rival's last move. Response B checks whether customers asked for it, and looks for a contest the race does not count, as Dollar Shave Club did."
     }
   ],
   "principle": {
-    "text": "Arms races are competitions for relative position that consume resources without improving anyone's absolute situation. They persist because unilateral de-escalation means falling behind — creating a trap where the only \"rational\" move at each step produces collective waste."
+    "text": "Arms races happen when rivals copy each other's last move so they do not fall behind. Each step is reasonable, so nobody stops first. We get out by competing on something the race does not count."
   },
-  "reflection": "What arms race are you in — spending more and more just to stay in the same relative position? Could you compete on a different dimension instead?"
+  "reflection": "Where are you matching a rival's last move? Which customer asked for it, and what would you build if you stopped?"
 }

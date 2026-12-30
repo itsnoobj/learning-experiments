@@ -4,8 +4,15 @@
   "part": 10,
   "section": "A",
   "title": "How Do I Grow Without Losing Who I Am?",
-  "forces": ["identity"],
-  "connections": ["18", "28", "36", "48"],
+  "forces": [
+    "identity"
+  ],
+  "connections": [
+    "18",
+    "28",
+    "36",
+    "48"
+  ],
   "audio": "127.mp3",
   "visual": "127.svg",
   "sections": {
@@ -14,14 +21,14 @@
     },
     "story": {
       "title": "The Story",
-      "content": "One of the oldest puzzles about changing and staying the same is about a ship.\n\nPlutarch was a Greek writer who lived under the Roman Empire. Around the year 100 CE he wrote about a ship kept in Athens. In Greek myth, the hero Theseus sailed to Crete with a group of young Athenians, killed a monster called the Minotaur and brought them home safe. The Athenians said the ship from that voyage was still in their city.\n\nThe ship had a job. Athens had made a promise to the god Apollo. If the young people came home safe, the city would send a ship to honor him on the island of Delos every year. This ship made that yearly trip.\n\nPlutarch says the Athenians kept the ship until the late 300s BC. As each old timber rotted, they took it out and put a sound new one in its place. Philosophers argued about it. Some said it was still the same ship. Others said it was not. Plutarch reports both answers and does not pick one.\n\nWhile the philosophers argued, the Athenians did not stop. They replaced the planks and sent the ship to Delos again the next year. To the city, it was still the ship of Theseus. The wood had changed. The job it did had not.\n\nIn 1655 the English philosopher Thomas Hobbes added a twist. Suppose someone collected all the old planks and built a second ship from them. Which ship is the original? If we look only at the wood, there is no neat answer.\n\nWhat follows is our reading, not Plutarch's. The planks are the parts of a person that wear out and get replaced: skills, habits, tastes, a city, a job. The yearly voyage under the old vow is the purpose that holds the rest together. The Athenians never stopped that voyage, so every new plank still belonged to the same ship.\n\nSo how do we grow without losing who we are? We replace the planks and keep the vow. We let skills, habits and places change, one at a time. We keep the few commitments that give our life its purpose. The useful question for anyone who is growing is simple: which of my parts are planks, and which one is my vow?"
+      "content": "One of the oldest puzzles about changing and staying the same is about a ship.\n\nIn Greek myth, the hero Theseus sailed to Crete, killed a monster called the Minotaur and brought a group of young Athenians home safe. The people of Athens said they still had his ship. Before the voyage, the city had made a vow, a solemn promise to a god. If the young people came home safe, Athens would send a ship to honor him every year. Theseus's ship made that yearly trip.\n\nThe Greek writer Plutarch says the Athenians kept the ship sailing for centuries, until the late 300s BC. As each old plank rotted, they took it out and put a sound new one in its place. In time, little of the first ship can have been left.\n\nPhilosophers argued about it. If every plank has been replaced, is it still the same ship? Some said yes. Others said no. Plutarch reports both answers and does not pick one.\n\nWhile the philosophers argued, the Athenians did not stop. They replaced the planks and sent the ship out again the next year. To the city, it was still the ship of Theseus. The wood had changed. The voyage it made had not.\n\nWhat follows is our reading, not Plutarch's. The planks are the parts of a person that wear out and get replaced: skills, habits, tastes, a city, a job. The yearly voyage under the old vow is the purpose that holds the rest together. The Athenians never stopped that voyage, so every new plank still belonged to the same ship.\n\nSo how do we grow without losing who we are? We replace the planks and keep the vow. We let skills, habits and places change, one at a time. We keep the few commitments that give our life its purpose. The useful question for anyone who is growing is simple: which of my parts are planks, and which one is my vow?"
     },
     "contrast": {
       "title": "The Contrast",
-      "content": "Ashoka ruled a large empire in India in the third century BC. Around 261 BC he conquered Kalinga, a kingdom on India's east coast. Afterward he had his messages carved on rocks across his empire. One of these carvings gives the war's toll in his own figures: 150,000 people carried away as captives, 100,000 killed and many more dead.\n\nAshoka wrote that he felt deep regret. He turned to a new aim: living by moral duty and holding back from violence. But he did not give up the throne. The same carving says he still had the power to punish. What changed was his aim. He wrote that he wanted his sons and great-grandsons not to seek new conquests. If they did conquer, he wanted them to be patient and punish lightly.\n\nThe Athenians kept the purpose and changed the planks. Ashoka did the reverse. He kept the throne and changed his purpose. That is a bigger change. He made it on purpose and explained why in public, in stone. So even a change of purpose need not cost us ourselves, as long as we can say why we made it."
+      "content": "Nintendo began in Kyoto in 1889, making hanafuda, Japanese playing cards. In the 1960s its young president, Hiroshi Yamauchi, tried to grow beyond cards. Nintendo ran a taxi company and sold instant rice. Those ventures failed.\n\nWhat worked was a toy. In 1966 a maintenance engineer's homemade grabbing arm became the Ultra Hand, one of Nintendo's first big hits. Toys led to electronic games, and in 1981 to Donkey Kong, the game that introduced Mario. Nintendo still sells hanafuda cards, some with Mario on them.\n\nThe taxis and the rice dropped the job Nintendo had always done: making games people play. The toys and video games changed nearly everything else and kept that job. Nintendo grew the way the Athenians kept their ship. The changes that kept the purpose worked, and the ones that left it failed."
     },
     "principle": {
-      "content": "Replace the planks and keep the vow. That is how we grow without losing who we are. We stay ourselves through the commitments we keep and the changes we can explain. So ask of any change what it replaces, and whether we can say why."
+      "content": "Replace the planks and keep the vow. That is how we grow without losing who we are. We stay ourselves through the few commitments we keep while everything else changes. So ask of any change whether it replaces a plank or drops the vow."
     },
     "psychology": {
       "title": "Why It Happens",
