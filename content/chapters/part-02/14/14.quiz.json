@@ -3,121 +3,121 @@
   "challenges": [
     {
       "type": "scenario-choice",
-      "situation": "A team member missed a critical deadline, causing your project to slip. It's their first significant failure in two years. They apologize sincerely and explain the circumstances. How does generous tit-for-tat apply?",
+      "situation": "A team member missed a deadline, and your project slipped a week. It is their first serious miss in two years. They apologize and explain what went wrong. You will keep working with them for years. What do you do?",
       "options": [
         {
-          "text": "Address the failure directly (punish — establish consequences), then offer a clear path back: 'Here's what I need to see going forward.' Don't hold the grudge past one correction cycle.",
+          "text": "Say clearly what the miss cost the project. Agree on one change they will make, such as flagging risks a week ahead, and check it on the next deadline. If they do it, treat the matter as closed.",
           "correct": true,
-          "feedback": "Generous tit-for-tat: punish immediately (direct feedback, clear about the impact), then return to cooperation quickly (offer the path back). Skipping punishment (option B) signals no consequences. Over-punishment (option C) locks in mutual wariness. Delayed punishment (option D) is confusing — the correction should be immediate and then complete, not lingering."
+          "feedback": "This names the wrong, sets a condition you can check and leaves a clear way back. You will work together for years, so a grudge would cost you as much as them. The check keeps the forgiveness from looking like you do not care about deadlines."
         },
         {
-          "text": "Forgive immediately — one failure in two years is a great track record and punishment would damage the relationship",
+          "text": "Say nothing about it. One miss in two years is a good record, and raising it would only hurt the relationship.",
           "correct": false,
-          "feedback": "Not quite. Generous tit-for-tat: punish immediately (direct feedback, clear about the impact), then return to cooperation quickly (offer the path back). Skipping punishment (option B) signals no consequences."
+          "feedback": "Skipping the wrong entirely tells them, and the team, that missed deadlines cost nothing. Forgiveness works when the wrong is named first and a condition follows."
         },
         {
-          "text": "Document the failure formally and adjust their responsibilities — trust is broken and needs to be rebuilt over months",
+          "text": "Take the next big task away from them and wait several months before you trust them again.",
           "correct": false,
-          "feedback": "Not quite. Generous tit-for-tat: punish immediately (direct feedback, clear about the impact), then return to cooperation quickly (offer the path back). Skipping punishment (option B) signals no consequences."
+          "feedback": "This is punishment with no clear way back. They do not know what would end it, so the relationship stays cold, and next time they may hide a problem instead of raising it."
         },
         {
-          "text": "Forgive privately but mention it in their next performance review to ensure accountability",
+          "text": "Tell them it is fine now, then bring it up in their annual review.",
           "correct": false,
-          "feedback": "Not quite. Generous tit-for-tat: punish immediately (direct feedback, clear about the impact), then return to cooperation quickly (offer the path back). Skipping punishment (option B) signals no consequences."
+          "feedback": "This forgives in words but keeps the wrong as a weapon for later. They cannot tell what they must do to close the matter, and the surprise will damage trust more than the miss did."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "Mandela's Truth and Reconciliation Commission required public confession in exchange for amnesty. Many supporters wanted Nuremberg-style trials instead.",
-      "question": "What force made conditional forgiveness strategically superior to punishment?",
+      "situation": "In 1997 the former policeman Jeffrey Benzien showed South Africa's Truth and Reconciliation Commission how he had choked prisoners with a wet bag. Tony Yengeni, one of the men he had tortured, asked for the demonstration. In 1999 Benzien got amnesty and could never be tried for those crimes. Many victims had wanted trials instead.",
+      "question": "Why did the commission trade amnesty for confession instead of putting men like Benzien on trial?",
       "options": [
         {
-          "text": "Trust — permanent punishment would lock South Africa into infinite retaliation between communities that must coexist forever. The TRC broke the cycle by creating a credible path back to cooperation.",
+          "text": "Both sides had to keep living in one country, and amnesty bought the full public truth, which a trial would not have given.",
           "correct": true,
-          "feedback": "The core force is trust in a repeated game: South Africa's communities must coexist indefinitely. Without a path from defection back to cooperation, the game becomes permanent mutual punishment (as in Israel-Palestine). The TRC wasn't about Mandela's character (C) or political calculation (B) or security fears (D) — it was about building the structural mechanism for trust restoration in an infinite game."
+          "feedback": "At a trial the accused can stay silent. Under the deal, the only way to amnesty was to tell everything in public, and a person who lied could still be tried. Victims like Yengeni saw what had been done to them, and the country got a record it could not have got by punishment."
         },
         {
-          "text": "Power — Mandela needed white cooperation to govern effectively, so punishment would have weakened his political position",
+          "text": "The new government did not have enough evidence or courts to try anyone.",
           "correct": false,
-          "feedback": "Not quite. The core force is trust in a repeated game: South Africa's communities must coexist indefinitely. Without a path from defection back to cooperation, the game becomes permanent mutual punishment (as in Israel-Palestine)."
+          "feedback": "The deal kept trials as the backstop: anyone who lied or held back could still be prosecuted. Its purpose was to get the truth in return for amnesty, not to replace courts that could not work."
         },
         {
-          "text": "Identity — Mandela's identity as a peacemaker required him to choose forgiveness over vengeance",
+          "text": "The victims had already forgiven the police and did not want punishment.",
           "correct": false,
-          "feedback": "Not quite. The core force is trust in a repeated game: South Africa's communities must coexist indefinitely. Without a path from defection back to cooperation, the game becomes permanent mutual punishment (as in Israel-Palestine)."
+          "feedback": "Many victims hated the deal and wanted trials. The commission chose amnesty for confession anyway, because of what the truth was worth to a country that had to share a future."
         },
         {
-          "text": "Fear — if the new government punished too harshly, the white minority might have staged a counter-coup",
+          "text": "Amnesty was given to everyone who applied, so the past could be forgotten.",
           "correct": false,
-          "feedback": "Not quite. The core force is trust in a repeated game: South Africa's communities must coexist indefinitely. Without a path from defection back to cooperation, the game becomes permanent mutual punishment (as in Israel-Palestine)."
+          "feedback": "More than 7,000 people applied and most were refused. Amnesty had a price, the whole truth in public, and it aimed to make the past known, not forgotten."
         }
       ]
     },
     {
       "type": "card-flip",
-      "front": "Generous tit-for-tat",
-      "back": "Punish defection immediately, but include a forgiveness probability — a chance to return to cooperation rather than locking into permanent mutual punishment"
+      "front": "Forgiveness means letting the other side off.",
+      "back": "The forgiveness that works has a price. South Africa's commission gave amnesty only to people who told the whole truth in public, and anyone who lied could still be tried. Benzien went free, but only after he showed the country how he had tortured prisoners. Forgive in return for something you can check."
     },
     {
       "type": "card-flip",
-      "front": "Conditional forgiveness",
-      "back": "Requires visible, costly evidence of change (confession, reparation, behavioral modification) — not unconditional which invites re-exploitation"
+      "front": "Punishment is the only way to get justice for a serious wrong.",
+      "back": "Punishment can hide the truth. At a trial the accused can stay silent. The amnesty deal got torturers to describe their crimes in public, so families learned what had been done. When you must keep living with the other side, the truth can be worth more than the sentence."
     },
     {
       "type": "card-flip",
-      "front": "The TRC mechanism",
-      "back": "Public confession → amnesty. Made forgiveness conditional on truth-telling, breaking the retaliation cycle while maintaining accountability"
+      "front": "A condition is enough to make forgiveness work.",
+      "back": "The other side must also be able to live under it. At Appomattox, Grant asked Confederate soldiers for a promise not to fight again, and let them take their horses home to farm. A condition with no way to keep it invites the next fight."
     },
     {
       "type": "card-flip",
-      "front": "Tit-for-tat without forgiveness",
-      "back": "Produces worst outcomes in every simulation. Each retaliation triggers counter-retaliation indefinitely. No path back = permanent conflict."
+      "front": "Revenge will make me feel better.",
+      "back": "In a 2008 study, people who punished a cheater in a money game expected to feel better. They felt worse than people who had no chance to punish, because they kept thinking about the cheater. The urge to punish tells you what feels good now, not what you need tomorrow."
     },
     {
       "type": "matching",
-      "instruction": "Match each concept to its description:",
+      "instruction": "Match each case to what it shows:",
       "pairs": [
         {
-          "left": "Mandela's TRC: confess publicly → receive amnesty",
-          "right": "Structural forgiveness mechanism — conditional path from defection to cooperation"
+          "left": "Amnesty only for the whole truth, told in public",
+          "right": "Forgiveness with a condition you can check"
         },
         {
-          "left": "Israel-Palestine: each attack 'retaliates' for the previous one",
-          "right": "Tit-for-tat without forgiveness — no mechanism to break the cycle"
+          "left": "A person who lied to the commission could still be put on trial",
+          "right": "A backstop if the condition is broken"
         },
         {
-          "left": "Manager who never lets team members recover from mistakes",
-          "right": "Permanent punishment that makes people hide errors rather than acknowledge them"
+          "left": "Grant lets Confederate soldiers take their horses home",
+          "right": "A way for the other side to live once they meet the condition"
         },
         {
-          "left": "Forgiving a repeat offender without requiring change",
-          "right": "Unconditional forgiveness that invites re-exploitation (no consequences for defection)"
+          "left": "A manager who never lets anyone recover from one mistake",
+          "right": "Endless punishment that teaches people to hide errors"
         },
         {
-          "left": "'Disagree and commit' after a team conflict resolves",
-          "right": "Organizational forgiveness mechanism — yielding is framed as strength, enabling return to cooperation"
+          "left": "Forgiving a repeat offender who has changed nothing",
+          "right": "Forgiveness with no condition, which invites a repeat"
         }
       ]
     },
     {
       "type": "before-after",
-      "context": "Which response shows better understanding of the underlying dynamics?",
+      "context": "A business partner broke an agreement and cost you a client. You still need them for two other projects.",
       "scenarioA": {
-        "label": "Binary: punish or forgive",
-        "text": "Either I hold the grudge forever (protect myself from being exploited again) or I forgive unconditionally (risk being exploited again). There's no middle ground."
+        "label": "Punish or forget",
+        "text": "You either cut them off for good to protect yourself, or you tell them it is fine and move on. There is no middle way."
       },
       "scenarioB": {
-        "label": "Punish, then offer a path back",
-        "text": "I punish immediately (establish consequences), then offer a conditional path to restored cooperation (require demonstrated change). I don't lock anyone — including myself — into permanent mutual punishment when the game must continue."
+        "label": "Forgive for a price",
+        "text": "You tell them what the broken agreement cost you. You ask them to repay part of the loss and to confirm changes in writing from now on. If they do, you treat the matter as closed. If they break the agreement again, you end the partnership."
       },
       "correctScenario": "B",
-      "explanation": "The stronger response punishes defection immediately, then offers a conditional path back to cooperation — because permanent punishment is the worst outcome in games that must continue."
+      "explanation": "You must keep working with this partner, so cutting them off costs you two projects, and forgetting invites a repeat. Forgiveness with a clear condition and a backstop keeps the projects alive and makes the next breach expensive for them."
     }
   ],
   "principle": {
-    "text": "In iterated games between parties who must continue to interact, permanent punishment produces the worst outcomes. Forgiveness — a credible path from defection back to cooperation — is a structural necessity, not a moral luxury.",
-    "subtext": "Optimal forgiveness is conditional, not unconditional: - Punish defection immediately (establish consequences) - Offer a clear path back to cooperation (don't lock in permanent mutual destruction) - Make the path costly enough to be credible (confession, reparation, demonstrated change)"
+    "text": "Forgive when you must keep living or working with the other side, and make the forgiveness cost something you can check.",
+    "subtext": "Name the wrong, set the condition, keep a backstop and leave them a way to live once they meet it."
   },
-  "reflection": "Is there someone you're permanently punishing — refusing to let back into cooperation — where the cost of the grudge now exceeds the original offense?"
+  "reflection": "Is there someone you keep punishing whom you will have to deal with for years? What one condition could you set that would let you close the matter?"
 }
