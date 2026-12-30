@@ -3,121 +3,103 @@
   "challenges": [
     {
       "type": "scenario-choice",
-      "situation": "A freelancer has built a strong reputation over 5 years. A client offers triple their normal rate for a project that requires cutting corners on quality — no one would notice. The project is a one-off with no future work expected. What does reputation math say?",
+      "situation": "You run a small design studio. A large client offers to pay three times your normal rate for a rush job. To meet the date, you would have to skip the checks you always do and hand over work you know has faults. The client may not notice for months. They also say there will probably be no more work after this job.",
       "options": [
         {
-          "text": "Still don't cut corners — the client's network talks, and one negative data point propagates faster than five years of positive ones. The 'one-off' frame is usually wrong.",
+          "text": "Take the job and skip the checks. It is a one-off job, so your name with other clients is not at risk.",
+          "correct": false,
+          "feedback": "One-off jobs are rarely really one-off. The client talks to other clients, and the faults will turn up with your name on them. The extra money is paid once. The doubt follows you to every client who hears about it."
+        },
+        {
+          "text": "Tell the client what you can deliver to your normal standard by the date, and offer to finish the full job by a later date.",
           "correct": true,
-          "feedback": "Reputation math says: one-offs are rarely truly one-off. The client's network overlaps with yours. One negative signal propagates exponentially while positive ones propagate linearly. The 'triple rate' is finite; the reputation damage is potentially unbounded. NDAs (option D) don't prevent word-of-mouth. Middle ground (option C) still compromises the standard your reputation is built on."
+          "feedback": "This keeps the promise your name stands for and still gives the client something useful. You may lose the job. Arthur Andersen lost a railroad client the same way, and that refusal became the story his firm was built on."
         },
         {
-          "text": "Take it — this is a one-shot game and reputation only matters in repeated interactions",
+          "text": "Take the job, skip the checks, and ask the client to sign an agreement not to post bad reviews.",
           "correct": false,
-          "feedback": "Not quite. Reputation math says: one-offs are rarely truly one-off. The client's network overlaps with yours."
-        },
-        {
-          "text": "Negotiate a middle ground — do slightly less quality for a moderate premium",
-          "correct": false,
-          "feedback": "Not quite. Reputation math says: one-offs are rarely truly one-off. The client's network overlaps with yours."
-        },
-        {
-          "text": "Take it but ensure the contract prevents the client from sharing negative reviews",
-          "correct": false,
-          "feedback": "Not quite. Reputation math says: one-offs are rarely truly one-off. The client's network overlaps with yours."
+          "feedback": "An agreement does not stop people from talking, and it does not fix the faults. It also shows that you expected the work to disappoint them. Your name is in what you deliver, not in a contract."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "The Medici bank charged LOWER interest rates than competitors — yet attracted FAR more deposits and became the dominant bank in Europe.",
-      "question": "What force made 'cheaper' more profitable?",
+      "situation": "In January 2002, the accounting firm Arthur Andersen announced that its Houston office had shredded papers about a client under investigation. Within months, most of its clients had left, long before any trial ended. In 2005 the US Supreme Court threw out the firm's conviction, nine votes to none. By then the firm had about 200 employees left, and it never came back.",
+      "question": "Why did the Supreme Court win not save the firm?",
       "options": [
         {
-          "text": "Trust — their century of never-default reputation made depositors feel safe, attracting massive volume that compensated for lower margins",
+          "text": "The firm sold trust in its signature. Once clients' investors doubted that signature, the clients had to leave, and a court ruling years later could not restore the trust.",
           "correct": true,
-          "feedback": "The Medici's competitive advantage was trust: depositors chose safety over higher returns. This produced volume that exceeded what higher-margin competitors could attract. It's the trust premium — reputation as a moat. Status (B) was an effect, not the cause. They didn't limit deposits (C). And lower lending rates (D) would reduce profits; the advantage was on the deposit side — people giving them money to hold."
+          "feedback": "An auditor's report is worth something only because people trust the firm that signed it. The clients left because Andersen's name now made their own numbers look doubtful. The court ruled on the jury's instructions, not on whether anyone trusted the firm again."
         },
         {
-          "text": "Status — being the pope's bank attracted clients who wanted the prestige of banking with the Medici",
+          "text": "The ruling came too late for the firm to pay its legal costs.",
           "correct": false,
-          "feedback": "Not quite. The Medici's competitive advantage was trust: depositors chose safety over higher returns. This produced volume that exceeded what higher-margin competitors could attract."
+          "feedback": "Legal costs were not the reason. The firm had already lost most of its clients by mid-2002, three years before the ruling. Without clients' trust, there was no business to save."
         },
         {
-          "text": "Scarcity — they limited who could deposit, creating exclusivity that attracted more demand",
+          "text": "The other big accounting firms used the case to take Andersen's clients by offering lower prices.",
           "correct": false,
-          "feedback": "Not quite. The Medici's competitive advantage was trust: depositors chose safety over higher returns. This produced volume that exceeded what higher-margin competitors could attract."
-        },
-        {
-          "text": "Incentives — their lower rates incentivized borrowers to choose them over competitors",
-          "correct": false,
-          "feedback": "Not quite. The Medici's competitive advantage was trust: depositors chose safety over higher returns. This produced volume that exceeded what higher-margin competitors could attract."
+          "feedback": "Nothing in the story points to a price war. Clients left because their own reports carried a name that investors now doubted. They would have left at any price."
         }
       ]
     },
     {
       "type": "card-flip",
-      "front": "Reputation as compound interest",
-      "back": "Each honest action earns a return that reinvests — future honesty becomes more credible, attracting more opportunity, creating more occasions for honest action"
+      "front": "If you are cleared in the end, your reputation comes back.",
+      "back": "People judge you as soon as they hear the news, not when a court or a review finishes. By the time you are cleared, they have already acted. In 2005 the US Supreme Court threw out Arthur Andersen's conviction, nine votes to none. The firm had gone from about 28,000 US employees to about 200, and it never came back."
     },
     {
       "type": "card-flip",
-      "front": "The asymmetry of reputation",
-      "back": "Builds linearly (years of consistency add small increments) but destroys exponentially (one revelation eliminates all accumulated trust instantly)"
-    },
-    {
-      "type": "card-flip",
-      "front": "The Medici principle",
-      "back": "No single profitable deception exceeds the value of continued trust across all relationships over your remaining lifespan. Honesty is the greedy strategy on a long enough timeline."
-    },
-    {
-      "type": "card-flip",
-      "front": "Reputation transfer",
-      "back": "Trust in one domain transfers to others — being seen as honest in business makes people assume honesty in personal life. Investment pays broader returns than expected."
-    },
-    {
-      "type": "matching",
-      "instruction": "Match each concept to its description:",
-      "pairs": [
-        {
-          "left": "Medici never defaulting even when they could",
-          "right": "Protecting reputation's compound returns over any single-transaction profit"
-        },
-        {
-          "left": "Enron winning 'Most Innovative' for 6 years then collapsing",
-          "right": "Reputation built on false signals — exponential destruction when truth emerged"
-        },
-        {
-          "left": "Arthur Andersen dissolving after Enron association",
-          "right": "Reputation contagion — proximity to one bad actor destroyed a century-old firm"
-        },
-        {
-          "left": "J&J immediately recalling Tylenol in 1982",
-          "right": "Rapid transparent repair that preserved (and enhanced) long-term reputation"
-        },
-        {
-          "left": "A freelancer always delivering one day early",
-          "right": "Small consistent data points compounding into 'reliable' faster than any grand gesture"
-        }
-      ]
+      "front": "A recall or a public mistake always damages a new brand.",
+      "back": "How you handle a mistake can build a name faster than years of smooth work. Three months after its launch, Lexus recalled all 8,000 of its LS 400 cars for a few faults. Dealers contacted every owner, lent cars and returned them washed. In 1991, in its first year in a large US survey of dealer service, Lexus shared first place."
     },
     {
       "type": "before-after",
-      "context": "Which response shows better understanding of the underlying dynamics?",
+      "context": "A supplier finds that a batch it shipped last week has a small fault. No customer has complained yet. Here are two ways to respond.",
       "scenarioA": {
-        "label": "Reputation-as-portfolio thinking",
-        "text": "Every interaction is a data point in my permanent record. I protect my reputation's compound returns above any single transaction's gain — because the math always favors long-term trust over short-term extraction in repeated games."
+        "label": "Wait and see",
+        "text": "The supplier says nothing. If a customer complains, it will replace that customer's items. It reasons that most customers will never notice, and a public notice would only draw attention."
       },
       "scenarioB": {
-        "label": "Transaction-by-transaction thinking",
-        "text": "Each deal is separate. I'll optimize each interaction for maximum return. If I can get away with something, the rational move is to take the gain while the cost is low."
+        "label": "Tell them first",
+        "text": "The supplier writes to every customer who got the batch that week. It explains the fault, sends replacements at its own cost and asks nothing in return."
       },
-      "correctScenario": "A",
-      "explanation": "The stronger response treats every interaction as a permanent data point and protects reputation’s compound returns over any single transaction’s gain."
+      "correctScenario": "B",
+      "explanation": "Customers who find a fault on their own also learn that the supplier hid it, and that costs far more trust than the fault. Telling them first turns the mistake into proof that the supplier keeps its word. Lexus did this with its first recall and built its name on it."
+    },
+    {
+      "type": "drag-match",
+      "instruction": "Order the steps by which a firm loses its reputation, from first to last:",
+      "items": [
+        {
+          "id": "c",
+          "text": "People who depend on the firm's name decide they can no longer trust it"
+        },
+        {
+          "id": "a",
+          "text": "A shortcut looks safe because the gain is now and the risk seems small"
+        },
+        {
+          "id": "d",
+          "text": "Clients leave at once, long before any official verdict"
+        },
+        {
+          "id": "b",
+          "text": "The shortcut, or its cover-up, becomes public"
+        }
+      ],
+      "correctOrder": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
     }
   ],
   "principle": {
-    "text": "Reputation in repeated games is compound interest in trust. Each honest action earns a return that reinvests — making future honest actions more credible and attracting more opportunity.",
-    "subtext": "Reputation is asymmetric: it builds slowly (linear) and destroys instantly (exponential). This asymmetry means that protecting reputation should dominate almost every short-term optimization."
+    "text": "Your reputation is your most valuable asset because people price everything else you do on it.",
+    "subtext": "It takes years to build and months to lose. The day something goes wrong is the day you add to it or lose it fastest."
   },
-  "reflection": "If someone investigated your last five decisions, would they find a consistent pattern — or would they see someone optimizing for short-term gains at reputation's expense?"
+  "reflection": "Think of a time someone asked you to bend a rule or skip a check. What did you say? Who would have heard about it if you had said yes?"
 }

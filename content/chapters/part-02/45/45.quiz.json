@@ -3,93 +3,98 @@
   "challenges": [
     {
       "type": "scenario-choice",
-      "situation": "Your friend Jun was promoted to team director a month ago. She has cancelled your one-to-one three times and now uses phrases like \"alignment\" that she never used before. A colleague says: \"Power just showed who she really is.\"",
+      "situation": "You were promoted to lead your old team three months ago. Your calendar is full of planning meetings, and you have stopped joining the team's Friday code reviews. In a one-to-one, a former peer mentions that the team now hears about decisions only after you have made them. You did not notice this.",
       "options": [
         {
-          "text": "Agree with your colleague. The Stanford study showed that a position reveals true character, so she was always like this.",
+          "text": "Explain that the new job leaves no time for code reviews, and promise to send a weekly summary of decisions.",
           "correct": false,
-          "feedback": "The study assigned roles at random, so it cannot show that a role reveals a hidden character. The chapter also notes serious critiques of how the study was run, which makes this conclusion weaker still."
+          "feedback": "A summary goes one way, from you to them. It keeps you informed of nothing. The team still cannot speak before decisions are made, and the summary tells them they no longer have a seat at the table."
         },
         {
-          "text": "Conclude that the role has taken her over, since the guards in the Stanford study were changed by their roles and she is unlikely to change back.",
-          "correct": false,
-          "feedback": "This pushes the famous version too far. Le Texier found the guards knew what results were expected, and the BBC study found guards who did not take on the role. Neither supports the idea that a role takes over a person."
-        },
-        {
-          "text": "Ask what the new role seems to ask of her and how she reads those demands, before deciding what the change says about her as a person.",
+          "text": "Thank your former peer, put the Friday review back in your calendar, and ask two team members to tell you each month when they hear about a decision too late.",
           "correct": true,
-          "feedback": "This matches the chapter's narrower reading: the effect of a role depends on what the person believes the role requires and whether she adopts it. It also keeps you from judging her character from a few weeks of change."
+          "feedback": "This treats the comment as the useful warning it is. It restores a habit that puts the team in front of you, and it gives two people a standing invitation to tell you when you slip. You cannot see this drift from the inside, so you need people who can."
+        },
+        {
+          "text": "Decide your former peer is struggling with your promotion, and keep your schedule as it is.",
+          "correct": false,
+          "feedback": "This is the change the chapter describes. People who report to you say less, so a direct comment is rare and valuable. Treating it as jealousy teaches the team that telling you the truth is not safe."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "In the BBC Prison Study, reported by Reicher and Haslam in 2006, the guards did not identify with their role, were reluctant to impose their authority and were eventually overcome by the prisoners. In the Stanford study, the guards knew what results were expected of them.",
-      "question": "What does the difference between the two studies suggest about promotions?",
+      "situation": "Volunteers worked in groups of three. One person in each group, picked by chance, was told to give points for the other two people's ideas. After 30 minutes, a researcher brought a plate of five cookies. The person giving points was more likely to take the fourth cookie and to eat with their mouth open.",
+      "question": "What best explains why the point-giver acted this way?",
       "options": [
         {
-          "text": "A promotion pulls through what the role is believed to require, and the pull depends on whether the person adopts the role.",
+          "text": "The point-giver was chosen for being the most confident person in the group.",
+          "correct": false,
+          "feedback": "The point-giver was picked by chance. Nobody was chosen for their character, so the difference came from the role."
+        },
+        {
+          "text": "Holding control over the others' points pointed the person's attention at their own task and wants, and away from the others, who had reason to stay polite.",
           "correct": true,
-          "feedback": "This is the chapter's reading. It fits both studies: where guards knew what was wanted, the role pulled hard, and where they did not identify with it, the role pulled weakly."
+          "feedback": "The role gave one person power over the others' rewards. That turned the person toward what they wanted and away from how the others saw them. The others now depended on the judge, so nobody said anything about the fourth cookie."
         },
         {
-          "text": "Roles have no effect on behavior at all, because the BBC study found guards who did not act like guards in a prison.",
+          "text": "The point-giver was hungrier because judging is harder work.",
           "correct": false,
-          "feedback": "One study with guards who did not take on the role does not show that roles have no effect. The chapter says the effect depends on what people believe the role requires, which is different from no effect."
-        },
-        {
-          "text": "The Stanford study should be trusted over the BBC study, since it came first, is much better known and was run by a well-known psychologist.",
-          "correct": false,
-          "feedback": "Being first and famous does not make a study more reliable. Le Texier's 2019 review of the archive found that the guards knew what was expected, which is the kind of problem that weakens the Stanford result."
+          "feedback": "Hunger does not explain the crumbs and the open mouths. The judges did not only eat more. They ate with less care about the people watching them."
         }
       ]
     },
     {
       "type": "card-flip",
-      "front": "The Stanford Prison Experiment proved that the role of guard turns ordinary people cruel, so a promotion will change you.",
-      "back": "The study is often told that way, but it has serious critiques. Le Texier (2019) reported that the guards knew what results were expected and that participants were almost never fully immersed. The BBC Prison Study found guards who did not identify with their role. The chapter uses it as a famous story about roles, not as proof about promotions."
+      "front": "A good person will not change when they get a promotion.",
+      "back": "In the cookie study, the judge was picked by chance and held the role for half an hour. That was enough to make the judge more likely to take the fourth cookie. A promotion gives a person control over other people's work and pay, and it changes what others dare to say. The person feels busy, not different. Good character helps, but habits that keep ordinary people close do more. Francis kept riding the bus and eating at a shared table."
     },
     {
       "type": "before-after",
-      "context": "A manager has just been promoted to director and wants to avoid becoming distant from her team. Two plans.",
+      "context": "Two engineers are promoted to manager on the same day. Here is how each one sets up the first month.",
       "scenarioA": {
-        "label": "Plan A",
-        "text": "\"My character is solid. Power only shows who a person already is, so I do not need to do anything special.\""
+        "label": "Plan the job only",
+        "text": "She clears her calendar for planning, hiring and reports to her own manager. She stops attending team stand-ups because she can read the notes. She tells the team her door is always open."
       },
       "scenarioB": {
-        "label": "Plan B",
-        "text": "\"Before I start, I will write down two habits I will keep, such as a one-to-one I never cancel, and in a month I will ask two former peers what I do differently.\""
+        "label": "Plan the habits too",
+        "text": "He keeps one team stand-up a week and one lunch with the team every Friday. He asks a former peer to tell him each month what he has stopped noticing. In meetings he asks the most junior person to speak first."
       },
       "correctScenario": "B",
-      "explanation": "Plan B follows the Move. It chooses habits on purpose and asks for outside feedback, which fits a reading in which a role pulls through expectations and the pull is partly noticed from outside. Plan A rests on the idea that roles only reveal character, which the random assignment in the story does not support."
+      "explanation": "An open door waits for people to walk in, and people who report to you walk in less often than you think. The second manager built habits that put the team in front of him and gave one person a clear job: to tell him when he slips. The role will pull on both managers. Only one of them will find out when it does."
     },
     {
       "type": "drag-match",
-      "instruction": "Put these events in the order they happened:",
+      "instruction": "Order the steps by which a promotion changes a person, from first to last:",
       "items": [
         {
-          "id": "a",
-          "text": "The BBC Prison Study finds guards who do not identify with their role"
-        },
-        {
-          "id": "b",
-          "text": "Volunteers are assigned guard and prisoner roles at random at Stanford"
-        },
-        {
           "id": "c",
-          "text": "Le Texier reports that the Stanford guards knew what results were expected"
+          "text": "The people below them watch more closely and say less of what they think"
+        },
+        {
+          "id": "a",
+          "text": "The person gets control over other people's work, pay or points"
         },
         {
           "id": "d",
-          "text": "The Stanford study, planned for two weeks, ends after six days"
+          "text": "The person changes without noticing, and nobody tells them"
+        },
+        {
+          "id": "b",
+          "text": "Their attention turns toward goals and tasks, and away from how others feel"
         }
       ],
-      "correctOrder": ["b", "d", "a", "c"]
+      "correctOrder": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
     }
   ],
   "principle": {
-    "text": "A role pulls on behavior through expectations, rewards and the people around it.",
-    "subtext": "The famous prison study is a story about roles with serious critiques. After a promotion, choose the habits you will keep on purpose."
+    "text": "A promotion gives a person control over others' rewards. That turns their attention away from others, and the people below them stop speaking up.",
+    "subtext": "Keep the habits that put ordinary people in front of you and give them room to speak."
   },
-  "reflection": "If you were promoted tomorrow, which two habits would you keep on purpose, and who would you ask to tell you when they slip?"
+  "reflection": "If you were promoted tomorrow, which two habits would keep you close to the people doing the work? Who would you ask to tell you when you take the fourth cookie?"
 }

@@ -13,55 +13,55 @@
         {
           "text": "Stop talking about the missed deadline. Start making small, verifiable commitments and keeping them visibly. Over-deliver on timelines. Let the pattern speak. Trust watches what you do, not what you say.",
           "correct": true,
-          "feedback": "Apologies matter once. After that, repeated acknowledgment signals the behavior hasn't changed. What rebuilds trust is mechanical: small commitments honored → verified → larger commitments honored. 'I'll have the draft by Thursday' delivered Wednesday is worth more than ten conversations about the missed deadline. Replace words with patterns."
+          "feedback": "An apology matters once. After that, more talk about the miss suggests nothing has changed. What rebuilds trust is a record the team can check: a draft promised for Thursday and delivered on Wednesday, then the next promise kept, and the next."
         },
         {
           "text": "She should make a grand gesture to demonstrate commitment — take on extra work, sacrifice her weekend to deliver something exceptional, show the team she's serious.",
           "correct": false,
-          "feedback": "Grand gestures feel dramatic but don't compound. Trust rebuilds through consistency, not peak moments. One exceptional weekend doesn't change the pattern — and if she burns out or resents it, it actually reinforces unpredictability. The Mandela-de Klerk model works: small commitments → kept → escalated → kept. Boring. Reliable. Effective."
+          "feedback": "A grand gesture is one moment, and trust comes from a pattern. One hard weekend does not show the team what she will do next month. If she burns out or resents it, it can even make her look less steady. Small promises kept again and again work better."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "Mandela and de Klerk rebuilt enough trust to prevent civil war — not through forgiveness or emotional reconciliation, but through four years of escalating commitments honored under pressure.",
-      "question": "What was the key mechanism that enabled trust-building between two sides with decades of justified hostility?",
+      "situation": "In April 1993, a gunman killed Chris Hani, a much-loved ANC leader, and many feared riots would end the talks to end apartheid. President de Klerk's state broadcaster gave Nelson Mandela prime time on television, twice, while de Klerk kept a low profile. Mandela asked for calm and told the nation an Afrikaner woman had helped catch the killer. The talks held.",
+      "question": "Why could the two men work together in that crisis, after decades on opposite sides?",
       "options": [
         {
-          "text": "Mandela's extraordinary capacity for forgiveness — his personal character enabled him to transcend the injustice and trust his former captor.",
+          "text": "Mandela forgave de Klerk's government, and that feeling of forgiveness made him trust it.",
           "correct": false,
-          "feedback": "Mandela was explicit: 'I never fully trusted de Klerk.' This wasn't about emotional forgiveness creating trust. It was about mechanical commitment-keeping creating predictability. Mandela didn't need to forgive to verify: 'He said he'd release prisoners. He did. He said he'd repeal laws. He did.' Actions, not feelings, drove the process."
+          "feedback": "The story shows no sudden feeling. It shows a record. For three years each side kept small promises the other could check, such as freeing prisoners on a timetable and stopping armed attacks. That record is what let de Klerk step back and let Mandela speak."
         },
         {
-          "text": "Small verifiable commitments honored → stakes escalated → larger commitments honored → crisis survived together. Trust was built mechanically through demonstrated action, not through emotional reconciliation.",
+          "text": "Each side had watched the other keep small, checkable promises for three years, so each could take a risk on the other when the crisis came.",
           "correct": true,
-          "feedback": "The trust wasn't a feeling that enabled actions. The actions created trust as a byproduct. De Klerk released prisoners in stages (verifiable). Mandela calmed his supporters (verifiable). Each step honored → next step possible. When the Hani assassination threatened everything, they handled the crisis as partners — and trust that survives crisis is qualitatively different from trust that's never been tested."
+          "feedback": "Trust came from the record, not from words. The government freed prisoners on schedule, and the ANC stopped its attacks. When Hani was killed, de Klerk stood back and Mandela used the airtime to calm the country, not to win. Coming through that week together made the trust stronger."
         },
         {
-          "text": "International pressure and economic sanctions forced both sides to cooperate — external incentives made trust-building rational rather than idealistic.",
+          "text": "Pressure from other countries forced both sides to cooperate, so trust did not matter.",
           "correct": false,
-          "feedback": "External pressure created the context for negotiations but didn't produce trust. Many forced negotiations (Middle East, Korea) produce agreements without trust. What made South Africa different was the specific mechanical process: escalating commitments honored over time. The pressure made starting rational. The demonstrated behavior made continuing possible."
+          "feedback": "Outside pressure helped bring the two sides to the table, but pressure does not make a leader hand his rival the microphone in the worst week. That step needed a record of kept promises behind it."
         }
       ]
     },
     {
       "type": "card-flip",
       "front": "The best way to rebuild trust is a sincere, thorough apology that demonstrates you understand what you did wrong and how it affected the other person.",
-      "back": "Apologies open the door. They don't walk through it. A perfect apology creates the POSSIBILITY of rebuilding — but the rebuilding itself happens only through demonstrated behavior over time. Repeated apologies actually erode trust because they signal the behavior hasn't changed (if it had, you wouldn't still be apologizing). After the initial acknowledgment, stop talking about the violation and start building a pattern of new behavior. Trust doesn't listen to explanations. It watches patterns."
+      "back": "An apology opens the door. It does not walk through it. A good apology makes rebuilding possible, but the rebuilding happens only through what you do over time. Apologizing again and again can hurt, because it suggests the behavior has not changed. After one clear apology, stop talking about the mistake and start building a record of kept promises."
     },
     {
       "type": "before-after",
       "context": "Two employees both missed commitments to colleagues, damaging trust. Both apologized sincerely.",
       "scenarioA": {
         "label": "Words-focused repair",
-        "text": "Gives a thorough explanation of what happened. Writes a detailed email acknowledging the impact. Periodically brings it up: 'I know I let you down last time.' Asks 'Do you trust me now?' after a few weeks. Trust remains broken — because repeated words without behavioral change signal the problem persists."
+        "text": "Gives a thorough explanation of what happened. Writes a detailed email acknowledging the impact. Periodically brings it up: 'I know I let you down last time.' Asks 'Do you trust me now?' after a few weeks. Trust remains broken, because repeated words without behavioral change signal the problem persists."
       },
       "scenarioB": {
         "label": "Action-focused repair",
-        "text": "Apologizes once, briefly. Then: delivers the next three commitments early. Over-communicates progress without being asked. When a minor crisis hits, stays late to handle it without drama. Never mentions the original failure again. After three months, the colleague starts trusting naturally — because a pattern of kept promises has replaced the single broken one."
+        "text": "Apologizes once, briefly. Then: delivers the next three commitments early. Over-communicates progress without being asked. When a minor crisis hits, stays late to handle it without drama. Never mentions the original failure again. After three months, the colleague starts trusting naturally, because a pattern of kept promises has replaced the single broken one."
       },
       "correctScenario": "B",
-      "explanation": "Trust rebuilds through patterns, not conversations. Person A kept reopening the wound while Person B quietly built a new behavioral record. The brain updates its predictions based on observed behavior, not stated intentions. Five kept promises don't erase the broken one — but they make it less predictive of future behavior, which is all trust needs."
+      "explanation": "Trust comes back through a pattern, not a conversation. Person A kept reopening the wound, while Person B quietly built a new record. People judge us by what they see us do, not by what we say we intend. Kept promises do not erase the broken one, but they make it a weaker guide to what comes next."
     },
     {
       "type": "drag-match",
@@ -84,12 +84,17 @@
           "text": "Survive a crisis together with integrity under pressure"
         }
       ],
-      "correctOrder": ["a", "b", "c", "d"]
+      "correctOrder": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
     }
   ],
   "principle": {
-    "text": "Trust doesn't rebuild through words. It rebuilds through patterns — small commitments honored, stakes escalated, larger commitments honored.",
-    "subtext": "You can't talk your way back into trust. You can only demonstrate your way back — one kept commitment at a time."
+    "text": "Trust does not come back through words. It comes back when people watch you keep small promises they can check.",
+    "subtext": "You cannot talk your way back into trust. You can only show your way back, one kept promise at a time."
   },
   "reflection": "Is there a relationship in your life where trust was broken and you've been trying to repair it with words? What would change if you stopped talking about the violation and started building a visible pattern of new behavior?"
 }
