@@ -3,93 +3,98 @@
   "challenges": [
     {
       "type": "scenario-choice",
-      "situation": "You lead a small team that built a new service for a different type of customer. It has twelve paying pilot customers. At the planning review, the head of the main product line says the pilot is a distraction, asks to move its budget to the core product, and offers to 'revisit it next year.' Your sponsor, a vice president, moves to another division in two months.",
+      "situation": "You lead a small team that built a new service for a different type of customer. It has twelve paying pilot customers. At the planning review, the head of the main product line says the pilot earns too little to matter, asks to move its budget to the core product, and offers to 'revisit it next year.' The pilot has no owner above you, and it is judged by the same margin target as the main product.",
       "options": [
         {
-          "text": "Ask the product line head what result would make the pilot worth continuing. Invite someone from that group to be a reviewer, and agree on written milestones with an end date before your sponsor leaves.",
+          "text": "Ask a senior leader outside the main product line to own the pilot. Agree in writing on measures that fit its stage, such as paying customers and repeat use, with its own budget and an end date.",
           "correct": true,
-          "feedback": "This turns a threat into a shared test. It gives the people the pilot touches a stake in the result, and it records the terms while your sponsor still has the authority to approve them. The plan also holds after the sponsor moves, when the core business would otherwise be the only judge."
+          "feedback": "This takes the pilot out of the hands of the business it competes with. An owner with authority now loses something if it fails, and the agreed measures stop it from being judged by a margin target it cannot meet yet. The end date means the decision to continue rests on results, not on one meeting."
         },
         {
-          "text": "Defend the pilot at the review with the strongest customer data you have, and ask your sponsor to overrule the objection before leaving.",
+          "text": "Defend the pilot at the review with the strongest customer data you have, and ask the product line head to reconsider.",
           "correct": false,
-          "feedback": "Winning the meeting does not remove the objection. An override from a departing sponsor tells the product line that the pilot survives only through rank, and it will wait for the sponsor to go. Data helps, but the status concern behind the objection has not been addressed."
+          "feedback": "Data helps, but the judge has not changed. The product line head still measures the pilot by the core product's margins, and by that test twelve customers will always look small. Winning one meeting leaves the pilot with no owner for the next review."
         },
         {
           "text": "Agree to pause it, keep two engineers on it in their spare time, and bring it back next year when conditions are better.",
           "correct": false,
-          "feedback": "This is how many projects end quietly. Spare-time work has no budget, no reviewer and no deadline, so nothing brings it back. By next year the sponsor is gone, the customers have moved on, and the pause has become a cancellation that nobody had to announce."
+          "feedback": "This is how many projects end quietly. Spare-time work has no budget, no owner and no deadline, so nothing brings it back. By next year the customers have moved on, and the pause has become a cancellation that nobody had to announce."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "After the Yongle Emperor's son ended the voyages in 1424, the Xuande Emperor revived them for a seventh voyage in 1431. After Xuande died in 1435, officials dissolved the offices in charge of seagoing ships and broke up the fleet.",
-      "question": "What best explains why the fleet could be dismantled so quickly once Xuande died?",
+      "situation": "In 1977 Xerox's research lab showed its Alto computers to more than 300 Xerox executives at a meeting in Florida. Each Alto had windows, a mouse, email and a link to a laser printer. That week Japanese companies were taking Xerox's copier sales, and Xerox stock had dropped. The executives walked past the Altos with their arms crossed. Their wives liked them. Xerox's own computer based on the Alto came out in 1981 at $16,595, and Apple's Macintosh sold the same ideas in 1984.",
+      "question": "What best explains why Xerox did not make the Alto a success?",
       "options": [
         {
-          "text": "The fleet had become obsolete, and the Ming court no longer knew how to build or sail ships of that size.",
+          "text": "The Alto was a poor design that did not work well enough to sell.",
           "correct": false,
-          "feedback": "The capability was removed by decision, not lost over time. Officials broke up the ships or altered them so they could not go to sea, and they dissolved the offices that ran them. A fleet that had just completed a voyage in 1433 was not obsolete. It was dismantled."
+          "feedback": "The Alto worked. Its windows, mouse and network became the model for the Macintosh and for almost every office computer since. The problem was not the machine but who judged it."
         },
         {
-          "text": "Foreign states stopped receiving Chinese envoys, so the voyages no longer had a diplomatic purpose.",
-          "correct": false,
-          "feedback": "The fleet returned in 1433 with envoys from many states. After 1435 it was the Ming officials who limited the size and frequency of foreign delegations. The change came from the court, not from abroad."
-        },
-        {
-          "text": "The fleet was judged by officials it had bypassed, using their own measures of cost and border defence, and its imperial protector was gone, so no one with power spoke for it.",
+          "text": "The executives judged the Alto by what mattered to the copier business, and nobody with power made it his job to build it.",
           "correct": true,
-          "feedback": "Cost and the Mongol threat were real concerns, and the officials judged the fleet by them. They were also the fleet's rivals, and it had bypassed their budgets and control. While an emperor backed it, that judgment was held off. Once Xuande died, the people with the most reason to doubt it held the decision."
+          "feedback": "The executives were fighting for copier sales that week, and the Alto did nothing for copiers. Judged by that measure, it looked like a toy. No leader with authority owned it, so it drifted until a costly version came out in 1981 and Apple sold the ideas instead."
+        },
+        {
+          "text": "Xerox gave the idea away to Apple, so it had nothing left to sell.",
+          "correct": false,
+          "feedback": "Apple toured the lab in 1979, but Xerox had been showing the Alto inside the company since 1973 and to its own executives in 1977. Xerox had years to build a product. Its own computer came out in 1981 at a price few buyers would pay."
         }
       ]
     },
     {
       "type": "card-flip",
-      "front": "Good ideas die in big companies because leaders examine them and conclude that they are bad.",
-      "back": "Most promising ideas are never judged on their own terms. They are judged by the core business, with its measures and needs, often by the people who would lose budget, standing or control. The objection is stated in neutral terms: cost, timing, fit. The Ming fleet was not shut down because anyone proved the voyages failed. It was measured against the court's new needs by officials it had bypassed, once the person protecting it was gone."
+      "front": "Good ideas die in big companies because leaders look at them closely and conclude that they are bad.",
+      "back": "Most promising ideas are never judged on their own terms. They are judged by the people who run the business that pays today, by that business's measures. The objection sounds neutral: cost, timing, fit. Xerox's executives did not prove the Alto was bad. They watched it with their arms crossed in a week when copier sales were under attack, and nobody with power made it his job. IBM did the opposite with the PC. It gave the new machine its own owner, its own money and its own rules."
     },
     {
       "type": "before-after",
-      "context": "A team has built a promising new service inside a large company. There are two ways the company can handle it.",
+      "context": "A team has built a promising new product inside a large company. There are two ways the company can handle it.",
       "scenarioA": {
-        "label": "Judged inside the core business",
-        "text": "The service uses the same quarterly margin target and budget cycle as the main product lines. It is reviewed by the heads of the lines it may compete with. It continues for as long as the vice president who backs it stays in the role."
+        "label": "Judged by the core business",
+        "text": "The product uses the same quarterly margin target, approval steps and suppliers as the main product lines. It is reviewed by the heads of the lines it may compete with. Nobody above the team leader is responsible for it."
       },
       "scenarioB": {
-        "label": "Protected by a plan",
-        "text": "The service has its own budget for twelve months and a fixed end date. It is judged on agreed early measures, such as pilot customers and lessons learned. A reviewer from each affected group has a role, and a written record of what the team learns is kept where others can read it."
+        "label": "Given an owner and its own rules",
+        "text": "A senior leader owns the product and reports on it directly to the chief executive. It has its own budget for twelve months and a fixed end date. It is judged on early measures, such as paying customers, and it may skip two approval steps and use outside suppliers."
       },
       "correctScenario": "B",
-      "explanation": "In the first case, the idea's survival depends on one sponsor and on the judgment of its likely rivals, who use the wrong yardstick. In the second case, the protection is in the design: its own budget, a deadline, fitting measures, a stake for the groups it threatens, and a record that outlasts any person."
+      "explanation": "In the first case, the product is judged by its likely rivals, with measures built for a mature business, and nobody with power loses anything if it dies. In the second case, it has an owner with authority, measures that fit its stage and freedom from the rules that slow it. That is how IBM built the PC in about a year."
     },
     {
       "type": "drag-match",
-      "instruction": "Order the steps by which a protected innovation is dismantled, from first to last:",
+      "instruction": "Order the steps by which a new idea dies inside a big company, from first to last:",
       "items": [
         {
           "id": "a",
-          "text": "Its offices, budget and permissions are cut, without anyone ruling the idea a failure"
+          "text": "Nobody with power takes the idea as their job, so it drifts"
         },
         {
           "id": "b",
-          "text": "A powerful sponsor shields the project from the core business's judgment"
+          "text": "A team builds a new idea that does not fit the main business"
         },
         {
           "id": "d",
-          "text": "The sponsor leaves, and the people the project threatens now hold the decision"
+          "text": "A late, costly version comes out, or a rival sells the idea instead"
         },
         {
           "id": "e",
-          "text": "The core business judges it by its own costs and needs"
+          "text": "The leaders of the main business judge it by their own sales and measures"
         }
       ],
-      "correctOrder": ["b", "d", "e", "a"]
+      "correctOrder": [
+        "b",
+        "e",
+        "a",
+        "d"
+      ]
     }
   ],
   "principle": {
-    "text": "New ideas die in big companies because the core business is their judge, and a sponsor can only delay its verdict.",
-    "subtext": "Give the idea its own budget, its own measures and a stake for the groups it threatens, so it does not depend on one person's stay."
+    "text": "New ideas die in big companies when the old business is their only judge and nobody with power owns them.",
+    "subtext": "Give the idea an owner with authority, its own money and its own measures, so the business it threatens does not get the only vote."
   },
-  "reflection": "Think of a new idea in your organization that faded without anyone deciding against it. Who benefited from the old way? Who spoke for the idea at the last review?"
+  "reflection": "Think of a new idea in your organization that faded without anyone deciding against it. Who judged it, and by which measures? Who, above the team, would have lost something if it failed?"
 }
