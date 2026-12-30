@@ -24,30 +24,30 @@
     },
     {
       "type": "spot-the-force",
-      "situation": "The Roman Senate could not order the plebeian soldiers back. Menenius Agrippa walked into their camp and told them a story about a body whose limbs went on strike against the belly. The plebs returned to Rome.",
+      "situation": "The Roman Senate could not order the soldiers who had walked out to come back. Menenius Agrippa walked into their camp and told them a story about a body whose limbs went on strike against the belly. The soldiers came home soon after.",
       "question": "Why did a fable succeed where the Senate's authority could not?",
       "options": [
         {
-          "text": "The plebs were afraid of the Senate's army and the story gave them a face-saving way to give in.",
+          "text": "The soldiers were afraid of the Senate's army and the story gave them a face-saving way to give in.",
           "correct": false,
-          "feedback": "In Livy's account the plebs were the army. They had walked out, and the Senate had no force to threaten them with. What the Senate lacked was a way to reach them, not a way to scare them."
+          "feedback": "In Livy's account the soldiers were the army. They had walked out, and the Senate had no force to threaten them with. What the Senate lacked was a way to reach them, not a way to scare them."
         },
         {
           "text": "He let them see their own situation in a story and reach the conclusion themselves, and he came as someone from their own origins who met them in their camp.",
           "correct": true,
-          "feedback": "Credibility, location and method all mattered. A story avoids the reactance that an order triggers, because the listener finishes the thought. He was also believed, as Livy tells it, because he came from them. And the real terms (tribunes) came after, which is why the story could stick."
+          "feedback": "Credibility, location and method all mattered. A story avoids the reactance that an order triggers, because the listener finishes the thought. He was also believed, as Livy tells it, because he came from them. And the real terms (officials of their own) came after, which is why the story could stick."
         },
         {
           "text": "He offered them land and debt relief inside his speech, so they had a practical reason to return.",
           "correct": false,
-          "feedback": "The speech was a fable, not an offer. In Livy, the concession of their own officials, the tribunes, came through negotiation afterwards. The fable opened the conversation. Without the later concession, it's likely the plebs would not have stayed."
+          "feedback": "The speech was a fable, not an offer. In Livy, the offer of officials of their own came through talks afterwards. The fable opened the conversation. Without the later concession, it's likely the soldiers would not have come home."
         }
       ]
     },
     {
       "type": "card-flip",
       "front": "Without formal authority, the way to influence is to make the strongest, most logical case and wait for people to come around.",
-      "back": "A strong argument aimed at someone's position often triggers resistance, especially when it comes from a peer. People respond to what is in it for them: their fears, their credit, their workload. Stories help because listeners finish the thought themselves, and a conclusion we reach on our own feels like ours. Menenius didn't argue the case for the Senate. He told the plebs a story about a body, let them see Rome in it, and then a real concession sealed the deal. Logic opens a door only if the other person is willing to walk through it."
+      "back": "A strong argument aimed at someone's position often triggers resistance, especially when it comes from a peer. People respond to what is in it for them: their fears, their credit, their workload. Stories help because listeners finish the thought themselves, and a conclusion we reach on our own feels like ours. Menenius didn't argue the case for the Senate. He told the soldiers a story about a body, let them see Rome in it, and then a real concession sealed the deal. Logic opens a door only if the other person is willing to walk through it."
     },
     {
       "type": "before-after",
@@ -84,7 +84,12 @@
           "text": "Back it with a real concession so the agreement holds"
         }
       ],
-      "correctOrder": ["a", "b", "c", "d"]
+      "correctOrder": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
     }
   ],
   "principle": {
