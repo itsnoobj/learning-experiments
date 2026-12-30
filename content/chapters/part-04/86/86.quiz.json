@@ -8,7 +8,7 @@
         {
           "text": "Keep the decision. Restate the reason and the cost plainly, give the director the measures you will review and the date, and ask what evidence would change your mind.",
           "correct": true,
-          "feedback": "This keeps the aim fixed and the thinking open. Stating the cost shows you have seen what the critics see. Naming measures and a review date gives them something to check besides feelings, and asking what would change your mind separates steadiness from stubbornness. Fabius held his strategy in the same way, while accepting changes that did not touch the core."
+          "feedback": "This keeps the aim fixed and the thinking open. Stating the cost shows you have seen what the critics see. Naming measures and a review date gives them something to check besides feelings, and asking what would change your mind separates steadiness from stubbornness. Ford held the pardon in the same way, while answering every question about it in public."
         },
         {
           "text": "Pause the retirement 'for now' so the temperature drops, and plan to bring it back in a few months when people are calmer.",
@@ -18,36 +18,36 @@
         {
           "text": "Stop reading the replies and tell the director the decision is final and not up for discussion.",
           "correct": false,
-          "feedback": "Silence protects you from the pain but removes the check on whether you are wrong. Fabius kept his friends, listened to what was being said, and accepted the split command rather than fight it. A leader who cannot say what would change their mind has no way to tell steadiness from stubbornness."
+          "feedback": "Silence protects you from the pain but removes the check on whether you are wrong. Ford did the opposite: he went to Congress and answered questions about the pardon under oath. A leader who cannot say what would change their mind has no way to tell steadiness from stubbornness."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "Fabius's friends told him that his own soldiers called him Hannibal's pedagogue, and urged him to fight once to end the jeering. In Plutarch's account he replied that dropping his plan out of fear of ridicule would make him a bigger coward than people already thought.",
-      "question": "Which force pressed hardest on Fabius to abandon the plan?",
+      "situation": "A month into his presidency, Gerald Ford pardoned Richard Nixon. His press secretary quit, many people suspected a secret deal, and his approval fell from 71 to 50 percent. Ford did not reverse the pardon. He answered questions under oath in Congress, and for years he carried in his wallet a 1915 court line saying that accepting a pardon amounts to a confession.",
+      "question": "Which force pressed hardest on Ford to back down?",
       "options": [
         {
-          "text": "Scarcity: Rome had too few soldiers to keep up a long strategy of delay.",
+          "text": "Scarcity: the government lacked the money and time to put Nixon on trial.",
           "correct": false,
-          "feedback": "The strategy actually saved soldiers by avoiding battles Rome was likely to lose. In Plutarch's account it was Hannibal who was short of men and resources. Nothing in Fabius's reply is about numbers."
+          "feedback": "Ford did worry that a trial would take years, but that was his reason for the pardon, not the pressure against it. The pressure came from people's anger."
         },
         {
-          "text": "Uncertainty: nobody could be sure the strategy would work, so Fabius needed more information before continuing.",
+          "text": "Uncertainty: nobody knew whether a pardon was legal, so Ford needed more facts before he held firm.",
           "correct": false,
-          "feedback": "Uncertainty about the outcome was real, but his friends were not offering new information. They were reporting jeers and urging him to fight to stop them. The pressure was social, and Fabius answered it as a social pressure."
+          "feedback": "Ford had a clear legal reason and carried it in his wallet. His critics did not bring new facts. They brought anger and suspicion."
         },
         {
-          "text": "Fear and identity: mockery and the label of coward made holding the plan costly to his reputation and his sense of himself.",
+          "text": "Fear and identity: public anger and talk of a secret deal made holding the pardon costly to his reputation and his sense of himself as an honest man.",
           "correct": true,
-          "feedback": "Being laughed at by soldiers and called a coward by a second in command threatens both reputation and self-image. Fabius's reply names the force directly: the danger was being driven from a sound course by other people's opinion. Naming the fear and separating it from the evidence is how a leader keeps a decision from becoming a reaction."
+          "feedback": "Being suspected of a corrupt deal threatened both his standing and his self-image. Ford answered that force in public, under oath, with the same one reason, instead of backing down."
         }
       ]
     },
     {
       "type": "card-flip",
       "front": "If a decision is right, people will come around quickly once they hear the reasons.",
-      "back": "Reasons help, but time and visible results do most of the work. The cost of an unpopular decision arrives at once, while the benefit comes later and is spread thin. In Stockholm, most residents opposed a charge for driving into the city center until a seven-month trial let them see traffic fall. Then a majority voted to keep it. Fabius had to wait for the defeat at Cannae before Rome's view of him changed. Plan for the gap: say what the decision costs, set the measures that will show whether it worked, and expect a stretch in which you are disliked."
+      "back": "Reasons help, but time and visible results do most of the work. The cost of an unpopular decision arrives at once, while the benefit comes later and is spread thin. In Stockholm, most residents opposed a charge for driving into the city center until a seven-month trial let them see traffic fall. Then a majority voted to keep it. Ford waited 27 years before Ted Kennedy, once a critic, said he had been right. Plan for the gap: say what the decision costs, set the measures that will show whether it worked, and expect a stretch in which you are disliked."
     },
     {
       "type": "before-after",
@@ -61,7 +61,7 @@
         "text": "The leader tells the most affected groups first, in person, with the reason and what it costs them. Two measures and a review date are shared with everyone. Criticism is answered once, with the same reason, and the leader accepts changes to the timing and transition details while keeping the decision itself."
       },
       "correctScenario": "B",
-      "explanation": "In B the aim is fixed, the details are flexible, and critics have something checkable: measures and a date. A shows the usual failure, where each softened version signals that pressure works, leaves people unsure what to believe, and brings the cost of the decision with none of its benefit. Holding course does not mean refusing to adjust, and Fabius accepted shared command without giving up his strategy."
+      "explanation": "In B the aim is fixed, the details are flexible, and critics have something checkable: measures and a date. A shows the usual failure, where each softened version signals that pressure works, leaves people unsure what to believe, and brings the cost of the decision with none of its benefit. Holding course does not mean hiding from critics: Ford kept the pardon and still answered every question about it under oath."
     },
     {
       "type": "drag-match",

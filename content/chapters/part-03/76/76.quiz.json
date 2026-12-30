@@ -13,34 +13,34 @@
         {
           "text": "Give both finalists the same real, unfamiliar problem from the job, ask them to decide it in thirty minutes with missing information, and compare how they reason.",
           "correct": true,
-          "feedback": "A work sample brings judgment into view. Chanakya did not ask the boy what he knew, he watched him decide something. Listen for what each person asks, what they refuse to assume, how they respond when you add a fact, and whether they can say what they do not know. You still check credentials, but afterward and as a minimum bar."
+          "feedback": "A work sample brings judgment into view. The army's selection boards did not ask candidates to describe themselves. They watched them deal with a real task. Listen for what each person asks, what they refuse to assume, how they respond when you add a fact, and whether they can say what they do not know. You still check credentials, but afterward and as a minimum bar."
         },
         {
           "text": "Pick B. Her questions showed real judgment, and skill can be taught later.",
           "correct": false,
-          "feedback": "The instinct is sound, but one impressive moment is thin evidence, and it is vulnerable to the same halo effect that favors A. Chanakya watched the boy decide several cases, not one. Compare both candidates on the same real problem before choosing, so the judgment is observed rather than inferred."
+          "feedback": "The instinct is sound, but one impressive moment is thin evidence, and it is open to the same halo effect that favors A. The army watched each candidate for about three days, not one answer. Compare both candidates on the same real problem before choosing, so the judgment is observed rather than guessed."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "Chanakya, thrown out of a court that judged him by his appearance, found his future king in a village game. He did not ask the boy what he knew. He watched how the boy decided cases in front of the other children.",
-      "question": "What was Chanakya relying on when he picked the boy over everyone with a credential?",
+      "situation": "In 1942 the British Army stopped picking officers by a short interview that favored wealthy, privately schooled men. Instead, groups of candidates got a practical task with no leader named, while observers watched how each man balanced standing out against helping the group. Failures in officer training fell to 8 percent.",
+      "question": "What made the new test better at finding judgment?",
       "options": [
         {
-          "text": "Appearance. The boy looked and sounded like a king, so Chanakya chose him.",
+          "text": "It rewarded the man who took charge fastest and gave the most orders.",
           "correct": false,
-          "feedback": "Looks were what the Nanda court judged by, and Chanakya had just been thrown out of it for his own. The story turns on what he saw in the boy's decisions, not his appearance."
+          "feedback": "The observers were not looking for the loudest man. They watched how each one balanced his own wish to shine against what the group needed."
         },
         {
-          "text": "Control. A boy with no family or rank would owe everything to Chanakya and be easy to steer.",
+          "text": "It used credentials more strictly, so only men from the best schools passed.",
           "correct": false,
-          "feedback": "The story does not say this, and it misses the point. Chanakya passed over a prince with every credential because of what he saw in a decision, not because of who would obey him. Choosing for obedience is another proxy, and a worse one."
+          "feedback": "The opposite. School and accent counted for nothing in the group task, and most complaints came from rejected private-school men."
         },
         {
-          "text": "Trust built from behavior, not credentials. He judged the boy by an observed decision in a real setting, and planned to teach the skills later.",
+          "text": "It replaced second-hand signals with a first-hand look at a real decision, made with nobody in charge and nobody coaching.",
           "correct": true,
-          "feedback": "Trust here is an inference from evidence of how someone decides. Credentials are second-hand evidence about other situations. A decision in front of you is first-hand evidence about this one. Chanakya then invested seven years, in the tradition, in the skills the boy lacked."
+          "feedback": "A school name is evidence about other situations. A decision in front of you is evidence about this one. The army then taught the officer skills in training."
         }
       ]
     },
@@ -61,7 +61,7 @@
         "text": "The team ranks finalists by employer name, years in the role, and how smoothly they answered standard questions. The most polished finalist wins. Nobody asks how any of them handles a problem with no clean answer."
       },
       "correctScenario": "A",
-      "explanation": "Both teams may end up with a capable person, but only A selects for the thing the job will actually demand. B rewards fluency and pedigree, the easiest signals to read and the ones most affected by halo and similarity bias. A also follows Chanakya's order: find the judgment first, then teach the skill."
+      "explanation": "Both teams may end up with a capable person, but only A selects for the thing the job will actually demand. B rewards fluency and pedigree, the easiest signals to read and the ones most affected by halo and similarity bias. A also follows the army's order: find the judgment first, then teach the skill."
     },
     {
       "type": "drag-match",
