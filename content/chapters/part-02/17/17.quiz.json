@@ -3,121 +3,97 @@
   "challenges": [
     {
       "type": "scenario-choice",
-      "situation": "Your team has a 'blameless postmortem' culture on paper, but in practice nobody shares their mistakes because they've seen others quietly penalized for admissions. The culture doc says 'psychological safety.' What does mechanism design say to fix?",
+      "situation": "Your team says it values honest postmortems. In practice, nobody admits mistakes, because two people who did were quietly passed over for promotion. The team lead asks you how to get people to speak up.",
       "options": [
         {
-          "text": "Make sharing rewarded visibly (praise, promotion points for catching issues) AND make hiding failures costlier than admitting them (discovered-later penalties). Change the payoff structure, not the words.",
+          "text": "Run a workshop on why openness matters and ask leaders to share their own mistakes first.",
+          "correct": false,
+          "feedback": "This asks people to act against what the rules reward. As long as admitting a mistake costs a promotion, most people will stay quiet, whatever the workshop says."
+        },
+        {
+          "text": "Change what gets rewarded: count early reports of problems in reviews, and make sure nobody loses a promotion for one.",
           "correct": true,
-          "feedback": "Mechanism design: change the payoff structure so self-interest produces the desired behavior. Workshops (B) change words, not incentives. Modeling (C) helps but doesn't fix the structural incentive. Removing bad actors (D) treats symptoms. The mechanism fix: make visible sharing rewarded (consequences for good behavior) and make hiding-then-discovered penalized (consequences for bad behavior). When admitting is cheaper than hiding, rational people admit."
+          "feedback": "This changes what the system pays for. Right now silence pays and honesty costs. When an early report helps your review, speaking up becomes the self-interested choice, for everyone at once."
         },
         {
-          "text": "Retrain people on the blameless culture values through workshops and team discussions",
+          "text": "Find the managers who punished honesty and replace them.",
           "correct": false,
-          "feedback": "Not quite. Mechanism design: change the payoff structure so self-interest produces the desired behavior. Workshops (B) change words, not incentives."
-        },
-        {
-          "text": "Have leadership model vulnerability by sharing their own mistakes first",
-          "correct": false,
-          "feedback": "Not quite. Mechanism design: change the payoff structure so self-interest produces the desired behavior. Workshops (B) change words, not incentives."
-        },
-        {
-          "text": "Remove the people who penalize others for admissions — the culture will follow",
-          "correct": false,
-          "feedback": "Not quite. Mechanism design: change the payoff structure so self-interest produces the desired behavior. Workshops (B) change words, not incentives."
+          "feedback": "New managers under the same review rules will face the same pressure. Like the convict ships, the problem is what the rules reward, not only who is in charge."
         }
       ]
     },
     {
       "type": "spot-the-force",
-      "situation": "Wikipedia has 300,000+ active editors writing 60M articles for free. eBay has millions of honest sellers in an anonymous marketplace. Both work with ordinary self-interested humans.",
-      "question": "What force does mechanism design harness?",
+      "situation": "In 1790 Britain paid a firm about £17 for each convict who boarded its ships for Australia, alive or dead at the end. On one ship, 158 of 499 convicts died. Britain then paid a bonus for each convict who landed alive, and gave it to the master and the surgeon. Deaths fell to a few in a hundred.",
+      "question": "What changed the result?",
       "options": [
         {
-          "text": "Incentives — the systems make good behavior (contributing, being honest) more rewarding than bad behavior (free-riding, cheating) through reputation, visibility, and consequences",
+          "text": "Kinder captains were hired for the later voyages.",
+          "correct": false,
+          "feedback": "The story gives no sign that a different kind of man ran the ships. What changed was what a dead or living convict was worth to the men who ran them."
+        },
+        {
+          "text": "The payment changed, so keeping convicts alive became the thing that earned money.",
           "correct": true,
-          "feedback": "Mechanism design fundamentally works through incentive alignment — making the desired behavior also the self-interested behavior. Identity (B), trust (C), and status (D) are all effects of good mechanism design, not the mechanism itself. The underlying force is incentives: the structure makes honesty/contribution more profitable than cheating/free-riding. Status and identity emerge because the mechanism rewards them — they're downstream, not upstream."
+          "feedback": "Under the first contract, a dead convict cost the masters nothing and a living one cost them food. The bonus made a living convict worth money. Health checks and closer watch on surgeons helped too."
         },
         {
-          "text": "Identity — people identify as 'Wikipedia editors' or 'trusted sellers' and act accordingly",
+          "text": "The inquiry after the voyage scared other masters into better behavior.",
           "correct": false,
-          "feedback": "Not quite. Mechanism design fundamentally works through incentive alignment — making the desired behavior also the self-interested behavior. Identity (B), trust (C), and status (D) are all effects of good mechanism design, not the mechanism itself."
-        },
-        {
-          "text": "Trust — the platforms created trust through transparency and community norms",
-          "correct": false,
-          "feedback": "Not quite. Mechanism design fundamentally works through incentive alignment — making the desired behavior also the self-interested behavior. Identity (B), trust (C), and status (D) are all effects of good mechanism design, not the mechanism itself."
-        },
-        {
-          "text": "Status — contributors gain social status through visible participation metrics",
-          "correct": false,
-          "feedback": "Not quite. Mechanism design fundamentally works through incentive alignment — making the desired behavior also the self-interested behavior. Identity (B), trust (C), and status (D) are all effects of good mechanism design, not the mechanism itself."
+          "feedback": "Nobody was punished after the inquiry, so it gave masters little to fear. The change came from the new payment rule."
         }
       ]
     },
     {
       "type": "card-flip",
-      "front": "Mechanism design (reverse game theory)",
-      "back": "Instead of 'given rules, what will players do?' ask 'given desired outcome, what rules produce it from self-interested players?'"
+      "front": "Myth: If people would just act better, the system would work.",
+      "back": "People mostly do what the rules reward. Britain could not make shipowners kind, so it paid for convicts who landed alive. Change what the game pays for, and self-interest points the way you want."
     },
     {
       "type": "card-flip",
-      "front": "The four building blocks",
-      "back": "Visibility (behavior observed), Memory (past accessible), Consequences (behavior affects future), Symmetry (all parties accountable)"
-    },
-    {
-      "type": "card-flip",
-      "front": "eBay's reputation system",
-      "back": "Makes honesty more profitable than cheating: visible ratings + permanent history + direct impact on future sales = self-enforcing honesty"
-    },
-    {
-      "type": "card-flip",
-      "front": "US healthcare as mechanism failure",
-      "back": "Invisible prices + per-procedure payment + secret rates + diffused consequences = rational self-interest produces waste and opacity"
+      "front": "Why did the 24-second shot clock work?",
+      "back": "It applied to every team at once. No team could keep stalling, so no team lost by playing fast. A rule that only one player follows puts that player at a loss."
     },
     {
       "type": "matching",
-      "instruction": "Match each concept to its description:",
+      "instruction": "Match each situation to the rule change that fixes it:",
       "pairs": [
         {
-          "left": "Wikipedia's edit history and barnstars",
-          "right": "Visibility + reputation = contributing feels rewarding, vandalism feels futile"
+          "left": "Ship masters are paid for convicts who board, alive or dead",
+          "right": "Pay a bonus for each convict who lands alive"
         },
         {
-          "left": "Paying doctors per procedure instead of per outcome",
-          "right": "Misaligned incentive: more procedures (not better health) is rewarded"
+          "left": "Teams with a lead hold the ball and refuse to shoot",
+          "right": "Require every team to shoot within 24 seconds"
         },
         {
-          "left": "Making team contributions visible on a dashboard",
-          "right": "Adding VISIBILITY where it was missing — free-riding becomes observable"
+          "left": "Staff who admit mistakes lose promotions",
+          "right": "Count early problem reports as a plus in reviews"
         },
         {
-          "left": "Opt-out (vs. opt-in) for retirement savings",
-          "right": "Nudge: changing the default to align path-of-least-resistance with desired behavior"
-        },
-        {
-          "left": "Anonymous feedback with no consequences",
-          "right": "Missing CONSEQUENCES — behavior has no effect on future outcomes, so it degrades"
+          "left": "Sales staff are paid per signed deal, even if the customer leaves in a month",
+          "right": "Pay part of the bonus only if the customer stays a year"
         }
       ]
     },
     {
       "type": "before-after",
-      "context": "Which response shows better understanding of the underlying dynamics?",
+      "context": "A manager wants people on her team to share what they know. Which approach is more likely to work?",
       "scenarioA": {
-        "label": "Changing the game",
-        "text": "I design systems where honest, collaborative, long-term behavior IS the self-interested behavior. I don't need better people — I need better rules. If the desired outcome requires heroism, I haven't finished the design."
+        "label": "Ask people to change",
+        "text": "She tells the team that sharing matters, adds \"collaboration\" to the team values and praises sharing in meetings. Reviews and promotions still go to whoever has the most individual wins."
       },
       "scenarioB": {
-        "label": "Changing people",
-        "text": "The system would work if people were more honest, more collaborative, more long-term oriented. We need better training, better culture, better values."
+        "label": "Change what pays",
+        "text": "She makes helping others a written part of every review, and counts work that others build on. The rule applies to everyone on the team from the next quarter."
       },
-      "correctScenario": "A",
-      "explanation": "The stronger response changes the game so that honest, long-term behavior is also the self-interested move — designing better rules instead of demanding better people."
+      "correctScenario": "B",
+      "explanation": "In A, the words change and the rewards stay the same, so people keep doing what pays. In B, the rewards change for everyone at once, so sharing becomes the self-interested choice."
     }
   ],
   "principle": {
-    "text": "Mechanism design is the art of creating rules so that rational, self-interested behavior produces the outcomes you want. You don't change people — you change the game so that selfishness and cooperation point in the same direction.",
-    "subtext": "The four building blocks: 1. Visibility — behavior must be observable 2. Memory — past behavior must be accessible 3. Consequences — behavior must affect future outcomes 4. Symmetry — accountability must apply to all parties"
+    "text": "To change a game you are trapped in, change what it pays for, for every player at once.",
+    "subtext": "Britain could not make captains kind. It paid for convicts who landed alive, and deaths fell."
   },
-  "reflection": "In a system that's producing bad outcomes around you, which of the four building blocks (visibility, memory, consequences, symmetry) is broken — and could you fix it?"
+  "reflection": "Think of a game you are stuck in at work or at home. What does it reward right now? What one rule change would make the result you want the thing that pays?"
 }

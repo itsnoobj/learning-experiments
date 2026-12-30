@@ -69,11 +69,11 @@
       "items": [
         {
           "id": "a",
-          "text": "Muhammad asks Sa'd where he himself stands, and Sa'd says he is one of his people and feels it too"
+          "text": "An Ansar leader brings the talk to Muhammad, who gathers the Ansar in private"
         },
         {
           "id": "b",
-          "text": "Muhammad gives large shares to new Quraysh allies and nothing to the Ansar"
+          "text": "Muhammad gives large shares to new allies from Mecca and nothing to the Ansar"
         },
         {
           "id": "c",
@@ -88,7 +88,13 @@
           "text": "After a polite non-answer, Muhammad says their complaint for them and answers it"
         }
       ],
-      "correctOrder": ["b", "d", "a", "e", "c"]
+      "correctOrder": [
+        "b",
+        "d",
+        "a",
+        "e",
+        "c"
+      ]
     }
   ],
   "principle": {

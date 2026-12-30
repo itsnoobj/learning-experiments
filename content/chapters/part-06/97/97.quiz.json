@@ -24,7 +24,7 @@
     },
     {
       "type": "spot-the-force",
-      "situation": "Long-Term Capital Management's partners built their risk models with great care, and the models said the fund's losses should stay far below anything that could threaten it. During 1998 the fund's equity fell from about $4.7 billion at the start of the year to about $400 million by 25 September.",
+      "situation": "Long-Term Capital Management's partners built their risk models with great care, and the models said the fund was unlikely to lose more than $35 million on any single day. On August 21, 1998, it lost $553 million. During 1998 the fund's equity fell from about $4.7 billion at the start of the year to about $400 million by 25 September.",
       "question": "Which error best explains why a carefully built model failed?",
       "options": [
         {
@@ -84,7 +84,12 @@
           "text": "Check how far back the evidence goes and what that period left out"
         }
       ],
-      "correctOrder": ["b", "d", "a", "c"]
+      "correctOrder": [
+        "b",
+        "d",
+        "a",
+        "c"
+      ]
     }
   ],
   "principle": {
