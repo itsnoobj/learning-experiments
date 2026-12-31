@@ -103,7 +103,7 @@ export function WorldMap({
     region.missions.forEach((id) => {
       router.prefetch(missionHref(id));
     });
-  // eslint-disable-next-line react-hooks/exhaustive-deps
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [region]);
 
   const handleMissionSelect = (id: string) => {
@@ -188,6 +188,9 @@ export function WorldMap({
               curveOffset={i % 2 === 0 ? CURVE_MAGNITUDE : -CURVE_MAGNITUDE}
               completed={edge.completed}
               isGate={edge.isGate}
+              flowing={
+                !!recommendedNode && edge.x2 === recommendedNode.x && edge.y2 === recommendedNode.y
+              }
               accent={accentColor}
             />
           ))}

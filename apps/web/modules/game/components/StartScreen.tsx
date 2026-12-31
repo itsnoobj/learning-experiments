@@ -3,6 +3,10 @@
 export interface StartScreenProps {
   /** Invoked when the player taps / presses space to start. */
   onStart: () => void;
+  /** Chapters the player has already solved (visible growth). */
+  collected?: number;
+  /** Chapters available in the runner. */
+  total?: number;
 }
 
 /**
@@ -10,7 +14,7 @@ export interface StartScreenProps {
  * start". The game world (ground, clouds, hills, player) is fully visible
  * behind this — no separate screen, no blocking overlay.
  */
-export function StartScreen({ onStart }: StartScreenProps) {
+export function StartScreen({ onStart, collected = 0, total = 0 }: StartScreenProps) {
   return (
     <div
       role="button"
@@ -65,6 +69,39 @@ export function StartScreen({ onStart }: StartScreenProps) {
       >
         or <strong style={{ fontWeight: 600 }}>SPACE</strong> to start
       </span>
+
+      {total > 0 && (
+        <div
+          aria-label={`Lessons collected: ${collected} of ${total}`}
+          style={{
+            marginTop: '1.25rem',
+            display: 'flex',
+            flexDirection: 'column',
+            alignItems: 'center',
+            gap: '0.4rem',
+            color: 'var(--color-text-dim)',
+            fontSize: '0.75rem',
+            letterSpacing: '0.08em',
+            textTransform: 'uppercase',
+          }}
+        >
+          <span>Lessons collected</span>
+          <span aria-hidden="true" style={{ display: 'flex', gap: '0.45rem' }}>
+            {Array.from({ length: total }, (_, i) => (
+              <span
+                key={i}
+                style={{
+                  width: '12px',
+                  height: '12px',
+                  borderRadius: '50%',
+                  border: '2px solid var(--color-gold)',
+                  background: i < collected ? 'var(--color-gold)' : 'transparent',
+                }}
+              />
+            ))}
+          </span>
+        </div>
+      )}
 
       <style>{`
         .fg-game-pulse {

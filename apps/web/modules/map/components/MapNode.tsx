@@ -66,6 +66,7 @@ export function MapNode({ x, y, label, title, status, accent = GOLD, onClick }: 
   return (
     <g
       onClick={isLocked ? undefined : () => onClick?.()}
+      className={isLocked ? undefined : 'fg-map-node'}
       role={isLocked ? 'img' : 'button'}
       aria-label={isLocked ? `${title} (coming soon)` : `${title} (chapter ${label})`}
       style={{ cursor: isLocked ? 'default' : 'pointer', opacity: isLocked ? 0.5 : 1 }}

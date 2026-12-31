@@ -30,7 +30,7 @@ export function AudioToggle({ muted, onToggle }: AudioToggleProps) {
       title={muted ? 'Unmute' : 'Mute'}
       style={{
         position: 'absolute',
-        top: '0.75rem',
+        top: '3.75rem',
         right: '0.75rem',
         zIndex: 20,
         width: '32px',

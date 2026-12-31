@@ -21,6 +21,8 @@ export interface MapPathProps {
   accent?: string;
   /** Whether this is a region-to-region "gate" segment (drawn with a wider dash). */
   isGate?: boolean;
+  /** Marching dots toward the end node: used for the path into the next mission. */
+  flowing?: boolean;
 }
 
 const GOLD = '#DAA520';
@@ -66,6 +68,7 @@ export function MapPath({
   completed,
   accent = GOLD,
   isGate = false,
+  flowing = false,
 }: MapPathProps) {
   const stroke = completed ? accent : WHITE;
 
@@ -77,6 +80,7 @@ export function MapPath({
       strokeWidth={5}
       strokeLinecap="round"
       strokeDasharray={isGate ? '2 18' : '2 12'}
+      className={flowing ? (isGate ? 'fg-map-flow fg-map-flow-gate' : 'fg-map-flow') : undefined}
     />
   );
 }
