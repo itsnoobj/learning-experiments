@@ -34,6 +34,7 @@ function mockContext(): CanvasRenderingContext2D {
     scale: vi.fn(),
     rotate: vi.fn(),
     arc: vi.fn(),
+    fillText: vi.fn(),
     createLinearGradient: vi.fn(() => ({ addColorStop: vi.fn() })),
   } as unknown as CanvasRenderingContext2D;
 }

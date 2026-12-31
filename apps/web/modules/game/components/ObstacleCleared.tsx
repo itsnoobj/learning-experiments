@@ -1,12 +1,16 @@
 'use client';
 
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 
 export interface ObstacleClearedProps {
   /** Title of the chapter the player just completed. */
   chapterTitle: string;
   /** Called when the animation finishes (auto-dismiss) or the player taps. */
   onDone: () => void;
+  /** Lessons solved so far, including the one just finished. */
+  collected?: number;
+  /** Lessons available in the runner. */
+  total?: number;
 }
 
 const GOLD = 'var(--color-gold)';
@@ -24,7 +28,19 @@ const AUTO_DISMISS_MS = 2500;
  * which point {@link ObstacleClearedProps.onDone} fires so the game loop can
  * start. Positioning and backdrop mirror {@link HitInterstitial}.
  */
-export function ObstacleCleared({ chapterTitle, onDone }: ObstacleClearedProps) {
+export function ObstacleCleared({
+  chapterTitle,
+  onDone,
+  collected = 0,
+  total = 0,
+}: ObstacleClearedProps) {
+  // Count up from the previous total to the new one so the gain is seen.
+  const [shown, setShown] = useState(Math.max(0, collected - 1));
+  useEffect(() => {
+    const t = setTimeout(() => setShown(collected), 700);
+    return () => clearTimeout(t);
+  }, [collected]);
+
   useEffect(() => {
     const timer = setTimeout(onDone, AUTO_DISMISS_MS);
     return () => clearTimeout(timer);
@@ -100,6 +116,27 @@ export function ObstacleCleared({ chapterTitle, onDone }: ObstacleClearedProps) 
         {chapterTitle}
       </p>
 
+      {total > 0 && (
+        <p
+          className="fg-cleared-text"
+          aria-label={`Lessons collected: ${collected} of ${total}`}
+          style={{
+            margin: '1rem 0 0',
+            color: GOLD,
+            fontSize: '0.85rem',
+            fontWeight: 600,
+            letterSpacing: '0.12em',
+            textTransform: 'uppercase',
+          }}
+        >
+          Lessons collected{' '}
+          <span key={shown} className="fg-cleared-count" style={{ fontSize: '1.3rem' }}>
+            {shown}
+          </span>{' '}
+          / {total}
+        </p>
+      )}
+
       <p
         className="fg-cleared-text"
         style={{
@@ -119,6 +156,10 @@ export function ObstacleCleared({ chapterTitle, onDone }: ObstacleClearedProps) 
         }
         .fg-cleared-text {
           animation: fg-cleared-fade 0.5s ease-out 0.3s both;
+        }
+        .fg-cleared-count {
+          display: inline-block;
+          animation: fg-cleared-pop 0.45s cubic-bezier(0.34, 1.56, 0.64, 1) both;
         }
         @keyframes fg-cleared-pop {
           0% { transform: scale(0); }

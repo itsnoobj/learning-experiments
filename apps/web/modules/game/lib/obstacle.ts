@@ -122,7 +122,7 @@ const TYPE_DIMENSIONS: Record<ObstacleType, TypeDimension> = {
   spike: { width: 15, height: 60 },
 };
 
-const OBSTACLE_TYPES: ObstacleType[] = ['pipe', 'block', 'gap', 'crate', 'spike'];
+export const OBSTACLE_TYPES: ObstacleType[] = ['pipe', 'block', 'gap', 'crate', 'spike'];
 
 export interface SpawnConfig {
   /** Ground line the obstacle sits on. */
@@ -138,6 +138,8 @@ export interface SpawnConfig {
   difficulty?: number;
   /** Deterministic RNG injection point for tests. Defaults to Math.random. */
   rng?: () => number;
+  /** Force a silhouette instead of picking one at random (used by the layout). */
+  type?: ObstacleType;
 }
 
 /**
@@ -158,7 +160,7 @@ export function spawnObstacle(
 ): Obstacle {
   const rng = config.rng ?? Math.random;
   const baseHeight = config.baseHeight ?? 48;
-  const type = OBSTACLE_TYPES[Math.floor(rng() * OBSTACLE_TYPES.length)];
+  const type = config.type ?? OBSTACLE_TYPES[Math.floor(rng() * OBSTACLE_TYPES.length)];
   const dims = TYPE_DIMENSIONS[type];
 
   const height = dims.height ?? baseHeight * (dims.heightFactor ?? 1);
@@ -187,12 +189,18 @@ export function spawnObstacle(
  *
  * @param difficulty 0..1.
  * @param rng        RNG for jitter; defaults to Math.random.
+ * @param beat       optional multiplier from the layout rhythm; with a beat the
+ *                   jitter shrinks so the pattern stays readable.
  */
-export function nextSpacing(difficulty = 0, rng: () => number = Math.random): number {
+export function nextSpacing(
+  difficulty = 0,
+  rng: () => number = Math.random,
+  beat?: number,
+): number {
   const clamped = Math.min(1, Math.max(0, difficulty));
   const maxGap = 520;
   const minGap = 260;
-  const base = maxGap - (maxGap - minGap) * clamped;
-  const jitter = (rng() - 0.5) * 120;
+  const base = (maxGap - (maxGap - minGap) * clamped) * (beat ?? 1);
+  const jitter = (rng() - 0.5) * (beat === undefined ? 120 : 30);
   return Math.max(minGap, base + jitter);
 }

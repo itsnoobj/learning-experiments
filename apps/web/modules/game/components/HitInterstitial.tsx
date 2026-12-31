@@ -569,7 +569,9 @@ export function HitInterstitial({ title, situation, onContinue, chapterId }: Hit
     // in the hierarchy and build the full mission URL.
     const location = chapterId ? findChapterLocation(chapterId) : null;
     if (chapterId && location) {
-      router.push(`/worlds/${location.worldId}/region/${location.regionId}/mission/${chapterId}?from=game`);
+      router.push(
+        `/worlds/${location.worldId}/region/${location.regionId}/mission/${chapterId}?from=game`,
+      );
     }
   };
 
@@ -654,35 +656,38 @@ export function HitInterstitial({ title, situation, onContinue, chapterId }: Hit
           Obstacle Hit!
         </div>
 
+        {/* The situation comes first: the player reads the dilemma, then the name. */}
+        <p
+          id="hit-situation"
+          style={{
+            margin: '1rem auto 0',
+            maxWidth: '320px',
+            color: WHITE,
+            fontSize: '1.05rem',
+            fontStyle: 'italic',
+            lineHeight: 1.5,
+            animation: 'hit-rise-in 0.35s ease-out 0.12s both',
+          }}
+        >
+          {situation}
+        </p>
+
         {/* Chapter title */}
         <h2
           id="hit-title"
           style={{
             margin: '1rem 0 0',
-            color: WHITE,
-            fontSize: '1.25rem',
+            color: GOLD,
+            fontSize: '0.8rem',
             fontWeight: 700,
-            letterSpacing: '-0.01em',
+            textTransform: 'uppercase',
+            letterSpacing: '0.12em',
             lineHeight: 1.3,
-            animation: 'hit-rise-in 0.35s ease-out 0.12s both',
+            animation: 'hit-rise-in 0.35s ease-out 0.24s both',
           }}
         >
           {title}
         </h2>
-
-        {/* Situation text */}
-        <p
-          style={{
-            margin: '0.75rem auto 0',
-            maxWidth: '320px',
-            color: GREY,
-            fontSize: '0.9rem',
-            lineHeight: 1.5,
-            animation: 'hit-rise-in 0.35s ease-out 0.2s both',
-          }}
-        >
-          {situation}
-        </p>
 
         {/* Stick figure holding a question mark — visual energy */}
         <svg
